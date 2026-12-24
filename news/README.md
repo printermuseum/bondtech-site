@@ -116,11 +116,11 @@ We believe this change creates a fairer and more balanced shopping experience. I
 
 **March 2025**, we pushed things even further by developing a whole new **INDX** tool changer, now with automatic swaps, a sleek design, and the first glimpse of a new era in tool changing ([click here to see the video](https://www.youtube.com/watch?v=BCmGoP0uNlM "Presenting the INDX")). But we knew it wasn’t yet at the uncompromising Bondtech standard for stability and precision. That’s why we set our launch date for November 2025, 8 months later.
 
-![](../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/09/INDX_Development_0027-2048x1152.jpg)
+![](../wp-content/uploads/2025/09/INDX_Development_0027-2048x1152.jpg)
 
 Manual INDX : 1st development generation
 
-![](../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/09/INDX_Development_0039-2048x1152.jpg)
+![](../wp-content/uploads/2025/09/INDX_Development_0039-2048x1152.jpg)
 
 Automatic INDX : 2nd development generation
 
@@ -141,7 +141,7 @@ So, on top of anything you know already about the INDX, what makes this latest v
 * + **Automatic Bed Probing**: Automatic nozzle sensing for flawless bed leveling.
 * = **Refined Precision**: Every change, every move, every detail — carefully considered.
 
-![](../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/09/INDX_Development_0071-2048x1152.jpg)
+![](../wp-content/uploads/2025/09/INDX_Development_0071-2048x1152.jpg)
 
 INDX : 3rd generation load/unload long term testing on test station
 
@@ -206,9 +206,9 @@ While testing, that mini heater could raise the temperature of a massive 12mm di
 
 Impressive, but long way from being a product. Knowing about induction heating doesn’t make it a ready-to-use solution for our customers. We knew it would take vast time and resources we didn’t have at the time. Matter adjourned.
 
-[![Photo fo a Mini Induction Coil heater on top of a working desk with computer keyboard](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2025/04/InductionCoil-scaled.jpg?lossy=0&strip=1&webp=1)
+[![Photo fo a Mini Induction Coil heater on top of a working desk with computer keyboard](../wp-content/uploads/2025/04/InductionCoil.jpg)
 
-Mini Induction Coil heater](../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/04/InductionCoil-1200x800.jpg)
+Mini Induction Coil heater](../wp-content/uploads/2025/04/InductionCoil-1200x800.jpg)
 
 The story resumed about one year later to the likes of so many others…
 
@@ -218,7 +218,7 @@ It was a collection of ideas bundled into patent submissions and a raw but pract
 
 ### IN is for INduction
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2025/04/MagneticFieldsOnACoil-scaled.jpg?lossy=0&strip=1&webp=1)
+![](../wp-content/uploads/2025/04/MagneticFieldsOnACoil.jpg)
 
 #### Super Fast heating with INduction
 

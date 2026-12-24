@@ -31,43 +31,43 @@ For requiring more information or sending us feedback comment below or contact o
 
 Click photos to zoom in
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGX-Lite-Strain-Gauge-CR-6-1to2-7098-2500px-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGX-Lite-Strain-Gauge-CR-6-1to2-7098-2500px.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGX-Lite-Strain-Gauge-CR-6-1to2-7098-2500px.jpg)](../../../../wp-content/uploads/2022/03/LGX-Lite-Strain-Gauge-CR-6-1to2-7098-2500px.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-05-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-05.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-05.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-05.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-17-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-17.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-17.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-17.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-01-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-01.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-01.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-01.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-17-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-17.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-17.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-17.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-05-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-05.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-05.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-05.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-04-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-04.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-04.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-04.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-03-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-03.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-03.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-03.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-02-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-6-02.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-02.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-6-02.jpg)
 
 Click photos to zoom in
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGX-Lite-Strain-Gauge-CR-10-Smart-1to2-7095-2500px-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGX-Lite-Strain-Gauge-CR-10-Smart-1to2-7095-2500px.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGX-Lite-Strain-Gauge-CR-10-Smart-1to2-7095-2500px.jpg)](../../../../wp-content/uploads/2022/03/LGX-Lite-Strain-Gauge-CR-10-Smart-1to2-7095-2500px.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-12-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-12.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-12.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-12.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-07-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-07.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-07.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-07.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-10-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-10.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-10.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-10.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-07-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-07.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-07.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-07.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-06-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-06.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-06.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-06.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-15-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-15.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-15.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-15.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-12-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-12.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-12.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-12.jpg)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-11-scaled.jpg?lossy=0&strip=1&webp=1)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGXliteOnCR-10-11.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-11.jpg)](../../../../wp-content/uploads/2022/03/LGXliteOnCR-10-11.jpg)
 
 #### Downloads Gallery
 
@@ -134,29 +134,29 @@ Click and drag to rotate the view.
 
 [1. Mount plates checking and preparation](#accordion-item-1.-mount-plates-checking-and-preparation)
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step01.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step01.jpg)
 
-Check if the M3 square nut is installed in the LGX Lite mount plate. Install one in case it isn't.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step01.jpg "Check if the M3 square nut is installed in the LGX Lite mount plate. Install one in case it isn't.")
+Check if the M3 square nut is installed in the LGX Lite mount plate. Install one in case it isn't.](../../../../wp-content/uploads/2022/03/Step01.jpg "Check if the M3 square nut is installed in the LGX Lite mount plate. Install one in case it isn't.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step06.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step06.jpg)
 
-Check if you have the 4 M3x6 low head 2mm hex socket screws. They may also be M3x6 button head in case you source them.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step06.jpg "Check if you have the 4 M3x6 low head 2mm hex socket screws. They may also be M3x6 button head in case you source them.")
+Check if you have the 4 M3x6 low head 2mm hex socket screws. They may also be M3x6 button head in case you source them.](../../../../wp-content/uploads/2022/03/Step06.jpg "Check if you have the 4 M3x6 low head 2mm hex socket screws. They may also be M3x6 button head in case you source them.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step02.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step02.jpg)
 
-A Capricorn tube with at least 30mm and 2 M3x10 screws are also required.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step02.jpg "A Capricorn tube with at least 30mm and 2 M3x10 screws are also required.")
+A Capricorn tube with at least 30mm and 2 M3x10 screws are also required.](../../../../wp-content/uploads/2022/03/Step02.jpg "A Capricorn tube with at least 30mm and 2 M3x10 screws are also required.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step03.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step03.jpg)
 
-The hotend/extruder mounting set is supplied pre-assembled, unscrew the M3x27 low head screw.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step03.jpg "The hotend/extruder mounting set is supplied pre-assembled, unscrew the M3x27 low head screw.")
+The hotend/extruder mounting set is supplied pre-assembled, unscrew the M3x27 low head screw.](../../../../wp-content/uploads/2022/03/Step03.jpg "The hotend/extruder mounting set is supplied pre-assembled, unscrew the M3x27 low head screw.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step04.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step04.jpg)
 
-Remove the M3x27 low head screw to unbind both mount plates.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step04.jpg "Remove the M3x27 low head screw to unbind both mount plates.")
+Remove the M3x27 low head screw to unbind both mount plates.](../../../../wp-content/uploads/2022/03/Step04.jpg "Remove the M3x27 low head screw to unbind both mount plates.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step05.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step05.jpg)
 
-Bring the mounting plates apart.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step05.jpg "Bring the mounting plates apart.")
+Bring the mounting plates apart.](../../../../wp-content/uploads/2022/03/Step05.jpg "Bring the mounting plates apart.")
 
 The M3x27 screw mentioned above can also be replaced with a M3x25 or M3x30.
 
@@ -164,61 +164,61 @@ The M3x27 screw mentioned above can also be replaced with a M3x25 or M3x30.
 
 The M3x27 screw mentioned below can also be replaced with a M3x25 or M3x30.
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step07.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step07.jpg)
 
-Align the hotend mount with the hotend.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step07.jpg "Align the hotend mount with the hotend.")
+Align the hotend mount with the hotend.](../../../../wp-content/uploads/2022/03/Step07.jpg "Align the hotend mount with the hotend.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step08.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step08.jpg)
 
-Use the 2mm Hex Key and the 2 M3x10 button head screws to attach the mount to the hotend through the strain gauge.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step08.jpg "Use the 2mm Hex Key and the 2 M3x10 button head screws to attach the mount to the hotend through the strain gauge.")
+Use the 2mm Hex Key and the 2 M3x10 button head screws to attach the mount to the hotend through the strain gauge.](../../../../wp-content/uploads/2022/03/Step08.jpg "Use the 2mm Hex Key and the 2 M3x10 button head screws to attach the mount to the hotend through the strain gauge.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step10.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step10.jpg)
 
-Align the LGX Lite mount plate with the hotend mount.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step10.jpg "Align the LGX Lite mount plate with the hotend mount.")
+Align the LGX Lite mount plate with the hotend mount.](../../../../wp-content/uploads/2022/03/Step10.jpg "Align the LGX Lite mount plate with the hotend mount.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step11.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step11.jpg)
 
-Insert the LGX Lite mount into the hotend mount.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step11.jpg "Insert the LGX Lite mount into the hotend mount.")
+Insert the LGX Lite mount into the hotend mount.](../../../../wp-content/uploads/2022/03/Step11.jpg "Insert the LGX Lite mount into the hotend mount.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step12.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step12.jpg)
 
-Use a M3x27 low head screw to bind both parts together.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step12.jpg "Use a M3x27 low head screw to bind both parts together.")
+Use a M3x27 low head screw to bind both parts together.](../../../../wp-content/uploads/2022/03/Step12.jpg "Use a M3x27 low head screw to bind both parts together.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step13.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step13.jpg)
 
-Tighten it al the way in but don't over tighten.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step13.jpg "Tighten it al the way in but don't over tighten.")
+Tighten it al the way in but don't over tighten.](../../../../wp-content/uploads/2022/03/Step13.jpg "Tighten it al the way in but don't over tighten.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step14.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step14.jpg)
 
-Insert the Capricorn tube through the LGX Lite mount using the filament path hole.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step14.jpg "Insert the Capricorn tube through the LGX Lite mount using the filament path hole.")
+Insert the Capricorn tube through the LGX Lite mount using the filament path hole.](../../../../wp-content/uploads/2022/03/Step14.jpg "Insert the Capricorn tube through the LGX Lite mount using the filament path hole.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step15.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step15.jpg)
 
-Heat up the hotend and press it all the way down.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step15.jpg "Heat up the hotend and press it all the way down.")
+Heat up the hotend and press it all the way down.](../../../../wp-content/uploads/2022/03/Step15.jpg "Heat up the hotend and press it all the way down.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step16.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step16.jpg)
 
-Take the tube cutting fixture](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step16.jpg "Take the tube cutting fixture")
+Take the tube cutting fixture](../../../../wp-content/uploads/2022/03/Step16.jpg "Take the tube cutting fixture")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step17.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step17.jpg)
 
-and apply it to the Capricorn tube.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step17.jpg "and apply it to the Capricorn tube.")
+and apply it to the Capricorn tube.](../../../../wp-content/uploads/2022/03/Step17.jpg "and apply it to the Capricorn tube.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step18.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step18.jpg)
 
-Use a hobby knife blade to cut the tube through the slit.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step18.jpg "Use a hobby knife blade to cut the tube through the slit.")
+Use a hobby knife blade to cut the tube through the slit.](../../../../wp-content/uploads/2022/03/Step18.jpg "Use a hobby knife blade to cut the tube through the slit.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step19.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step19.jpg)
 
-Remove the fixture. The Capricorn now stands 3mm above the LGX Lite mount.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step19.jpg "Remove the fixture. The Capricorn now stands 3mm above the LGX Lite mount.")
+Remove the fixture. The Capricorn now stands 3mm above the LGX Lite mount.](../../../../wp-content/uploads/2022/03/Step19.jpg "Remove the fixture. The Capricorn now stands 3mm above the LGX Lite mount.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step21-1.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step21-1.jpg)
 
-Remove the M3x27 low head screw.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step21-1.jpg "Remove the M3x27 low head screw.")
+Remove the M3x27 low head screw.](../../../../wp-content/uploads/2022/03/Step21-1.jpg "Remove the M3x27 low head screw.")
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step22-1.jpg)
+[![](../../../../wp-content/uploads/2022/03/Step22-1.jpg)
 
-Remove the LGX Lite mount plate.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Step22-1.jpg "Remove the LGX Lite mount plate.")
+Remove the LGX Lite mount plate.](../../../../wp-content/uploads/2022/03/Step22-1.jpg "Remove the LGX Lite mount plate.")
 
 The M3x27 screw mentioned above can also be replaced with a M3x25 or M3x30.
 
@@ -226,13 +226,13 @@ The M3x27 screw mentioned above can also be replaced with a M3x25 or M3x30.
 
 Before installing the LGX Lite mount plate into the LGX Lite, place the four M3 square nuts into its bottom pockets, then assemble it back again.
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px-scaled.jpg?lossy=0&strip=1&webp=1)
+[![](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px.jpg)
 
-Install 2 square nuts in the bottom front pockets. It is a hard fit. Press them down well.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px.jpg "Install 2 square nuts in the bottom front pockets. It is a hard fit. Press them down well.")
+Install 2 square nuts in the bottom front pockets. It is a hard fit. Press them down well.](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px.jpg "Install 2 square nuts in the bottom front pockets. It is a hard fit. Press them down well.")
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px-scaled.jpg?lossy=0&strip=1&webp=1)
+[![](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px.jpg)
 
-Install 2 square nuts in the bottom rear pockets. It is a hard fit. Press them down well.](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px.jpg "Install 2 square nuts in the bottom rear pockets. It is a hard fit. Press them down well.")
+Install 2 square nuts in the bottom rear pockets. It is a hard fit. Press them down well.](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px.jpg "Install 2 square nuts in the bottom rear pockets. It is a hard fit. Press them down well.")
 
 #### How to do it
 
@@ -267,7 +267,7 @@ Using the image as guide, **swap the green wire with the red**. Here is how to d
 Done : )
 you may know connect the stepper motor.
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGX-Lite-motor-connector-7115-2500px.jpg)
+![](../../../../wp-content/uploads/2022/03/LGX-Lite-motor-connector-7115-2500px.jpg)
 
 [6. Setup the right e-steps value and stepper motor current](#accordion-item-6.-setup-the-right-e-steps-value-and-stepper-motor-current)
 
@@ -293,7 +293,7 @@ The LGX Lite’s stepper motor must be fed with current **below 600mA**.
 This file includes 2 sections of text each named Start G-code and End G-code respectively.
 Copy the code of each and paste it to replace the whole slicer’s Start or End G-code associated with your printer using this upgrade.
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Start-g-code.jpg)
+![](../../../../wp-content/uploads/2022/03/Start-g-code.jpg)
 
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNzMiIGhlaWdodD0iMzE4IiB2aWV3Qm94PSIwIDAgMzczIDMxOCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
 
@@ -306,7 +306,7 @@ Copy the code of each and paste it to replace the whole slicer’s Start or End 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/WideCableHolders.jpg)
+![](../../../../wp-content/uploads/2022/03/WideCableHolders.jpg)
 
 [Print Profiles](#accordion-item-print-profiles)
 
@@ -321,13 +321,13 @@ Use this g-code file to print a test file that will help you know if your setup 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)
+[![](../../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)](../../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)
 
 ### Products Gallery ( you may add to cart from here )
 
 ON SALE
 
-[![LGX Lite Perch Set For Creality CR-6](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px.jpg)](https://www.bondtech.se/product/lgx-lite-perch-set-for-creality-cr-6/)
+[![LGX Lite Perch Set For Creality CR-6](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px.jpg)](https://www.bondtech.se/product/lgx-lite-perch-set-for-creality-cr-6/)
 
 [Quick View](#quick-view)
 
@@ -337,7 +337,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Perch Set For Creality CR-10 Smart](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2022/03/LGX-Lite-CR-6-mount-7174-2500px-2.jpg)](https://www.bondtech.se/product/lgx-lite-perch-set-for-creality-cr-10-smart/)
+[![LGX Lite Perch Set For Creality CR-10 Smart](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-6-mount-7174-2500px-2.jpg)](https://www.bondtech.se/product/lgx-lite-perch-set-for-creality-cr-10-smart/)
 
 [Quick View](#quick-view)
 
@@ -363,7 +363,7 @@ If you didn't already, you can also **[subscribe to our newsletter](https://www.
 
 ## Latest Bondtech Blog Posts
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-2048x1366.jpg)](https://www.bondtech.se/2026/07/29/indx-hardened-nozzles-update/)
+[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-2048x1366.jpg)](https://www.bondtech.se/2026/07/29/indx-hardened-nozzles-update/)
 
 Bondtech INDX NEWS
 
@@ -373,7 +373,7 @@ July 29, 2026
 
 Dear customers, You backed the INDX before anyone had one in their hands, and we deeply appreciate you putting your faith in our new product. [...]
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-2048x1024.jpg)](https://www.bondtech.se/2026/01/23/all-duties-included-at-checkout-for-us-customers/)
+[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-2048x1024.jpg)](https://www.bondtech.se/2026/01/23/all-duties-included-at-checkout-for-us-customers/)
 
 NEWS
 
@@ -383,7 +383,7 @@ January 23, 2026
 
 A smoother shopping experience for our customers in the US We’re happy to share an update that makes shopping with us even easier. To improve [...]
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/10/NewExchangePolicy_banner-2048x1144.jpg)](https://www.bondtech.se/2025/10/08/new-currency-exchange-policy/)
+[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-2048x1144.jpg)](https://www.bondtech.se/2025/10/08/new-currency-exchange-policy/)
 
 NEWS
 
@@ -391,7 +391,7 @@ NEWS
 
 October 8, 2025
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/09/Good-Things-Take-Time_Header-2048x1166.jpg)](https://www.bondtech.se/2025/09/26/good-things-take-time/)
+[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-2048x1166.jpg)](https://www.bondtech.se/2025/09/26/good-things-take-time/)
 
 Bondtech INDX
 
@@ -399,7 +399,7 @@ Bondtech INDX
 
 September 26, 2025
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04.jpg)](https://www.bondtech.se/2025/09/02/why-extra-costs-may-apply-to-your-order/)
+[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04.jpg)](https://www.bondtech.se/2025/09/02/why-extra-costs-may-apply-to-your-order/)
 
 LEARN
 
@@ -407,7 +407,7 @@ LEARN
 
 September 2, 2025
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](https://www.bondtech.se/2025/04/25/what-in-means-in-bondtech-indx/)
+[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](https://www.bondtech.se/2025/04/25/what-in-means-in-bondtech-indx/)
 
 Bondtech INDX LEARN NEWS
 
@@ -417,7 +417,7 @@ April 25, 2025
 
 We unveil more about the Bondtech INDX. What IN means? It relates to a couple of technologies at the core of the INDX's multi-tool capacity.
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo.jpg)](https://www.bondtech.se/2025/04/04/what-dx-means-in-bondtech-indx/)
+[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo.jpg)](https://www.bondtech.se/2025/04/04/what-dx-means-in-bondtech-indx/)
 
 Bondtech INDX LEARN NEWS
 
@@ -427,7 +427,7 @@ April 4, 2025
 
 Today we unveil a bit more about the Bondtech INDX. We explain what the DX means, and what is it all about.
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2024/03/spinningtop2-scaled.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/)
+[![](../../../../wp-content/uploads/2024/03/spinningtop2.jpg)](https://www.bondtech.se/2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/)
 
 LEARN
 
@@ -435,7 +435,7 @@ LEARN
 
 October 1, 2024
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 
@@ -443,7 +443,7 @@ Join this journey by subscribing to our newsletter and get the latest insights r
 
 Leave this field empty if you're human:
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 

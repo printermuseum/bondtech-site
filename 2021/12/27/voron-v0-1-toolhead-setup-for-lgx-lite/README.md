@@ -43,13 +43,13 @@ Most screws required to perform the installation should be already on your kit. 
 * 2x M3x30 BHCS for lgx lite
 * 4x M2.5×6 low profile for copperhead
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269233366_339499938012678_9141361824255859233_n.png)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269233366_339499938012678_9141361824255859233_n.png)
+[![](../../../../wp-content/uploads/2021/12/269233366_339499938012678_9141361824255859233_n.png)](../../../../wp-content/uploads/2021/12/269233366_339499938012678_9141361824255859233_n.png)
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/267696422_306735048029074_9177052165463587867_n.jpg)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/267696422_306735048029074_9177052165463587867_n.jpg)
+[![](../../../../wp-content/uploads/2021/12/267696422_306735048029074_9177052165463587867_n.jpg)](../../../../wp-content/uploads/2021/12/267696422_306735048029074_9177052165463587867_n.jpg)
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/268016892_614473179757524_4443504251384362405_n.jpg)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/268016892_614473179757524_4443504251384362405_n.jpg)
+[![](../../../../wp-content/uploads/2021/12/268016892_614473179757524_4443504251384362405_n.jpg)](../../../../wp-content/uploads/2021/12/268016892_614473179757524_4443504251384362405_n.jpg)
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269787487_454445972697992_4532559418503177623_n.png)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269787487_454445972697992_4532559418503177623_n.png)
+[![](../../../../wp-content/uploads/2021/12/269787487_454445972697992_4532559418503177623_n.png)](../../../../wp-content/uploads/2021/12/269787487_454445972697992_4532559418503177623_n.png)
 
 [Download All STEP files](../../../../downloads/Voron/V0.1/Olof/CAD-Voron-V0.1-LGX-Lite-Olof.zip)
 
@@ -67,7 +67,7 @@ right-click the blue buttons and **use “Save Link As”** to download the STL 
 
 [Download STL FIle](../../../../downloads/Voron/V0.1/Olof/STL/Mini-After-LGX-lite/cowling_universal.stl)
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269787487_454445972697992_4532559418503177623_n.png)
+![](../../../../wp-content/uploads/2021/12/269787487_454445972697992_4532559418503177623_n.png)
 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
@@ -76,14 +76,14 @@ Click and drag to rotate the view.
 
 [Download STL File](../../../../downloads/Voron/V0.1/Olof/STL/Mini-After-LGX-lite/x-carriage.stl)
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269794177_447298133563643_3036502521068410835_n.png)
+![](../../../../wp-content/uploads/2021/12/269794177_447298133563643_3036502521068410835_n.png)
 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
 
 [Download STL File](../../../../downloads/Voron/V0.1/Olof/STL/Mini-After-LGX-lite/x-carriage_supported.stl)
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269794177_447298133563643_3036502521068410835_n.png)
+![](../../../../wp-content/uploads/2021/12/269794177_447298133563643_3036502521068410835_n.png)
 
 It is the same as above but this model includes easy to peel supports.
 
@@ -117,7 +117,7 @@ Click and drag to rotate the view.
 
 [Download STL FIle](../../../../downloads/Voron/V0.1/Olof/STL/Mini-After-LGX-lite/hotend_mount_mosquito_3007_fan.stl)
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269683121_485408343154781_3656847536037028290_n.png)
+![](../../../../wp-content/uploads/2021/12/269683121_485408343154781_3656847536037028290_n.png)
 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
@@ -126,7 +126,7 @@ Click and drag to rotate the view.
 
 [Download STL FIle](../../../../downloads/Voron/V0.1/Olof/STL/Mini-After-LGX-lite/hotend_mount_mosquito_3010_fan.stl)
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269683121_485408343154781_3656847536037028290_n.png)
+![](../../../../wp-content/uploads/2021/12/269683121_485408343154781_3656847536037028290_n.png)
 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
@@ -135,7 +135,7 @@ Click and drag to rotate the view.
 
 [Download STL File](../../../../downloads/Voron/V0.1/Olof/STL/Mini-After-LGX-lite/hotend_mount_copperhead_screw_mount_3007_fan.stl)
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269792033_1593825124315555_6687960275871883838_n.png)
+![](../../../../wp-content/uploads/2021/12/269792033_1593825124315555_6687960275871883838_n.png)
 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
@@ -144,7 +144,7 @@ Click and drag to rotate the view.
 
 [Download STL FIle](../../../../downloads/Voron/V0.1/Olof/STL/Mini-After-LGX-lite/hotend_mount_copperhead_screw_mount_3010_fan.stl)
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269792033_1593825124315555_6687960275871883838_n.png)
+![](../../../../wp-content/uploads/2021/12/269792033_1593825124315555_6687960275871883838_n.png)
 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
@@ -153,7 +153,7 @@ Click and drag to rotate the view.
 
 [Download STL FIle](../../../../downloads/Voron/V0.1/Olof/STL/Mini-After-LGX-lite/hotend_mount_dragon_3007_fan.stl)
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/270282027_674210193947472_8684777387791026162_n.png)
+![](../../../../wp-content/uploads/2021/12/270282027_674210193947472_8684777387791026162_n.png)
 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
@@ -162,7 +162,7 @@ Click and drag to rotate the view.
 
 [Download STL FIle](../../../../downloads/Voron/V0.1/Olof/STL/Mini-After-LGX-lite/hotend_mount_dragonfly_3007_fan.stl)
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269804538_1327319147733774_1942599530485507982_n.png)
+![](../../../../wp-content/uploads/2021/12/269804538_1327319147733774_1942599530485507982_n.png)
 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
@@ -171,7 +171,7 @@ Click and drag to rotate the view.
 
 [Download STL FIle](../../../../downloads/Voron/V0.1/Olof/STL/Mini-After-LGX-lite/hotend_mount_dragonfly_3010_fan.stl)
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269804538_1327319147733774_1942599530485507982_n.png)
+![](../../../../wp-content/uploads/2021/12/269804538_1327319147733774_1942599530485507982_n.png)
 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
@@ -209,7 +209,7 @@ Click and drag to rotate the view.
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
 
-[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMjgiIGhlaWdodD0iMjA1IiB2aWV3Qm94PSIwIDAgMjI4IDIwNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269795368_1248796335607950_824650128341599998_n.jpg)
+[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMjgiIGhlaWdodD0iMjA1IiB2aWV3Qm94PSIwIDAgMjI4IDIwNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../wp-content/uploads/2021/12/269795368_1248796335607950_824650128341599998_n.jpg)
 
 Because the Download STL File buttons are pointing to STL files, and not to ZIP archives,
 right-click the blue buttons and **use “Save Link As”** to download the STL files.
@@ -244,19 +244,19 @@ Click and drag to rotate the view.
 
 [Rear Bed Mount Left LGX Lite Spacer](#accordion-item-rear-bed-mount-left-lgx-lite-spacer)
 
-[Download STL File](https://www.bondtech.se/downloads/Voron/V0.1/Olof/STL/ZBedAdjustableYoffset/Rear_Bed_Mount_Left_lgx_lite_spacer.stl)
+[Download STL File](../../../../downloads/Voron/V0.1/Olof/STL/ZBedAdjustableYoffset/Rear_Bed_Mount_Left_lgx_lite_spacer.stl)
 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
 
 [Rear Bed Mount Right LGX Lite Spacer](#accordion-item-rear-bed-mount-right-lgx-lite-spacer)
 
-[Download STL File](https://www.bondtech.se/downloads/Voron/V0.1/Olof/STL/ZBedAdjustableYoffset/Rear_Bed_Mount_Right_lgx_lite_spacer.stl)
+[Download STL File](../../../../downloads/Voron/V0.1/Olof/STL/ZBedAdjustableYoffset/Rear_Bed_Mount_Right_lgx_lite_spacer.stl)
 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269841241_327415872380454_2067352675212236771_n-380x333.png?lossy=0&strip=1&webp=1)](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/12/269841241_327415872380454_2067352675212236771_n.png?lossy=0&strip=1&webp=1)
+[![](../../../../wp-content/uploads/2021/12/269841241_327415872380454_2067352675212236771_n.png)](../../../../wp-content/uploads/2021/12/269841241_327415872380454_2067352675212236771_n.png)
 
 Recently **Mikael Levin** expanded this project by creating a variation to be used with MGN9 rails.
 You may find his contribution here: [Cowling For Voron V0.1 With LGX Lite](https://cults3d.com/en/3d-model/tool/cowling-for-voron-v0-1-with-lgx-lite "Cowling For Voron V0.1 With LGX Lite")
@@ -346,7 +346,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $19.90
 
-[![Mosquito Silicone Boot](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px-400x300.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/product/mosquito-silicone-boot/)
+[![Mosquito Silicone Boot](../../../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px.jpg)](https://www.bondtech.se/product/mosquito-silicone-boot/)
 
 [Quick View](#quick-view)
 
@@ -354,7 +354,7 @@ $19.90
 
 $9.99
 
-[![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard-400x300.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/product/copperhead-for-ddx-lgx/)
+[![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg)](https://www.bondtech.se/product/copperhead-for-ddx-lgx/)
 
 [Quick View](#quick-view)
 
@@ -372,7 +372,7 @@ If you didn't already, you can also **[subscribe to our newsletter](https://www.
 
 ## Latest Bondtech Blog Posts
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-2048x1366.jpg)](https://www.bondtech.se/2026/07/29/indx-hardened-nozzles-update/)
+[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-2048x1366.jpg)](https://www.bondtech.se/2026/07/29/indx-hardened-nozzles-update/)
 
 Bondtech INDX NEWS
 
@@ -382,7 +382,7 @@ July 29, 2026
 
 Dear customers, You backed the INDX before anyone had one in their hands, and we deeply appreciate you putting your faith in our new product. [...]
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-2048x1024.jpg)](https://www.bondtech.se/2026/01/23/all-duties-included-at-checkout-for-us-customers/)
+[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-2048x1024.jpg)](https://www.bondtech.se/2026/01/23/all-duties-included-at-checkout-for-us-customers/)
 
 NEWS
 
@@ -392,7 +392,7 @@ January 23, 2026
 
 A smoother shopping experience for our customers in the US We’re happy to share an update that makes shopping with us even easier. To improve [...]
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/10/NewExchangePolicy_banner-2048x1144.jpg)](https://www.bondtech.se/2025/10/08/new-currency-exchange-policy/)
+[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-2048x1144.jpg)](https://www.bondtech.se/2025/10/08/new-currency-exchange-policy/)
 
 NEWS
 
@@ -400,7 +400,7 @@ NEWS
 
 October 8, 2025
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/09/Good-Things-Take-Time_Header-2048x1166.jpg)](https://www.bondtech.se/2025/09/26/good-things-take-time/)
+[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-2048x1166.jpg)](https://www.bondtech.se/2025/09/26/good-things-take-time/)
 
 Bondtech INDX
 
@@ -408,7 +408,7 @@ Bondtech INDX
 
 September 26, 2025
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04.jpg)](https://www.bondtech.se/2025/09/02/why-extra-costs-may-apply-to-your-order/)
+[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04.jpg)](https://www.bondtech.se/2025/09/02/why-extra-costs-may-apply-to-your-order/)
 
 LEARN
 
@@ -416,7 +416,7 @@ LEARN
 
 September 2, 2025
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](https://www.bondtech.se/2025/04/25/what-in-means-in-bondtech-indx/)
+[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](https://www.bondtech.se/2025/04/25/what-in-means-in-bondtech-indx/)
 
 Bondtech INDX LEARN NEWS
 
@@ -426,7 +426,7 @@ April 25, 2025
 
 We unveil more about the Bondtech INDX. What IN means? It relates to a couple of technologies at the core of the INDX's multi-tool capacity.
 
-[![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo.jpg)](https://www.bondtech.se/2025/04/04/what-dx-means-in-bondtech-indx/)
+[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo.jpg)](https://www.bondtech.se/2025/04/04/what-dx-means-in-bondtech-indx/)
 
 Bondtech INDX LEARN NEWS
 
@@ -436,7 +436,7 @@ April 4, 2025
 
 Today we unveil a bit more about the Bondtech INDX. We explain what the DX means, and what is it all about.
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2024/03/spinningtop2-scaled.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/)
+[![](../../../../wp-content/uploads/2024/03/spinningtop2.jpg)](https://www.bondtech.se/2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/)
 
 LEARN
 
@@ -444,7 +444,7 @@ LEARN
 
 October 1, 2024
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 
@@ -452,7 +452,7 @@ Join this journey by subscribing to our newsletter and get the latest insights r
 
 Leave this field empty if you're human:
 
-![](../../../../other-hosts/b1394146.assetcdn.net/1394146/wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 

@@ -33,6 +33,7 @@
 
 ## 2021
 
+- [Bondtech shares models and instructions to install the LGX on a CR-6 SE](2021/05/17/how-to-install-a-lgx-on-the-cr-6-se/README.md)
 - [A Setup For The Bondtech LGX Lite On Voron V0.1 by Olof Ogland](2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/README.md)
 
 ## 2022
