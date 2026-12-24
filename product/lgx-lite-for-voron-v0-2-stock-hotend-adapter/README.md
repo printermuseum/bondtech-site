@@ -22,7 +22,7 @@ Spare Parts
 * [![](../../wp-content/uploads/2024/04/bondtech_02PRT61ADJ00119_Z-Belt-Tensioner-for-Creality-K1-Max_DSC9549_3750x3750-scaled.jpg)](../z-belt-tensioner/index.html "Z-Belt Tensioner")
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-for-voron-v0-2-mosquito-hotend-adapter/index.html "LGX Lite for Voron V0.2 Mosquito Hotend Adapter")
 
-**Revo Voron** (stock in LDO’s kits) hotend adapter for the [Bondtech LGX Lite for Voron V0.2 Upgrade Kit](https://www.bondtech.se/product/lgx-lite-for-voron-v0-2-upgrade-kit/ "Bondtech LGX Lite for Voron V0.2 Upgrade Kit").
+**Revo Voron** (stock in LDO’s kits) hotend adapter for the [Bondtech LGX Lite for Voron V0.2 Upgrade Kit](../lgx-lite-for-voron-v0-2-upgrade-kit/index.html "Bondtech LGX Lite for Voron V0.2 Upgrade Kit").
 
 **Price:**
 

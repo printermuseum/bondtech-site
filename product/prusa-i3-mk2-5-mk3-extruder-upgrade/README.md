@@ -326,7 +326,7 @@ This is a co-development work with awsome guys in the Prusa Community like Chris
 
 The extruder parts are not optimized for FDM printing but for SLS printing that we use to produce the housing parts in polyamide 12 for maximum precision and strength.
 
-This kit comes with [this](https://www.bondtech.se/product/nema17-pancake-stepper-25mm/) 25 mm pancake stepper that have 18 Ncm in torque for a lightweight but powerful extrusion and a new stepper cable for connecting the motor.
+This kit comes with [this](../nema17-pancake-stepper-25mm/index.html) 25 mm pancake stepper that have 18 Ncm in torque for a lightweight but powerful extrusion and a new stepper cable for connecting the motor.
 
 The original part-cooling fan 50×15 radial fan is used in this setup and is **not** included.
 

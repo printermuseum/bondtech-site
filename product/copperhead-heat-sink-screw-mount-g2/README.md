@@ -31,7 +31,7 @@ This Heat Sink is a part of the new flexible assembly
 
 This Copperhead Heat Sink is compatible with
 
-* **[Bondtech DDX](https://www.bondtech.se/en/product/ddx/ "Visit Bondtech DDX product page")**
+* **[Bondtech DDX](../../en/product/ddx/index.html "Visit Bondtech DDX product page")**
 
 **Price:**
 

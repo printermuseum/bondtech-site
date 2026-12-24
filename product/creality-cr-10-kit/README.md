@@ -325,8 +325,8 @@ The housing parts are professionally SLS printed in polyamide for maximum streng
 
 #### Many Versions Available
 
-This kit comes in 2 versions. With Mount or [Without Mount](https://www.bondtech.se/en/product/creality-extruder-kit/ "Click to visit the upgrade Kit with mount web page").
-There is an additional version – [with mount for a filament sensor](https://www.bondtech.se/en/product/creality-cr-10s-kit/ "Click to visit the upgrade Kit for CR-10S web page") – that is compatible with the CR-10S (equipped with filament sensor).
+This kit comes in 2 versions. With Mount or [Without Mount](../../en/product/creality-extruder-kit/index.html "Click to visit the upgrade Kit with mount web page").
+There is an additional version – [with mount for a filament sensor](../../en/product/creality-cr-10s-kit/index.html "Click to visit the upgrade Kit for CR-10S web page") – that is compatible with the CR-10S (equipped with filament sensor).
 
 E-steps needs to be updated to 415 and the rotation direction of the motor needs to be reversed, please see the installation guide of how to do it that you will find under the tab “Installation guide”
 

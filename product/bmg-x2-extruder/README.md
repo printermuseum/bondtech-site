@@ -70,16 +70,16 @@ BMG-X2 Dual Extruder IDGA quantity
 
 ### You may need
 
+* [![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
+  $15.70
+* [![Bondtech HeatLink 24v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
+  From: $12.90
 * [![Bondtech HeatLink 12v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
   From: $12.90
 * [![Bondtech HeatLink 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
   [Read more](../bondtech-heatlink-300c-thermistor/index.html)
-* [![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
-  $15.70
-* [![Bondtech HeatLink 24v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
-  From: $12.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
 
@@ -355,7 +355,7 @@ INCLUDED in this product: 2x NEMA 17 Pancake stepper motor; 2x JST-XH6 to PC2510
 #### We use this Stepper Motor
 
 We use, and recommend using, the following stepper motor with this extruder:
-[NEMA17 Pancake Stepper Motor 25mm](https://www.bondtech.se/en/product/nema17-pancake-stepper-25mm/ "NEMA17 Pancake Stepper Motor 25mm")
+[NEMA17 Pancake Stepper Motor 25mm](../../en/product/nema17-pancake-stepper-25mm/index.html "NEMA17 Pancake Stepper Motor 25mm")
 Basic description and datasheet can be found in its page.
 
 ---
@@ -453,16 +453,16 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
-  $15.70
-* [![Bondtech HeatLink 12v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
-  From: $12.90
-* [![Bondtech HeatLink 24v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
-  From: $12.90
 * [![Bondtech HeatLink 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
   [Read more](../bondtech-heatlink-300c-thermistor/index.html)
+* [![Bondtech HeatLink 24v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
+  From: $12.90
+* [![Bondtech HeatLink 12v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
+  From: $12.90
+* [![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
+  $15.70
 
 ---
 

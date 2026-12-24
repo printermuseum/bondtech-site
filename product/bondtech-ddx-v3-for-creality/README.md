@@ -460,7 +460,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 #### **\*1** Using **DDX v3** on Ender-5 Plus
 
-On the Ender-5 Plus, the DDX fan shroud will collide with the right hand rail if nothing is changed on the unit. To fix that problem we sell the [SLS DDX Bed Rod Holder Set for Ender-5 Plus](https://www.bondtech.se/en/product/ddx-bed-rod-holder-set-ender-5-plus/) and supply as alternative the STL file of the new Z-rod holder that can solve this issue. Download the file from [the list here](../../en/customer-service/faq/index.html#tab_stl-models "Z-rod holder").
+On the Ender-5 Plus, the DDX fan shroud will collide with the right hand rail if nothing is changed on the unit. To fix that problem we sell the [SLS DDX Bed Rod Holder Set for Ender-5 Plus](../../en/product/ddx-bed-rod-holder-set-ender-5-plus/index.html) and supply as alternative the STL file of the new Z-rod holder that can solve this issue. Download the file from [the list here](../../en/customer-service/faq/index.html#tab_stl-models "Z-rod holder").
 
 #### **\*2** Using **DDX v3** on CR-10 Max
 

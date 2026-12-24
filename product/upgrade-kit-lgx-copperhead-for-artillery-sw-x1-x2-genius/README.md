@@ -355,7 +355,7 @@ LGX Copperhead for SideWinder & Genius quantity
 ### Product Includes:
 
 > * 1x [**LGX** Large Gears eXtruder](../lgx-large-gears-extruder/index.html)
-> * 1x [**LGX** Accessories For Sidewinder X1, X2, and Genius](https://www.bondtech.se/product/lgx-accessories-for-artillery-sidewinder-x1-x2-and-genius/)
+> * 1x [**LGX** Accessories For Sidewinder X1, X2, and Genius](../lgx-accessories-for-artillery-sidewinder-x1-x2-and-genius/index.html)
 > * 1x [Slice Engineering Copperhead hotend](../copperhead-for-ddx-lgx/index.html)
 > * 1x Bondtech 24v 50W heater
 > * 1x [Mosquito 24v fan](../mosquito-24v-fan/index.html)

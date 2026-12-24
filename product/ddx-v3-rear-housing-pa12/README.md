@@ -347,7 +347,7 @@ As previous versions, the DDX v3 also holds 3 square nut press-fit pockets to en
 This rear housing for DDX keeps the v2 feature to fit the Micro Swiss all metal hotends compatible with Creality 3D printers.
 
 To use a Creality compatible all metal hotend from Micro Swiss on the DDX you need the
- [DDX Adapter for Micro Swiss](https://www.bondtech.se/en/product/ddx-adapter-for-micro-swiss-all-metal/ "Visit the DDX Adapter for Micro Swiss product page").
+ [DDX Adapter for Micro Swiss](../../en/product/ddx-adapter-for-micro-swiss-all-metal/index.html "Visit the DDX Adapter for Micro Swiss product page").
 
 [Additional information](#accordion-item-additional_information)
 

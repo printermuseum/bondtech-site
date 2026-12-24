@@ -338,7 +338,7 @@ Copperhead for CR-10(S) Pro/Max DDX PH2 quantity
 
 * 1g bag of Thermal Paste
 
-> For better thermal performance use [Boron Nitride Paste](https://www.bondtech.se/en/product/mosquito-boron-nitride-paste/) from Slice Engineering.
+> For better thermal performance use [Boron Nitride Paste](../../en/product/mosquito-boron-nitride-paste/index.html) from Slice Engineering.
 
 This Copperhead™ set is the right configuration to install with Bondtech **DDX** **D**irect **D**rive e**X**truder for Creality on the following compatible models:
 

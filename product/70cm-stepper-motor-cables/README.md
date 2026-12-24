@@ -326,7 +326,7 @@ This configuration acts as an extension cable, and allows to connect our Nema17 
 This cable is used to connect the DDX Direct Dual eXtruder for Creality.
 For different applications you may need to swap some wires. Please make sure that it follows the schematics for your application.
 
-[![](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg)](https://www.bondtech.se/en/product/nema17-pancake-stepper-25mm/#tab-datasheet)
+[![](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg)](../../en/product/nema17-pancake-stepper-25mm/index.html#tab-datasheet)
 
 [Additional information](#accordion-item-additional_information)
 

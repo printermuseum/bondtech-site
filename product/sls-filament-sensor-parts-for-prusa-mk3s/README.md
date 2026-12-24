@@ -22,8 +22,8 @@ Spare Parts
 
 > ### Parts set to use with:
 >
-> * [Upgrade Kit for MK2.5S/MK3S](https://www.bondtech.se/en/product/prusa-i3-mk3s-extruder-upgrade/ "Upgrade Kit for MK2.5S/MK3S")
-> * [Upgrade Kit for MK2.5S/MK3S Mosquito](https://www.bondtech.se/en/product/prusa-i3-mk3s-mosquito-extruder-upgrade/ "Upgrade Kit for MK2.5S/MK3S Mosquito")
+> * [Upgrade Kit for MK2.5S/MK3S](../../en/product/prusa-i3-mk3s-extruder-upgrade/index.html "Upgrade Kit for MK2.5S/MK3S")
+> * [Upgrade Kit for MK2.5S/MK3S Mosquito](../../en/product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html "Upgrade Kit for MK2.5S/MK3S Mosquito")
 >
 > #### Higher temperature resistance
 >

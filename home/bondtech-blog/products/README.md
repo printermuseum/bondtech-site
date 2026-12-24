@@ -79,11 +79,11 @@ September 29, 2023
 
 After thousands of LGX eXtruders in the market, Bondtech had the feedback to create and now release the LGX PRO : the new Industrial Dual Drive Technology
 
-[![](../../../wp-content/uploads/2021/10/LGX-Lite-WithOrWithoutMotor.jpg)](https://www.bondtech.se/2021/10/27/ultra-compact-bondtech-large-gears-extruder/)
+[![](../../../wp-content/uploads/2021/10/LGX-Lite-WithOrWithoutMotor.jpg)](../../../2021/10/27/ultra-compact-bondtech-large-gears-extruder/index.html)
 
 PRODUCT NEWS
 
-##### [About The New Ultra Compact Bondtech Extruder](https://www.bondtech.se/2021/10/27/ultra-compact-bondtech-large-gears-extruder/)
+##### [About The New Ultra Compact Bondtech Extruder](../../../2021/10/27/ultra-compact-bondtech-large-gears-extruder/index.html)
 
 October 27, 2021
 
@@ -109,11 +109,11 @@ September 30, 2021
 
 After a long year of researching 3DSolex's Core Heating Technology we have the Bondtech CHT ® high flow nozzles out, Coated Brass for now.
 
-[![](../../../wp-content/uploads/2020/03/UpgradeKitForPrusa-0935-1200x800-1.jpg)](https://www.bondtech.se/2021/09/10/no-more-difficulty-with-bondtech-on-prusa-mini/)
+[![](../../../wp-content/uploads/2020/03/UpgradeKitForPrusa-0935-1200x800-1.jpg)](../../../2021/09/10/no-more-difficulty-with-bondtech-on-prusa-mini/index.html)
 
 PRODUCT NEWS
 
-##### [No more difficulty with Bondtech on Prusa Mini](https://www.bondtech.se/2021/09/10/no-more-difficulty-with-bondtech-on-prusa-mini/)
+##### [No more difficulty with Bondtech on Prusa Mini](../../../2021/09/10/no-more-difficulty-with-bondtech-on-prusa-mini/index.html)
 
 September 10, 2021
 

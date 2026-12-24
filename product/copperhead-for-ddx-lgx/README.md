@@ -332,7 +332,7 @@ Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow quantity
 ### Product Includes:
 
 > * [Copperhead Heat Sink (screw mount) G2](../copperhead-heat-sink-screw-mount-g2/index.html)
-> * [Copperhead Standard Heat Break G2](https://www.bondtech.se/product/copperhead-standard-heat-break-g2/")
+> * [Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/_/index.html)
 > * [Copperhead Hot Block](../copperhead-hot-block/index.html)
 
 **Nozzle not included : )**

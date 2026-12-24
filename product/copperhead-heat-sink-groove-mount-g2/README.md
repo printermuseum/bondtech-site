@@ -33,8 +33,8 @@ This Heat Sink is a part of the new flexible assembly
 
 This Copperhead Heat Sink is compatible with
 
-* **[Bondtech BMG](https://www.bondtech.se/en/product/bmg-extruder/ "Visit Bondtech BMG product page")**
-* **[Bondtech QR](https://www.bondtech.se/en/product/qr/ "Visit Bondtech QR product page")**
+* **[Bondtech BMG](../../en/product/bmg-extruder/index.html "Visit Bondtech BMG product page")**
+* **[Bondtech QR](../../en/product/qr/index.html "Visit Bondtech QR product page")**
 
 **Price:**
 

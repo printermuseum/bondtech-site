@@ -17,39 +17,39 @@ Overall it was a excellent month with many improvements that we now celebrate. B
 
 [Website Navigation & UI](#accordion-item-website-navigation-&-ui)
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/StepByStepGuides.jpg?lossy=0&strip=1&webp=1)
+![](../../../../wp-content/uploads/2019/11/StepByStepGuides.jpg)
 
 The option “Step By Step Guides” was added to the top menu to allow access from every page in the website.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/Hotends.jpg?lossy=0&strip=1&webp=1)
+![](../../../../wp-content/uploads/2019/11/Hotends.jpg)
 
 The option “Hotends” was added to the main menu to allow access to the Hotend related products from every page in the website.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/ProductInfoTabs-StepByStepGuides.jpg?lossy=0&strip=1&webp=1)
+![](../../../../wp-content/uploads/2019/11/ProductInfoTabs-StepByStepGuides.jpg)
 
 Harder to miss now is the tab “STEP BY STEP GUIDES” visible in product pages, and now placed in second position.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/ProductInfoTabs-Description.jpg?lossy=0&strip=1&webp=1)
+![](../../../../wp-content/uploads/2019/11/ProductInfoTabs-Description.jpg)
 
 The “Description” tab is closed by default and “Additional information” is not showing, in the product pages.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/ProductSidebarMenu-SlicE.jpg?lossy=0&strip=1&webp=1)
+![](../../../../wp-content/uploads/2019/11/ProductSidebarMenu-SlicE.jpg)
 
 A submenu was added to the sidebar product menu, now featuring Slice Engineering product categories.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/YouMayAlsoAddToCart.jpg?lossy=0&strip=1&webp=1)
+![](../../../../wp-content/uploads/2019/11/YouMayAlsoAddToCart.jpg)
 
 On the product pages, an “Add To Cart” button was added for each complementary product you may need. making it easier to buy bundles with less clicks.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/ProductPageImageGallery.jpg?lossy=0&strip=1&webp=1)
+![](../../../../wp-content/uploads/2019/11/ProductPageImageGallery.jpg)
 
 The product page images gallery is now spread in a grid distribution to be easier to access all pictures without clicking to scroll.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/Knowledge-base-bottom-page-links.jpg?lossy=0&strip=1&webp=1)
+![](../../../../wp-content/uploads/2019/11/Knowledge-base-bottom-page-links.jpg)
 
 At the bottom of every Knowledge Base page, just above the page footer, there are navigation links to the other Knowledge Base pages.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/FirmwareAndMore.jpg?lossy=0&strip=1&webp=1)
+![](../../../../wp-content/uploads/2019/11/FirmwareAndMore.jpg)
 
 The option “Firmware & More” was added to the top menu to allow access to the Knowledge Base Library from every page in the website.
 
@@ -87,7 +87,7 @@ Click the image to know more.
 
 [Product Packaging](#accordion-item-product-packaging)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/Bondtech-New-Biodegradable-Eco-Package.png?lossy=0&strip=1&webp=1)](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/Bondtech-New-Biodegradable-Eco-Package.png?lossy=0&strip=1&webp=1)
+[![](../../../../wp-content/uploads/2019/11/Bondtech-New-Biodegradable-Eco-Package.png)](../../../../wp-content/uploads/2019/11/Bondtech-New-Biodegradable-Eco-Package.png)
 
 Bondtech is working on a new eco-friendly packaging.
 
@@ -99,7 +99,7 @@ Click the image to zoom in and check the latest stage of design.
 
 [Focus on BCX](#accordion-item-focus-on-bcx)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/BCXonDDSforCR-10S-lowprofile.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/en/2019/11/20/design-upgrade-on-dds-for-cr-10s/)
+[![](../../../../wp-content/uploads/2019/11/BCXonDDSforCR-10S-lowprofile.jpg)](https://www.bondtech.se/en/2019/11/20/design-upgrade-on-dds-for-cr-10s/)
 
 The post”Better Customer eXperience With Design Upgrade On DDS For CR-10S” presents the changes made on the DDS for CR-10S design to improve BCX.
 
@@ -107,23 +107,23 @@ Click the image to know more.
 
 [Support Communication](#accordion-item-support-communication)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/Extra-Info-On-Prevention-Article.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/)
+[![](../../../../wp-content/uploads/2019/11/Extra-Info-On-Prevention-Article.jpg)](https://www.bondtech.se/en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/)
 
 The article “Simple Measures To Prevent 3D Printing Issues From Happening”, has been extended and is now being recommended as first reading to every new Customer at the bottom of each “Order Completed” email we send.
 
 Click the image to know more.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/New-Order-Completed-Email.jpg?lossy=0&strip=1&webp=1)
+![](../../../../wp-content/uploads/2019/11/New-Order-Completed-Email.jpg)
 
 Every time a Bondtech Order is shipped, our system sends our Customers the “Order Completed” email. This email has been updated and extended with a link to the article mentioned above.
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/12/BondtechLexikon.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/en/knowledge-base/bondtech-terms-and-names/)
+[![](../../../../wp-content/uploads/2019/12/BondtechLexikon.jpg)](https://www.bondtech.se/en/knowledge-base/bondtech-terms-and-names/)
 
 The article “Bondtech Lexikon of Terms And Names” was published in its first draft. Terms andexpressions related with 3D printing will be added to be used as a language standard between our team and our community.
 
 Click the image to know more.
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/12/KnowledgeBase.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/en/knowledge-base/)
+[![](../../../../wp-content/uploads/2019/12/KnowledgeBase.jpg)](https://www.bondtech.se/en/knowledge-base/)
 
 As last action of November, Bondtech Customer eXperience month, we updated the Bondtech Knowledge Base page to include links to all articles associated with Knowledge aimed to improve Customer eXperience.
 

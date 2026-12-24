@@ -24,7 +24,7 @@ Upgrade Kits
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-for-voron-v0-2-mosquito-hotend-adapter/index.html "LGX Lite for Voron V0.2 Mosquito Hotend Adapter")
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-for-voron-v0-2-extruder-plate/index.html "LGX Lite for Voron V0.2 eXtruder Plate")
 
-Back Stabilizer spare for the [Bondtech LGX Lite for Voron V0.2 Upgrade Kit](https://www.bondtech.se/product/lgx-lite-for-voron-v0-2-upgrade-kit/ "Bondtech LGX Lite for Voron V0.2 Upgrade Kit").
+Back Stabilizer spare for the [Bondtech LGX Lite for Voron V0.2 Upgrade Kit](../lgx-lite-for-voron-v0-2-upgrade-kit/index.html "Bondtech LGX Lite for Voron V0.2 Upgrade Kit").
 
 **Price:**
 

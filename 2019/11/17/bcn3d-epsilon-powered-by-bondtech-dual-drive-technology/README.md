@@ -21,7 +21,7 @@ You can know more about the EPSILON by visiting [BCN3D’s product page.](https:
 
 #### BCN3D EPSILON Features
 
-##### [BondtechTM Extruder Gears](https://www.bondtech.se/en/product/drivegear-kits/ "Bondtech Extruder Gear Kits")
+##### [BondtechTM Extruder Gears](../../../../en/product/drivegear-kits/index.html "Bondtech Extruder Gear Kits")
 
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5MDAiIGhlaWdodD0iNzA1IiB2aWV3Qm94PSIwIDAgOTAwIDcwNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
 

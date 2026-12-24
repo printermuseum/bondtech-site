@@ -395,7 +395,7 @@ We recommend changing nozzles when changing materials.
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [M6×1×7.5×12.5 1.75](https://www.bondtech.se/en/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6) | [M6×1×5×13 1.75](https://www.bondtech.se/en/product/bondtech-brass-nozzle-m6x1x5x13-175) | [M6×0.75×5×13 1.75](https://www.bondtech.se/en/product/bondtech-brass-nozzle-m6x075x5x13-175) | [M6×1×5.5×14 1.75](https://www.bondtech.se/en/product/bondtech-brass-nozzle-m6x1x55x14-175-raise3d-pro2) |
+| [M6×1×7.5×12.5 1.75](../../en/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html) | [M6×1×5×13 1.75](../../en/product/bondtech-brass-nozzle-m6x1x5x13-175/index.html) | [M6×0.75×5×13 1.75](../../en/product/bondtech-brass-nozzle-m6x075x5x13-175/index.html) | [M6×1×5.5×14 1.75](https://www.bondtech.se/en/product/bondtech-brass-nozzle-m6x1x55x14-175-raise3d-pro2) |
 | **List of Hotends** | | | |
 | Mosquito  Mosquito Magnum  Copperhead  E3D V4, V5 and V6 blocks  E3D Chimera  E3D Kraken  RepRap M6 |  |  |  |
 | **List of 3D Printers** | | | |
@@ -405,10 +405,10 @@ We recommend changing nozzles when changing materials.
 
 ### You may need
 
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
-  $149.99
 * [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
+* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+  $149.99
 
 ---
 

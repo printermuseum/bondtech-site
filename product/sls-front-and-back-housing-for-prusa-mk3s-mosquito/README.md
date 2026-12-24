@@ -28,11 +28,11 @@ Upgrade Kits
 
 > This SLS Spare Parts Kit Refers to:
 >
-> * [Upgrade Kit for Prusa MK2S / MK3S with Mosquito](https://www.bondtech.se/en/product/prusa-i3-mk3s-mosquito-extruder-upgrade/ "Upgrade Kit for Prusa MK3S with Mosquito")
+> * [Upgrade Kit for Prusa MK2S / MK3S with Mosquito](../../en/product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html "Upgrade Kit for Prusa MK3S with Mosquito")
 >
 > ### Upgrade your Prusa MK3S Upgrade Kit to Mosquito
 >
-> This SLS Spare Parts Kit can be used to upgrade the [Upgrade Kit for Prusa MK2S / MK3S](https://www.bondtech.se/en/product/prusa-i3-mk3s-extruder-upgrade/ "Upgrade Kit for Prusa MK3S"), to fit Mosquito hotends.
+> This SLS Spare Parts Kit can be used to upgrade the [Upgrade Kit for Prusa MK2S / MK3S](../../en/product/prusa-i3-mk3s-extruder-upgrade/index.html "Upgrade Kit for Prusa MK3S"), to fit Mosquito hotends.
 
 **Price:**
 

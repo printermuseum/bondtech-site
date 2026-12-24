@@ -376,7 +376,7 @@ Hotend by
 
 ### How To Change Nozzles
 
-> When changing nozzles with this hotend **there is no need to immobilize the hot block** before twisting the nozzle. You can screw in, or unscrew, the nozzles without holding the hot block steady, when using the recommended [Torque Wrench](https://www.bondtech.se/en/product/torque-wrench-15-nm/ "Slice Engineering Torque Wrench").
+> When changing nozzles with this hotend **there is no need to immobilize the hot block** before twisting the nozzle. You can screw in, or unscrew, the nozzles without holding the hot block steady, when using the recommended [Torque Wrench](../../en/product/torque-wrench-15-nm/index.html "Slice Engineering Torque Wrench").
 
 [Video](#accordion-item-ux_video_tab)
 

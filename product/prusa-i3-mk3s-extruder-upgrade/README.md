@@ -409,7 +409,7 @@ This is a co-development work with awesome guys in the Prusa Community like Chri
 
 **This Upgrade Kit includes a new Bondtech IDGA (Integrated Drive Gear Assembly). Use the secondary drive gear that came in your Prusa.**
 **This Upgrade Kit requires an x-carriage kit to be installed.**
-You can [buy the x-carriage for the MK3S from us](https://www.bondtech.se/en/product/x-carriage-kit-for-prusa-i3-mk3s/ "X-Carriage Kit") or you can download the free STLs models and 3D print the x-carriage parts available also for the Prusa i3 MK2.5. Use the “Download STL files” option of our “Firmware & More” menu to reach the download links.
+You can [buy the x-carriage for the MK3S from us](../../en/product/x-carriage-kit-for-prusa-i3-mk3s/index.html "X-Carriage Kit") or you can download the free STLs models and 3D print the x-carriage parts available also for the Prusa i3 MK2.5. Use the “Download STL files” option of our “Firmware & More” menu to reach the download links.
 
 [STEP BY STEP GUIDES](#accordion-item-step-by-step-guides)
 

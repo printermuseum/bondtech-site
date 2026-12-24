@@ -492,7 +492,7 @@ To use the DDX V3 on your printer you must upgrade the hotend as well. Use one o
 
 ## DDX Stepper motor
 
-To find the stepper motor Technical Data Sheet [click here](https://www.bondtech.se/product/nema17-pancake-stepper-25mm/#tab-datasheet "Visit the stepper motor data sheet").
+To find the stepper motor Technical Data Sheet [click here](../nema17-pancake-stepper-25mm/index.html#tab-datasheet "Visit the stepper motor data sheet").
 
 [The 4 PHases of DDX](#accordion-item-the-4-phases-of-ddx)
 

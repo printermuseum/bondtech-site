@@ -334,7 +334,7 @@ DDX PH3 Copperhead Upgrade quantity
 ### Product Includes:
 
 > * [Copperhead Heat Sink (screw mount) G2](../copperhead-heat-sink-screw-mount-g2/index.html)
-> * [Copperhead Standard Heat Break G2](https://www.bondtech.se/product/copperhead-standard-heat-break-g2/")
+> * [Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/_/index.html)
 > * [Copperhead Hot Block](../copperhead-hot-block/index.html)
 > * [DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html)
 > * [DDX Adapter For Copperhead Screw Mount](../ddx-adapter-for-copperhead-screw-mount/index.html)

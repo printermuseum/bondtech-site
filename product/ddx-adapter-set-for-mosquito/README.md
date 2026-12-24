@@ -316,8 +316,8 @@ DDX Adapter Set For Mosquito quantity
 ### Product Includes:
 
 > * [DDX Adapter for Mosquito](../ddx-adapter-for-mosquito/index.html)
-> * [DDX Thermistor Adapter](https://www.bondtech.se/product/thermistor-adapter-3-0-mm/")
-> * [Thermal Paste Satchet 0.5g](https://www.bondtech.se/product/thermal-paste-satchet/")
+> * [DDX Thermistor Adapter](../thermistor-adapter-3-0-mm/_/index.html)
+> * [Thermal Paste Satchet 0.5g](../thermal-paste-satchet/_/index.html)
 
 #### Upgrading the stock hotend to Mosquito on a Creality with DDX
 

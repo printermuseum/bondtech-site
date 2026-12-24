@@ -25,7 +25,7 @@ Accessories
 
 * Specifically designed for changing 6mm hex nozzles
 * 1.5 Nm torque provides correct seal to prevent leaking plastic
-* Perfect tool for one-handed nozzle change when paired with the [Mosquito Hotend](https://www.bondtech.se/product/mosquito-hotend-bundle/)™
+* Perfect tool for one-handed nozzle change when paired with the [Mosquito Hotend](../mosquito-hotend-bundle/index.html)™
 * Fits the following nozzles with just enough wiggle room for that baked on plastic:
 
 + [Vanadium](../vanadium-nozzle/index.html)

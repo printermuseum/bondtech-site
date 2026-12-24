@@ -3,7 +3,7 @@
 
 # Extruder Body Update Set for MK2.5/3 Upgrade Kit - Bondtech
 
-Bondtech launches an [Extruder Body Rebuild Set](https://www.bondtech.se/en/product/body-rebuild-set-update-mk2-3-to-mk3s/) to update MK2.5/3 Upgrade Kits, after several owners requested it.
+Bondtech launches an [Extruder Body Rebuild Set](../../../../en/product/body-rebuild-set-update-mk2-3-to-mk3s/index.html) to update MK2.5/3 Upgrade Kits, after several owners requested it.
 This new product is aimed to update those kits up to the MK3S level.
 
 ### Prusa i3 MK3S

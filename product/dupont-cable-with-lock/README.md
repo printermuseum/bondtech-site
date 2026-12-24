@@ -24,7 +24,7 @@ Accessories
 
 700 mm, Dupont cable 4-pin connector with locking function to JST-PH6 6-pin connector.
 
-This cable is by default wired for our [40 mm Geared Nema17](https://www.bondtech.se/en/product/nema17-geared-stepper/) motor, please make sure that it follows the schematics for your application.
+This cable is by default wired for our [40 mm Geared Nema17](../../en/product/nema17-geared-stepper/index.html) motor, please make sure that it follows the schematics for your application.
 
 Specified wiring of this cable can be found down below.
 
@@ -316,7 +316,7 @@ PIN 2 —————– PIN 4
 PIN 3 —————– PIN 3
 PIN 4 —————– PIN 6
 
-If it is going to be used with our [25 mm Pancake motor](https://www.bondtech.se/en/product/nema17-pancake-stepper-25mm/) then swap position of the two center wires in order to have a correct connection like below.
+If it is going to be used with our [25 mm Pancake motor](../../en/product/nema17-pancake-stepper-25mm/index.html) then swap position of the two center wires in order to have a correct connection like below.
 
 Controller side           Motor side
 PIN 1  —————– PIN 1

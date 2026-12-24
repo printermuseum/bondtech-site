@@ -58,14 +58,14 @@ BMG-M Extruder IDGA quantity
 
 ### You may need
 
-* [![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
-  $15.70
 * [![Bowden Adapter](../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg) Bowden Adapter](../bowden-adapter-1-75/index.html "Bowden Adapter")
   $7.90
 * [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
 * [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
+* [![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
+  $15.70
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
 
@@ -371,16 +371,16 @@ This extruder is optimized for the Mosquito / Mosquito Magnum hotends with and i
 
 ##### To use this Bondtech Extruder, you will also need to buy the following:
 
-* a [Mosquito Hotend](https://www.bondtech.se/en/product/mosquito-hotend/ "Mosquito Hotend") or a [Mosquito Magnum Hotend](https://www.bondtech.se/en/product/mosquito-magnum/ "Mosquito Magnum Hotend") for higher material flow;
-* the [Boron Nitride Paste](https://www.bondtech.se/en/product/mosquito-boron-nitride-paste/ "Boron Nitride Paste");
-* the [Mosquito Thermistor](https://www.bondtech.se/en/product/mosquito-thermistor/ "Mosquito Thermistor");
+* a [Mosquito Hotend](../../en/product/mosquito-hotend/index.html "Mosquito Hotend") or a [Mosquito Magnum Hotend](../../en/product/mosquito-magnum/index.html "Mosquito Magnum Hotend") for higher material flow;
+* the [Boron Nitride Paste](../../en/product/mosquito-boron-nitride-paste/index.html "Boron Nitride Paste");
+* the [Mosquito Thermistor](../../en/product/mosquito-thermistor/index.html "Mosquito Thermistor");
 * the [Mosquito 12v 50w Heater Cartridge](https://www.bondtech.se/en/product/mosquito-12v-50w-heater/ "Mosquito 12v 50w Heater Cartridge") or the [Mosquito 24v 50w Heater Cartridge](https://www.bondtech.se/en/product/mosquito-24v-50w-heater/ "Mosquito 24v 50w Heater Cartridge");
 
 #### Optional items
 
-* one or more [Vanadium Nozzles](https://www.bondtech.se/en/product/vanadium-nozzle/ "Vanadium Nozzles");
-* a [Mosquito 12v fan](https://www.bondtech.se/en/product/mosquito-12v-fan/ "Mosquito 12v fan") or a [Mosquito 24v fan](https://www.bondtech.se/en/product/mosquito-12v-fan/ "Mosquito 24v fan") to cool down the hotend;
-* a [1.5Nm Torque Wrench](https://www.bondtech.se/en/product/torque-wrench-15-nm/ "1.5Nm Torque Wrench") to properly tighten the nozzle(s).
+* one or more [Vanadium Nozzles](../../en/product/vanadium-nozzle/index.html "Vanadium Nozzles");
+* a [Mosquito 12v fan](../../en/product/mosquito-12v-fan/index.html "Mosquito 12v fan") or a [Mosquito 24v fan](../../en/product/mosquito-12v-fan/index.html "Mosquito 24v fan") to cool down the hotend;
+* a [1.5Nm Torque Wrench](../../en/product/torque-wrench-15-nm/index.html "1.5Nm Torque Wrench") to properly tighten the nozzle(s).
 
 ---
 
@@ -472,10 +472,10 @@ The value for the e-steps we present in the description tab is the most common s
 
 * [![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
   $15.70
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
-  $174.99
 * [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
+* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+  $174.99
 * [![Bowden Adapter](../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg) Bowden Adapter](../bowden-adapter-1-75/index.html "Bowden Adapter")
   $7.90
 

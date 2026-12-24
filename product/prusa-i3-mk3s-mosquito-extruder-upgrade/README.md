@@ -348,15 +348,15 @@ Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA quantity
 
 ##### To use this Upgrade Kit, you will also need to buy the following:
 
-* a [Mosquito Hotend](https://www.bondtech.se/en/product/mosquito-hotend/ "Mosquito Hotend") or a [Mosquito Magnum Hotend](https://www.bondtech.se/en/product/mosquito-magnum/ "Mosquito Magnum Hotend") for higher material flow;
-* the [Boron Nitride Paste](https://www.bondtech.se/en/product/mosquito-boron-nitride-paste/ "Boron Nitride Paste");
-* the [SLS X-Carriage Kit](https://www.bondtech.se/en/product/sls-x-carriage-kit-for-prusa-i3-mk3s/ "SLS X-Carriage Kit") for higher temperature and mechanical resistance (you can download the STLs in the Resources section and 3D print them);
+* a [Mosquito Hotend](../../en/product/mosquito-hotend/index.html "Mosquito Hotend") or a [Mosquito Magnum Hotend](../../en/product/mosquito-magnum/index.html "Mosquito Magnum Hotend") for higher material flow;
+* the [Boron Nitride Paste](../../en/product/mosquito-boron-nitride-paste/index.html "Boron Nitride Paste");
+* the [SLS X-Carriage Kit](../../en/product/sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage Kit") for higher temperature and mechanical resistance (you can download the STLs in the Resources section and 3D print them);
 
 **Optional items**:
 
 * the [Mosquito 12v 50w Heater Cartridge](https://www.bondtech.se/en/product/mosquito-12v-50w-heater/ "Mosquito 12v 50w Heater Cartridge") (for the MK2.5S version) or the [Mosquito 24v 50w Heater Cartridge](https://www.bondtech.se/en/product/mosquito-24v-50w-heater/ "Mosquito 24v 50w Heater Cartridge") (for the MK3S version);
-* one or more [Vanadium Nozzles](https://www.bondtech.se/en/product/vanadium-nozzle/ "Vanadium Nozzles"), if you want to print abrasive materials like carbon or glass fiber and metal filled materials;
-* a [1.5Nm Torque Wrench](https://www.bondtech.se/en/product/torque-wrench-15-nm/ "1.5Nm Torque Wrench") to properly tighten the nozzle.
+* one or more [Vanadium Nozzles](../../en/product/vanadium-nozzle/index.html "Vanadium Nozzles"), if you want to print abrasive materials like carbon or glass fiber and metal filled materials;
+* a [1.5Nm Torque Wrench](../../en/product/torque-wrench-15-nm/index.html "1.5Nm Torque Wrench") to properly tighten the nozzle.
 
 ---
 
@@ -410,7 +410,7 @@ We recommend the more efficient 50W heater for your Mosquito to reach a stable o
 * If you have a Prusa i3 MK3S, you should buy the 24v Mosquito heater.
 
 We highly recommend using a thermal compound paste to provide good thermal conductivity between the heater and the hotend.
-Slice Engineering recommend the use of [Boron Nitride Paste](https://www.bondtech.se/en/product/mosquito-boron-nitride-paste/).
+Slice Engineering recommend the use of [Boron Nitride Paste](../../en/product/mosquito-boron-nitride-paste/index.html).
 
 ---
 

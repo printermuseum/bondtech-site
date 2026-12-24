@@ -315,7 +315,7 @@ Know more about the products of this bundle here:
 
 * [Bondtech CHT nozzles](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT nozzles")
 * [Bondtech BMG-M extruder](../bmg-m-extruder/index.html "Bondtech BMG-M extruder")
-* [Slice Mosquito Magnum hotend](https://www.bondtech.se/product/mosquito-magnum/ "Slice Mosquito Magnum hotend")
+* [Slice Mosquito Magnum hotend](../mosquito-magnum/index.html "Slice Mosquito Magnum hotend")
 
 [Additional information](#accordion-item-additional_information)
 

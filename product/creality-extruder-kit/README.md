@@ -323,8 +323,8 @@ The housing parts are professionally SLS printed in polyamide for maximum streng
 
 #### Many Versions Available
 
-This kit comes in 2 versions. [With Mount](https://www.bondtech.se/en/product/creality-cr-10-kit/ "Click to visit the upgrade Kit with mount web page") or Without Mount.
-There is an additional version – [with mount for a filament sensor](https://www.bondtech.se/en/product/creality-cr-10s-kit/ "Click to visit the upgrade Kit for CR-10S web page") – that is compatible with the CR-10S (equipped with filament sensor).
+This kit comes in 2 versions. [With Mount](../../en/product/creality-cr-10-kit/index.html "Click to visit the upgrade Kit with mount web page") or Without Mount.
+There is an additional version – [with mount for a filament sensor](../../en/product/creality-cr-10s-kit/index.html "Click to visit the upgrade Kit for CR-10S web page") – that is compatible with the CR-10S (equipped with filament sensor).
 
 #### Update The Firmware Before Use
 

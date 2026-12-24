@@ -9,36 +9,65 @@
 - [3D printing community helped Michael - Bondtech](2017/04/13/3d-printing-community-helped-michael/README.md)
 - [3D printer extrusion problem - Bondtech](2017/04/28/3d-printer-extrusion-problem/README.md)
 
+## 2018
+
+- [Load / Unload script - Bondtech](2018/05/03/load-unload-script/README.md)
+
 ## 2019
 
 - [Prusa MK3S Filament sensor add-on. - Bondtech](2019/03/01/prusa-mk3s-filament-sensor-add-on/README.md)
+- [BMG™ Review from Inov3D - Bondtech](2019/03/15/bmg-review-from-inov3d/README.md)
 - [Bondtech's DDS is Top of the 10 best CR-10 S5 upgrades - Bondtech](2019/07/30/bondtechs-dds-is-top-of-the-10-best-cr-10-s5-upgrades/README.md)
 - [Extruder Body Update Set for MK2.5/3 Upgrade Kit - Bondtech](2019/07/31/extruder-body-update-set-for-mk2-5-3-upgrade-kit/README.md)
+- [BMG™ Feeds Big Architects3DP Mega 3D Printer - Bondtech](2019/08/05/bmg-feeds-big-architects3dp-mega-3d-printer/README.md)
 - [Surprising Improvement From Simple Maintenance Task - Bondtech](2019/08/07/surprising-improvement-from-simple-maintenance-task/README.md)
 - [Independent Review of DDS for CR-10S on a S5 - Bondtech](2019/08/08/independent-review-of-dds-for-cr-10s-on-a-s5/README.md)
 - [German 3D Printer Manufacturer CR3D Chooses Bondtech](2019/08/28/german-manufacturer-cr3d-chooses-bondtech/README.md)
 - [Surfing is faster now, here at Bondtech's new website](2019/09/10/surfing-is-much-faster-here-now/README.md)
+- [A new and improved Bondtech Mini Geared BMG™ extruder is coming.](2019/09/13/the-bmg-is-dead-long-live-the-bmg/README.md)
+- [Bondtech Interviews Ian Pegg aka "Deckingman", CoreXYUVAB's creator](2019/10/06/the-corexyuvab-3d-printer/README.md)
 - [Bondtech Unveils Next Generation Dual Drive Technology Development](2019/10/14/martin-shows-next-generation-dual-drive-extruder/README.md)
 - [November is Bondtech Customer eXperience Month](2019/11/04/tweaking-bondtech-customer-experience/README.md)
 - [Bondtech Interviews Stephen Bennington, CEO of Q5D](2019/11/12/bondtech-interviews-q5d-ceo-stephen-bennington/README.md)
 - [BCN3D Launches New 3D Printer With Bondtech Technology](2019/11/17/bcn3d-epsilon-powered-by-bondtech-dual-drive-technology/README.md)
 - [Better Customer eXperience With Design Upgrade On DDS For CR-10S](2019/11/20/design-upgrade-on-dds-for-cr-10s/README.md)
+- [Next 29th November is Black Friday at Bondtech - Get 15% discount](2019/11/25/bondtech-black-friday/README.md)
 - [Talar du svenska? Let's learn some swedish: it's just right.](2019/11/29/lagom-a-sense-of-satisfaction-a-quest-for-perfection/README.md)
 - [November was Bondtech Customer eXperience month](2019/12/03/bondtech-customer-experience-month/README.md)
+- [New Bondtech product: SLS X-Carriage Kit to enable high temp 3D printing](2019/12/04/new-bondtech-product-sls-x-carriage/README.md)
 - [Talar du svenska? Let's learn some swedish: Thanks so much!](2019/12/06/thanks-so-much/README.md)
+- [Bondtech addresses the growing menace of extruder imitation](2019/12/10/the-knockoffs-the-clones-and-the-copycats/README.md)
 
 ## 2020
 
+- [3D printing pioneers, Bondtech and 3D Solex, reach integration agreement](2020/01/23/bondtech-and-3dsolex-strategic-cooperation-and-integration/README.md)
+- [Comparing an original Bondtech Mini Geared BMG with a clone](2020/01/31/original-bmg-vs-clone/README.md)
+- [3D artist sponsored by Bondtech makes a M41A Pulse Rifle replica](2020/02/13/making-of-aliens-m41a-pulse-rifle-replica/README.md)
+- [Bondtech and Slice Engineering reach product development agreement](2020/02/18/bondtech-and-slice-engineering-strategic-cooperation-agreement/README.md)
+- [A Direct Drive eXtruder from Bondetch for most of the Creality 3D printers](2020/04/28/bondtech-ddx-for-creality/README.md)
 - [Bondtech fork of Prusa Firmware v3.9.0 is available for download now](2020/05/20/new-prusa-firmware-update-3-9-0/README.md)
+- [The 4 Phases of Bondtech DDX for Creality Ender and CR 3D printers](2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/README.md)
+- [X-Ray View Of Bondtech Mini Geared BMG - Know What To Choose](2020/06/12/x-ray-anatomy-of-a-bondtech-mini-geared-bmg/README.md)
 
 ## 2021
 
+- [PTFE To Use With Bondtech Heat Break Upgrade For Prusa Mini? DIY.](2021/03/12/a-diy-solution-for-prusa-mini-ptfe-replacement/README.md)
+- [Download, adjust & 3D print a snap-in 40x40x10 fan shroud for LGX™ FF](2021/03/16/40x40x10-fan-shroud-for-lgx-ff/README.md)
+- [Bondtech shares STEP & STLs of the LGX FF For Prusa Accessories Set](2021/04/08/stl-step-models-bondtech-lgx-ff-for-prusa-accessories-set/README.md)
 - [Bondtech shares models and instructions to install the LGX on a CR-6 SE](2021/05/17/how-to-install-a-lgx-on-the-cr-6-se/README.md)
+- [Latest Prusa Mini firmware 4.3.3 RC supports Bondtech extruders](2021/09/10/no-more-difficulty-with-bondtech-on-prusa-mini/README.md)
+- [Bondtech extends extruder range with ultra compact feeder LGX® Lite](2021/10/27/ultra-compact-bondtech-large-gears-extruder/README.md)
+- [Bondtech Black Weekend 2021 Covers Extruders, Upgrade Kits & Nozzles](2021/11/24/bondtech-black-weekend-is-back/README.md)
 - [A Setup For The Bondtech LGX Lite On Voron V0.1 by Olof Ogland](2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/README.md)
 
 ## 2022
 
 - [Install a LGX Lite on Creality CR-6 SE, CR-6 Max, and CR-10 Smart](2022/03/07/how-to-install-the-lgx-lite-on-creality-strain-gauge-carriages/README.md)
+
+## 2023
+
+- [Bondtech Shipping - Fast, cheaper, more options - Bondtech](2023/03/03/bondtech-shipping-fast-cheaper-more-options/README.md)
+- [The rise of the BMG Reverse Integrated Drive Gear Assembly](2023/03/09/turning-lemons-into-lemonade-chapter-two/README.md)
 
 ## bondtech-faq
 
@@ -63,7 +92,43 @@
 - [Bondtech Firmware Variation Updates For Prusa 3D Printers](en/knowledge-base/firmware-updates-for-prusa-i3/README.md)
 - [Bondtech Firmware Updates For Ultimaker 3D Printers](en/knowledge-base/firmware-updates-for-ultimaker/README.md)
 - [Bondtech Firmware Updates For Wanhao 3D Printers](en/knowledge-base/firmware-updates-for-wanhao/README.md)
+- [Bondtech Mini Geared BMG Extruder for Groove Mount Hotends](en/product/bmg-extruder/README.md)
+- [Bondtech Mini Geared (BMG™) Extruder for Mosquito Hotends](en/product/bmg-m-extruder/README.md)
+- [Bondtech BMG-X2 Extruder for Dual Extrusion 3D Printers](en/product/bmg-x2-extruder/README.md)
+- [Body Rebuild Kit to Upgrade Kits from MK2/MK2S/MK2.5 to MK2.5S/MK3S](en/product/body-rebuild-set-update-mk2-3-to-mk3s/README.md)
+- [Bondtech Brass Nozzle M6x0.75x5x13 1.75 for Creality CR-10S Pro / V2](en/product/bondtech-brass-nozzle-m6x075x5x13-175/README.md)
+- [Bondtech Brass Nozzle M6x1x5x13 1.75 for MK8 Compatible 3D Printers](en/product/bondtech-brass-nozzle-m6x1x5x13-175/README.md)
+- [Bondtech Brass Nozzle M6x1x7.5x12.5 1.75 for Mosquito & E3D Hotends](en/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/README.md)
+- [Bowden Adapter - Bondtech](en/product/bowden-adapter-1-75/README.md)
+- [Bondtech Upgrade Kit for Creality CR-10, CR-10S, Ender 3, Tevo Tornado](en/product/creality-cr-10-kit/README.md)
+- [Bondtech Upgrade Kit for Creality3D CR-10S with BMG Extruder](en/product/creality-cr-10s-kit/README.md)
+- [Bondtech Extruder Kit for Creality CR-10, CR-10S, Ender 3, Tevo Tornado](en/product/creality-extruder-kit/README.md)
+- [DDG for Ultimaker 2+ and 3 - Bondtech](en/product/ddg-extruder/README.md)
+- [Bondtech SLS DDX Adapter for Micro Swiss All Metal Hotends](en/product/ddx-adapter-for-micro-swiss-all-metal/README.md)
+- [SLS Made Bed Rod Holder Set for Bondtech DDX on Creality Ender-5 Plus](en/product/ddx-bed-rod-holder-set-ender-5-plus/README.md)
+- [Bondtech SLS DDX Adapter for Mosquito Hotends from Slice Engineering](en/product/ddx/README.md)
+- [Bondtech Upgrade Kit for Creality3D CR-10S with BMG Extruder](en/product/direct-drive-upgrade-kit-creality3d-cr10s/README.md)
+- [Drivegear Kits - Bondtech](en/product/drivegear-kits/README.md)
+- [Bondtech Filament Guides for QR, BMG or V2 Extruders](en/product/filament-guides/README.md)
+- [Metal Push-Fit Connector - Bondtech](en/product/metal-push-fit-connector/README.md)
+- [Mosquito® 12V Fan - Bondtech](en/product/mosquito-12v-fan/README.md)
+- [Mosquito Boron Nitride Thermal Paste Improves Heat Transmission/Reading](en/product/mosquito-boron-nitride-paste/README.md)
+- [Bondtech Presents Slice Engineering's Mosquito Hotend](en/product/mosquito-hotend/README.md)
+- [Bondtech Presents Slice Engineering's Mosquito Magnum Hotend](en/product/mosquito-magnum/README.md)
+- [High Temperature Thermistor 450°C for Mosquito Hotends](en/product/mosquito-thermistor/README.md)
+- [Bondtech Brass 17 Teeth Motor Gear](en/product/motor-gear/README.md)
+- [Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft - Bondtech](en/product/nema17-geared-stepper/README.md)
+- [Nema17 25mm Stepper Motor 18mm O-Shaft - Bondtech](en/product/nema17-pancake-stepper-25mm/README.md)
+- [Bondtech Upgrade Kit for Prusa i3 MK2.5 & MK3](en/product/prusa-i3-mk2-5-mk3-extruder-upgrade/README.md)
+- [Bondtech Upgrade Kit - BMG Extruder - Prusa i3 MK3S+/MK3S & MK2.5S](en/product/prusa-i3-mk3s-extruder-upgrade/README.md)
+- [Bondtech Upgrade Kit for Prusa i3 MK3S & MK2.5S Mosquito Fit](en/product/prusa-i3-mk3s-mosquito-extruder-upgrade/README.md)
+- [Bondtech (Quick Release) QR Extruder - Universal](en/product/qr/README.md)
+- [Main Shaft Assembly for BMG and BMG Based Extruders](en/product/shaft-assembly/README.md)
 - [300°C Temperature Thermistor from Slice Engineering with 2m Bare Leads](en/product/slice-300c-thermistor-2m-bare-leads/README.md)
+- [SLS X-Carriage Kit to Use with Bondtech Upgrade Kit for Prusa i3 MK3S](en/product/sls-x-carriage-kit-for-prusa-i3-mk3s/README.md)
+- [Torque Wrench 1,5 Nm - Bondtech](en/product/torque-wrench-15-nm/README.md)
+- [Hardened and Tempered Vanadium HSS Nozzles by Slice Engineering](en/product/vanadium-nozzle/README.md)
+- [SLS X-Carriage Kit to Use with Bondtech Upgrade Kit for Prusa i3 MK3S](en/product/x-carriage-kit-for-prusa-i3-mk3s/README.md)
 
 ## home
 
@@ -205,6 +270,7 @@
 - [Slice Engineering MK8 Heat Break for Copperhead™ Hotends](product/copperhead-mk8-heat-break/README.md)
 - [Slice Engineering RepRap 1.75 Heat Break for Copperhead™ Hotends](product/copperhead-rep-rap-175-heat-break/README.md)
 - [Copperhead Silicone Boot for Protection from Cooling Air & Plastic Adhesion](product/copperhead-silicone-boot/README.md)
+- [Slice Engineering Standard Heat Break for Copperhead™ Hotends G2](product/copperhead-standard-heat-break-g2/_/README.md)
 - [Slice Engineering Standard Heat Break for Copperhead™ Hotends G2](product/copperhead-standard-heat-break-g2/README.md)
 - [Bondtech Upgrade Kit for Creality CR-10, CR-10S, Ender 3, Tevo Tornado](product/creality-cr-10-kit/README.md)
 - [Bondtech Upgrade Kit for Creality3D CR-10S with BMG Extruder](product/creality-cr-10s-kit/README.md)
@@ -291,6 +357,7 @@
 - [JST-XH4 - Bondtech](product/jst-xh4/README.md)
 - [Round Nema14 1.8 Degrees Pancake 20mm Stepper Motor](product/ldo-nema14-round-20mm-pancake-motor/README.md)
 - [Set with LGX Accessories for Sidewinder X1, X2 and Genius](product/lgx-accessories-for-artillery-sidewinder-and-genius/README.md)
+- [Set with LGX Accessories for Sidewinder X1, X2 and Genius](product/lgx-accessories-for-artillery-sidewinder-x1-x2-and-genius/README.md)
 - [Set with LGX™ Accessories for Prusa MK3S and Mosquito Upgrade Kit](product/lgx-accessories-for-mk3s-mosquito/README.md)
 - [Set with LGX® Accessories for Sidewinder X1 and Copperhead®](product/lgx-accessories-for-sidewinder-x1-and-copperhead/README.md)
 - [Set with LGX® Accessories for Sidewinder X1 and Mosquito®](product/lgx-accessories-for-sidewinder-x1-and-mosquito/README.md)
@@ -343,6 +410,7 @@
 - [eXtruder Plate Spare for Bondtech LGX Lite for Voron V0.2 Upgrade Kit](product/lgx-lite-for-voron-v0-2-extruder-plate/README.md)
 - [Mosquito Hotend Adapter for Bondtech LGX Lite for Voron V0.2 Upgrade Kit](product/lgx-lite-for-voron-v0-2-mosquito-hotend-adapter/README.md)
 - [Revo Voron Hotend Adapter for Bondtech LGX Lite for Voron V0.2 Upgrade Kit](product/lgx-lite-for-voron-v0-2-stock-hotend-adapter/README.md)
+- [Bondtech Upgrade Kit for Voron V0.2 Based on LGX Lite v2 eXtruder](product/lgx-lite-for-voron-v0-2-upgrade-kit/README.md)
 - [Direct eXtruder Upgrade Kit with LGX Lite V2 for Anycubic Vyper & Mosquito Hotends](product/lgx-lite-for-vyper-mosquito-upgrade-kit/README.md)
 - [Direct eXtruder Upgrade Kit for Anycubic Vyper with LGX Lite V2](product/lgx-lite-for-vyper-upgrade-kit/README.md)
 - [Bondtech LGX® Lite Annular Front Plate Replacement Part](product/lgx-lite-front-plate-annular/README.md)
@@ -427,6 +495,7 @@
 - [Groove Mount Adapter for Mosquito and Mosquito Magnum Hotends](product/mosquito-groove-mount-adapter/README.md)
 - [Slice Engineering Mounting Kit for All Mosquito Hotends](product/mosquito-hot-end-mounting-kit/README.md)
 - [Slice Engineering's Affordable Barebones Mosquito Hotend](product/mosquito-hotend-bare-bones/README.md)
+- [Bondtech Presents Slice Engineering's Mosquito Hotend](product/mosquito-hotend-bundle/README.md)
 - [Bondtech Presents Slice Engineering's Mosquito Hotend](product/mosquito-hotend/README.md)
 - [Bondtech Presents Slice Engineering's Mosquito Liquid Hotend](product/mosquito-liquid-hotend/README.md)
 - [Convection Shield for Mosquito Magnum+ Air and Liquid Cooled](product/mosquito-magnum-convection-shield/README.md)
@@ -436,9 +505,11 @@
 - [Mosquito Magnum+ Air-Cooled Hotend for 2.85mm Filament](product/mosquito-magnum-plus-air-cooled-285mm-hotend/README.md)
 - [Mosquito Magnum+ Liquid-Cooled Hotend for 1.75mm Filament](product/mosquito-magnum-plus-liquid-cooled-175mm-hotend/README.md)
 - [Mosquito Magnum+ Liquid-Cooled Hotend for 2.85mm Filament](product/mosquito-magnum-plus-liquid-cooled-285mm-hotend/README.md)
+- [Bondtech Presents Slice Engineering's Mosquito Magnum Hotend](product/mosquito-magnum/README.md)
 - [Slice Engineering Replacement Heat Sink for Mosquito Hotends](product/mosquito-replacement-heat-sink/README.md)
 - [Mosquito Silicone Boot for Protection from Cooling Air and Plastic Adhesion](product/mosquito-silicone-boot/README.md)
 - [High Temperature Thermistor 450°C for Mosquito Hotends](product/mosquito-thermistor/README.md)
+- [Mosquito® 12V Fan - Bondtech](product/mosquito/README.md)
 - [Bondtech JST-XH4 to JST-XH6 Sleeved Stepper Motor Cable](product/motor-cable-jst-phr-6-jst-xhp-4-sleeve/README.md)
 - [Bondtech JST-XH4 to JST-XH6 Sleeved Stepper Motor Cable](product/motor-cable-jst-xhp-6-b6b-xh-a-sleeved/README.md)
 - [Bondtech JST-XH4 to JST-XH6 Sleeved Stepper Motor Cable](product/motor-cable-jst-xhp-6-dupont-4p-sleeved/README.md)
@@ -456,6 +527,8 @@
 - [Nema17 27mm HT Stepper Motor 14T Gear for LGX PRO eXtruder](product/nema17-27mm-hybrid-stepper-14t-gear/README.md)
 - [Nema17 30mm Stepper Motor 14T Gear for LGX PRO eXtruder](product/nema17-30mm-stepper-motor-14t-gear/README.md)
 - [Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft - Bondtech](product/nema17-4028mm-geared-stepper-motor-20mm-d-shaft/README.md)
+- [Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft - Bondtech](product/nema17-geared-stepper/README.md)
+- [Nema17 25mm Stepper Motor 18mm O-Shaft - Bondtech](product/nema17-pancake-stepper-25mm/README.md)
 - [Nozzle Insulator for Mosquito Magnum+ Air-Cooled and Liquid-Cooled](product/nozzle-insulator-for-mosquito-magnum/README.md)
 - [Bondtech Original Set for Sherpa Extruders with All-Metal RIDGA](product/oem-all-metal-ridga-v2-set/README.md)
 - [Bondtech Original Set for Sherpa Extruders with All-Metal RIDGA](product/oem-all-metal-set-for-sherpa-ridga-v2/README.md)
@@ -551,7 +624,9 @@
 - [StealthBurner Main Body - Bondtech](product/stealthburner-main-body/README.md)
 - [Breakout PCB Cover for LGX Lite AfterBurner Upgrade Kit for Voron v2.4, SwitchWire and Trident](product/stealthburner-pcb-cover/README.md)
 - [Bondtech Upgrade Kit for Tevo Tornado with BMG Extruder](product/tevo-tornado-kit/README.md)
+- [0.5g Satchet of Thermal Paste to Improve Heat Transmission/Reading](product/thermal-paste-satchet/_/README.md)
 - [0.5g Satchet of Thermal Paste to Improve Heat Transmission/Reading](product/thermal-paste-satchet/README.md)
+- [Bondtech Adapter for Creality Thermistors - Cartridge and Thermal Paste](product/thermistor-adapter-3-0-mm/_/README.md)
 - [Bondtech Adapter for Creality Thermistors - Cartridge and Thermal Paste](product/thermistor-adapter-3-0-mm/README.md)
 - [The Slice Engineering Type K Thermocouple](product/thermocouple-type-k-2m-leads/README.md)
 - [Thread Inserts - Bondtech](product/thread-inserts/README.md)
@@ -582,5 +657,6 @@
 
 ## tag
 
+- [download - Bondtech](tag/download/README.md)
 - [Firmware - Bondtech](tag/firmware/README.md)
 - [How To Setup - Bondtech](tag/how-to-setup/README.md)

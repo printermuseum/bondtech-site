@@ -310,8 +310,8 @@ Do not buy this product if you didn’t upgraded your Prusa i3 to MK2.5S or MK3S
 #### **NEW X-CARRIAGE KIT REQUIRED**
 
 There is a new X-Carriage design that will properly route the new IR filament sensor cable.
-You can [buy the X-Carriage Kit here](https://www.bondtech.se/en/product/x-carriage-kit-for-prusa-i3-mk3s/ "Bondtech's X-Carriage Kit for Prusa i3 MK3S").
-Or you can download the STL files from the [MK3S Upgrade Kit’s Resource Section](https://www.bondtech.se/en/product/prusa-i3-mk3s-extruder-upgrade/#tab-resources "MK3S Upgrade Kit Resources Section") and 3D print it yourself.
+You can [buy the X-Carriage Kit here](../../en/product/x-carriage-kit-for-prusa-i3-mk3s/index.html "Bondtech's X-Carriage Kit for Prusa i3 MK3S").
+Or you can download the STL files from the [MK3S Upgrade Kit’s Resource Section](../../en/product/prusa-i3-mk3s-extruder-upgrade/index.html#tab-resources "MK3S Upgrade Kit Resources Section") and 3D print it yourself.
 
 ---
 

@@ -316,7 +316,7 @@ Know more about the products of this bundle here:
 * [Bondtech CHT nozzles](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT nozzles")
 * [BMG ALU Mount](../bmg-alu-mount/index.html "BMG ALU Mount")
 * [Bondtech BMG-X2-M dual extruder](../bmg-x2-m-extruder-for-mosquito/index.html "Bondtech BMG-X2-M extruder")
-* [Slice Mosquito hotend](https://www.bondtech.se/product/mosquito/ "Slice Mosquito hotend")
+* [Slice Mosquito hotend](../mosquito/index.html "Slice Mosquito hotend")
 
 [Additional information](#accordion-item-additional_information)
 

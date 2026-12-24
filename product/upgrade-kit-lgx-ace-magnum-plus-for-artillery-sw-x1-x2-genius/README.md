@@ -340,7 +340,7 @@ LGX ACE Magnum+ for SideWinder & Genius quantity
 ### Product Includes:
 
 > * 1x [**LGX** Large Gears eXtruder](../lgx-large-gears-extruder/index.html)
-> * 1x [**LGX** Accessories For Sidewinder X1, X2, and Genius](https://www.bondtech.se/product/lgx-accessories-for-artillery-sidewinder-x1-x2-and-genius/)
+> * 1x [**LGX** Accessories For Sidewinder X1, X2, and Genius](../lgx-accessories-for-artillery-sidewinder-x1-x2-and-genius/index.html)
 > * 1x [Bondtech/Slice LGX ACE Magnum+ hotend](../lgx-ace-magnum-plus-hotend/index.html)
 
 ### Direct Drive Upgrade

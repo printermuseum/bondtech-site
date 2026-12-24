@@ -353,23 +353,23 @@ New version is dedicated to be used with Mosquito hotends. Attach Slice Engineer
 
 ##### To use this Bondtech Extruder, you will also need to buy the following
 
-* a [Mosquito Hotend](https://www.bondtech.se/en/product/mosquito-hotend/ "Mosquito Hotend") or a [Mosquito Magnum Hotend](https://www.bondtech.se/en/product/mosquito-magnum/ "Mosquito Magnum Hotend") for higher material flow;
-* the [Boron Nitride Paste](https://www.bondtech.se/en/product/mosquito-boron-nitride-paste/ "Boron Nitride Paste");
-* the [Mosquito Thermistor](https://www.bondtech.se/en/product/mosquito-thermistor/ "Mosquito Thermistor");
+* a [Mosquito Hotend](../../en/product/mosquito-hotend/index.html "Mosquito Hotend") or a [Mosquito Magnum Hotend](../../en/product/mosquito-magnum/index.html "Mosquito Magnum Hotend") for higher material flow;
+* the [Boron Nitride Paste](../../en/product/mosquito-boron-nitride-paste/index.html "Boron Nitride Paste");
+* the [Mosquito Thermistor](../../en/product/mosquito-thermistor/index.html "Mosquito Thermistor");
 * the [Mosquito 12v 50w Heater Cartridge](https://www.bondtech.se/en/product/mosquito-12v-50w-heater/ "Mosquito 12v 50w Heater Cartridge") or the [Mosquito 24v 50w Heater Cartridge](https://www.bondtech.se/en/product/mosquito-24v-50w-heater/ "Mosquito 24v 50w Heater Cartridge");
 
 ##### Optional items
 
-* one or more [Vanadium Nozzles](https://www.bondtech.se/en/product/vanadium-nozzle/ "Vanadium Nozzles");
-* a [Mosquito 12v fan](https://www.bondtech.se/en/product/mosquito-12v-fan/ "Mosquito 12v fan") or a [Mosquito 24v fan](https://www.bondtech.se/en/product/mosquito-12v-fan/ "Mosquito 24v fan") to cool down the hotend;
-* a [1.5Nm Torque Wrench](https://www.bondtech.se/en/product/torque-wrench-15-nm/ "1.5Nm Torque Wrench") to properly tighten the nozzle(s).
+* one or more [Vanadium Nozzles](../../en/product/vanadium-nozzle/index.html "Vanadium Nozzles");
+* a [Mosquito 12v fan](../../en/product/mosquito-12v-fan/index.html "Mosquito 12v fan") or a [Mosquito 24v fan](../../en/product/mosquito-12v-fan/index.html "Mosquito 24v fan") to cool down the hotend;
+* a [1.5Nm Torque Wrench](../../en/product/torque-wrench-15-nm/index.html "1.5Nm Torque Wrench") to properly tighten the nozzle(s).
 
 #### Included Stepper Motors
 
 The included high power Nema17 pancake motors provides high torque and a low weight.
 
 We use, and recommend using, the following stepper motor with this extruder:
-[NEMA17 Pancake Stepper Motor 25mm](https://www.bondtech.se/en/product/nema17-pancake-stepper-25mm/ "NEMA17 Pancake Stepper Motor 25mm")
+[NEMA17 Pancake Stepper Motor 25mm](../../en/product/nema17-pancake-stepper-25mm/index.html "NEMA17 Pancake Stepper Motor 25mm")
 Basic description and datasheet can be found in its page.
 
 ---

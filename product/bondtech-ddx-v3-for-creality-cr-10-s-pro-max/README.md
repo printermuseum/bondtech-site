@@ -503,7 +503,7 @@ This is due to the higher position of the push-fit on our extruder, that forces 
 
 ## DDX Stepper Motor
 
-To find the stepper motor Technical Data Sheet [click here](https://www.bondtech.se/product/nema17-pancake-stepper-25mm/#tab-datasheet "Visit the stepper motor data sheet").
+To find the stepper motor Technical Data Sheet [click here](../nema17-pancake-stepper-25mm/index.html#tab-datasheet "Visit the stepper motor data sheet").
 
 [The 4 PHases of DDX](#accordion-item-the-4-phases-of-ddx)
 

@@ -3,7 +3,7 @@
 
 # Independent Review of DDS for CR-10S on a S5 - Bondtech
 
-2 month have passed since we launched the [**DDS for CR-10S**](https://www.bondtech.se/en/product/direct-drive-upgrade-kit-creality3d-cr10s/) and the interest in this Bondtech upgrade keeps on growing.
+2 month have passed since we launched the [**DDS for CR-10S**](../../../../en/product/direct-drive-upgrade-kit-creality3d-cr10s/index.html) and the interest in this Bondtech upgrade keeps on growing.
 The price level is still on everyone’s mind although most people recognize the quality and value brought by our product largely exceeds its cost.a
 
 The **3D Free** YouTube channel, brought by Mouss, published recently an independent review of **Bondtech DDS for CR-10S** running on a **Creality3D CR-10 S5**. Although Muss is a French Author, the video has both French and English captions.

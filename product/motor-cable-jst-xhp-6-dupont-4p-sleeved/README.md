@@ -28,7 +28,7 @@ Accessories
 
 700 mm, JST XHP-6 6-pin connector to PC2510 4-pin connector.
 
-This cable is by default wired for our [40 mm Geared Nema17](https://www.bondtech.se/product/nema17-geared-stepper/) motor, please make sure that it follows the schematics for your application.
+This cable is by default wired for our [40 mm Geared Nema17](../nema17-geared-stepper/index.html) motor, please make sure that it follows the schematics for your application.
 
 Specified wiring of this cable can be found down below.
 
