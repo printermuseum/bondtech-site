@@ -34,7 +34,7 @@ For a more long lasting solution consider upgrade the hotend to an all-metal.
 **LGX eXtruder**
 Required
 
-[![](../../../../wp-content/uploads/2021/01/LGX-extruder-bowden-4407-2250x1500-1.jpg)](https://www.bondtech.se/product/lgx-large-gears-extruder/)
+[![](../../../../wp-content/uploads/2021/01/LGX-extruder-bowden-4407-2250x1500-1-scaled.jpg)](https://www.bondtech.se/product/lgx-large-gears-extruder/)
 
 **4mm Push-fit Collar**
 Optional
@@ -44,7 +44,7 @@ Optional
 **DDX extension cable**
 JST-XH6 > JST-PH6 Required
 
-[![](../../../../wp-content/uploads/2021/03/Cables-Stepper-Motor-5390-3750x2500-1.jpg)](https://www.bondtech.se/product/70cm-stepper-motor-cables/)
+[![](../../../../wp-content/uploads/2021/03/Cables-Stepper-Motor-5390-3750x2500-1-scaled.jpg)](https://www.bondtech.se/product/70cm-stepper-motor-cables/)
 
 **90mm 2/4 PTFE Tube**
 Required
@@ -229,33 +229,33 @@ Read the instructions using the caption that shows below each image.
 
 5/12 Screw the stock push-fit into the Mosquito Adapter.](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6341-2500px.jpg "5/12 Screw the stock push-fit into the Mosquito Adapter.")
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6340-2500px-scaled.jpg?lossy=0&strip=1&webp=1)
+[![](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6340-2500px.jpg)
 
-6/12 Tighten the push-fit](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6340-2500px-1200x1200.jpg?lossy=0&strip=1&webp=1 "6/12 Tighten the push-fit")
+6/12 Tighten the push-fit](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6340-2500px.jpg "6/12 Tighten the push-fit")
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6338-2500px-scaled.jpg?lossy=0&strip=1&webp=1)
+[![](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6338-2500px.jpg)
 
-7/12 Insert the Capricorn/PTFE tube. Recommended length of the tube is 56.5mm.](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6338-2500px-1200x1200.jpg?lossy=0&strip=1&webp=1 "7/12 Insert the Capricorn/PTFE tube. Recommended length of the tube is 56.5mm.")
+7/12 Insert the Capricorn/PTFE tube. Recommended length of the tube is 56.5mm.](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6338-2500px.jpg "7/12 Insert the Capricorn/PTFE tube. Recommended length of the tube is 56.5mm.")
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6337-2500px-scaled.jpg?lossy=0&strip=1&webp=1)
+[![](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6337-2500px.jpg)
 
-8/12 Fit the LGX and LGX mount on the x-carriage and hotend casing.](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6337-2500px-1200x1200.jpg?lossy=0&strip=1&webp=1 "8/12 Fit the LGX and LGX mount on the x-carriage and hotend casing.")
+8/12 Fit the LGX and LGX mount on the x-carriage and hotend casing.](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6337-2500px.jpg "8/12 Fit the LGX and LGX mount on the x-carriage and hotend casing.")
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6336-2500px-scaled.jpg?lossy=0&strip=1&webp=1)
+[![](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6336-2500px.jpg)
 
-9/12 To make the inverse movement (when removing the extruder) press the LGX push-fit up.](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6336-2500px-1200x1200.jpg?lossy=0&strip=1&webp=1 "9/12 To make the inverse movement (when removing the extruder) press the LGX push-fit up.")
+9/12 To make the inverse movement (when removing the extruder) press the LGX push-fit up.](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6336-2500px.jpg "9/12 To make the inverse movement (when removing the extruder) press the LGX push-fit up.")
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6335-2500px-scaled.jpg?lossy=0&strip=1&webp=1)
+[![](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6335-2500px.jpg)
 
-10/12 Screw the front cover to the mount and x-carriage.](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6335-2500px-1200x1200.jpg?lossy=0&strip=1&webp=1 "10/12 Screw the front cover to the mount and x-carriage.")
+10/12 Screw the front cover to the mount and x-carriage.](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6335-2500px.jpg "10/12 Screw the front cover to the mount and x-carriage.")
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6334-2500px-scaled.jpg?lossy=0&strip=1&webp=1)
+[![](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6334-2500px.jpg)
 
-11/12 Screw the LGX mount to the hotend casing and x-carriage.](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6334-2500px-1200x1200.jpg?lossy=0&strip=1&webp=1 "11/12 Screw the LGX mount to the hotend casing and x-carriage.")
+11/12 Screw the LGX mount to the hotend casing and x-carriage.](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6334-2500px.jpg "11/12 Screw the LGX mount to the hotend casing and x-carriage.")
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6332-2500px-scaled.jpg?lossy=0&strip=1&webp=1)
+[![](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6332-2500px.jpg)
 
-12/12 Connect the stepper motor cable. Plug the bowden tube and main cable. Done.](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6332-2500px-1200x1200.jpg?lossy=0&strip=1&webp=1 "12/12 Connect the stepper motor cable. Plug the bowden tube and main cable. Done.")
+12/12 Connect the stepper motor cable. Plug the bowden tube and main cable. Done.](../../../../wp-content/uploads/2021/09/LGXonCR-6SE-MosquitoAdapter-6332-2500px.jpg "12/12 Connect the stepper motor cable. Plug the bowden tube and main cable. Done.")
 
 ##### Want to know more?
 

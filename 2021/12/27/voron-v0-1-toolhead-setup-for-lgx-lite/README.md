@@ -346,11 +346,11 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $19.90
 
-[![Mosquito Silicone Boot](../../../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px.jpg)](https://www.bondtech.se/product/mosquito-silicone-boot/)
+[![Mosquito Silicone Boot](../../../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px.jpg)](../../../../product/mosquito-silicone-boot/index.html)
 
 [Quick View](#quick-view)
 
-[Mosquito Silicone Boot](https://www.bondtech.se/product/mosquito-silicone-boot/)
+[Mosquito Silicone Boot](../../../../product/mosquito-silicone-boot/index.html)
 
 $9.99
 

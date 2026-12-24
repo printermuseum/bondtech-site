@@ -55,31 +55,31 @@ The option “Firmware & More” was added to the top menu to allow access to th
 
 [Guiding Content](#accordion-item-guiding-content)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/Simple-Measures-To-Prevent-Errors-article-Grey.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/)
+[![](../../../../wp-content/uploads/2019/11/Simple-Measures-To-Prevent-Errors-article-Grey.jpg)](https://www.bondtech.se/en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/)
 
 The article “Simple Measures To Prevent 3D Printing Issues From Happening” was added as first content of the new Knowledge Base.
 
 Click the image to know more.
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/Prusa-Firmware-Updates-article-1.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/en/knowledge-base/firmware-updates-for-prusa-i3/)
+[![](../../../../wp-content/uploads/2019/11/Prusa-Firmware-Updates-article-1.jpg)](../../../../en/knowledge-base/firmware-updates-for-prusa-i3/index.html)
 
 The article “Bondtech Firmware Variation Updates For Prusa 3D Printers”, previously written as a blog post, was added to the new Knowledge Base.
 
 Click the image to know more.
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/Creality-Firmware-Updates-article.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/en/knowledge-base/firmware-updates-for-creality3d/)
+[![](../../../../wp-content/uploads/2019/11/Creality-Firmware-Updates-article.jpg)](../../../../en/knowledge-base/firmware-updates-for-creality3d/index.html)
 
 The article “Bondtech Firmware Updates For Creality 3D Printers”, was added to the new Knowledge Base.
 
 Click the image to know more.
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/Ultimaker-Firmware-Updates-article-1.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/en/knowledge-base/firmware-updates-for-ultimaker/)
+[![](../../../../wp-content/uploads/2019/11/Ultimaker-Firmware-Updates-article-1.jpg)](../../../../en/knowledge-base/firmware-updates-for-ultimaker/index.html)
 
 The article “Bondtech Firmware Updates For Ultimaker 3D Printers”, was added to the new Knowledge Base.
 
 Click the image to know more.
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/11/Bondtech-Firmware-Updates-380x150.jpg?lossy=0&strip=1&webp=1)](https://www.bondtech.se/en/knowledge-base/firmware-updates-for-bondtech-extruders/)
+[![](../../../../wp-content/uploads/2019/11/Bondtech-Firmware-Updates.jpg)](../../../../en/knowledge-base/firmware-updates-for-bondtech-extruders/index.html)
 
 The article “Bondtech Firmware Updates For Bondtech Extruders”, was added to the new Knowledge Base.
 

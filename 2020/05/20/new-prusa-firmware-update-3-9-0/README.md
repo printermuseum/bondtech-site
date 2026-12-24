@@ -17,7 +17,7 @@ To quick access you can **access now** our firmware archives and the source code
 
 Next **Friday, 22nd of May** the same files will be available to download from our website Prusa firmware page here:
 
-[**Bondtech Firmware Variation Updates For Prusa 3D Printers**](https://www.bondtech.se/en/knowledge-base/firmware-updates-for-prusa-i3/ "Bondtech versions of Prusa firmware")
+[**Bondtech Firmware Variation Updates For Prusa 3D Printers**](../../../../en/knowledge-base/firmware-updates-for-prusa-i3/index.html "Bondtech versions of Prusa firmware")
 
 ## Latest Bondtech Blog Posts
 

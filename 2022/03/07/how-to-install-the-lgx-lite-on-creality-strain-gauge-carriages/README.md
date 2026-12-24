@@ -226,11 +226,11 @@ The M3x27 screw mentioned above can also be replaced with a M3x25 or M3x30.
 
 Before installing the LGX Lite mount plate into the LGX Lite, place the four M3 square nuts into its bottom pockets, then assemble it back again.
 
-[![](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px-scaled.jpg)
 
 Install 2 square nuts in the bottom front pockets. It is a hard fit. Press them down well.](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px.jpg "Install 2 square nuts in the bottom front pockets. It is a hard fit. Press them down well.")
 
-[![](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px-scaled.jpg)
 
 Install 2 square nuts in the bottom rear pockets. It is a hard fit. Press them down well.](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px.jpg "Install 2 square nuts in the bottom rear pockets. It is a hard fit. Press them down well.")
 
@@ -327,21 +327,21 @@ Click and drag to rotate the view.
 
 ON SALE
 
-[![LGX Lite Perch Set For Creality CR-6](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px.jpg)](https://www.bondtech.se/product/lgx-lite-perch-set-for-creality-cr-6/)
+[![LGX Lite Perch Set For Creality CR-6](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px.jpg)](../../../../product/lgx-lite-perch-set-for-creality-cr-6/index.html)
 
 [Quick View](#quick-view)
 
-[LGX Lite Perch Set For Creality CR-6](https://www.bondtech.se/product/lgx-lite-perch-set-for-creality-cr-6/)
+[LGX Lite Perch Set For Creality CR-6](../../../../product/lgx-lite-perch-set-for-creality-cr-6/index.html)
 
 ~~$24.90~~ Original price was: $24.90.$17.43Current price is: $17.43.
 
 ON SALE
 
-[![LGX Lite Perch Set For Creality CR-10 Smart](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-6-mount-7174-2500px-2.jpg)](https://www.bondtech.se/product/lgx-lite-perch-set-for-creality-cr-10-smart/)
+[![LGX Lite Perch Set For Creality CR-10 Smart](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-6-mount-7174-2500px-2.jpg)](../../../../product/lgx-lite-perch-set-for-creality-cr-10-smart/index.html)
 
 [Quick View](#quick-view)
 
-[LGX Lite Perch Set For Creality CR-10 Smart](https://www.bondtech.se/product/lgx-lite-perch-set-for-creality-cr-10-smart/)
+[LGX Lite Perch Set For Creality CR-10 Smart](../../../../product/lgx-lite-perch-set-for-creality-cr-10-smart/index.html)
 
 ~~$24.90~~ Original price was: $24.90.$17.43Current price is: $17.43.
 
