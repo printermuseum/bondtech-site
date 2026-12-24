@@ -19,7 +19,7 @@ Spare Parts
 # Main Shaft Assembly for BMG and BMG Based Extruders
 
 * [![](../../wp-content/uploads/2018/09/MR85ZZ_Web.jpg)](../ballbearing-5x8x2-5/index.html "Ballbearing 5x8x2.5")
-* [![](../../wp-content/uploads/2018/08/Pushfit_12015_Web.jpg)](https://www.bondtech.se/product/heavy-duty-metal-push-fit-connector/ "Heavy-Duty Metal Push-Fit Connector")
+* [![](../../wp-content/uploads/2018/08/Pushfit_12015_Web.jpg)](../heavy-duty-metal-push-fit-connector/index.html "Heavy-Duty Metal Push-Fit Connector")
 
 Replacement Shaft assembly for our Bondtech Mini Geared (BMG), SingleDirect and DualDirect extruders.
 It includes the set screw for primary 1.75/5.0 drive gear.
@@ -36,10 +36,10 @@ Main Shaft Assembly quantity
 
 * [![Singledirect Extruder for Raise3D N Series](../../wp-content/uploads/2018/08/SingleDirect_web-1.jpg) Singledirect Extruder for Raise3D N Series](../raise3d-singledirect/index.html "Singledirect Extruder for Raise3D N Series")
   ~~$110.00~~ Original price was: $110.00.$77.00Current price is: $77.00.
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](https://www.bondtech.se/product/bmg-extruder/ "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](https://www.bondtech.se/product/bmg-extruder/)
+  [Select options](../bmg-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![DualDirect Extruder for Raise3D N Series](../../wp-content/uploads/2018/08/DualDirect_web.jpg) DualDirect Extruder for Raise3D N Series](../raise3d-dualdirect/index.html "DualDirect Extruder for Raise3D N Series")
   $200.00
@@ -319,10 +319,10 @@ Main Shaft Assembly quantity
   ~~$110.00~~ Original price was: $110.00.$77.00Current price is: $77.00.
 * [![DualDirect Extruder for Raise3D N Series](../../wp-content/uploads/2018/08/DualDirect_web.jpg) DualDirect Extruder for Raise3D N Series](../raise3d-dualdirect/index.html "DualDirect Extruder for Raise3D N Series")
   $200.00
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](https://www.bondtech.se/product/bmg-extruder/ "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](https://www.bondtech.se/product/bmg-extruder/)
+  [Select options](../bmg-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

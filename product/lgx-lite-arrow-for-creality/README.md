@@ -65,7 +65,7 @@ LGX Lite Arrow for Creality quantity
   $149.99
 * [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite V2 Large Gears eXtruder](https://www.bondtech.se/product/lgx-lite-v2-large-gears-extruder/ "LGX Lite V2 Large Gears eXtruder")
+* [![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
   $69.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -431,7 +431,7 @@ The profile above can also be used on the CR-6 Max and CR-10 Smart, just by addi
   $29.90
 * [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
   $99.97
-* [![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite V2 Large Gears eXtruder](https://www.bondtech.se/product/lgx-lite-v2-large-gears-extruder/ "LGX Lite V2 Large Gears eXtruder")
+* [![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
   $69.90
 * [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99

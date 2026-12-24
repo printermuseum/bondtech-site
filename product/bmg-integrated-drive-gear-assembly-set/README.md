@@ -21,8 +21,8 @@ Accessories
 
 # BMG IDGA Integrated Drive Gear Assembly Retro-Fit Set
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-drive-gears-idga-kit/ "BMG Drive Gears IDGA Kit")
-* [![](../../wp-content/uploads/2023/02/Reverse_BMG_Set_for_HextrudORT_EXT-KIT-94_0407B-scaled.jpg)](https://www.bondtech.se/product/bmg-reverse-set-for-hextrudort/ "BMG Reverse Set for HextrudORT")
+* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-drive-gears-idga-kit/index.html "BMG Drive Gears IDGA Kit")
+* [![](../../wp-content/uploads/2023/02/Reverse_BMG_Set_for_HextrudORT_EXT-KIT-94_0407B-scaled.jpg)](../bmg-reverse-set-for-hextrudort/index.html "BMG Reverse Set for HextrudORT")
 
 Reduce the runout of the main drive gear on your Bondtech BMG Dual Drive extruder.
 
@@ -40,7 +40,7 @@ BMG IDGA Retro-fit Set quantity
 
 * [![Ballbearing 4x8x3.0](../../wp-content/uploads/2018/09/MR85ZZ_Web.jpg) Ballbearing 4x8x3.0](../ballbearing-4x8x3/index.html "Ballbearing 4x8x3.0")
   $1.50
-* [![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Secondary Drive Gear 1.75/5mm set](https://www.bondtech.se/product/secondary-drive-gear-1-75-5mm-set/ "Secondary Drive Gear 1.75/5mm set")
+* [![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Secondary Drive Gear 1.75/5mm set](../secondary-drive-gear-1-75-5mm-set/index.html "Secondary Drive Gear 1.75/5mm set")
   $11.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -323,7 +323,7 @@ This IDGA, Integrated Drive Gear Assembly, replaces the following mini drive tra
 
 **Secondary drive gear, secondary shaft and secondary needle bearings ARE NOT SUPPLIED.**
 To purchase a full drive gear set with IDGA use this product instead:
-[BMG Drive Gears IDGA Kit](https://www.bondtech.se/product/bmg-drive-gears-idga-kit/ "BMG Drive Gears IDGA Kit")
+[BMG Drive Gears IDGA Kit](../bmg-drive-gears-idga-kit/index.html "BMG Drive Gears IDGA Kit")
 
 This retro-fit set may also replace the following product:
 [DDX Integrated Drive Gear Assembly](../ddx-integrated-drive-gear-assembly/index.html "DDX Integrated Drive Gear Assembly")
@@ -523,7 +523,7 @@ Rotate the phone 90 degrees to update the chart.
 
 * [![Ballbearing 4x8x3.0](../../wp-content/uploads/2018/09/MR85ZZ_Web.jpg) Ballbearing 4x8x3.0](../ballbearing-4x8x3/index.html "Ballbearing 4x8x3.0")
   $1.50
-* [![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Secondary Drive Gear 1.75/5mm set](https://www.bondtech.se/product/secondary-drive-gear-1-75-5mm-set/ "Secondary Drive Gear 1.75/5mm set")
+* [![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Secondary Drive Gear 1.75/5mm set](../secondary-drive-gear-1-75-5mm-set/index.html "Secondary Drive Gear 1.75/5mm set")
   $11.00
 
 ---

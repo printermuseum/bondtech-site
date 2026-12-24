@@ -51,7 +51,7 @@ Creality3D CR-10 V2 Extruder Kit quantity
   $15.10
 * [![Nema17 22mm Stepper Motor 18mm D-Shaft](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Nema17 22mm Stepper Motor 18mm D-Shaft](../nema17-22mm-stepper-motor-18mm-d-shaft/index.html "Nema17 22mm Stepper Motor 18mm D-Shaft")
   $13.30
-* [![Bowden Adapter](../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg) Bowden Adapter](https://www.bondtech.se/product/bowden-adapter-1-75/?attribute_pa_size=4mm "Bowden Adapter")
+* [![Bowden Adapter](../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg) Bowden Adapter](../bowden-adapter-1-75/index.html "Bowden Adapter")
   $7.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -389,7 +389,7 @@ Check the graph above to assure the proper orientation and placement of the moto
   $15.10
 * [![Nema17 22mm Stepper Motor 18mm D-Shaft](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Nema17 22mm Stepper Motor 18mm D-Shaft](../nema17-22mm-stepper-motor-18mm-d-shaft/index.html "Nema17 22mm Stepper Motor 18mm D-Shaft")
   $13.30
-* [![Bowden Adapter](../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg) Bowden Adapter](https://www.bondtech.se/product/bowden-adapter-1-75/?attribute_pa_size=4mm "Bowden Adapter")
+* [![Bowden Adapter](../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg) Bowden Adapter](../bowden-adapter-1-75/index.html "Bowden Adapter")
   $7.90
 
 ---

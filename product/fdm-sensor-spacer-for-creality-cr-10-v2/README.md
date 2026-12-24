@@ -42,10 +42,10 @@ FDM Sensor Spacer for Creality CR-10 V2 quantity
 
 ### You may need
 
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](https://www.bondtech.se/product/bmg-extruder/ "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](https://www.bondtech.se/product/bmg-extruder/)
+  [Select options](../bmg-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![Product Pic](../../wp-content/uploads/2018/08/MotorGear-6733-1200x800.jpg) Motor Gear](../motor-gear/index.html "Motor Gear")
   $6.50
@@ -338,10 +338,10 @@ This 3D printed part is printed using FDM/FFF technology with Black HT-PLA.
 
 * [![Thumbscrew Assembly](../../wp-content/uploads/2018/08/Thumbscrew_web.jpg) Thumbscrew Assembly](../thumbscrew-assembly/index.html "Thumbscrew Assembly")
   $1.50
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](https://www.bondtech.se/product/bmg-extruder/ "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](https://www.bondtech.se/product/bmg-extruder/)
+  [Select options](../bmg-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![Product Pic](../../wp-content/uploads/2018/08/MotorGear-6733-1200x800.jpg) Motor Gear](../motor-gear/index.html "Motor Gear")
   $6.50

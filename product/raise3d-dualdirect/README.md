@@ -22,7 +22,7 @@ Rated **4** out of 5 based on 3 customer ratings
 
 [(3 customer reviews)](#reviews)
 
-* [![](../../wp-content/uploads/2018/08/DDG_UM3_web.jpg)](https://www.bondtech.se/product/ddg-extruder/ "DDG™ for Ultimaker 2+ and 3")
+* [![](../../wp-content/uploads/2018/08/DDG_UM3_web.jpg)](../ddg-extruder/index.html "DDG™ for Ultimaker 2+ and 3")
 
 Bondtech upgrade extruder for RAISE3D DualDirect with dual nozzle.
 

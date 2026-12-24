@@ -52,22 +52,22 @@ LGX Shortcut Copperhead Printhead quantity
 
 ### You may need
 
-* [![3 views of the Vanadium Nozzles](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Vanadium Nozzle](https://www.bondtech.se/product/vanadium-nozzle/ "Vanadium Nozzle")
+* [![3 views of the Vanadium Nozzles](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](https://www.bondtech.se/product/vanadium-nozzle/)
+  [Select options](../vanadium-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![Motor Cable JST XHP-6 - B6B-XH-A](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Motor Cable JST XHP-6 - B6B-XH-A](../70cm-stepper-motor-cables/index.html "Motor Cable JST XHP-6 - B6B-XH-A")
   $4.50
-* [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](https://www.bondtech.se/product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/ "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
+* [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
-  [Select options](https://www.bondtech.se/product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/)
+  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](https://www.bondtech.se/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/ "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
+* [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
-  [Select options](https://www.bondtech.se/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/)
+  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -364,13 +364,13 @@ Our tests suggest a 4010 fan is enough to cool down the cold block and the cold 
 
 * From **Bondtech**
 
-+ [Standard Brass](https://www.bondtech.se/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/ "Bondtech Brass RepRap nozzles")
-+ [Standard Coated Brass](https://www.bondtech.se/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/ "Bondtech Coated Brass RepRap nozzles")
++ [Standard Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass RepRap nozzles")
++ [Standard Coated Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Coated Brass RepRap nozzles")
 + [CHT Coated Brass](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/ "Bondtech CHT Coated Brass RepRap nozzles")
 
 * From **Slice Engineering**
   + [BridgeMaster (Copper)](https://www.bondtech.se/product/bridgemaster-nozzle/ "Slice Engineering Carbide Copper RepRap nozzles")
-  + [Vanadium Steel (for abrasive filaments)](https://www.bondtech.se/product/vanadium-nozzle/ "Slice Engineering Vanadium Steel RepRap nozzles")
+  + [Vanadium Steel (for abrasive filaments)](../vanadium-nozzle/index.html "Slice Engineering Vanadium Steel RepRap nozzles")
 
 [Additional information](#accordion-item-additional_information)
 
@@ -582,22 +582,22 @@ Click the links below to download STEP files with simplified geometries of each 
 
 ### You may need
 
-* [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](https://www.bondtech.se/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/ "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
+* [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
-  [Select options](https://www.bondtech.se/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/)
+  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![Motor Cable JST XHP-6 - B6B-XH-A](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Motor Cable JST XHP-6 - B6B-XH-A](../70cm-stepper-motor-cables/index.html "Motor Cable JST XHP-6 - B6B-XH-A")
   $4.50
-* [![3 views of the Vanadium Nozzles](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Vanadium Nozzle](https://www.bondtech.se/product/vanadium-nozzle/ "Vanadium Nozzle")
+* [![3 views of the Vanadium Nozzles](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](https://www.bondtech.se/product/vanadium-nozzle/)
+  [Select options](../vanadium-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](https://www.bondtech.se/product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/ "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
+* [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
-  [Select options](https://www.bondtech.se/product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/)
+  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

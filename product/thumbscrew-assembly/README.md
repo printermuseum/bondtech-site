@@ -18,7 +18,7 @@ Spare Parts
 # Thumbscrew Assembly
 
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../needlebearing/index.html "Needlebearing")
-* [![](../../wp-content/uploads/2018/08/Threadinsert_M3_web.jpg)](https://www.bondtech.se/product/thread-inserts/ "Thread Inserts")
+* [![](../../wp-content/uploads/2018/08/Threadinsert_M3_web.jpg)](../thread-inserts/index.html "Thread Inserts")
 
 Thumbscrew replacement for Bondtech extruder.
 
@@ -32,10 +32,10 @@ Thumbscrew Assembly quantity
 
 ### You may need
 
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](https://www.bondtech.se/product/bmg-extruder/ "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](https://www.bondtech.se/product/bmg-extruder/)
+  [Select options](../bmg-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
   $99.00
@@ -317,10 +317,10 @@ Thumbscrew Assembly quantity
   $99.00
 * [![IFS Extruder for Prusa Mini(+) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) IFS Extruder for Prusa Mini(+) IDGA](../ifs-extruder-for-prusa-mini/index.html "IFS Extruder for Prusa Mini(+) IDGA")
   $75.00
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](https://www.bondtech.se/product/bmg-extruder/ "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](https://www.bondtech.se/product/bmg-extruder/)
+  [Select options](../bmg-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

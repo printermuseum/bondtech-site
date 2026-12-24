@@ -47,7 +47,7 @@ DDX Integrated Drive Gear Assembly quantity
 
 ### You may need
 
-* [![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Secondary Drive Gear 1.75/5mm set](https://www.bondtech.se/product/secondary-drive-gear-1-75-5mm-set/ "Secondary Drive Gear 1.75/5mm set")
+* [![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Secondary Drive Gear 1.75/5mm set](../secondary-drive-gear-1-75-5mm-set/index.html "Secondary Drive Gear 1.75/5mm set")
   $11.00
 * [![Ballbearing 4x8x3.0](../../wp-content/uploads/2018/09/MR85ZZ_Web.jpg) Ballbearing 4x8x3.0](../ballbearing-4x8x3/index.html "Ballbearing 4x8x3.0")
   $1.50
@@ -354,7 +354,7 @@ This Assembly replaces the following mini drive train items:
 
 * [![Ballbearing 4x8x3.0](../../wp-content/uploads/2018/09/MR85ZZ_Web.jpg) Ballbearing 4x8x3.0](../ballbearing-4x8x3/index.html "Ballbearing 4x8x3.0")
   $1.50
-* [![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Secondary Drive Gear 1.75/5mm set](https://www.bondtech.se/product/secondary-drive-gear-1-75-5mm-set/ "Secondary Drive Gear 1.75/5mm set")
+* [![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Secondary Drive Gear 1.75/5mm set](../secondary-drive-gear-1-75-5mm-set/index.html "Secondary Drive Gear 1.75/5mm set")
   $11.00
 
 ---

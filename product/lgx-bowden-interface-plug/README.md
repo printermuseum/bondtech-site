@@ -32,7 +32,7 @@ LGX Bowden Interface Plug quantity
 
 ### You may need
 
-* [![Metal Push-Fit Connector](../../wp-content/uploads/2018/08/Pushfit_12012_Web.jpg) Metal Push-Fit Connector](https://www.bondtech.se/product/metal-push-fit-connector/?attribute_pa_size=4mm "Metal Push-Fit Connector")
+* [![Metal Push-Fit Connector](../../wp-content/uploads/2018/08/Pushfit_12012_Web.jpg) Metal Push-Fit Connector](../metal-push-fit-connector/index.html "Metal Push-Fit Connector")
   $2.10
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -306,7 +306,7 @@ LGX Bowden Interface Plug quantity
 
 ### You may need
 
-* [![Metal Push-Fit Connector](../../wp-content/uploads/2018/08/Pushfit_12012_Web.jpg) Metal Push-Fit Connector](https://www.bondtech.se/product/metal-push-fit-connector/?attribute_pa_size=4mm "Metal Push-Fit Connector")
+* [![Metal Push-Fit Connector](../../wp-content/uploads/2018/08/Pushfit_12012_Web.jpg) Metal Push-Fit Connector](../metal-push-fit-connector/index.html "Metal Push-Fit Connector")
   $2.10
 
 ---

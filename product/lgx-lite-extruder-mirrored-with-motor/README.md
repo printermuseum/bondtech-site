@@ -25,7 +25,7 @@ Extruders
 
 # Bondtech LGX Lite Large Gears eXtruder Mirrored Version
 
-* [![](../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](https://www.bondtech.se/product/lgx-pro-large-gears-extruder/ "LGX PRO Large Gears eXtruder")
+* [![](../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../lgx-pro-large-gears-extruder/index.html "LGX PRO Large Gears eXtruder")
 * [![](../../wp-content/uploads/2021/10/LGX_Lite_Large_Gears_Extruder_EXT-LGX-LITE_9769C-scaled.jpg)](../lgx-lite-large-gears-extruder/index.html "LGX Lite eXtruder (with motor)")
 
 > **Main advantages:**

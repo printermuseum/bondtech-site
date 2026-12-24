@@ -23,7 +23,7 @@ Upgrade Kits
 # BCN3D Sigma Kit
 
 * [![](../../wp-content/uploads/2018/08/UM2-QR-KIT_web.jpg)](../qr-ultimaker-2-kit/index.html "QR Ultimaker 2 Kit")
-* [![](../../wp-content/uploads/2018/08/DDG_UM3_web.jpg)](https://www.bondtech.se/product/ddg-extruder/ "DDG™ for Ultimaker 2+ and 3")
+* [![](../../wp-content/uploads/2018/08/DDG_UM3_web.jpg)](../ddg-extruder/index.html "DDG™ for Ultimaker 2+ and 3")
 
 **Legacy Store Offer : Value of the Mounting Set**
 

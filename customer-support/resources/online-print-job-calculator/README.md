@@ -67,31 +67,31 @@ $24.90
 
 ON SALE
 
-[![Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-coated-brass-mk8-nozzle-4-pack-1-75/)
+[![Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-coated-brass-mk8-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 
-[Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75](https://www.bondtech.se/product/bondtech-coated-brass-mk8-nozzle-4-pack-1-75/)
+[Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75](../../../product/bondtech-coated-brass-mk8-nozzle-4-pack-1-75/index.html)
 
 ~~$59.97~~ Original price was: $59.97.$50.97Current price is: $50.97.
 
 ON SALE
 
-[![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/)
+[![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html)
 
 [Quick View](#quick-view)
 
-[Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](https://www.bondtech.se/product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/)
+[Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html)
 
 ~~$159.60~~ Original price was: $159.60.$143.64Current price is: $143.64.
 
-[![Bondtech Brass MK8 Nozzle 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-brass-nozzle-m6x1x5x13-175/)
+[![Bondtech Brass MK8 Nozzle 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html)
 
-[**+**](https://www.bondtech.se/product/bondtech-brass-nozzle-m6x1x5x13-175/)
+[**+**](../../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech Brass MK8 Nozzle 1.75](https://www.bondtech.se/product/bondtech-brass-nozzle-m6x1x5x13-175/)
+[Bondtech Brass MK8 Nozzle 1.75](../../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html)
 
 $8.99
 
@@ -107,20 +107,20 @@ ON SALE
 
 ON SALE
 
-[![Bondtech CHT® CSP Spider Coated Brass Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-cht-csp-spider-coated-brass-nozzle-4-pack/)
+[![Bondtech CHT® CSP Spider Coated Brass Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-csp-spider-coated-brass-nozzle-4-pack/index.html)
 
 [Quick View](#quick-view)
 
-[Bondtech CHT® CSP Spider Coated Brass Nozzle 4 pack](https://www.bondtech.se/product/bondtech-cht-csp-spider-coated-brass-nozzle-4-pack/)
+[Bondtech CHT® CSP Spider Coated Brass Nozzle 4 pack](../../../product/bondtech-cht-csp-spider-coated-brass-nozzle-4-pack/index.html)
 
 ~~$91.60~~ Original price was: $91.60.$77.86Current price is: $77.86.
 
 ON SALE
 
-[![Bondtech Coated Brass Nozzle PRO Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-coated-brass-nozzle-pro-nozzle-4-pack-1-75/)
+[![Bondtech Coated Brass Nozzle PRO Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-coated-brass-nozzle-pro-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 
-[Bondtech Coated Brass Nozzle PRO Nozzle 4 Pack 1.75](https://www.bondtech.se/product/bondtech-coated-brass-nozzle-pro-nozzle-4-pack-1-75/)
+[Bondtech Coated Brass Nozzle PRO Nozzle 4 Pack 1.75](../../../product/bondtech-coated-brass-nozzle-pro-nozzle-4-pack-1-75/index.html)
 
 ~~$59.96~~ Original price was: $59.96.$50.97Current price is: $50.97.

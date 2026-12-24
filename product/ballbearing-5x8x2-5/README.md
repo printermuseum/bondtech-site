@@ -15,7 +15,7 @@ Spare Parts
 
 # Ballbearing 5x8x2.5
 
-* [![](../../wp-content/uploads/2018/11/COLLAR_6MM_web.jpg)](https://www.bondtech.se/product/push-fit-collet/ "Push-Fit Collet")
+* [![](../../wp-content/uploads/2018/11/COLLAR_6MM_web.jpg)](../push-fit-collet/index.html "Push-Fit Collet")
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../needlebearing/index.html "Needlebearing")
 
 Ball bearing to use in our BMG and in our Dual & Single direct extruders for Raise3D.

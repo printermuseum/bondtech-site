@@ -23,7 +23,7 @@ Hotends
 # Bondtech Presents Slice Engineering's Mosquito Hotend
 
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-extruder/ "BMG Extruder IDGA")
+* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-extruder/index.html "BMG Extruder IDGA")
 
 ### Latest added Features
 
@@ -342,13 +342,13 @@ Mosquito hotend quantity
 
 * From **Bondtech**
 
-+ [Standard Brass](https://www.bondtech.se/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/ "Bondtech Brass RepRap nozzles")
-+ [Standard Coated Brass](https://www.bondtech.se/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/ "Bondtech Coated Brass RepRap nozzles")
++ [Standard Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass RepRap nozzles")
++ [Standard Coated Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Coated Brass RepRap nozzles")
 + [CHT Coated Brass](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/ "Bondtech CHT Coated Brass RepRap nozzles")
 
 * From **Slice Engineering**
   + [BridgeMaster (Copper)](https://www.bondtech.se/product/bridgemaster-nozzle/ "Slice Engineering Carbide Copper RepRap nozzles")
-  + [Vanadium Steel (for abrasive filaments)](https://www.bondtech.se/product/vanadium-nozzle/ "Slice Engineering Vanadium Steel RepRap nozzles")
+  + [Vanadium Steel (for abrasive filaments)](../vanadium-nozzle/index.html "Slice Engineering Vanadium Steel RepRap nozzles")
 
 ### About the revised version
 

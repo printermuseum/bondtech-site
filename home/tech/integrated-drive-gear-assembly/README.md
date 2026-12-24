@@ -79,9 +79,9 @@ Since the DDX we now include this advancement in all BMG type extruders.
 
 [Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../../../product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html)
 
-[![Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/)
+[![Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/index.html)
 
-[Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/)
+[Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](../../../product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/index.html)
 
 [![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-ddx-v3-for-creality/index.html)
 
@@ -91,21 +91,21 @@ Since the DDX we now include this advancement in all BMG type extruders.
 
 [Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
 
-[![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-extruder/)
+[![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-extruder/index.html)
 
-[BMG Extruder IDGA](https://www.bondtech.se/product/bmg-extruder/)
+[BMG Extruder IDGA](../../../product/bmg-extruder/index.html)
 
-[![BMG-M Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-m-extruder/)
+[![BMG-M Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-m-extruder/index.html)
 
-[BMG-M Extruder IDGA](https://www.bondtech.se/product/bmg-m-extruder/)
+[BMG-M Extruder IDGA](../../../product/bmg-m-extruder/index.html)
 
 [![BMG-HT for Funmat HT IDGA](../../../wp-content/uploads/2019/06/BMG-HT-4516-2250x1500-1.jpg)](../../../product/bmg-ht-for-funmat-ht/index.html)
 
 [BMG-HT for Funmat HT IDGA](../../../product/bmg-ht-for-funmat-ht/index.html)
 
-[![BMG Drive Gears IDGA Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-drive-gears-idga-kit/)
+[![BMG Drive Gears IDGA Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-drive-gears-idga-kit/index.html)
 
-[BMG Drive Gears IDGA Kit](https://www.bondtech.se/product/bmg-drive-gears-idga-kit/)
+[BMG Drive Gears IDGA Kit](../../../product/bmg-drive-gears-idga-kit/index.html)
 
 [![BMG IDGA Retro-fit Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-integrated-drive-gear-assembly-set/index.html)
 
@@ -117,9 +117,9 @@ New
 
 [BMG-X2-M Dual Extruder For Mosquito IDGA](../../../product/bmg-x2-m-extruder-for-mosquito/index.html)
 
-[![BMG-X2 Dual Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-x2-extruder/)
+[![BMG-X2 Dual Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-x2-extruder/index.html)
 
-[BMG-X2 Dual Extruder IDGA](https://www.bondtech.se/product/bmg-x2-extruder/)
+[BMG-X2 Dual Extruder IDGA](../../../product/bmg-x2-extruder/index.html)
 
 [![Prusa I3 MK2/MK2S extruder upgrade IDGA](../../../wp-content/uploads/2018/12/Prusa-MK2-2S_web.jpg)](../../../product/prusa-i3-mk2-mk2s-extruder-upgrade/index.html)
 
@@ -140,23 +140,23 @@ Thanks so much for all the assistance getting this **working perfectly**. I real
 
 [Click here to open the IDGA enabled extruders' Comparison Chart](#accordion-item-click-here-to-open-the-idga-enabled-extruders'-comparison-chart)
 
-[![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-extruder/)
+[![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-extruder/index.html)
 
-[**+**](https://www.bondtech.se/product/bmg-extruder/)
+[**+**](../../../product/bmg-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[BMG Extruder IDGA](https://www.bondtech.se/product/bmg-extruder/)
+[BMG Extruder IDGA](../../../product/bmg-extruder/index.html)
 
 $80.00
 
-[![BMG-M Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-m-extruder/)
+[![BMG-M Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-m-extruder/index.html)
 
-[**+**](https://www.bondtech.se/product/bmg-m-extruder/)
+[**+**](../../../product/bmg-m-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[BMG-M Extruder IDGA](https://www.bondtech.se/product/bmg-m-extruder/)
+[BMG-M Extruder IDGA](../../../product/bmg-m-extruder/index.html)
 
 $80.00
 

@@ -23,7 +23,7 @@ Accessories
 # BMG ALU-Mount
 
 * [![](../../wp-content/uploads/2018/08/PC2510_Cable_web-1.jpg)](../pc2510/index.html "PC2510")
-* [![](../../wp-content/uploads/2018/08/WanhaoI3_Mount_web.jpg)](https://www.bondtech.se/product/extruderbracket-for-wanhao-i3/ "Extruder Bracket for Wanhao i3")
+* [![](../../wp-content/uploads/2018/08/WanhaoI3_Mount_web.jpg)](../extruderbracket-for-wanhao-i3/index.html "Extruder Bracket for Wanhao i3")
 
 This mount for BMG extruder is CNC machined to precise tolerances in 3 mm thick aluminum that assures a secure and stable mounting for the extruder.
 
@@ -39,10 +39,10 @@ BMG ALU-Mount quantity
 
 ### You may need
 
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](https://www.bondtech.se/product/bmg-extruder/ "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](https://www.bondtech.se/product/bmg-extruder/)
+  [Select options](../bmg-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -324,10 +324,10 @@ Mounting holes in the bottom flange is 4.2 mm in diameter. vertical 18.0 mm, hor
 
 ### You may need
 
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](https://www.bondtech.se/product/bmg-extruder/ "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](https://www.bondtech.se/product/bmg-extruder/)
+  [Select options](../bmg-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

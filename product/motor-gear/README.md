@@ -16,8 +16,8 @@ Spare Parts
 
 # Bondtech Brass 17 Teeth Motor Gear
 
-* [![](../../wp-content/uploads/2018/08/Pushfit_12015_Web.jpg)](https://www.bondtech.se/product/heavy-duty-metal-push-fit-connector/ "Heavy-Duty Metal Push-Fit Connector")
-* [![](../../wp-content/uploads/2018/08/Stift_4x25_web.jpg)](https://www.bondtech.se/product/shafts/ "Shafts")
+* [![](../../wp-content/uploads/2018/08/Pushfit_12015_Web.jpg)](../heavy-duty-metal-push-fit-connector/index.html "Heavy-Duty Metal Push-Fit Connector")
+* [![](../../wp-content/uploads/2018/08/Stift_4x25_web.jpg)](../shafts/index.html "Shafts")
 
 17 teeth gear in brass with M3x3 setscrew used in our BMG, Single and Dualdirect extruders.
 

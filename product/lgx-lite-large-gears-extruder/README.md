@@ -25,7 +25,7 @@ Extruders
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-magnum-plus-air-cooled-175mm-hotend/index.html "Mosquito Magnum+ Air-cooled 1.75mm")
 
 > This product was replaced by the LGX Lite V2.
-> **Find it [here](https://www.bondtech.se/product/lgx-lite-v2-large-gears-extruder/ "Visit the Bondtech LGX Lite V2")**
+> **Find it [here](../lgx-lite-v2-large-gears-extruder/index.html "Visit the Bondtech LGX Lite V2")**
 
 **Price:**
 

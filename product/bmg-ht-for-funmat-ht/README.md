@@ -27,7 +27,7 @@ Extruders
 # Bondtech Upgrade Kit for Funmat HT High Temperature
 
 * [![Product image of a Bondtech BMG extruder upgrade for Prusa i3 MK3S](../../wp-content/uploads/2019/06/Prusa-i3-MK3S-1200x800-7.jpg)](../prusa-i3-mk3s-extruder-upgrade/index.html "Prusa I3 MK2.5S / MK3S / MK3S+ Extruder upgrade IDGA")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-m-extruder/ "BMG-M Extruder IDGA")
+* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
 
 > ### New Version **WITH IDGA** Shipping Now!
 >

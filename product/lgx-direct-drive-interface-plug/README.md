@@ -18,7 +18,7 @@ Upgrade Kits
 # Bondtech LGX™ Spare Part - Direct Drive Interface Plug Made of PA12
 
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-bowden-interface-plug/index.html "LGX Bowden Interface Plug")
-* [![](../../wp-content/uploads/2018/11/COLLAR_6MM_web.jpg)](https://www.bondtech.se/product/push-fit-collet/ "Push-Fit Collet")
+* [![](../../wp-content/uploads/2018/11/COLLAR_6MM_web.jpg)](../push-fit-collet/index.html "Push-Fit Collet")
 
 Spare part made of PA12 to replace the Direct Drive Interface Plug on a Bondtech LGX™ Large Gears eXtruder.
 

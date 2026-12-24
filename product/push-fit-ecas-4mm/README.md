@@ -19,7 +19,7 @@ Spare Parts
 # Push-Fit ECAS 4mm Is a Spare Part from Bondtech
 
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../heater-cartridge-repair-set-for-dds-gen-ii/index.html "Heater Cartridge for DDS Gen II")
-* [![](../../wp-content/uploads/2018/11/COLLAR_6MM_web.jpg)](https://www.bondtech.se/product/push-fit-collet/ "Push-Fit Collet")
+* [![](../../wp-content/uploads/2018/11/COLLAR_6MM_web.jpg)](../push-fit-collet/index.html "Push-Fit Collet")
 
 Push-fit ECAS 4mm is a Bondtech Spare Part to use on the BMG Extruder and on the DDS for CR-10S when a replacement is needed.
 

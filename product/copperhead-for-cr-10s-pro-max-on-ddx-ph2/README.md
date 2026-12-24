@@ -330,7 +330,7 @@ Copperhead for CR-10(S) Pro/Max DDX PH2 quantity
 > * [DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html)
 > * [Copperhead Hot Block](../copperhead-hot-block/index.html)
 > * [Copperhead C-Pro Max Heat Break](../copperhead-c-pro-max-heat-break/index.html)
-> * [0.4mm Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](https://www.bondtech.se/product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/)
+> * [0.4mm Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
 
 **Heat Sink not included : )**
 

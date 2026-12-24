@@ -18,7 +18,7 @@ Accessories
 
 # Ultimaker 2 Mount
 
-* [![](../../wp-content/uploads/2018/08/Drivegears_web.jpg)](https://www.bondtech.se/product/drivegear-kits/ "Drivegear Kits")
+* [![](../../wp-content/uploads/2018/08/Drivegears_web.jpg)](../drivegear-kits/index.html "Drivegear Kits")
 * [![](../../wp-content/uploads/2018/08/Assembly-kit-Ultimaker-2.jpg)](../assembly-kit-ultimaker-2/index.html "Assembly Kit Ultimaker 2")
 
 Mount for Bondtech QR Extruder to Ultimaker 2

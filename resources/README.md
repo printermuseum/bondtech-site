@@ -21,7 +21,7 @@ STL 3D Models
 
 [Open Resource](../customer-support/resources/stl-models/index.html)
 
-[![](../wp-content/uploads/2023/03/10083-5-LGX-Shortcut-Copperhead-Fan-Shroud-for-Prusa.jpg)](../customer-support/resources/step-models/index.html)
+[![](../wp-content/uploads/2023/03/10083-5-LGX-Shortcut-Copperhead-Fan-Shroud-for-Prusa-scaled.jpg)](../customer-support/resources/step-models/index.html)
 
 STEP Geometries
 
