@@ -15,7 +15,7 @@
 
 [![Mosquito Magnum+ Liquid-cooled 2.85mm - Image 5](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0508.jpg)](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0508-scaled.jpg)
 
-[![Mosquito Magnum+ Liquid-cooled 2.85mm - Image 6](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0507-400x267.jpg?lossy=0&strip=1&webp=1)](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0507-scaled.jpg?lossy=0&strip=1&webp=1)
+[![Mosquito Magnum+ Liquid-cooled 2.85mm - Image 6](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0507.jpg)](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0507-scaled.jpg)
 
 [![Mosquito Magnum+ Liquid-cooled 2.85mm - Image 7](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0506.jpg)](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0506-scaled.jpg)
 
@@ -32,7 +32,7 @@ Hotends
 # Mosquito Magnum+ Liquid-Cooled Hotend for 2.85mm Filament
 
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-magnum-plus-liquid-cooled-175mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 1.75mm")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/mosquito-magnum-plus-air-cooled-285mm-hotend/ "Mosquito Magnum+ Air-cooled 2.85mm")
+* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
 
 The Mosquito Magnum+ Liquid is the High Flow Mosquito hotend for industrial and high temperature applications.
 
@@ -155,7 +155,7 @@ Add for $24.99 each
 
   [Select options](https://www.bondtech.se/product/bmg-m-extruder/)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](https://www.bondtech.se/product/lgx-large-gears-extruder/ "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 * [![LGX Aluminum DD Interface Plug](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Aluminum DD Interface Plug](../lgx-aluminum-dd-interface-plug/index.html "LGX Aluminum DD Interface Plug")
   $15.00
@@ -529,7 +529,7 @@ Includes all of the industry-leading benefits of the Mosquito® product line, su
 
   [Select options](https://www.bondtech.se/product/qr-m-extruder/)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](https://www.bondtech.se/product/lgx-large-gears-extruder/ "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 * [![LGX Aluminum DD Interface Plug](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Aluminum DD Interface Plug](../lgx-aluminum-dd-interface-plug/index.html "LGX Aluminum DD Interface Plug")
   $15.00

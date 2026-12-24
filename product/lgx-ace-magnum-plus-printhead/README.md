@@ -67,7 +67,7 @@ LGX ACE Magnum+ Printhead quantity
   This product has multiple variants. The options may be chosen on the product page
 * [![RTD cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
   $24.99
-* [![Mosquito Magnum+ Convection Shield](../../wp-content/uploads/2022/09/convectionshield_2_1000x1000.jpg) Mosquito Magnum+ Convection Shield](https://www.bondtech.se/product/mosquito-magnum-convection-shield/ "Mosquito Magnum+ Convection Shield")
+* [![Mosquito Magnum+ Convection Shield](../../wp-content/uploads/2022/09/convectionshield_2_1000x1000.jpg) Mosquito Magnum+ Convection Shield](../mosquito-magnum-convection-shield/index.html "Mosquito Magnum+ Convection Shield")
   $44.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -542,7 +542,7 @@ Coming soon.
 
   [Select options](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/)
   This product has multiple variants. The options may be chosen on the product page
-* [![Mosquito Magnum+ Convection Shield](../../wp-content/uploads/2022/09/convectionshield_2_1000x1000.jpg) Mosquito Magnum+ Convection Shield](https://www.bondtech.se/product/mosquito-magnum-convection-shield/ "Mosquito Magnum+ Convection Shield")
+* [![Mosquito Magnum+ Convection Shield](../../wp-content/uploads/2022/09/convectionshield_2_1000x1000.jpg) Mosquito Magnum+ Convection Shield](../mosquito-magnum-convection-shield/index.html "Mosquito Magnum+ Convection Shield")
   $44.99
 
 ---

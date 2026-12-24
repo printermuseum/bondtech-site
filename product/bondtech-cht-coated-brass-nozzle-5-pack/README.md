@@ -64,13 +64,13 @@ Bondtech CHT ® M6 Coated Brass Nozzle 5 pack quantity
 
   [Select options](https://www.bondtech.se/product/mosquito-boron-nitride-paste/)
   This product has multiple variants. The options may be chosen on the product page
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](https://www.bondtech.se/product/mosquito-hotend/ "Mosquito hotend")
+* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](https://www.bondtech.se/product/plastic-repellent-paint/ "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](https://www.bondtech.se/product/mosquito-magnum-hotend/ "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](https://www.bondtech.se/product/torque-wrench-15-nm/ "Torque Wrench 1,5 Nm")
+* [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -457,18 +457,18 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](https://www.bondtech.se/product/mosquito-magnum-hotend/ "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](https://www.bondtech.se/product/mosquito-boron-nitride-paste/ "Slice Engineering Thermal Paste")
   From: $4.99
 
   [Select options](https://www.bondtech.se/product/mosquito-boron-nitride-paste/)
   This product has multiple variants. The options may be chosen on the product page
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](https://www.bondtech.se/product/plastic-repellent-paint/ "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](https://www.bondtech.se/product/mosquito-hotend/ "Mosquito hotend")
+* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](https://www.bondtech.se/product/torque-wrench-15-nm/ "Torque Wrench 1,5 Nm")
+* [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
 
 ---

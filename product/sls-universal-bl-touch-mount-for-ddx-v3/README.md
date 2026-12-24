@@ -27,7 +27,7 @@ Upgrade Kits
 
 # SLS Made Universal BL Touch Mount for Bondtech DDX V3
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/ddx-adapter-for-cr-10-ender-hotend/ "DDX Adapter For CR-10/Ender Hotend")
+* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-adapter-for-cr-10-ender-hotend/index.html "DDX Adapter For CR-10/Ender Hotend")
 
 * Mount a BL Touch bed levelling sensor onto the DDX V3.
 * Part made of PA12 (Nylon) with the SLS 3D printing process.
@@ -48,13 +48,13 @@ SLS Universal BL Touch Mount For DDX V3 quantity
 
 ### You may need
 
-* [![DDX PH3 Mosquito Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Upgrade](https://www.bondtech.se/product/ddx-ph3-mosquito-upgrade/ "DDX PH3 Mosquito Upgrade")
+* [![DDX PH3 Mosquito Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
   $159.99
-* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-ender-cr-10s/ "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
+* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
   $137.00
-* [![DDX PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Copperhead Upgrade](https://www.bondtech.se/product/ddx-ph3-copperhead-upgrade/ "DDX PH3 Copperhead Upgrade")
+* [![DDX PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
   $109.99
-* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/ "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
+* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
   $142.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -348,13 +348,13 @@ This part has an STL file available to download from our server.
 
 ### You may need
 
-* [![DDX PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Copperhead Upgrade](https://www.bondtech.se/product/ddx-ph3-copperhead-upgrade/ "DDX PH3 Copperhead Upgrade")
+* [![DDX PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
   $109.99
-* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/ "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
+* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
   $142.00
-* [![DDX PH3 Mosquito Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Upgrade](https://www.bondtech.se/product/ddx-ph3-mosquito-upgrade/ "DDX PH3 Mosquito Upgrade")
+* [![DDX PH3 Mosquito Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
   $159.99
-* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-ender-cr-10s/ "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
+* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
   $137.00
 
 ---

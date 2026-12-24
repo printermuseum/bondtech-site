@@ -37,7 +37,7 @@ Accessories
 
 This product has reached end of line and will no longer be supplier.
 
-Please use similar [Slice 300°C Thermistor](https://www.bondtech.se/product/slice-300c-thermistor-2m-bare-leads/)
+Please use similar [Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html)
 
 #### Plug & Play Thermistor
 
@@ -98,11 +98,11 @@ Add for $4.90 each
 
 ### You may need
 
-* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-ender-cr-10s/ "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
+* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
   $137.00
 * [![Bondtech HeatLink 12v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
   From: $12.90
-* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/ "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
+* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
   $142.00
 * [![Bondtech HeatLink 24v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
   From: $12.90
@@ -573,9 +573,9 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/ "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
+* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
   $142.00
-* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-ender-cr-10s/ "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
+* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
   $137.00
 * [![Bondtech HeatLink 24v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
   From: $12.90

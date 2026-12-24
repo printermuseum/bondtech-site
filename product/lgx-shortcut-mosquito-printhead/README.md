@@ -56,7 +56,7 @@ LGX Shortcut Mosquito Printhead quantity
 
 ### You may need
 
-* [![Motor Cable JST XHP-6 - B6B-XH-A](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Motor Cable JST XHP-6 - B6B-XH-A](https://www.bondtech.se/product/70cm-stepper-motor-cables/ "Motor Cable JST XHP-6 - B6B-XH-A")
+* [![Motor Cable JST XHP-6 - B6B-XH-A](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Motor Cable JST XHP-6 - B6B-XH-A](../70cm-stepper-motor-cables/index.html "Motor Cable JST XHP-6 - B6B-XH-A")
   $4.50
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/ "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
@@ -333,7 +333,7 @@ LGX Shortcut Mosquito Printhead quantity
 
 ### Product Includes:
 
-> * [LGX® Large Gears eXtruder](https://www.bondtech.se/product/lgx-large-gears-extruder/)
+> * [LGX® Large Gears eXtruder](../lgx-large-gears-extruder/index.html)
 > * [LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html)
 
 ### Designed To Be Flexible
@@ -564,7 +564,7 @@ Click the links below to download STEP files with simplified geometries of each 
 
   [Select options](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/)
   This product has multiple variants. The options may be chosen on the product page
-* [![Motor Cable JST XHP-6 - B6B-XH-A](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Motor Cable JST XHP-6 - B6B-XH-A](https://www.bondtech.se/product/70cm-stepper-motor-cables/ "Motor Cable JST XHP-6 - B6B-XH-A")
+* [![Motor Cable JST XHP-6 - B6B-XH-A](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Motor Cable JST XHP-6 - B6B-XH-A](../70cm-stepper-motor-cables/index.html "Motor Cable JST XHP-6 - B6B-XH-A")
   $4.50
 
 ---

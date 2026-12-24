@@ -97,11 +97,11 @@ $8.99
 
 ON SALE
 
-[![Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-cht-vol-coated-brass-nozzle-5-pack/)
+[![Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-vol-coated-brass-nozzle-5-pack/index.html)
 
 [Quick View](#quick-view)
 
-[Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](https://www.bondtech.se/product/bondtech-cht-vol-coated-brass-nozzle-5-pack/)
+[Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](../../../product/bondtech-cht-vol-coated-brass-nozzle-5-pack/index.html)
 
 ~~$124.50~~ Original price was: $124.50.$105.83Current price is: $105.83.
 

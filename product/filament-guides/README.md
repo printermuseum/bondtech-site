@@ -16,8 +16,8 @@ Accessories
 
 # Bondtech Filament Guides for QR, BMG or V2 Extruders
 
-* [![](../../wp-content/uploads/2018/08/Heatsink_40x40_web.jpg)](https://www.bondtech.se/product/heatsink/ "Heatsink")
-* [![](../../wp-content/uploads/2018/08/RostockMax_Mount_web.jpg)](https://www.bondtech.se/product/fdm-rostock-max-mount/ "QR™ Rostockmax Mount")
+* [![](../../wp-content/uploads/2018/08/Heatsink_40x40_web.jpg)](../heatsink/index.html "Heatsink")
+* [![](../../wp-content/uploads/2018/08/RostockMax_Mount_web.jpg)](../fdm-rostock-max-mount/index.html "QR™ Rostockmax Mount")
 
 ### Guide Your Filament
 

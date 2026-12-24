@@ -34,7 +34,7 @@ For a more long lasting solution consider upgrade the hotend to an all-metal.
 **LGX eXtruder**
 Required
 
-[![](../../../../wp-content/uploads/2021/01/LGX-extruder-bowden-4407-2250x1500-1-scaled.jpg)](https://www.bondtech.se/product/lgx-large-gears-extruder/)
+[![](../../../../wp-content/uploads/2021/01/LGX-extruder-bowden-4407-2250x1500-1-scaled.jpg)](../../../../product/lgx-large-gears-extruder/index.html)
 
 **4mm Push-fit Collar**
 Optional
@@ -44,7 +44,7 @@ Optional
 **DDX extension cable**
 JST-XH6 > JST-PH6 Required
 
-[![](../../../../wp-content/uploads/2021/03/Cables-Stepper-Motor-5390-3750x2500-1-scaled.jpg)](https://www.bondtech.se/product/70cm-stepper-motor-cables/)
+[![](../../../../wp-content/uploads/2021/03/Cables-Stepper-Motor-5390-3750x2500-1-scaled.jpg)](../../../../product/70cm-stepper-motor-cables/index.html)
 
 **90mm 2/4 PTFE Tube**
 Required

@@ -334,7 +334,7 @@ Add for $38.00 each
 
 ### Product Includes:
 
-> * [LGX® Large Gears eXtruder](https://www.bondtech.se/product/lgx-large-gears-extruder/)
+> * [LGX® Large Gears eXtruder](../lgx-large-gears-extruder/index.html)
 > * [LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html)
 > * [LGX Shortcut Mosquito Accessories For MK3S](../lgx-shortcut-mosquito-accessories-for-mk3s/index.html)
 

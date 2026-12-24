@@ -46,7 +46,7 @@ Copperhead Heat Sink (groove mount) G2 quantity
 
 ### You may need
 
-* [![Copperhead Hot Block](../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg) Copperhead Hot Block](https://www.bondtech.se/product/copperhead-hot-block/ "Copperhead Hot Block")
+* [![Copperhead Hot Block](../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg) Copperhead Hot Block](../copperhead-hot-block/index.html "Copperhead Hot Block")
   $24.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -347,7 +347,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![Copperhead Hot Block](../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg) Copperhead Hot Block](https://www.bondtech.se/product/copperhead-hot-block/ "Copperhead Hot Block")
+* [![Copperhead Hot Block](../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg) Copperhead Hot Block](../copperhead-hot-block/index.html "Copperhead Hot Block")
   $24.99
 
 ---

@@ -51,7 +51,7 @@ Raise3D E2 Upgrade Bundle quantity
 
   [Select options](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/)
   This product has multiple variants. The options may be chosen on the product page
-* [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](https://www.bondtech.se/product/torque-wrench-15-nm/ "Torque Wrench 1,5 Nm")
+* [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -352,7 +352,7 @@ To install this product please follow Slice Engineering’s instructions you can
 
 ### You may need
 
-* [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](https://www.bondtech.se/product/torque-wrench-15-nm/ "Torque Wrench 1,5 Nm")
+* [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/ "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90

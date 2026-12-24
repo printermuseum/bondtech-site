@@ -334,8 +334,8 @@ Add for $38.00 each
 
 ### Product Includes:
 
-> * [LGX® Large Gears eXtruder](https://www.bondtech.se/product/lgx-large-gears-extruder/)
-> * [LGX Shortcut Copperhead Hotend](https://www.bondtech.se/product/bondtech-lgx-shortcut-copperhead-hotend/)
+> * [LGX® Large Gears eXtruder](../lgx-large-gears-extruder/index.html)
+> * [LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html)
 > * [LGX Shortcut Copperhead Accessories For MK3S](../lgx-shortcut-copperhead-accessories-for-mk3s/index.html)
 
 ### Master All Materials \* Excel With Flexibles

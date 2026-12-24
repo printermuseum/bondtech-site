@@ -259,7 +259,7 @@ Some have already been answered [here](https://www.bondtech.se/indx-by-bondtech/
 
 Since the [QR extruder](https://www.bondtech.se/product/qr-extruder/ "Bondtech Quick Release extruder") Bondtech reveiled a better way to manage the filament pre-tension, a critical setting to ensure reliable extrusion. The **Quick Release** flexible hinge and spring loaded thumbscrew was a first and was later adopted by nearly everyone in the filament 3D printing space.
 
-Later, with the [LGX Large Gears eXtruder](https://www.bondtech.se/product/lgx-large-gears-extruder/ "Bondtech LGX Large Gears eXtruder") Bondtech created a novel approach to allow a cam enabled [**LGX lever**](https://www.bondtech.se/about-the-lgx-large-gears-extruder/ "About the Bondtech LGX Large Gears eXtruder") to define filament pre-tension in discrete steps to ensure reliable and repeatable results. The red capped lever was a success. Users all over the world welcomed this easy to use feature. In a simple and objective way, we could select the right pre-tension setting to the type of filament in use.
+Later, with the [LGX Large Gears eXtruder](../product/lgx-large-gears-extruder/index.html "Bondtech LGX Large Gears eXtruder") Bondtech created a novel approach to allow a cam enabled [**LGX lever**](https://www.bondtech.se/about-the-lgx-large-gears-extruder/ "About the Bondtech LGX Large Gears eXtruder") to define filament pre-tension in discrete steps to ensure reliable and repeatable results. The red capped lever was a success. Users all over the world welcomed this easy to use feature. In a simple and objective way, we could select the right pre-tension setting to the type of filament in use.
 
 Now, Bondtech created something entirely new once again.
 

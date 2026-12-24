@@ -115,9 +115,9 @@ Add for $4.90 each
   From: $14.90
 
   [Read more](../bondtech-heatlink-300c-thermistor/index.html)
-* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-ender-cr-10s/ "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
+* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
   $137.00
-* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/ "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
+* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
   $142.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -589,13 +589,13 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-ender-cr-10s/ "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
+* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
   $137.00
 * [![Bondtech HeatLink 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
   [Read more](../bondtech-heatlink-300c-thermistor/index.html)
-* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/ "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
+* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
   $142.00
 
 ---

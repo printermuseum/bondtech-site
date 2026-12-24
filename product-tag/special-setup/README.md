@@ -534,11 +534,11 @@ If you are into 3D Printing we will make your time worth while. The **Bondtech N
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1.jpg)](https://www.bondtech.se/product/bondtech-lgx-shortcut-copperhead-hotend/)
+[![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1.jpg)](../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
-[LGX Shortcut Copperhead Hotend](https://www.bondtech.se/product/bondtech-lgx-shortcut-copperhead-hotend/)
+[LGX Shortcut Copperhead Hotend](../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
 
 $79.00
 

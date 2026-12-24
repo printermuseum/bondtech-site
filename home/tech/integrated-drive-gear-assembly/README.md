@@ -71,25 +71,25 @@ Since the DDX we now include this advancement in all BMG type extruders.
 
 **Find this tech in these products**
 
-[![IFS Extruder for Prusa Mini(+) IDGA](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1.jpg)](https://www.bondtech.se/product/ifs-extruder-for-prusa-mini/)
+[![IFS Extruder for Prusa Mini(+) IDGA](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1.jpg)](../../../product/ifs-extruder-for-prusa-mini/index.html)
 
-[IFS Extruder for Prusa Mini(+) IDGA](https://www.bondtech.se/product/ifs-extruder-for-prusa-mini/)
+[IFS Extruder for Prusa Mini(+) IDGA](../../../product/ifs-extruder-for-prusa-mini/index.html)
 
-[![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/)
+[![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html)
 
-[Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/)
+[Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../../../product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html)
 
 [![Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/)
 
 [Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/)
 
-[![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality/)
+[![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-ddx-v3-for-creality/index.html)
 
-[Bondtech DDX v3 For Creality IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality/)
+[Bondtech DDX v3 For Creality IDGA](../../../product/bondtech-ddx-v3-for-creality/index.html)
 
-[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1.jpg)](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-ender-cr-10s/)
+[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1.jpg)](../../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
 
-[Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality-ender-cr-10s/)
+[Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
 
 [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-extruder/)
 
@@ -99,9 +99,9 @@ Since the DDX we now include this advancement in all BMG type extruders.
 
 [BMG-M Extruder IDGA](https://www.bondtech.se/product/bmg-m-extruder/)
 
-[![BMG-HT for Funmat HT IDGA](../../../wp-content/uploads/2019/06/BMG-HT-4516-2250x1500-1.jpg)](https://www.bondtech.se/product/bmg-ht-for-funmat-ht/)
+[![BMG-HT for Funmat HT IDGA](../../../wp-content/uploads/2019/06/BMG-HT-4516-2250x1500-1.jpg)](../../../product/bmg-ht-for-funmat-ht/index.html)
 
-[BMG-HT for Funmat HT IDGA](https://www.bondtech.se/product/bmg-ht-for-funmat-ht/)
+[BMG-HT for Funmat HT IDGA](../../../product/bmg-ht-for-funmat-ht/index.html)
 
 [![BMG Drive Gears IDGA Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-drive-gears-idga-kit/)
 
@@ -113,25 +113,25 @@ Since the DDX we now include this advancement in all BMG type extruders.
 
 New
 
-[![BMG-X2-M Dual Extruder For Mosquito IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-x2-m-extruder-for-mosquito/)
+[![BMG-X2-M Dual Extruder For Mosquito IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-x2-m-extruder-for-mosquito/index.html)
 
-[BMG-X2-M Dual Extruder For Mosquito IDGA](https://www.bondtech.se/product/bmg-x2-m-extruder-for-mosquito/)
+[BMG-X2-M Dual Extruder For Mosquito IDGA](../../../product/bmg-x2-m-extruder-for-mosquito/index.html)
 
 [![BMG-X2 Dual Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bmg-x2-extruder/)
 
 [BMG-X2 Dual Extruder IDGA](https://www.bondtech.se/product/bmg-x2-extruder/)
 
-[![Prusa I3 MK2/MK2S extruder upgrade IDGA](../../../wp-content/uploads/2018/12/Prusa-MK2-2S_web.jpg)](https://www.bondtech.se/product/prusa-i3-mk2-mk2s-extruder-upgrade/)
+[![Prusa I3 MK2/MK2S extruder upgrade IDGA](../../../wp-content/uploads/2018/12/Prusa-MK2-2S_web.jpg)](../../../product/prusa-i3-mk2-mk2s-extruder-upgrade/index.html)
 
-[Prusa I3 MK2/MK2S extruder upgrade IDGA](https://www.bondtech.se/product/prusa-i3-mk2-mk2s-extruder-upgrade/)
+[Prusa I3 MK2/MK2S extruder upgrade IDGA](../../../product/prusa-i3-mk2-mk2s-extruder-upgrade/index.html)
 
-[![Product image of a Bondtech BMG extruder upgrade for Prusa i3 MK3S](../../../wp-content/uploads/2019/06/Prusa-i3-MK3S-1200x800-7.jpg)](https://www.bondtech.se/product/prusa-i3-mk3s-extruder-upgrade/)
+[![Product image of a Bondtech BMG extruder upgrade for Prusa i3 MK3S](../../../wp-content/uploads/2019/06/Prusa-i3-MK3S-1200x800-7.jpg)](../../../product/prusa-i3-mk3s-extruder-upgrade/index.html)
 
-[Prusa I3 MK2.5S / MK3S / MK3S+ Extruder upgrade IDGA](https://www.bondtech.se/product/prusa-i3-mk3s-extruder-upgrade/)
+[Prusa I3 MK2.5S / MK3S / MK3S+ Extruder upgrade IDGA](../../../product/prusa-i3-mk3s-extruder-upgrade/index.html)
 
-[![Product picture](../../../wp-content/uploads/2019/08/ProductPic-6579-1200x1200.jpg)](https://www.bondtech.se/product/prusa-i3-mk3s-mosquito-extruder-upgrade/)
+[![Product picture](../../../wp-content/uploads/2019/08/ProductPic-6579-1200x1200.jpg)](../../../product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html)
 
-[Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA](https://www.bondtech.se/product/prusa-i3-mk3s-mosquito-extruder-upgrade/)
+[Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA](../../../product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html)
 
 Yes sir that is it, thank you for such **great service!**
 Thanks so much for all the assistance getting this **working perfectly**. I really appreciate it and I can't recommend you guys enough.
@@ -160,19 +160,19 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $80.00
 
-[![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality/)
+[![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-ddx-v3-for-creality/index.html)
 
 [Quick View](#quick-view)
 
-[Bondtech DDX v3 For Creality IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality/)
+[Bondtech DDX v3 For Creality IDGA](../../../product/bondtech-ddx-v3-for-creality/index.html)
 
 $99.00
 
-[![IFS Extruder for Prusa Mini(+) IDGA](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1.jpg)](https://www.bondtech.se/product/ifs-extruder-for-prusa-mini/)
+[![IFS Extruder for Prusa Mini(+) IDGA](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1.jpg)](../../../product/ifs-extruder-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
-[IFS Extruder for Prusa Mini(+) IDGA](https://www.bondtech.se/product/ifs-extruder-for-prusa-mini/)
+[IFS Extruder for Prusa Mini(+) IDGA](../../../product/ifs-extruder-for-prusa-mini/index.html)
 
 $75.00
 
@@ -525,11 +525,11 @@ Visit Product Page
 
 ![Vertical View Right 3 quarters](../../../wp-content/uploads/2020/05/DDX-Vertical-View-Right-3-quarters-1200x800-1.jpg)
 
-[![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality/)
+[![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-ddx-v3-for-creality/index.html)
 
 [Quick View](#quick-view)
 
-[Bondtech DDX v3 For Creality IDGA](https://www.bondtech.se/product/bondtech-ddx-v3-for-creality/)
+[Bondtech DDX v3 For Creality IDGA](../../../product/bondtech-ddx-v3-for-creality/index.html)
 
 $99.00
 

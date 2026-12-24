@@ -354,11 +354,11 @@ $19.90
 
 $9.99
 
-[![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg)](https://www.bondtech.se/product/copperhead-for-ddx-lgx/)
+[![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg)](../../../../product/copperhead-for-ddx-lgx/index.html)
 
 [Quick View](#quick-view)
 
-[Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](https://www.bondtech.se/product/copperhead-for-ddx-lgx/)
+[Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../../../product/copperhead-for-ddx-lgx/index.html)
 
 $99.97
 

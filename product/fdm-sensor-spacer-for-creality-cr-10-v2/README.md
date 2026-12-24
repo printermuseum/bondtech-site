@@ -25,12 +25,12 @@ Upgrade Kits
 
 # Filament Sensor Spacer for BMG Based Upgrade Kit for Creality CR-10 V2
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/ "DDX v3 Adapter Set For Creality CR-10(S)Pro/Max")
+* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/index.html "DDX v3 Adapter Set For Creality CR-10(S)Pro/Max")
 
 #### Spare Part
 
 Use this part to replace the sensor spacer mount of the
-[BMG upgrade kit for CR-10 V2](https://www.bondtech.se/product/creality3d-cr-10-v2-extruder-kit/ "Upgrade kit for CR-10 V2").
+[BMG upgrade kit for CR-10 V2](../creality3d-cr-10-v2-extruder-kit/index.html "Upgrade kit for CR-10 V2").
 
 **Price:**
 
@@ -47,7 +47,7 @@ FDM Sensor Spacer for Creality CR-10 V2 quantity
 
   [Select options](https://www.bondtech.se/product/bmg-extruder/)
   This product has multiple variants. The options may be chosen on the product page
-* [![Product Pic](../../wp-content/uploads/2018/08/MotorGear-6733-1200x800.jpg) Motor Gear](https://www.bondtech.se/product/motor-gear/ "Motor Gear")
+* [![Product Pic](../../wp-content/uploads/2018/08/MotorGear-6733-1200x800.jpg) Motor Gear](../motor-gear/index.html "Motor Gear")
   $6.50
 * [![Thumbscrew Assembly](../../wp-content/uploads/2018/08/Thumbscrew_web.jpg) Thumbscrew Assembly](../thumbscrew-assembly/index.html "Thumbscrew Assembly")
   $1.50
@@ -343,7 +343,7 @@ This 3D printed part is printed using FDM/FFF technology with Black HT-PLA.
 
   [Select options](https://www.bondtech.se/product/bmg-extruder/)
   This product has multiple variants. The options may be chosen on the product page
-* [![Product Pic](../../wp-content/uploads/2018/08/MotorGear-6733-1200x800.jpg) Motor Gear](https://www.bondtech.se/product/motor-gear/ "Motor Gear")
+* [![Product Pic](../../wp-content/uploads/2018/08/MotorGear-6733-1200x800.jpg) Motor Gear](../motor-gear/index.html "Motor Gear")
   $6.50
 
 ---

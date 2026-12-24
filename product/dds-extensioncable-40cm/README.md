@@ -19,8 +19,8 @@ Accessories
 
 # Direct Drive System Extension Cable 40cm
 
-* [![](../../wp-content/uploads/2019/10/14039-Dupont-cable-wlock-1200x1200.jpg)](https://www.bondtech.se/product/dupont-cable-with-lock/ "Motor Cable JST XHP-6 – Dupont-4p w/ Lock")
-* [![](../../wp-content/uploads/2019/05/Torquewrench_1.jpg)](https://www.bondtech.se/product/torque-wrench-15-nm/ "Torque Wrench 1,5 Nm")
+* [![](../../wp-content/uploads/2019/10/14039-Dupont-cable-wlock-1200x1200.jpg)](../dupont-cable-with-lock/index.html "Motor Cable JST XHP-6 – Dupont-4p w/ Lock")
+* [![](../../wp-content/uploads/2019/05/Torquewrench_1.jpg)](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
 
 #### DDS Extension Cable
 

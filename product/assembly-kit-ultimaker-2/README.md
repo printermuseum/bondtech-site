@@ -15,7 +15,7 @@ Upgrade Kits
 
 # Assembly Kit Ultimaker 2
 
-* [![](../../wp-content/uploads/2018/08/Ultimaker-2-mount.jpg)](https://www.bondtech.se/product/ultimaker-2-mount/ "Ultimaker 2 Mount")
+* [![](../../wp-content/uploads/2018/08/Ultimaker-2-mount.jpg)](../ultimaker-2-mount/index.html "Ultimaker 2 Mount")
 * [![](../../wp-content/uploads/2018/08/ADAPTERS_web.jpg)](https://www.bondtech.se/product/bowden-adapter-1-75/ "Bowden Adapter")
 
 Assembly kit for Ultimaker 2 mount, contains a vibration dampening plate in 3D printed TPU, 4 M3 bolts, 4 M3 nyloc nuts, 4 M3 washers.

@@ -63,27 +63,27 @@ If there is no mention to thermistor or hotend models, the firmware file is used
 
 Applies to the following models:
 
-[![Prusa I3 MK2.5-MK3 Extruder upgrade](../../wp-content/uploads/2018/12/Prusa-MKX-1_web.jpg)](https://www.bondtech.se/product/prusa-i3-mk2-5-mk3-extruder-upgrade/)
+[![Prusa I3 MK2.5-MK3 Extruder upgrade](../../wp-content/uploads/2018/12/Prusa-MKX-1_web.jpg)](../../product/prusa-i3-mk2-5-mk3-extruder-upgrade/index.html)
 
 [Quick View](#quick-view)
 
-[Prusa I3 MK2.5-MK3 Extruder upgrade](https://www.bondtech.se/product/prusa-i3-mk2-5-mk3-extruder-upgrade/)
+[Prusa I3 MK2.5-MK3 Extruder upgrade](../../product/prusa-i3-mk2-5-mk3-extruder-upgrade/index.html)
 
 $105.00
 
-[![Product image of a Bondtech BMG extruder upgrade for Prusa i3 MK3S](../../wp-content/uploads/2019/06/Prusa-i3-MK3S-1200x800-7.jpg)](https://www.bondtech.se/product/prusa-i3-mk3s-extruder-upgrade/)
+[![Product image of a Bondtech BMG extruder upgrade for Prusa i3 MK3S](../../wp-content/uploads/2019/06/Prusa-i3-MK3S-1200x800-7.jpg)](../../product/prusa-i3-mk3s-extruder-upgrade/index.html)
 
 [Quick View](#quick-view)
 
-[Prusa I3 MK2.5S / MK3S / MK3S+ Extruder upgrade IDGA](https://www.bondtech.se/product/prusa-i3-mk3s-extruder-upgrade/)
+[Prusa I3 MK2.5S / MK3S / MK3S+ Extruder upgrade IDGA](../../product/prusa-i3-mk3s-extruder-upgrade/index.html)
 
 $110.00
 
-[![Product picture](../../wp-content/uploads/2019/08/ProductPic-6579-1200x1200.jpg)](https://www.bondtech.se/product/prusa-i3-mk3s-mosquito-extruder-upgrade/)
+[![Product picture](../../wp-content/uploads/2019/08/ProductPic-6579-1200x1200.jpg)](../../product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html)
 
 [Quick View](#quick-view)
 
-[Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA](https://www.bondtech.se/product/prusa-i3-mk3s-mosquito-extruder-upgrade/)
+[Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA](../../product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html)
 
 $113.00
 

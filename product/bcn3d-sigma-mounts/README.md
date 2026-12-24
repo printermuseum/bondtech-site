@@ -15,8 +15,8 @@ Accessories
 
 # BCN3D Sigma Mounts
 
-* [![](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg)](https://www.bondtech.se/product/nema17-25mm-stepper-motor-18mm-o-shaft/ "Nema17 25mm Stepper Motor 18mm O-Shaft")
-* [![](../../wp-content/uploads/2018/08/JST-XH4_Cable_web-1.jpg)](https://www.bondtech.se/product/jst-xh4/ "JST-XH4")
+* [![](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg)](../nema17-25mm-stepper-motor-18mm-o-shaft/index.html "Nema17 25mm Stepper Motor 18mm O-Shaft")
+* [![](../../wp-content/uploads/2018/08/JST-XH4_Cable_web-1.jpg)](../jst-xh4/index.html "JST-XH4")
 
 Kort produktbeskrivning.
 
