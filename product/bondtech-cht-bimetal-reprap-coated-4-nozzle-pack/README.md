@@ -30,7 +30,7 @@ Nozzles
 # Pack of 4 Bondtech CHT BiMetal™ Coated RepRap M6 Nozzles
 
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-cht-bimetal-vol-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-cht-bimetal-mk8-coated-nozzle/ "Bondtech CHT BiMetal MK8 Coated Nozzle")
+* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
 
 All nozzles in this Bondtech CHT BiMetal ™ RepRap M6 nozzle pack **increase the melting capacity** of your hotend, to **build faster** and to **save your time**. They also **improve the layer adhesion** of your 3D prints to create **stronger parts**. Important to notice these nozzles are **resistant to particle or fiber loaded abrasive materials**.
 Find the compatibility list and product alerts tabs below.
@@ -58,10 +58,10 @@ Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack quantity
 
 ### You may need
 
-* [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](https://www.bondtech.se/product/mosquito-boron-nitride-paste/ "Slice Engineering Thermal Paste")
+* [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](https://www.bondtech.se/product/mosquito-boron-nitride-paste/)
+  [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
@@ -409,10 +409,10 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
-* [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](https://www.bondtech.se/product/mosquito-boron-nitride-paste/ "Slice Engineering Thermal Paste")
+* [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](https://www.bondtech.se/product/mosquito-boron-nitride-paste/)
+  [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99

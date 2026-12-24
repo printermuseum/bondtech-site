@@ -21,7 +21,7 @@ Accessories
 # Torque Wrench 1,5 Nm
 
 * [![](../../wp-content/uploads/2019/05/14208_Extensioncable-1.jpg)](../mosquito-extension-cable-1m/index.html "Mosquito® Extension Cable 1m")
-* [![](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg)](https://www.bondtech.se/product/mosquito-boron-nitride-paste/ "Slice Engineering Thermal Paste")
+* [![](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg)](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
 
 * Specifically designed for changing 6mm hex nozzles
 * 1.5 Nm torque provides correct seal to prevent leaking plastic
@@ -29,8 +29,8 @@ Accessories
 * Fits the following nozzles with just enough wiggle room for that baked on plastic:
 
 + [Vanadium](../vanadium-nozzle/index.html)
-+ [BridgeMaster](https://www.bondtech.se/product/bridgemaster-nozzle/)
-+ [Bondtech CHT RepRap](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/)
++ [BridgeMaster](../bridgemaster-nozzle/index.html)
++ [Bondtech CHT RepRap](../bondtech-cht-coated-brass-nozzle/index.html)
 
 * **Fits other styles nozzles with off-the-shelf adapters**
 
@@ -44,10 +44,10 @@ Torque Wrench 1,5 Nm quantity
 
 ### You may need
 
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/ "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/)
+  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
   ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
@@ -338,18 +338,18 @@ Made in Taiwan, packaged in USA.
 
 ### You may need
 
+* [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
+  ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
 * [![3 views of the Vanadium Nozzles](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
   [Select options](../vanadium-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/ "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/)
+  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
-  ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
 
 ---
 

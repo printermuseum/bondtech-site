@@ -39,7 +39,7 @@ Required
 **4mm Push-fit Collar**
 Optional
 
-[![](../../../../wp-content/uploads/2018/11/COLLAR_4MM_web-1.jpg)](https://www.bondtech.se/product/push-fit-collar/)
+[![](../../../../wp-content/uploads/2018/11/COLLAR_4MM_web-1.jpg)](../../../../product/push-fit-collar/index.html)
 
 **DDX extension cable**
 JST-XH6 > JST-PH6 Required
@@ -49,7 +49,7 @@ JST-XH6 > JST-PH6 Required
 **90mm 2/4 PTFE Tube**
 Required
 
-[![](../../../../wp-content/uploads/2018/08/PTFE-Tube.jpg)](https://www.bondtech.se/product/ptfe-tube/)
+[![](../../../../wp-content/uploads/2018/08/PTFE-Tube.jpg)](../../../../product/ptfe-tube/index.html)
 
 #### 2. Print these models
 

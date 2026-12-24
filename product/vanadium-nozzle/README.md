@@ -23,7 +23,7 @@ Nozzles
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../rsb-brass-nozzle/index.html "3DSolex RSB Brass 2.85mm nozzle")
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../tevo-tornado-kit/index.html "TEVO Tornado Upgrade Kit")
 
-Slice Engineerings Vanadium Nozzles has reached end-of-life and have a limited stock. This product series have been replaced with the [GammaMaster RepRap](https://www.bondtech.se/product/gammamaster-nozzle/).
+Slice Engineerings Vanadium Nozzles has reached end-of-life and have a limited stock. This product series have been replaced with the [GammaMaster RepRap](../gammamaster-nozzle/index.html).
 
 Sizes that will not be restocked are the following:
 
@@ -52,10 +52,10 @@ Vanadium Nozzle quantity
 
 ### You may need
 
-* [![GammaMaster® Nozzle](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](https://www.bondtech.se/product/gammamaster-nozzle/ "GammaMaster® Nozzle")
+* [![GammaMaster® Nozzle](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](../gammamaster-nozzle/index.html "GammaMaster® Nozzle")
   $24.99
 
-  [Select options](https://www.bondtech.se/product/gammamaster-nozzle/)
+  [Select options](../gammamaster-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -361,10 +361,10 @@ Oh, and did we mention that we offer a **lifetime warranty against abrasion**?
 
 ### You may need
 
-* [![GammaMaster® Nozzle](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](https://www.bondtech.se/product/gammamaster-nozzle/ "GammaMaster® Nozzle")
+* [![GammaMaster® Nozzle](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](../gammamaster-nozzle/index.html "GammaMaster® Nozzle")
   $24.99
 
-  [Select options](https://www.bondtech.se/product/gammamaster-nozzle/)
+  [Select options](../gammamaster-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

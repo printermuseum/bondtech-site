@@ -43,10 +43,10 @@ Out of stock
 
 ### You may need
 
-* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](https://www.bondtech.se/product/qr-extruder/ "QR™ Extruder")
+* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](../qr-extruder/index.html "QR™ Extruder")
   $155.00
 
-  [Select options](https://www.bondtech.se/product/qr-extruder/)
+  [Select options](../qr-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
@@ -341,10 +341,10 @@ Includes:
 
   [Select options](../bmg-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](https://www.bondtech.se/product/qr-extruder/ "QR™ Extruder")
+* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](../qr-extruder/index.html "QR™ Extruder")
   $155.00
 
-  [Select options](https://www.bondtech.se/product/qr-extruder/)
+  [Select options](../qr-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

@@ -26,7 +26,7 @@ Nozzles
 # Bondtech CHT® Coated Brass Nozzle for Creality Spider Hotends
 
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-cht-csp-spider-coated-brass-nozzle-4-pack/index.html "Bondtech CHT® CSP Spider Coated Brass Nozzle 4 pack")
-* [![](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg)](https://www.bondtech.se/product/gammamaster-nozzle/ "GammaMaster® Nozzle")
+* [![](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg)](../gammamaster-nozzle/index.html "GammaMaster® Nozzle")
 
 This Bondtech CHT® CSP (Creality Spider) nozzle **increases the melting capacity** of your hotend, to **build faster** and to **save your time**. It also **improves the layer adhesion** of your 3D prints to create **stronger parts**.
 Find the compatibility list and product alerts tabs below.
@@ -55,10 +55,10 @@ Bondtech CHT® Spider Coated Brass Nozzle quantity
 
 * [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
-* [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](https://www.bondtech.se/product/mosquito-boron-nitride-paste/ "Slice Engineering Thermal Paste")
+* [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](https://www.bondtech.se/product/mosquito-boron-nitride-paste/)
+  [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
@@ -442,10 +442,10 @@ The Creality Spider hotend may be used on the following Creality 3D printer mode
   $29.99
 * [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
-* [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](https://www.bondtech.se/product/mosquito-boron-nitride-paste/ "Slice Engineering Thermal Paste")
+* [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](https://www.bondtech.se/product/mosquito-boron-nitride-paste/)
+  [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

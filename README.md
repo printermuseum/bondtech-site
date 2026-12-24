@@ -13,9 +13,10 @@ so that manuals, drawings and product information stay available if they ever go
 ## Find something
 
 [**All pages**](PAGES.md). Folders follow the shop's own addresses. Every page is kept twice: `README.md` to read here, and
-`index.html`. 404 pages and 3,589 pictures, drawings and downloads so far.
+`index.html`. 530 pages and 4,321 pictures, drawings and downloads so far.
 
 - `gone-from-the-shop/`: pages and files that we found only in the Internet Archive's Wayback Machine.
+- `documents/`: the maker's own documents that only other shops still had.
 - `MANIFEST.tsv`: every file with its address, date and checksum.
 - `LEFT-OUT.tsv`: what is not here, and why.
 

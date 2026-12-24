@@ -1,0 +1,649 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://www.bondtech.se/product/lgx-lite-v2-mirrored-extruder-with-steel-drive-train/ from 2026-12-24. Text and pictures belong to Bondtech AB.
+
+# LGX Lite V2 Mirrored eXtruder with Steel Drive Train
+
+[**Filter**](#product-sidebar)
+
+[![LGX Lite V2 Mirrored w/ Steel Drive Train](../../wp-content/uploads/2023/12/bondtech_EXT01LGX41011_LGX-Lite-V2-Mirrored-w-Steel-Drive-Train_9070_3750x3750.jpg)](../../wp-content/uploads/2023/12/bondtech_EXT01LGX41011_LGX-Lite-V2-Mirrored-w-Steel-Drive-Train_9070_3750x3750.jpg)
+
+[![LGX Lite V2 Mirrored w/ Steel Drive Train - Image 2](../../wp-content/uploads/2023/12/bondtech_EXT01LGX41011_LGX-Lite-V2-Mirrored-w-Steel-Drive-Train_9068_3750x3750.jpg)](../../wp-content/uploads/2023/12/bondtech_EXT01LGX41011_LGX-Lite-V2-Mirrored-w-Steel-Drive-Train_9068_3750x3750-scaled.jpg)
+
+[![LGX Lite V2 Mirrored w/ Steel Drive Train - Image 3](../../wp-content/uploads/2023/12/bondtech_EXT01LGX41011_LGX-Lite-V2-Mirrored-w-Steel-Drive-Train_9066_3750x3750.jpg)](../../wp-content/uploads/2023/12/bondtech_EXT01LGX41011_LGX-Lite-V2-Mirrored-w-Steel-Drive-Train_9066_3750x3750-scaled.jpg)
+
+EAN13: 7350011410118
+SKU: EXT01LGX41011
+Categories: [Extruders](https://www.bondtech.se/product-category/extruders/), [LGX Series](https://www.bondtech.se/product-category/extruders/lgx-series/)
+Tags: [Extruder](https://www.bondtech.se/product-tag/extruder/), [LGX Lite V2](https://www.bondtech.se/product-tag/lgx-lite-v2/), [steel drive train](https://www.bondtech.se/product-tag/steel-drive-train/)
+Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+
+Extruders
+
+# LGX Lite V2 Mirrored eXtruder with Steel Drive Train
+
+* [![](../../wp-content/uploads/2024/01/bondtech_EXT01LGX41005_LGX-Lite-V2-Mirrored-Large-Gears-eXtruder_9073_3750x3750-scaled.jpg)](../lgx-lite-v2-mirrored-with-motor/index.html "LGX Lite V2 Mirrored Large Gears eXtruder")
+* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddg-v2-upgrade-kit-for-um-s3-s5-s7/index.html "DDG V2 Upgrade Kit for UM S3 S5 S7")
+
+> * Tighter **tolerances**;
+> * improved **build quality**:
+>   + sturdier **2 parts housing design**;
+>   + precise **stepper motor centering**.
+> * extra **mounting point**;
+> * increased **resistance to heat**;
+> * **micro form factor**, featherweight and small footprint;
+> * enhanced **filament grip;**
+> * **Mirrored version** to enable IDDEX with LGX Lite.
+> * Increased ruggedness **with full steel drive gears and wheels**.
+>
+> Includes full size **LGX** Large Gears, maintenance windows, filament tension lever with 3 presets (open; rigid; flexible) and LGX Steel Drive Train.
+
+**This extruder only supports 1.75 mm size filament.**
+
+**Price:**
+
+$93.00
+
+[Choose Currency / Country](#accordion-item-choose-currency-/-country)
+
+**Select Currency**
+
+* Euro
+* Swedish krona
+* United States (US) dollar
+
+**Select Country**
+
+* Afghanistan
+* Åland Islands
+* Albania
+* Algeria
+* American Samoa
+* Andorra
+* Angola
+* Anguilla
+* Antarctica
+* Antigua and Barbuda
+* Argentina
+* Armenia
+* Aruba
+* Australia
+* Austria
+* Azerbaijan
+* Bahamas
+* Bahrain
+* Bangladesh
+* Barbados
+* Belarus
+* Belau
+* Belgium
+* Belize
+* Benin
+* Bermuda
+* Bhutan
+* Bolivia
+* Bonaire, Saint Eustatius and Saba
+* Bosnia and Herzegovina
+* Botswana
+* Bouvet Island
+* Brazil
+* British Indian Ocean Territory
+* Brunei
+* Bulgaria
+* Burkina Faso
+* Burundi
+* Cambodia
+* Cameroon
+* Canada
+* Cape Verde
+* Cayman Islands
+* Central African Republic
+* Chad
+* Chile
+* China
+* Christmas Island
+* Cocos (Keeling) Islands
+* Colombia
+* Comoros
+* Congo (Brazzaville)
+* Congo (Kinshasa)
+* Cook Islands
+* Costa Rica
+* Croatia
+* Cuba
+* Curaçao
+* Cyprus
+* Czech Republic
+* Denmark
+* Djibouti
+* Dominica
+* Dominican Republic
+* Ecuador
+* Egypt
+* El Salvador
+* Equatorial Guinea
+* Eritrea
+* Estonia
+* Eswatini
+* Ethiopia
+* Falkland Islands
+* Faroe Islands
+* Fiji
+* Finland
+* France
+* French Guiana
+* French Polynesia
+* French Southern Territories
+* Gabon
+* Gambia
+* Georgia
+* Germany
+* Ghana
+* Gibraltar
+* Greece
+* Greenland
+* Grenada
+* Guadeloupe
+* Guam
+* Guatemala
+* Guernsey
+* Guinea
+* Guinea-Bissau
+* Guyana
+* Haiti
+* Heard Island and McDonald Islands
+* Honduras
+* Hong Kong
+* Hungary
+* Iceland
+* India
+* Indonesia
+* Iran
+* Iraq
+* Ireland
+* Isle of Man
+* Israel
+* Italy
+* Ivory Coast
+* Jamaica
+* Japan
+* Jersey
+* Jordan
+* Kazakhstan
+* Kenya
+* Kiribati
+* Kuwait
+* Kyrgyzstan
+* Laos
+* Latvia
+* Lebanon
+* Lesotho
+* Liberia
+* Libya
+* Liechtenstein
+* Lithuania
+* Luxembourg
+* Macao
+* Madagascar
+* Malawi
+* Malaysia
+* Maldives
+* Mali
+* Malta
+* Marshall Islands
+* Martinique
+* Mauritania
+* Mauritius
+* Mayotte
+* Mexico
+* Micronesia
+* Moldova
+* Monaco
+* Mongolia
+* Montenegro
+* Montserrat
+* Morocco
+* Mozambique
+* Myanmar
+* Namibia
+* Nauru
+* Nepal
+* Netherlands
+* New Caledonia
+* New Zealand
+* Nicaragua
+* Niger
+* Nigeria
+* Niue
+* Norfolk Island
+* North Korea
+* North Macedonia
+* Northern Mariana Islands
+* Norway
+* Oman
+* Pakistan
+* Palestinian Territory
+* Panama
+* Papua New Guinea
+* Paraguay
+* Peru
+* Philippines
+* Pitcairn
+* Poland
+* Portugal
+* Puerto Rico
+* Qatar
+* Reunion
+* Romania
+* Russia
+* Rwanda
+* São Tomé and Príncipe
+* Saint Barthélemy
+* Saint Helena
+* Saint Kitts and Nevis
+* Saint Lucia
+* Saint Martin (Dutch part)
+* Saint Martin (French part)
+* Saint Pierre and Miquelon
+* Saint Vincent and the Grenadines
+* Samoa
+* San Marino
+* Saudi Arabia
+* Senegal
+* Serbia
+* Seychelles
+* Sierra Leone
+* Singapore
+* Slovakia
+* Slovenia
+* Solomon Islands
+* Somalia
+* South Africa
+* South Georgia/Sandwich Islands
+* South Korea
+* South Sudan
+* Spain
+* Sri Lanka
+* Sudan
+* Suriname
+* Svalbard and Jan Mayen
+* Sweden
+* Switzerland
+* Syria
+* Taiwan
+* Tajikistan
+* Tanzania
+* Thailand
+* Timor-Leste
+* Togo
+* Tokelau
+* Tonga
+* Trinidad and Tobago
+* Tunisia
+* Türkiye
+* Turkmenistan
+* Turks and Caicos Islands
+* Tuvalu
+* Uganda
+* Ukraine
+* United Arab Emirates
+* United Kingdom (UK)
+* United States (US)
+* United States (US) Minor Outlying Islands
+* Uruguay
+* Uzbekistan
+* Vanuatu
+* Vatican
+* Venezuela
+* Vietnam
+* Virgin Islands (British)
+* Virgin Islands (US)
+* Wallis and Futuna
+* Western Sahara
+* Yemen
+* Zambia
+* Zimbabwe
+
+[Description](#accordion-item-description)
+
+The Bondtech **LGX Lite** V2 Mirrored is a filament feeder based on the LGX® Large Gears eXtruder and uses **Bondtech’s new Dual Drive Technology based on larger drive gears**.
+
+> Each **LGX Lite V2 Mirrored** eXtruder is supplied with:
+>
+> * 1x **LGX Lite V2 Mirrored** feeder;
+> * 1x **LGX Steel Drive Train** (pre-installed);
+> * 1x Nema14 Round 20mm pancake stepper motor (mounted on extruder)
+>   + 1m long lead cable
+>   + with JST-XH 4-pin connector
+> * 1x 2mm Hex Key (recommended tool)
+> * 1x Powered By Bondtech sticker
+>
+> Also shipping with additional accessories:
+>
+> * 1x Push-fit collar (inserted)
+> * 1x 30mm PTFE tube to use in the PTFE Tube Adapter
+> * 8x M3 square nuts for reinforcing mounting holes (inserted)
+
+#### 8 features of this Bondtech eXtruder:
+
+* Larger drive wheels, for increased filament grip;
+* Filament pre-tension lever, for repeated results;
+* Drive wheels’ maintenance windows, for easy cleaning;
+* Compact, light & centered filament path, for increased performance and compatibility;
+* Multiple mounting hole patterns, for easy and flexible setup;
+* Compatible with Nema14 round stepper motors;
+* Craft boxes without bleaching & no coating.
+
+##### 3D Printed Housing using PA12 GF
+
+The housing parts are professionally printed with polyamide 12 Glass Filled for maximum strength, precision and higher temperature resistance.
+
+[Additional information](#accordion-item-additional_information)
+
+|  |  |
+| --- | --- |
+| Freight Weight | 212 g |
+| Dimensions | 10 × 7 × 7.5 cm |
+
+[Product Alerts](#accordion-item-product-alerts)
+
+## Product Alerts
+
+**1. This extruder does not allow a mount plate between the motor and the extruder.**
+
+[Technical Data Sheet](#accordion-item-technical-data-sheet)
+
+## Technical Data Sheet
+
+[![](../../wp-content/uploads/2023/08/PDF_file_icon.svg)](../../downloads/TDS/Bondtech_EXT01LGX41011.pdf)
+
+[Click the icon to download this **T**echnical **D**ata **S**heet](../../downloads/TDS/Bondtech_EXT01LGX41011.pdf)
+
+[Quick Start and Maintenance Guides](#accordion-item-quick-start-and-maintenance-guides)
+
+## Quick Start and Maintenance Guides
+
+Setup Guides to be added shortly.
+
+Click one image below to open/download a PDF file with the step by step guide that best fits your case or need.
+
+##### Quick Start Guide
+
+[![](../../wp-content/uploads/2023/11/bondtech_EXT01LGX41008_LGX-Lite-V2-Large-Gears-eXtruder_quick-start-guide_thumbnail.jpg)](../../downloads/QuickStartGuides/bondtech_EXT01LGX41008_LGX-Lite-V2-Large-Gears-eXtruder_quick-start-guide.pdf)
+
+##### How to perform the regular maintenance
+
+[![](../../wp-content/uploads/2023/11/bondtech_EXT01LGX41003-LGX-Lite-V2-Large-Gears-eXtruder_maintenance-guide_thumbnail.jpg)](../../downloads/MaintenanceGuides/bondtech_EXT01LGX41003-LGX-Lite-V2-Large-Gears-eXtruder_maintenance-guide.pdf)
+
+[Watch a video instead](https://youtu.be/Anpk0kTsizI "How to do regular maintenance on the LGX Lite V2")
+
+[STEP Files To Download](#accordion-item-step-files-to-download)
+
+## STEP Files To Download
+
+Click the button below to download the STEP file
+
+[Download STEP file](../../downloads/STEP/EXT-LGX-LITE-V2-simplified.step.zip)
+
+[Reviews (0)](#accordion-item-reviews)
+
+---
+
+Currency
+
+* Euro
+* Swedish krona
+* United States (US) dollar
+
+Tax/VAT
+
+* Afghanistan
+* Åland Islands
+* Albania
+* Algeria
+* American Samoa
+* Andorra
+* Angola
+* Anguilla
+* Antarctica
+* Antigua and Barbuda
+* Argentina
+* Armenia
+* Aruba
+* Australia
+* Austria
+* Azerbaijan
+* Bahamas
+* Bahrain
+* Bangladesh
+* Barbados
+* Belarus
+* Belau
+* Belgium
+* Belize
+* Benin
+* Bermuda
+* Bhutan
+* Bolivia
+* Bonaire, Saint Eustatius and Saba
+* Bosnia and Herzegovina
+* Botswana
+* Bouvet Island
+* Brazil
+* British Indian Ocean Territory
+* Brunei
+* Bulgaria
+* Burkina Faso
+* Burundi
+* Cambodia
+* Cameroon
+* Canada
+* Cape Verde
+* Cayman Islands
+* Central African Republic
+* Chad
+* Chile
+* China
+* Christmas Island
+* Cocos (Keeling) Islands
+* Colombia
+* Comoros
+* Congo (Brazzaville)
+* Congo (Kinshasa)
+* Cook Islands
+* Costa Rica
+* Croatia
+* Cuba
+* Curaçao
+* Cyprus
+* Czech Republic
+* Denmark
+* Djibouti
+* Dominica
+* Dominican Republic
+* Ecuador
+* Egypt
+* El Salvador
+* Equatorial Guinea
+* Eritrea
+* Estonia
+* Eswatini
+* Ethiopia
+* Falkland Islands
+* Faroe Islands
+* Fiji
+* Finland
+* France
+* French Guiana
+* French Polynesia
+* French Southern Territories
+* Gabon
+* Gambia
+* Georgia
+* Germany
+* Ghana
+* Gibraltar
+* Greece
+* Greenland
+* Grenada
+* Guadeloupe
+* Guam
+* Guatemala
+* Guernsey
+* Guinea
+* Guinea-Bissau
+* Guyana
+* Haiti
+* Heard Island and McDonald Islands
+* Honduras
+* Hong Kong
+* Hungary
+* Iceland
+* India
+* Indonesia
+* Iran
+* Iraq
+* Ireland
+* Isle of Man
+* Israel
+* Italy
+* Ivory Coast
+* Jamaica
+* Japan
+* Jersey
+* Jordan
+* Kazakhstan
+* Kenya
+* Kiribati
+* Kuwait
+* Kyrgyzstan
+* Laos
+* Latvia
+* Lebanon
+* Lesotho
+* Liberia
+* Libya
+* Liechtenstein
+* Lithuania
+* Luxembourg
+* Macao
+* Madagascar
+* Malawi
+* Malaysia
+* Maldives
+* Mali
+* Malta
+* Marshall Islands
+* Martinique
+* Mauritania
+* Mauritius
+* Mayotte
+* Mexico
+* Micronesia
+* Moldova
+* Monaco
+* Mongolia
+* Montenegro
+* Montserrat
+* Morocco
+* Mozambique
+* Myanmar
+* Namibia
+* Nauru
+* Nepal
+* Netherlands
+* New Caledonia
+* New Zealand
+* Nicaragua
+* Niger
+* Nigeria
+* Niue
+* Norfolk Island
+* North Korea
+* North Macedonia
+* Northern Mariana Islands
+* Norway
+* Oman
+* Pakistan
+* Palestinian Territory
+* Panama
+* Papua New Guinea
+* Paraguay
+* Peru
+* Philippines
+* Pitcairn
+* Poland
+* Portugal
+* Puerto Rico
+* Qatar
+* Reunion
+* Romania
+* Russia
+* Rwanda
+* São Tomé and Príncipe
+* Saint Barthélemy
+* Saint Helena
+* Saint Kitts and Nevis
+* Saint Lucia
+* Saint Martin (Dutch part)
+* Saint Martin (French part)
+* Saint Pierre and Miquelon
+* Saint Vincent and the Grenadines
+* Samoa
+* San Marino
+* Saudi Arabia
+* Senegal
+* Serbia
+* Seychelles
+* Sierra Leone
+* Singapore
+* Slovakia
+* Slovenia
+* Solomon Islands
+* Somalia
+* South Africa
+* South Georgia/Sandwich Islands
+* South Korea
+* South Sudan
+* Spain
+* Sri Lanka
+* Sudan
+* Suriname
+* Svalbard and Jan Mayen
+* Sweden
+* Switzerland
+* Syria
+* Taiwan
+* Tajikistan
+* Tanzania
+* Thailand
+* Timor-Leste
+* Togo
+* Tokelau
+* Tonga
+* Trinidad and Tobago
+* Tunisia
+* Türkiye
+* Turkmenistan
+* Turks and Caicos Islands
+* Tuvalu
+* Uganda
+* Ukraine
+* United Arab Emirates
+* United Kingdom (UK)
+* United States (US)
+* United States (US) Minor Outlying Islands
+* Uruguay
+* Uzbekistan
+* Vanuatu
+* Vatican
+* Venezuela
+* Vietnam
+* Virgin Islands (British)
+* Virgin Islands (US)
+* Wallis and Futuna
+* Western Sahara
+* Yemen
+* Zambia
+* Zimbabwe
+
+Prices excl. tax

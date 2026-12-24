@@ -318,7 +318,7 @@ This Upgrade Kit includes the following items:
 
 To use abrasive materials with this Upgrade Kit you need nozzles for abrasive materials:
 
-* [Bondtech CHT BiMetal](https://www.bondtech.se/product/bondtech-cht-bimetal-reprap-coated-nozzle/ "Bondtech CHT BiMetal RepRap M6 Coated Nozzle for abrasive materials").* [Slice Engineering’s Vanadium](../vanadium-nozzle/index.html "Vanadium Nozzles for abrasive materials").
+* [Bondtech CHT BiMetal](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal RepRap M6 Coated Nozzle for abrasive materials").* [Slice Engineering’s Vanadium](../vanadium-nozzle/index.html "Vanadium Nozzles for abrasive materials").
 
 [Additional information](#accordion-item-additional_information)
 
@@ -2357,7 +2357,7 @@ If you fix your Raise3D Pro2 with our Set, here are some additional options you 
 
 The Coated Brass nozzles with CHT technology from Bondtech enhance the performance of your heat blocks by at least 30%.
 
-[Open product page](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/)
+[Open product page](../bondtech-cht-coated-brass-nozzle/index.html)
 
 [![](../../wp-content/uploads/2021/09/Bondstech-CHT-RepRap-6713-2500px-scaled.jpg)](../vanadium-nozzle/index.html)
 
@@ -2373,9 +2373,9 @@ These everlasting Vanadium nozzles from Slice Engineering will give you access t
 
 These abrasive resistant and BridgeMaster copper nozzles from Slice Engineering will give you access to materials you need to process above 300°C, like PEI, PPSU, PEEK, Thermax PSU, hi temp Iglidur and many others..
 
-[Open product page](https://www.bondtech.se/product/bridgemaster-nozzle/)
+[Open product page](../bridgemaster-nozzle/index.html)
 
-[![](../../wp-content/uploads/2021/08/BridgeMaster-Nozzle-6251-2500px.jpg)](https://www.bondtech.se/product/bridgemaster-nozzle/)
+[![](../../wp-content/uploads/2021/08/BridgeMaster-Nozzle-6251-2500px.jpg)](../bridgemaster-nozzle/index.html)
 
 [Reviews (0)](#accordion-item-reviews)
 

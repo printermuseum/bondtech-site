@@ -22,14 +22,14 @@ Accessories
 
 # High Temperature Thermistor 450°C for Mosquito Hotends
 
-* [![](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg)](https://www.bondtech.se/product/mosquito-boron-nitride-paste/ "Slice Engineering Thermal Paste")
+* [![](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg)](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
 * [![](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg)](../mosquito-12v-fan/index.html "Mosquito® 12V Fan")
 
 > **LAST UNITS AVAILABLE !!**
 >
 > This product has reached End Of Life.
 > Will be available only until end of stock.
-> It is replaced by [Slice 300C Thermistor](https://www.bondtech.se/en/product/slice-300c-thermistor-2m-bare-leads/ "Click to visit Slice 300C Thermistor page")
+> It is replaced by [Slice 300C Thermistor](../../en/product/slice-300c-thermistor-2m-bare-leads/index.html "Click to visit Slice 300C Thermistor page")
 
 **Price:**
 

@@ -45,23 +45,23 @@ This calculator runs on Javascript and jQuery. Javascript must be enabled for it
 
 ### Purchase Bondtech nozzles here
 
-[![Bondtech CHT BiMetal VOL Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-cht-bimetal-vol-coated-nozzle/)
+[![Bondtech CHT BiMetal VOL Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
 
-[**+**](https://www.bondtech.se/product/bondtech-cht-bimetal-vol-coated-nozzle/)
+[**+**](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT BiMetal VOL Coated Nozzle](https://www.bondtech.se/product/bondtech-cht-bimetal-vol-coated-nozzle/)
+[Bondtech CHT BiMetal VOL Coated Nozzle](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
 
 $44.90
 
-[![Bondtech Coated Copper CHT Nozzle FIN](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-coated-copper-cht-nozzle-fin/)
+[![Bondtech Coated Copper CHT Nozzle FIN](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-coated-copper-cht-nozzle-fin/index.html)
 
-[**+**](https://www.bondtech.se/product/bondtech-coated-copper-cht-nozzle-fin/)
+[**+**](../../../product/bondtech-coated-copper-cht-nozzle-fin/index.html)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech Coated Copper CHT Nozzle FIN](https://www.bondtech.se/product/bondtech-coated-copper-cht-nozzle-fin/)
+[Bondtech Coated Copper CHT Nozzle FIN](../../../product/bondtech-coated-copper-cht-nozzle-fin/index.html)
 
 $24.90
 

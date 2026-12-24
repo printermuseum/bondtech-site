@@ -336,13 +336,13 @@ Attach the assembly to the X-carriage using two M3x30 with the motor and tighten
 
 Your browser does not support the video tag.](https://www.bondtech.se/video/MiniAfterLGXlite/stage06_step02_assemble.mp4)
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 
-[**+**](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/)
+[**+**](../../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT ® M6 Coated Brass Nozzle](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/)
+[Bondtech CHT ® M6 Coated Brass Nozzle](../../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 
 $19.90
 

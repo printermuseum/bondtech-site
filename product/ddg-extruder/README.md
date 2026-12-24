@@ -32,7 +32,7 @@ This kit offers a high performance extruder system with our DualDrive technology
 
 The housing parts are professionally 3D printed in polyamide for maximum strength and precision. This extruder fits Ultimaker 2+, Ultimaker 2+ Extended, Ultimaker 3, Ultimaker 3 Extended.
 
-**This product will be replaced by the new:** [DDG V2](https://www.bondtech.se/product/bondtech-ddg-v2-extruder/ "New DDG V2").
+**This product will be replaced by the new:** [DDG V2](../bondtech-ddg-v2-extruder/index.html "New DDG V2").
 
 **Price:**
 
@@ -46,11 +46,11 @@ DDG™ for Ultimaker 2+ and 3 quantity
 
 ### You may need
 
-* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](https://www.bondtech.se/product/bondtech-ddg-v2-extruder/?attribute_pa_version=standard "Bondtech DDG V2 Extruder")
+* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
   $114.90
-* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](https://www.bondtech.se/product/bondtech-ddg-v2-extruder/?attribute_pa_version=mirrored "Bondtech DDG V2 Extruder")
+* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
   $114.90
-* [![DDG V2 UM Converter Cable](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDG V2 UM Converter Cable](https://www.bondtech.se/product/ddg-v2-um-converter-cable/ "DDG V2 UM Converter Cable")
+* [![DDG V2 UM Converter Cable](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDG V2 UM Converter Cable](../ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
   $1.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -366,11 +366,11 @@ This extruder is developed together with C.Matthes in Germany
 
 ### You may need
 
-* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](https://www.bondtech.se/product/bondtech-ddg-v2-extruder/?attribute_pa_version=standard "Bondtech DDG V2 Extruder")
+* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
   $114.90
-* [![DDG V2 UM Converter Cable](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDG V2 UM Converter Cable](https://www.bondtech.se/product/ddg-v2-um-converter-cable/ "DDG V2 UM Converter Cable")
+* [![DDG V2 UM Converter Cable](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDG V2 UM Converter Cable](../ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
   $1.90
-* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](https://www.bondtech.se/product/bondtech-ddg-v2-extruder/?attribute_pa_version=mirrored "Bondtech DDG V2 Extruder")
+* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
   $114.90
 
 ---

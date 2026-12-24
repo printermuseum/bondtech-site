@@ -40,10 +40,10 @@ Motor Cable JST XHP-6 - Dupont-4p w/ Lock quantity
 
 * [![Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft](../../wp-content/uploads/2018/08/Nema17_Geared_web.jpg) Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft](../nema17-4028mm-geared-stepper-motor-20mm-d-shaft/index.html "Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft")
   $34.70
-* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](https://www.bondtech.se/product/qr-extruder/ "QR™ Extruder")
+* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](../qr-extruder/index.html "QR™ Extruder")
   $155.00
 
-  [Select options](https://www.bondtech.se/product/qr-extruder/)
+  [Select options](../qr-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![Nema17 25mm Stepper Motor 18mm O-Shaft](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg) Nema17 25mm Stepper Motor 18mm O-Shaft](../nema17-25mm-stepper-motor-18mm-o-shaft/index.html "Nema17 25mm Stepper Motor 18mm O-Shaft")
   $15.10
@@ -339,10 +339,10 @@ PIN 4 —————– PIN 6
   $34.70
 * [![Nema17 25mm Stepper Motor 18mm O-Shaft](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg) Nema17 25mm Stepper Motor 18mm O-Shaft](../nema17-25mm-stepper-motor-18mm-o-shaft/index.html "Nema17 25mm Stepper Motor 18mm O-Shaft")
   $15.10
-* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](https://www.bondtech.se/product/qr-extruder/ "QR™ Extruder")
+* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](../qr-extruder/index.html "QR™ Extruder")
   $155.00
 
-  [Select options](https://www.bondtech.se/product/qr-extruder/)
+  [Select options](../qr-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

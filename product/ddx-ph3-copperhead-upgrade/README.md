@@ -356,7 +356,7 @@ DDX PH3 Copperhead Upgrade quantity
 + [CHT Coated Brass](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/ "Bondtech CHT Coated Brass RepRap nozzles")
 
 * From **Slice Engineering**
-  + [BridgeMaster (Copper)](https://www.bondtech.se/product/bridgemaster-nozzle/ "Slice Engineering Carbide Copper RepRap nozzles")
+  + [BridgeMaster (Copper)](../bridgemaster-nozzle/index.html "Slice Engineering Carbide Copper RepRap nozzles")
   + [Vanadium Steel (for abrasive filaments)](../vanadium-nozzle/index.html "Slice Engineering Vanadium Steel RepRap nozzles")
 
 This **DDX** set is the right configuration to upgrade the stock hotend to **PH**ase **3**, with a full and original Copperhead™ hotend on any Creality using the Bondtech **DDX** **D**irect **D**rive e**X**truder.

@@ -51,19 +51,19 @@ Mosquito Magnum Hotend quantity
 
 ### You may need
 
-* [![RTD cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
-  $24.99
-* [![Mosquito® 24V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 24V Fan](../mosquito-24v-fan/index.html "Mosquito® 24V Fan")
-  $6.99
-* [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](https://www.bondtech.se/product/mosquito-boron-nitride-paste/ "Slice Engineering Thermal Paste")
-  From: $4.99
-
-  [Select options](https://www.bondtech.se/product/mosquito-boron-nitride-paste/)
-  This product has multiple variants. The options may be chosen on the product page
 * [![Slice 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html "Slice 300°C Thermistor")
   $24.99
 * [![Mosquito® 12V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 12V Fan](../mosquito-12v-fan/index.html "Mosquito® 12V Fan")
   $4.99
+* [![RTD cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
+  $24.99
+* [![Mosquito® 24V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 24V Fan](../mosquito-24v-fan/index.html "Mosquito® 24V Fan")
+  $6.99
+* [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
+  From: $4.99
+
+  [Select options](../mosquito-boron-nitride-paste/index.html)
+  This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
 
@@ -349,7 +349,7 @@ Mosquito Magnum Hotend quantity
 + [CHT Coated Brass](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/ "Bondtech CHT Coated Brass RepRap nozzles")
 
 * From **Slice Engineering**
-  + [BridgeMaster (Copper)](https://www.bondtech.se/product/bridgemaster-nozzle/ "Slice Engineering Carbide Copper RepRap nozzles")
+  + [BridgeMaster (Copper)](../bridgemaster-nozzle/index.html "Slice Engineering Carbide Copper RepRap nozzles")
   + [Vanadium Steel (for abrasive filaments)](../vanadium-nozzle/index.html "Slice Engineering Vanadium Steel RepRap nozzles")
 
 ### About the revised version
@@ -425,19 +425,19 @@ And it gives you a great anecdote for the next 3D printing convention.
 
 ### You may need
 
+* [![RTD cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
+  $24.99
+* [![Mosquito® 12V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 12V Fan](../mosquito-12v-fan/index.html "Mosquito® 12V Fan")
+  $4.99
 * [![Slice 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html "Slice 300°C Thermistor")
   $24.99
 * [![Mosquito® 24V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 24V Fan](../mosquito-24v-fan/index.html "Mosquito® 24V Fan")
   $6.99
-* [![RTD cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
-  $24.99
-* [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](https://www.bondtech.se/product/mosquito-boron-nitride-paste/ "Slice Engineering Thermal Paste")
+* [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](https://www.bondtech.se/product/mosquito-boron-nitride-paste/)
+  [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Mosquito® 12V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 12V Fan](../mosquito-12v-fan/index.html "Mosquito® 12V Fan")
-  $4.99
 
 ---
 

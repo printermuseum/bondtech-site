@@ -35,10 +35,10 @@ Heatsink quantity
 
 * [![Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft](../../wp-content/uploads/2018/08/Nema17_Geared_web.jpg) Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft](../nema17-4028mm-geared-stepper-motor-20mm-d-shaft/index.html "Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft")
   $34.70
-* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](https://www.bondtech.se/product/qr-extruder/ "QR™ Extruder")
+* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](../qr-extruder/index.html "QR™ Extruder")
   $155.00
 
-  [Select options](https://www.bondtech.se/product/qr-extruder/)
+  [Select options](../qr-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -318,10 +318,10 @@ Product Dimensions : 40x40x11 mm
 
 * [![Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft](../../wp-content/uploads/2018/08/Nema17_Geared_web.jpg) Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft](../nema17-4028mm-geared-stepper-motor-20mm-d-shaft/index.html "Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft")
   $34.70
-* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](https://www.bondtech.se/product/qr-extruder/ "QR™ Extruder")
+* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](../qr-extruder/index.html "QR™ Extruder")
   $155.00
 
-  [Select options](https://www.bondtech.se/product/qr-extruder/)
+  [Select options](../qr-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

@@ -1,0 +1,703 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://www.bondtech.se/product/lgx-lite-for-vyper-upgrade-kit/ from 2026-12-24. Text and pictures belong to Bondtech AB.
+
+# Direct eXtruder Upgrade Kit for Anycubic Vyper with LGX Lite V2
+
+[**Filter**](#product-sidebar)
+
+[![LGX Lite for Vyper Upgrade Kit](../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41017_LGX-Lite-for-Vyper-Upgrade-Kit.jpg)](../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41017_LGX-Lite-for-Vyper-Upgrade-Kit-scaled.jpg)
+
+[![LGX Lite for Vyper Upgrade Kit - Image 2](../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41017-_LGX-Lite-for-Anycubic-Vyper_3378-HDR.jpg)](../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41017-_LGX-Lite-for-Anycubic-Vyper_3378-HDR-scaled.jpg)
+
+[![LGX Lite for Vyper Upgrade Kit - Image 3](../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41017-_LGX-Lite-for-Anycubic-Vyper_3381.jpg)](../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41017-_LGX-Lite-for-Anycubic-Vyper_3381-scaled.jpg)
+
+[![LGX Lite for Vyper Upgrade Kit - Image 4](../../wp-content/uploads/2023/11/bondtech_lgx-lite-vyper_DSC9028_16x9banner.jpg)](../../wp-content/uploads/2023/11/bondtech_lgx-lite-vyper_DSC9028_16x9banner.jpg)
+
+[![LGX Lite for Vyper Upgrade Kit - Image 5](../../wp-content/uploads/2023/11/bondtech_lgx-lite-vyper_DSC9030_16x9banner.jpg)](../../wp-content/uploads/2023/11/bondtech_lgx-lite-vyper_DSC9030_16x9banner.jpg)
+
+[![LGX Lite for Vyper Upgrade Kit - Image 6](../../wp-content/uploads/2023/11/bondtech_lgx-lite-vyper_DSC9031_16x9banner.jpg)](../../wp-content/uploads/2023/11/bondtech_lgx-lite-vyper_DSC9031_16x9banner.jpg)
+
+EAN13: 7350011410170
+SKU: UPG01NYC41017
+Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [LGX Lite for Anycubic](https://www.bondtech.se/product-category/upgrade-kits/lgx-lite/lgx-lite-for-anycubic/), [Anycubic](https://www.bondtech.se/product-category/upgrade-kits/anycubic/), [Vyper](https://www.bondtech.se/product-category/upgrade-kits/anycubic/vyper/), [Kobra Plus](https://www.bondtech.se/product-category/upgrade-kits/anycubic/kobra-plus/), [Kobra Max](https://www.bondtech.se/product-category/upgrade-kits/anycubic/kobra-max/)
+Tags: [3d printer](https://www.bondtech.se/product-tag/3d-printer/), [Anycubic](https://www.bondtech.se/product-tag/anycubic/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [kobra max](https://www.bondtech.se/product-tag/kobra-max/), [Kobra Plus](https://www.bondtech.se/product-tag/kobra-plus/), [LGX Lite V2](https://www.bondtech.se/product-tag/lgx-lite-v2/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/), [Vyper](https://www.bondtech.se/product-tag/vyper/)
+Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+
+Upgrade Kits
+
+# Direct eXtruder Upgrade Kit for Anycubic Vyper with LGX Lite V2
+
+* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-for-vyper-mosquito-upgrade-kit/index.html "LGX Lite for Vyper & Mosquito Upgrade Kit")
+* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-accessories-for-vyper/index.html "LGX Lite Accessories for Vyper")
+
+### Budget Set
+
+#### Direct extruder upgrade to:
+
+* Expand filament selection inclusive to flexible materials;
+* Better control extrusion and retractions for faster printing;
+* **Use the stock hotend**, cooling fans and cowling;
+* Possible to upgrade later the stock hotend with Mosquito or Mosquito Magnum;
+* **Use the new LGX Lite v2**.
+
+The **DDX tube mount** and **4mm metal push-fit connector** on the “You may need” section are optional accessories we recommend you to use to install this upgrade kit.
+
+**Price:**
+
+$89.90
+
+Available on backorder
+
+LGX Lite for Vyper Upgrade Kit quantity
+
+### You may need
+
+* [![DDX Tube Mount for CR-10 v2 & v3](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Tube Mount for CR-10 v2 & v3](../ddx-tube-mount-for-cr-10-v2-v3/index.html "DDX Tube Mount for CR-10 v2 & v3")
+  $16.00
+* [![Bondtech CHT BiMetal MK8 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
+  $39.90
+
+  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+  This product has multiple variants. The options may be chosen on the product page
+* [![Bondtech CHT ® MK8 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
+  $19.90
+
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  This product has multiple variants. The options may be chosen on the product page
+* [![Metal Push-Fit Connector](../../wp-content/uploads/2018/08/Pushfit_12012_Web.jpg) Metal Push-Fit Connector](../metal-push-fit-connector/index.html "Metal Push-Fit Connector")
+  $2.10
+* [![Bondtech CHT® Spider Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT® Spider Coated Brass Nozzle](../bondtech-cht-spider-coated-brass-nozzle/index.html "Bondtech CHT® Spider Coated Brass Nozzle")
+  $22.90
+
+  [Select options](../bondtech-cht-spider-coated-brass-nozzle/index.html)
+  This product has multiple variants. The options may be chosen on the product page
+
+[Choose Currency / Country](#accordion-item-choose-currency-/-country)
+
+**Select Currency**
+
+* Euro
+* Swedish krona
+* United States (US) dollar
+
+**Select Country**
+
+* Afghanistan
+* Åland Islands
+* Albania
+* Algeria
+* American Samoa
+* Andorra
+* Angola
+* Anguilla
+* Antarctica
+* Antigua and Barbuda
+* Argentina
+* Armenia
+* Aruba
+* Australia
+* Austria
+* Azerbaijan
+* Bahamas
+* Bahrain
+* Bangladesh
+* Barbados
+* Belarus
+* Belau
+* Belgium
+* Belize
+* Benin
+* Bermuda
+* Bhutan
+* Bolivia
+* Bonaire, Saint Eustatius and Saba
+* Bosnia and Herzegovina
+* Botswana
+* Bouvet Island
+* Brazil
+* British Indian Ocean Territory
+* Brunei
+* Bulgaria
+* Burkina Faso
+* Burundi
+* Cambodia
+* Cameroon
+* Canada
+* Cape Verde
+* Cayman Islands
+* Central African Republic
+* Chad
+* Chile
+* China
+* Christmas Island
+* Cocos (Keeling) Islands
+* Colombia
+* Comoros
+* Congo (Brazzaville)
+* Congo (Kinshasa)
+* Cook Islands
+* Costa Rica
+* Croatia
+* Cuba
+* Curaçao
+* Cyprus
+* Czech Republic
+* Denmark
+* Djibouti
+* Dominica
+* Dominican Republic
+* Ecuador
+* Egypt
+* El Salvador
+* Equatorial Guinea
+* Eritrea
+* Estonia
+* Eswatini
+* Ethiopia
+* Falkland Islands
+* Faroe Islands
+* Fiji
+* Finland
+* France
+* French Guiana
+* French Polynesia
+* French Southern Territories
+* Gabon
+* Gambia
+* Georgia
+* Germany
+* Ghana
+* Gibraltar
+* Greece
+* Greenland
+* Grenada
+* Guadeloupe
+* Guam
+* Guatemala
+* Guernsey
+* Guinea
+* Guinea-Bissau
+* Guyana
+* Haiti
+* Heard Island and McDonald Islands
+* Honduras
+* Hong Kong
+* Hungary
+* Iceland
+* India
+* Indonesia
+* Iran
+* Iraq
+* Ireland
+* Isle of Man
+* Israel
+* Italy
+* Ivory Coast
+* Jamaica
+* Japan
+* Jersey
+* Jordan
+* Kazakhstan
+* Kenya
+* Kiribati
+* Kuwait
+* Kyrgyzstan
+* Laos
+* Latvia
+* Lebanon
+* Lesotho
+* Liberia
+* Libya
+* Liechtenstein
+* Lithuania
+* Luxembourg
+* Macao
+* Madagascar
+* Malawi
+* Malaysia
+* Maldives
+* Mali
+* Malta
+* Marshall Islands
+* Martinique
+* Mauritania
+* Mauritius
+* Mayotte
+* Mexico
+* Micronesia
+* Moldova
+* Monaco
+* Mongolia
+* Montenegro
+* Montserrat
+* Morocco
+* Mozambique
+* Myanmar
+* Namibia
+* Nauru
+* Nepal
+* Netherlands
+* New Caledonia
+* New Zealand
+* Nicaragua
+* Niger
+* Nigeria
+* Niue
+* Norfolk Island
+* North Korea
+* North Macedonia
+* Northern Mariana Islands
+* Norway
+* Oman
+* Pakistan
+* Palestinian Territory
+* Panama
+* Papua New Guinea
+* Paraguay
+* Peru
+* Philippines
+* Pitcairn
+* Poland
+* Portugal
+* Puerto Rico
+* Qatar
+* Reunion
+* Romania
+* Russia
+* Rwanda
+* São Tomé and Príncipe
+* Saint Barthélemy
+* Saint Helena
+* Saint Kitts and Nevis
+* Saint Lucia
+* Saint Martin (Dutch part)
+* Saint Martin (French part)
+* Saint Pierre and Miquelon
+* Saint Vincent and the Grenadines
+* Samoa
+* San Marino
+* Saudi Arabia
+* Senegal
+* Serbia
+* Seychelles
+* Sierra Leone
+* Singapore
+* Slovakia
+* Slovenia
+* Solomon Islands
+* Somalia
+* South Africa
+* South Georgia/Sandwich Islands
+* South Korea
+* South Sudan
+* Spain
+* Sri Lanka
+* Sudan
+* Suriname
+* Svalbard and Jan Mayen
+* Sweden
+* Switzerland
+* Syria
+* Taiwan
+* Tajikistan
+* Tanzania
+* Thailand
+* Timor-Leste
+* Togo
+* Tokelau
+* Tonga
+* Trinidad and Tobago
+* Tunisia
+* Türkiye
+* Turkmenistan
+* Turks and Caicos Islands
+* Tuvalu
+* Uganda
+* Ukraine
+* United Arab Emirates
+* United Kingdom (UK)
+* United States (US)
+* United States (US) Minor Outlying Islands
+* Uruguay
+* Uzbekistan
+* Vanuatu
+* Vatican
+* Venezuela
+* Vietnam
+* Virgin Islands (British)
+* Virgin Islands (US)
+* Wallis and Futuna
+* Western Sahara
+* Yemen
+* Zambia
+* Zimbabwe
+
+[Description](#accordion-item-description)
+
+#### About the new LGX Lite V2
+
+This new and revised LGX Lite eXtruder has a new housing design to be more rigid and stable.
+
+Manufacturing tolerances are tighter.
+
+Backlash was also lowered to improve pressure advance.
+
+![](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41008_LGX-Lite-V2-Large-Gears-eXtruder_no-motor_2924_3750x2500-scaled.jpg)
+
+#### What Bondtech CHT nozzles to wear
+
+The Vyper includes a high flow hotend with 21mm long nozzles. To use Bondtech CHT nozzles with this hotend, please select the following versions:
+
+* Bondtech CHT Vol nozzle, for non-abrasive materials
+* Bondtech CHT BiMetal Vol nozzle, for abrasive materials
+
+[![](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_1920x1080.jpg)](../bondtech-cht-volcano-coated-brass-nozzle/index.html)
+
+[![](../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_1920x1080.jpg)](../bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+
+[Additional information](#accordion-item-additional_information)
+
+|  |  |
+| --- | --- |
+| Freight Weight | 230 g |
+| Dimensions | 14 × 8 × 10.5 cm |
+
+[Technical Data Sheet](#accordion-item-technical-data-sheet)
+
+## Technical Data Sheet
+
+[![](../../wp-content/uploads/2023/08/PDF_file_icon.svg)](../../downloads/TDS/Bondtech_UPG01NYC41017.pdf)
+
+[Click the icon to download this **T**echnical **D**ata **S**heet](../../downloads/TDS/Bondtech_UPG01NYC41017.pdf)
+
+[Compatibility List](#accordion-item-compatibility-list)
+
+## Compatibility List
+
+This Upgrade Kit is compatible with the following Anycubic models:
+
+* Vyper
+* Kobra Max
+* Kobra Plus
+
+[Quick Start & Setup Guide](#accordion-item-quick-start-setup-guide)
+
+## Quick Start & Setup Guide
+
+Setup Guides to be added shortly.
+
+Click one image below to open/download a PDF file with the step by step guide that best fits your case.
+
+**Quick Start Guide**
+
+[![](../../wp-content/uploads/2023/12/bondtech_UPG01NYC41017_LGX-Lite-for-Vyper-Upgrade-Kit_quick-start_thumbnail.jpg)](../../downloads/QuickStartGuides/bondtech_UPG01NYC41017_LGX-Lite-for-Vyper-Upgrade-Kit_quick-start.pdf)
+
+**How to install the LGX Lite V2 on the Anycubic Vyper**
+
+[![](../../wp-content/uploads/2023/12/bondtech_UPG01NYC41017_LGX-Lite-for-Vyper-Upgrade-Kit_setup-guide_thumbnail.jpg)](../../downloads/SetupGuides/bondtech_UPG01NYC41017_LGX-Lite-for-Vyper-Upgrade-Kit_setup-guide.pdf)
+
+[Watch a video instead](https://youtu.be/A6MOTg95I48 "How to install the LGX Lite V2 on the Anycubic Vyper using the stock hotend")
+
+**How to install the LGX Lite V2 on the Anycubic Vyper with Mosquito hotend**
+
+[![](../../wp-content/uploads/2023/12/bondtech_UPG01NYC41035_LGX-Lite-for-VyperMosquito-Upgrade-Kit_setup-guide_thumbnail.jpg)](../../downloads/SetupGuides/bondtech_UPG01NYC41035_LGX-Lite-for-Vyper%26Mosquito-Upgrade-Kit_setup-guide.pdf)
+
+[Watch a video instead](https://youtu.be/jZH2SvfuuCc "How to install the LGX Lite V2 on the Anycubic Vyper using a Mosquito hotend")
+
+The guides above use the optional accessories below to manage the bowden tube between the filament sensor and the LGX Lite V2 collet.
+
+[![](../../wp-content/uploads/2021/02/DDX-CR-10v2-bowden-mount-5263-3750x2500-1-scaled.jpg)
+
+Bowden tube mount](../ddx-tube-mount-for-cr-10-v2-v3/index.html)
+
+[![](../../wp-content/uploads/2018/08/Pushfit_12012_Web.jpg)
+
+4mm push-fit adapter](../metal-push-fit-connector/index.html)
+
+[![](../../wp-content/uploads/2023/12/LGX-Lite-V2-on-Vyper-bowden-mount.png)](../ddx-tube-mount-for-cr-10-v2-v3/index.html)
+
+[Reviews (0)](#accordion-item-reviews)
+
+### You may need
+
+* [![Bondtech CHT® Spider Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT® Spider Coated Brass Nozzle](../bondtech-cht-spider-coated-brass-nozzle/index.html "Bondtech CHT® Spider Coated Brass Nozzle")
+  $22.90
+
+  [Select options](../bondtech-cht-spider-coated-brass-nozzle/index.html)
+  This product has multiple variants. The options may be chosen on the product page
+* [![Metal Push-Fit Connector](../../wp-content/uploads/2018/08/Pushfit_12012_Web.jpg) Metal Push-Fit Connector](../metal-push-fit-connector/index.html "Metal Push-Fit Connector")
+  $2.10
+* [![Bondtech CHT BiMetal MK8 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
+  $39.90
+
+  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+  This product has multiple variants. The options may be chosen on the product page
+* [![DDX Tube Mount for CR-10 v2 & v3](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Tube Mount for CR-10 v2 & v3](../ddx-tube-mount-for-cr-10-v2-v3/index.html "DDX Tube Mount for CR-10 v2 & v3")
+  $16.00
+* [![Bondtech CHT ® MK8 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
+  $19.90
+
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  This product has multiple variants. The options may be chosen on the product page
+
+---
+
+Currency
+
+* Euro
+* Swedish krona
+* United States (US) dollar
+
+Tax/VAT
+
+* Afghanistan
+* Åland Islands
+* Albania
+* Algeria
+* American Samoa
+* Andorra
+* Angola
+* Anguilla
+* Antarctica
+* Antigua and Barbuda
+* Argentina
+* Armenia
+* Aruba
+* Australia
+* Austria
+* Azerbaijan
+* Bahamas
+* Bahrain
+* Bangladesh
+* Barbados
+* Belarus
+* Belau
+* Belgium
+* Belize
+* Benin
+* Bermuda
+* Bhutan
+* Bolivia
+* Bonaire, Saint Eustatius and Saba
+* Bosnia and Herzegovina
+* Botswana
+* Bouvet Island
+* Brazil
+* British Indian Ocean Territory
+* Brunei
+* Bulgaria
+* Burkina Faso
+* Burundi
+* Cambodia
+* Cameroon
+* Canada
+* Cape Verde
+* Cayman Islands
+* Central African Republic
+* Chad
+* Chile
+* China
+* Christmas Island
+* Cocos (Keeling) Islands
+* Colombia
+* Comoros
+* Congo (Brazzaville)
+* Congo (Kinshasa)
+* Cook Islands
+* Costa Rica
+* Croatia
+* Cuba
+* Curaçao
+* Cyprus
+* Czech Republic
+* Denmark
+* Djibouti
+* Dominica
+* Dominican Republic
+* Ecuador
+* Egypt
+* El Salvador
+* Equatorial Guinea
+* Eritrea
+* Estonia
+* Eswatini
+* Ethiopia
+* Falkland Islands
+* Faroe Islands
+* Fiji
+* Finland
+* France
+* French Guiana
+* French Polynesia
+* French Southern Territories
+* Gabon
+* Gambia
+* Georgia
+* Germany
+* Ghana
+* Gibraltar
+* Greece
+* Greenland
+* Grenada
+* Guadeloupe
+* Guam
+* Guatemala
+* Guernsey
+* Guinea
+* Guinea-Bissau
+* Guyana
+* Haiti
+* Heard Island and McDonald Islands
+* Honduras
+* Hong Kong
+* Hungary
+* Iceland
+* India
+* Indonesia
+* Iran
+* Iraq
+* Ireland
+* Isle of Man
+* Israel
+* Italy
+* Ivory Coast
+* Jamaica
+* Japan
+* Jersey
+* Jordan
+* Kazakhstan
+* Kenya
+* Kiribati
+* Kuwait
+* Kyrgyzstan
+* Laos
+* Latvia
+* Lebanon
+* Lesotho
+* Liberia
+* Libya
+* Liechtenstein
+* Lithuania
+* Luxembourg
+* Macao
+* Madagascar
+* Malawi
+* Malaysia
+* Maldives
+* Mali
+* Malta
+* Marshall Islands
+* Martinique
+* Mauritania
+* Mauritius
+* Mayotte
+* Mexico
+* Micronesia
+* Moldova
+* Monaco
+* Mongolia
+* Montenegro
+* Montserrat
+* Morocco
+* Mozambique
+* Myanmar
+* Namibia
+* Nauru
+* Nepal
+* Netherlands
+* New Caledonia
+* New Zealand
+* Nicaragua
+* Niger
+* Nigeria
+* Niue
+* Norfolk Island
+* North Korea
+* North Macedonia
+* Northern Mariana Islands
+* Norway
+* Oman
+* Pakistan
+* Palestinian Territory
+* Panama
+* Papua New Guinea
+* Paraguay
+* Peru
+* Philippines
+* Pitcairn
+* Poland
+* Portugal
+* Puerto Rico
+* Qatar
+* Reunion
+* Romania
+* Russia
+* Rwanda
+* São Tomé and Príncipe
+* Saint Barthélemy
+* Saint Helena
+* Saint Kitts and Nevis
+* Saint Lucia
+* Saint Martin (Dutch part)
+* Saint Martin (French part)
+* Saint Pierre and Miquelon
+* Saint Vincent and the Grenadines
+* Samoa
+* San Marino
+* Saudi Arabia
+* Senegal
+* Serbia
+* Seychelles
+* Sierra Leone
+* Singapore
+* Slovakia
+* Slovenia
+* Solomon Islands
+* Somalia
+* South Africa
+* South Georgia/Sandwich Islands
+* South Korea
+* South Sudan
+* Spain
+* Sri Lanka
+* Sudan
+* Suriname
+* Svalbard and Jan Mayen
+* Sweden
+* Switzerland
+* Syria
+* Taiwan
+* Tajikistan
+* Tanzania
+* Thailand
+* Timor-Leste
+* Togo
+* Tokelau
+* Tonga
+* Trinidad and Tobago
+* Tunisia
+* Türkiye
+* Turkmenistan
+* Turks and Caicos Islands
+* Tuvalu
+* Uganda
+* Ukraine
+* United Arab Emirates
+* United Kingdom (UK)
+* United States (US)
+* United States (US) Minor Outlying Islands
+* Uruguay
+* Uzbekistan
+* Vanuatu
+* Vatican
+* Venezuela
+* Vietnam
+* Virgin Islands (British)
+* Virgin Islands (US)
+* Wallis and Futuna
+* Western Sahara
+* Yemen
+* Zambia
+* Zimbabwe
+
+Prices excl. tax

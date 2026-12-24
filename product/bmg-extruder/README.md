@@ -7,15 +7,15 @@
 
 [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle.jpg)](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)
 
-[![BMG Extruder IDGA - Image 2](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9395-Rectangle-400x267.jpg?lossy=0&strip=1&webp=1)](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9395-Rectangle-scaled.jpg?lossy=0&strip=1&webp=1)
+[![BMG Extruder IDGA - Image 2](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9395-Rectangle.jpg)](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9395-Rectangle-scaled.jpg)
 
-[![BMG Extruder IDGA - Image 3](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/08/BMG_Extruder_Mirrored_EXT-BMG-LH_9383-Rectangle-400x267.jpg?lossy=0&strip=1&webp=1)](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/08/BMG_Extruder_Mirrored_EXT-BMG-LH_9383-Rectangle-scaled.jpg?lossy=0&strip=1&webp=1)
+[![BMG Extruder IDGA - Image 3](../../wp-content/uploads/2018/08/BMG_Extruder_Mirrored_EXT-BMG-LH_9383-Rectangle.jpg)](../../wp-content/uploads/2018/08/BMG_Extruder_Mirrored_EXT-BMG-LH_9383-Rectangle-scaled.jpg)
 
-[![BMG Extruder IDGA - Image 4](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9400-Rectangle-400x267.jpg?lossy=0&strip=1&webp=1)](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9400-Rectangle-scaled.jpg?lossy=0&strip=1&webp=1)
+[![BMG Extruder IDGA - Image 4](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9400-Rectangle.jpg)](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9400-Rectangle-scaled.jpg)
 
-[![BMG Extruder IDGA - Image 5](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/01/BMG_M_Extruder_EXT-BMG-LH_0597-400x267.jpg?lossy=0&strip=1&webp=1)](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/01/BMG_M_Extruder_EXT-BMG-LH_0597-scaled.jpg?lossy=0&strip=1&webp=1)
+[![BMG Extruder IDGA - Image 5](../../wp-content/uploads/2019/01/BMG_M_Extruder_EXT-BMG-LH_0597.jpg)](../../wp-content/uploads/2019/01/BMG_M_Extruder_EXT-BMG-LH_0597-scaled.jpg)
 
-[![BMG Extruder IDGA - Image 6](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/01/BMG_M_Extruder_EXT-BMG_0596-400x267.jpg?lossy=0&strip=1&webp=1)](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/01/BMG_M_Extruder_EXT-BMG_0596-scaled.jpg?lossy=0&strip=1&webp=1)
+[![BMG Extruder IDGA - Image 6](../../wp-content/uploads/2019/01/BMG_M_Extruder_EXT-BMG_0596.jpg)](../../wp-content/uploads/2019/01/BMG_M_Extruder_EXT-BMG_0596-scaled.jpg)
 
 EAN13: BMG
 SKU: BMG
@@ -32,7 +32,7 @@ Rated **5** out of 5 based on 2 customer ratings
 [(2 customer reviews)](#reviews)
 
 * [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../v2-extruder/index.html "V2™ Extruder")
-* [![](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg)](https://www.bondtech.se/product/qr-extruder/ "QR™ Extruder")
+* [![](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg)](../qr-extruder/index.html "QR™ Extruder")
 
 > ### New Version **WITH IDGA** Shipping Now!
 >
@@ -60,14 +60,14 @@ BMG Extruder IDGA quantity
 
 ### You may need
 
-* [![Filament Guides](../../wp-content/uploads/2018/08/Filamentguide_web.jpg) Filament Guides](../filament-guides/index.html "Filament Guides")
-  $1.20
-* [![Nema17 25mm Stepper Motor 18mm O-Shaft](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg) Nema17 25mm Stepper Motor 18mm O-Shaft](../nema17-25mm-stepper-motor-18mm-o-shaft/index.html "Nema17 25mm Stepper Motor 18mm O-Shaft")
-  $15.10
 * [![Bowden Adapter](../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg) Bowden Adapter](../bowden-adapter-1-75/index.html "Bowden Adapter")
   $7.90
 * [![Nema17 22mm Stepper Motor 18mm D-Shaft](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Nema17 22mm Stepper Motor 18mm D-Shaft](../nema17-22mm-stepper-motor-18mm-d-shaft/index.html "Nema17 22mm Stepper Motor 18mm D-Shaft")
   $13.30
+* [![Nema17 25mm Stepper Motor 18mm O-Shaft](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg) Nema17 25mm Stepper Motor 18mm O-Shaft](../nema17-25mm-stepper-motor-18mm-o-shaft/index.html "Nema17 25mm Stepper Motor 18mm O-Shaft")
+  $15.10
+* [![Filament Guides](../../wp-content/uploads/2018/08/Filamentguide_web.jpg) Filament Guides](../filament-guides/index.html "Filament Guides")
+  $1.20
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
 
@@ -460,10 +460,10 @@ The value for the e-steps we present in the description tab is the most common s
   $1.20
 * [![Nema17 25mm Stepper Motor 18mm O-Shaft](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg) Nema17 25mm Stepper Motor 18mm O-Shaft](../nema17-25mm-stepper-motor-18mm-o-shaft/index.html "Nema17 25mm Stepper Motor 18mm O-Shaft")
   $15.10
-* [![Bowden Adapter](../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg) Bowden Adapter](../bowden-adapter-1-75/index.html "Bowden Adapter")
-  $7.90
 * [![Nema17 22mm Stepper Motor 18mm D-Shaft](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Nema17 22mm Stepper Motor 18mm D-Shaft](../nema17-22mm-stepper-motor-18mm-d-shaft/index.html "Nema17 22mm Stepper Motor 18mm D-Shaft")
   $13.30
+* [![Bowden Adapter](../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg) Bowden Adapter](../bowden-adapter-1-75/index.html "Bowden Adapter")
+  $7.90
 
 ---
 

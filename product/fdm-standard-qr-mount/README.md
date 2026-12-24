@@ -41,10 +41,10 @@ QR™ Standard Mount quantity
 
 ### You may need
 
-* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](https://www.bondtech.se/product/qr-extruder/ "QR™ Extruder")
+* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](../qr-extruder/index.html "QR™ Extruder")
   $155.00
 
-  [Select options](https://www.bondtech.se/product/qr-extruder/)
+  [Select options](../qr-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -324,10 +324,10 @@ To find this QR mount and many others [**click here**](../../customer-service/fa
 
 ### You may need
 
-* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](https://www.bondtech.se/product/qr-extruder/ "QR™ Extruder")
+* [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](../qr-extruder/index.html "QR™ Extruder")
   $155.00
 
-  [Select options](https://www.bondtech.se/product/qr-extruder/)
+  [Select options](../qr-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

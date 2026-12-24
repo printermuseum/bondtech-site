@@ -313,7 +313,7 @@ The **FREE** Bondtech CHT nozzles assortment is as follows:
 
 Know more about the products of this bundle here:
 
-* [Bondtech CHT nozzles](https://www.bondtech.se/product/bondtech-cht-coated-brass-nozzle/ "Bondtech CHT nozzles")
+* [Bondtech CHT nozzles](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT nozzles")
 * [Bondtech BMG-M extruder](../bmg-m-extruder/index.html "Bondtech BMG-M extruder")
 * [Slice Mosquito Magnum hotend](https://www.bondtech.se/product/mosquito-magnum/ "Slice Mosquito Magnum hotend")
 

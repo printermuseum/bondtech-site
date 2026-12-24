@@ -15,7 +15,7 @@
 
 EAN13: 0850005423478
 SKU: 14274
-Categories: [Magnum+ Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/), [Mosquito Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/), [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/), [Temperature Sensors](https://www.bondtech.se/product-category/accessories/se-accessories/temperature-sensors/)
+Categories: [Mosquito Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/), [Magnum+ Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/), [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/), [Temperature Sensors](https://www.bondtech.se/product-category/accessories/se-accessories/temperature-sensors/)
 Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
 
 Accessories
@@ -46,10 +46,10 @@ Slice 300°C Thermistor quantity
 
 * [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![RTD cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
-  $24.99
 * [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
+* [![RTD cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
+  $24.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
 
