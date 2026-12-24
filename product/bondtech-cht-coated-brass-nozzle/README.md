@@ -23,9 +23,9 @@
 
 EAN13: 6548796541230
 SKU: 600-C-CHT-MOS-175
-Categories: [Nozzles](https://www.bondtech.se/product-category/nozzles/), [Bondtech Nozzles](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/), [Bondtech CHT](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/), [For Non-Abrasive Materials](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/)
+Categories: [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bondtech CHT](https://www.bondtech.se/product-tag/bondtech-cht/), [brass](https://www.bondtech.se/product-tag/brass/), [coated](https://www.bondtech.se/product-tag/coated/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [E3D Chimera](https://www.bondtech.se/product-tag/e3d-chimera/), [E3D Kraken](https://www.bondtech.se/product-tag/e3d-kraken/), [E3D V4](https://www.bondtech.se/product-tag/e3d-v4/), [E3D V5](https://www.bondtech.se/product-tag/e3d-v5/), [E3D-V6](https://www.bondtech.se/product-tag/e3d-v6/), [M6x1x6x12.5](https://www.bondtech.se/product-tag/m6x1x6x12-5/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Mosquito Magnum](https://www.bondtech.se/product-tag/mosquito-magnum/), [Nickel](https://www.bondtech.se/product-tag/nickel/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [Prusa Mini](https://www.bondtech.se/product-tag/prusa-mini/), [Prusa MK2](https://www.bondtech.se/product-tag/prusa-mk2/), [Prusa MK2S](https://www.bondtech.se/product-tag/prusa-mk2s/), [Prusa MK3](https://www.bondtech.se/product-tag/prusa-mk3/), [Prusa MK3S](https://www.bondtech.se/product-tag/prusa-mk3s/), [RepRap M6](https://www.bondtech.se/product-tag/reprap-m6/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Nozzles
 

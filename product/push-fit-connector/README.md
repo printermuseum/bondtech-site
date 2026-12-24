@@ -9,7 +9,7 @@
 
 EAN13:
 SKU: PUSHFIT
-Category: [Push-Fit Connectors](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/push-fit-connectors/)
+Category: [Push-Fit Connectors](../../product-category/spare-parts/bondtech-spare-parts/push-fit-connectors/index.html)
 
 Spare Parts
 

@@ -19,8 +19,8 @@
 
 EAN13: 7350011410675
 SKU: EXT-KIT-69
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Prusa](https://www.bondtech.se/product-category/upgrade-kits/prusa/), [i3 MK2.5S](https://www.bondtech.se/product-category/upgrade-kits/prusa/i3-mk25s/), [i3 MK3S](https://www.bondtech.se/product-category/upgrade-kits/prusa/i3-mk3s/), [i3 MK3S Plus](https://www.bondtech.se/product-category/upgrade-kits/prusa/i3-mk3s-plus/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Upgrade Kits](../../../product-category/upgrade-kits/index.html), [Prusa](../../../product-category/upgrade-kits/prusa/index.html), [i3 MK2.5S](../../../product-category/upgrade-kits/prusa/i3-mk25s/index.html), [i3 MK3S](../../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [i3 MK3S Plus](../../../product-category/upgrade-kits/prusa/i3-mk3s-plus/index.html)
+Brand: [Bondtech](../../../brand/bondtech/index.html)
 
 Upgrade Kits
 

@@ -9,9 +9,9 @@
 
 EAN13: 0850005423638
 SKU: 14233
-Categories: [Spare Parts](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/), [Copperhead Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/)
+Categories: [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/index.html), [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html)
 Tags: [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [Hot Block](https://www.bondtech.se/product-tag/hot-block/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends
 

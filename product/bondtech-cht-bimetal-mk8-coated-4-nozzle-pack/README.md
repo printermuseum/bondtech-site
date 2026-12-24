@@ -21,9 +21,9 @@ ON SALE
 
 EAN13: 7350011416288
 SKU: 600-A-CHT-MK8-175-T
-Categories: [Nozzle Packs](https://www.bondtech.se/product-category/on-sale/nozzle-packs/), [Nozzles](https://www.bondtech.se/product-category/nozzles/), [For Abrasive Materials](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/)
+Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/index.html), [Nozzles](../../product-category/nozzles/index.html), [For Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/index.html)
 Tags: [abrasive materials](https://www.bondtech.se/product-tag/abrasive-materials/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bondtech CHT](https://www.bondtech.se/product-tag/bondtech-cht/), [BQ](https://www.bondtech.se/product-tag/bq/), [coated](https://www.bondtech.se/product-tag/coated/), [Copper](https://www.bondtech.se/product-tag/copper/), [Creality](https://www.bondtech.se/product-tag/creality/), [Makerbot](https://www.bondtech.se/product-tag/makerbot/), [MK8](https://www.bondtech.se/product-tag/mk8/), [Nickel](https://www.bondtech.se/product-tag/nickel/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [vanadium steel](https://www.bondtech.se/product-tag/vanadium-steel/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Nozzles
 
@@ -58,15 +58,15 @@ Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack quantity
 
 ### You may need
 
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
-  $14.99
-* [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
-  $29.99
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
   [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
+* [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
+  $29.99
+* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+  $14.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
 

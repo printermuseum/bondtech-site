@@ -15,8 +15,8 @@
 
 EAN13: 0850005423478
 SKU: 14274
-Categories: [Mosquito Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/), [Magnum+ Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/), [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/), [Temperature Sensors](https://www.bondtech.se/product-category/accessories/se-accessories/temperature-sensors/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Categories: [Mosquito Elements](../../../product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/index.html), [Magnum+ Elements](../../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/index.html), [Slice Engineering Accessories](../../../product-category/accessories/se-accessories/index.html), [Temperature Sensors](../../../product-category/accessories/se-accessories/temperature-sensors/index.html)
+Brand: [Slice Engineering](../../../brand/slice-engineering/index.html)
 
 Accessories
 

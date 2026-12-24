@@ -3,27 +3,11 @@
 
 # Extended list of firmware update options for Creality 3D printers using DDX
 
-[Bondtech](https://www.bondtech.se/)
+[Bondtech](../../../index.html)
 
 /
 
-[Knowledge Base](https://www.bondtech.se/knowledge-base/)
-
-/
-
-[Firmware Updates For Creality](../index.html)
-
-/
-
-**Firmware Updates for Creality Using DDX**
-
-# Extended list of firmware update options for Creality 3D printers using DDX
-
-[Bondtech](https://www.bondtech.se/)
-
-/
-
-[Knowledge Base](https://www.bondtech.se/knowledge-base/)
+[Knowledge Base](../../index.html)
 
 /
 
@@ -35,11 +19,27 @@
 
 # Extended list of firmware update options for Creality 3D printers using DDX
 
-[Bondtech](https://www.bondtech.se/)
+[Bondtech](../../../index.html)
 
 /
 
-[Knowledge Base](https://www.bondtech.se/knowledge-base/)
+[Knowledge Base](../../index.html)
+
+/
+
+[Firmware Updates For Creality](../index.html)
+
+/
+
+**Firmware Updates for Creality Using DDX**
+
+# Extended list of firmware update options for Creality 3D printers using DDX
+
+[Bondtech](../../../index.html)
+
+/
+
+[Knowledge Base](../../index.html)
 
 /
 
@@ -143,7 +143,7 @@ CR10-S / S4 / S5 and CR-10 V2/V3 don't need separate screen firmware.
 >
 > **We remind everyone there are now 625 combinations available. Tests were performed on all the available printer models for each specific feature. Most of the combinations available were not tested together.**
 >
-> We ask **for** any **Customer Support questions** to be sent to us with [**this form**](https://www.bondtech.se/en/contact/#tab_technical-support-requests "Technical Support Form").
+> We ask **for** any **Customer Support questions** to be sent to us with [**this form**](../../../en/contact/index.html#tab_technical-support-requests "Technical Support Form").
 
 > #### Final Firmware Update Notes
 >

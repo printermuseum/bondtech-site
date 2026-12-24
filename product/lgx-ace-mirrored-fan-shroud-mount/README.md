@@ -11,9 +11,9 @@
 
 EAN13: 7350011411856
 SKU: SPR01MT41185
-Categories: [Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/), [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [For LGX ACE](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/)
+Categories: [Spare Parts](../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/index.html)
 Tags: [CR-10 v2](https://www.bondtech.se/product-tag/cr-10-v2/), [CR-10 v3](https://www.bondtech.se/product-tag/cr-10-v3/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX v3](https://www.bondtech.se/product-tag/ddx-v3/), [DirectDriveeXtruder](https://www.bondtech.se/product-tag/directdriveextruder/), [fan shroud](https://www.bondtech.se/product-tag/fan-shroud/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts
 

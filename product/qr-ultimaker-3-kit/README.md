@@ -15,8 +15,8 @@ ON SALE
 
 EAN13: 7350011412075
 SKU: EXT\_UM3
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/on-sale/legacy-store/upgrade-kits-legacy-store/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [UltiMaker](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/), [3](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/3/), [3 Extended](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/3-extended/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [UltiMaker](../../product-category/upgrade-kits/ultimaker/index.html), [3](../../product-category/upgrade-kits/ultimaker/3/index.html), [3 Extended](../../product-category/upgrade-kits/ultimaker/3-extended/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

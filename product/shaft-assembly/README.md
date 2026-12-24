@@ -11,8 +11,8 @@
 
 EAN13: 7350011413003
 SKU: 15021
-Categories: [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [Shaft Assembly](../../product-category/spare-parts/bondtech-spare-parts/shaft-assembly/index.html)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Spare Parts](../../product-category/spare-parts/index.html), [Shaft Assembly](../../product-category/spare-parts/bondtech-spare-parts/shaft-assembly/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts
 

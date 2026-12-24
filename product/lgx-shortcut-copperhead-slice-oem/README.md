@@ -10,9 +10,9 @@
 [![LGX Shortcut Copperhead Slice OEM - Image 2](../../wp-content/uploads/2021/02/LGX-logisticBox-4816-3750x2500-1.jpg)](../../wp-content/uploads/2021/02/LGX-logisticBox-4816-3750x2500-1-scaled.jpg)
 
 SKU: EXT-LGX-H-SLI
-Category: [LGX Shortcut](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/lgx-shortcut/)
+Category: [LGX Shortcut](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/index.html)
 Tags: [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Special Setup](../../product-tag/special-setup/index.html)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Hotends
 

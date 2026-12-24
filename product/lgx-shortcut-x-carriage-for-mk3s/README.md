@@ -11,9 +11,9 @@
 
 EAN13: 7350011416028
 SKU: 15122
-Categories: [LGX Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-accessories/), [i3 MK3S](https://www.bondtech.se/product-category/upgrade-kits/prusa/i3-mk3s/), [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/)
+Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
 Tags: [LGX Shortcut Copperhead](https://www.bondtech.se/product-tag/lgx-shortcut-copperhead/), [LGX Shortcut Mosquito](https://www.bondtech.se/product-tag/lgx-shortcut-mosquito/), [MK3S](https://www.bondtech.se/product-tag/mk3s/), [MK3S plus](https://www.bondtech.se/product-tag/mk3s-plus/), [Prusa](https://www.bondtech.se/product-tag/prusa/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/), [X-Carriage](https://www.bondtech.se/product-tag/x-carriage/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

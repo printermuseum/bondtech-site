@@ -15,9 +15,9 @@
 
 EAN13: 7350011415182
 SKU: 15133
-Categories: [Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/), [CR-6](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr-6/), [CR-10 Smart](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr-10-smart/), [Accessories](https://www.bondtech.se/product-category/accessories/)
+Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [CR-6](../../product-category/upgrade-kits/creality3d/cr-6/index.html), [CR-10 Smart](../../product-category/upgrade-kits/creality3d/cr-10-smart/index.html), [Accessories](../../product-category/accessories/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [CR-10 Smart](https://www.bondtech.se/product-tag/cr-10-smart/), [CR-6 Max](https://www.bondtech.se/product-tag/cr-6-max/), [CR-6 SE](https://www.bondtech.se/product-tag/cr-6-se/), [hotend mount](https://www.bondtech.se/product-tag/hotend-mount/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [LGX Lite Arrow](https://www.bondtech.se/product-tag/lgx-lite-arrow/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

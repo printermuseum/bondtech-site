@@ -9,8 +9,8 @@
 
 EAN13: 7350011412174
 SKU: 14005
-Categories: [Accessories](https://www.bondtech.se/product-category/on-sale/legacy-store/accessories-legacy-store/), [Accessories](https://www.bondtech.se/product-category/accessories/), [Cables](https://www.bondtech.se/product-category/accessories/bondtech-accessories/cables/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Accessories](../../product-category/accessories/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

@@ -763,7 +763,7 @@ Visit Product Page
 More precision, less filament slipping, tearing and shredding:
 **Better parts.**
 
-[CLICK TO LEARN MORE](https://www.bondtech.se/home/tech/dual-drive-technology/)
+[CLICK TO LEARN MORE](../dual-drive-technology/index.html)
 
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
 
@@ -772,7 +772,7 @@ More precision, less filament slipping, tearing and shredding:
 No need for tools, just two fingers to setup or release:
 **Easier to use.**
 
-[CLICK TO LEARN MORE](https://www.bondtech.se/home/tech/quick-release/)
+[CLICK TO LEARN MORE](../quick-release/index.html)
 
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
 
@@ -781,7 +781,7 @@ No need for tools, just two fingers to setup or release:
 Smaller drive gears; great grip & control; room for a gearbox:
 **Less extruder weight.**
 
-[CLICK TO LEARN MORE](https://www.bondtech.se/home/tech/dual-drive-technology-gen2/)
+[CLICK TO LEARN MORE](../dual-drive-technology-gen2/index.html)
 
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
 
@@ -790,7 +790,7 @@ Smaller drive gears; great grip & control; room for a gearbox:
 CAM mechanism that adjusts the distance between drive gears:
 **More repeatability.**
 
-[CLICK TO LEARN MORE](https://www.bondtech.se/home/tech/pre-tension-lever/)
+[CLICK TO LEARN MORE](../pre-tension-lever/index.html)
 
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
 
@@ -808,7 +808,7 @@ Monolithic construction; less run-out:
 Largest drive gears; leading grip & control:
 **Less failed prints and better surface quality.**
 
-[CLICK TO LEARN MORE](https://www.bondtech.se/home/tech/dual-drive-technology-gen3/)
+[CLICK TO LEARN MORE](../dual-drive-technology-gen3/index.html)
 
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
 
@@ -817,7 +817,7 @@ Largest drive gears; leading grip & control:
 Our solution to print faster with rigid and flexible materials:
 **More flow and less spring effect.**
 
-[CLICK TO LEARN MORE](https://www.bondtech.se/home/tech/shortcut-toolheads/)
+[CLICK TO LEARN MORE](../shortcut-toolheads/index.html)
 
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
 
@@ -826,7 +826,7 @@ Our solution to print faster with rigid and flexible materials:
 3-ways filament spliter; triple the heat surface contact:
 **Faster prints and stronger parts.**
 
-[CLICK TO LEARN MORE](https://www.bondtech.se/home/tech/bondtech-cht/)
+[CLICK TO LEARN MORE](../bondtech-cht/index.html)
 
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
 
@@ -835,7 +835,7 @@ Our solution to print faster with rigid and flexible materials:
 Steel gears and drive wheels; metal sliding bearings:
 **Raise application limits higher.**
 
-[CLICK TO LEARN MORE](https://www.bondtech.se/home/tech/full-steel-drive-train/)
+[CLICK TO LEARN MORE](../full-steel-drive-train/index.html)
 
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNzY4IDUxMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
 
@@ -844,4 +844,4 @@ Steel gears and drive wheels; metal sliding bearings:
 Updated CHT nozzles with Copper bodies and Steel inserts:
 **High flow comes to abrasive materials.**
 
-[CLICK TO LEARN MORE](https://www.bondtech.se/home/tech/bondtech-cht-bimetal/)
+[CLICK TO LEARN MORE](../bondtech-cht-bimetal/index.html)

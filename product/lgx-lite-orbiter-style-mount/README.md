@@ -17,9 +17,9 @@
 
 EAN13: 7350011415854
 SKU: 15306
-Categories: [Accessories](https://www.bondtech.se/product-category/on-sale/legacy-store/accessories-legacy-store/), [For LGX Lite](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-lgx-lite/)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Klicky Mount](https://www.bondtech.se/product-tag/klicky-mount/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Mini After LGX Lite](https://www.bondtech.se/product-tag/mini-after-lgx-lite/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron V0](https://www.bondtech.se/product-tag/voron-v0/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

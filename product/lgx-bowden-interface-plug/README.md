@@ -9,9 +9,9 @@
 
 EAN13: 7350011413751
 SKU: 10098-05
-Categories: [LGX Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-spare-parts/), [For LGX](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-lgx/)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
 Tags: [bowden](https://www.bondtech.se/product-tag/bowden/), [Interface Plug](https://www.bondtech.se/product-tag/interface-plug/), [LGX](https://www.bondtech.se/product-tag/lgx/), [PA12](https://www.bondtech.se/product-tag/pa12/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

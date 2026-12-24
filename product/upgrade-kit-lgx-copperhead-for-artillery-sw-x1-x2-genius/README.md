@@ -33,9 +33,9 @@ ON SALE
 
 EAN13: 7350011416370
 SKU: EXT-KIT-93-C
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/on-sale/legacy-store/upgrade-kits-legacy-store/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Based on LGX](https://www.bondtech.se/product-category/upgrade-kits/lgx/), [LGX for Artillery](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-for-artillery/), [Artillery](https://www.bondtech.se/product-category/upgrade-kits/artillery/), [Genius](https://www.bondtech.se/product-category/upgrade-kits/artillery/genius/), [SideWinder X1](https://www.bondtech.se/product-category/upgrade-kits/artillery/sidewinder-x1/), [SideWinder X2](https://www.bondtech.se/product-category/upgrade-kits/artillery/sidewinder-x2/)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX](../../product-category/upgrade-kits/lgx/index.html), [LGX for Artillery](../../product-category/upgrade-kits/lgx/lgx-for-artillery/index.html), [Artillery](../../product-category/upgrade-kits/artillery/index.html), [Genius](../../product-category/upgrade-kits/artillery/genius/index.html), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/index.html), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/index.html)
 Tags: [Artillery](https://www.bondtech.se/product-tag/artillery/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Sidewinder X1](https://www.bondtech.se/product-tag/sidewinder-x1/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

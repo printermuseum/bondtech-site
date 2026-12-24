@@ -15,9 +15,9 @@
 
 EAN13: 7350011412921
 SKU: ACC01ADJ41292
-Categories: [K1 and K1C](https://www.bondtech.se/product-category/upgrade-kits/creality3d/k1-and-k1c/), [K1 Max](https://www.bondtech.se/product-category/upgrade-kits/creality3d/k1-max/), [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [Bondtech Spare Parts](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/)
+Categories: [K1 and K1C](../../product-category/upgrade-kits/creality3d/k1-and-k1c/index.html), [K1 Max](../../product-category/upgrade-kits/creality3d/k1-max/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Creality](https://www.bondtech.se/product-tag/creality/), [K1](https://www.bondtech.se/product-tag/k1/), [K1 Max](https://www.bondtech.se/product-tag/k1-max/), [K1C](https://www.bondtech.se/product-tag/k1c/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [tensioner](https://www.bondtech.se/product-tag/tensioner/), [Z-belt](https://www.bondtech.se/product-tag/z-belt/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts
 

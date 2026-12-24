@@ -15,9 +15,9 @@
 
 EAN13: 0850035484524
 SKU: 14310
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Mini](https://www.bondtech.se/product-category/upgrade-kits/prusa/mini/), [Copperhead](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/copperhead/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Mini](../../product-category/upgrade-kits/prusa/mini/index.html), [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/index.html)
 Tags: [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [heat-block](https://www.bondtech.se/product-tag/heat-block/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [Mini](https://www.bondtech.se/product-tag/mini/), [Prusa](https://www.bondtech.se/product-tag/prusa/), [Prusa Mini](https://www.bondtech.se/product-tag/prusa-mini/), [Silicone Boot](https://www.bondtech.se/product-tag/silicone-boot/), [Silicone sock](https://www.bondtech.se/product-tag/silicone-sock/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Upgrade Kits
 

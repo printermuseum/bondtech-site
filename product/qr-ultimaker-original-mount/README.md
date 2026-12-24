@@ -9,8 +9,8 @@
 
 EAN13: 7350011412310
 SKU: 10103
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [Mounts](https://www.bondtech.se/product-category/accessories/bondtech-accessories/mounts/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Mounts](../../product-category/accessories/bondtech-accessories/mounts/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

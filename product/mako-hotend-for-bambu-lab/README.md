@@ -19,9 +19,9 @@
 
 EAN13: 4567890123456
 SKU: HOT02MAK
-Categories: [Bambu Lab](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/), [P1P](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/p1p/), [P1S](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/p1s/), [X1](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/x1/), [X1C](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/x1c/), [X1E](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/x1e/), [Hotends](https://www.bondtech.se/product-category/hotends/), [Slice Engineering](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/), [Mako](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/mako/)
+Categories: [Bambu Lab](../../product-category/upgrade-kits/bambu-lab/index.html), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/index.html), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/index.html), [X1](../../product-category/upgrade-kits/bambu-lab/x1/index.html), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/index.html), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/index.html), [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Mako](../../product-category/hotends/slice-engineering-hotends/mako/index.html)
 Tags: [Bambu Lab](https://www.bondtech.se/product-tag/bambu-lab/), [hotend](https://www.bondtech.se/product-tag/hotend/), [Mako](https://www.bondtech.se/product-tag/mako/), [P1](https://www.bondtech.se/product-tag/p1/), [P1P](https://www.bondtech.se/product-tag/p1p/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/), [upgrade](https://www.bondtech.se/product-tag/upgrade/), [X1](https://www.bondtech.se/product-tag/x1/), [X1C](https://www.bondtech.se/product-tag/x1c/), [X1E](https://www.bondtech.se/product-tag/x1e/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends
 
@@ -411,7 +411,7 @@ After importing our custom material profiles into Bambu Studio, **you must manua
 
 If you do experience a clog, please [follow these instructions](https://wiki.bambulab.com/en/x1/troubleshooting/nozzle-clog) to clear it.
 
-If the issue persists after making thechanges listed above, please contact our [Customer Support Team](https://www.bondtech.se/contact/#tab_technical-support-requests "Bondtech Customer Support") and we will make sure the issue is fixed.
+If the issue persists after making thechanges listed above, please contact our [Customer Support Team](../../contact/index.html#tab_technical-support-requests "Bondtech Customer Support") and we will make sure the issue is fixed.
 
 ![](../../wp-content/uploads/2024/07/Slice_Mako_hotend_PLA_alert_front.webp)
 

@@ -15,9 +15,9 @@ ON SALE
 
 EAN13: 7350011416455
 SKU: 14081
-Categories: [Accessories](https://www.bondtech.se/product-category/on-sale/legacy-store/accessories-legacy-store/), [Spare Parts](https://www.bondtech.se/product-category/on-sale/legacy-store/spare-parts-legacy-store/), [Accessories](https://www.bondtech.se/product-category/accessories/), [Cables](https://www.bondtech.se/product-category/accessories/bondtech-accessories/cables/)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Accessories](../../product-category/accessories/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html)
 Tag: [85444993](https://www.bondtech.se/product-tag/85444993/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

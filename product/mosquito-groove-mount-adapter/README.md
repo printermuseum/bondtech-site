@@ -13,8 +13,8 @@ ON SALE
 
 EAN13: 7350011410880
 SKU: 14228
-Categories: [Accessories](https://www.bondtech.se/product-category/on-sale/legacy-store/accessories-legacy-store/), [Accessories](https://www.bondtech.se/product-category/accessories/), [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Accessories](../../product-category/accessories/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories
 

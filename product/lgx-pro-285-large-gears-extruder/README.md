@@ -15,9 +15,9 @@
 
 EAN13: 7350011415649
 SKU: EXT-LGX-2.85
-Categories: [Upgrade to 2.85](https://www.bondtech.se/product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/), [Neptune 3 Plus](https://www.bondtech.se/product-category/upgrade-kits/elegoo/neptune-3-plus/), [Neptune 3 Pro](https://www.bondtech.se/product-category/upgrade-kits/elegoo/neptune-3-pro/), [Extruders](https://www.bondtech.se/product-category/extruders/), [LGX Series](https://www.bondtech.se/product-category/extruders/lgx-series/), [Pro](https://www.bondtech.se/product-category/extruders/lgx-series/pro/)
+Categories: [Upgrade to 2.85](../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/index.html), [Neptune 3 Plus](../../product-category/upgrade-kits/elegoo/neptune-3-plus/index.html), [Neptune 3 Pro](../../product-category/upgrade-kits/elegoo/neptune-3-pro/index.html), [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html), [Pro](../../product-category/extruders/lgx-series/pro/index.html)
 Tags: [2.85mm](https://www.bondtech.se/product-tag/2-85mm/), [Bowden extruder](https://www.bondtech.se/product-tag/bowden-extruder/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [industrial](https://www.bondtech.se/product-tag/industrial/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [LGX PRO](https://www.bondtech.se/product-tag/lgx-pro/), [PROduction](https://www.bondtech.se/product-tag/production/), [PROductive](https://www.bondtech.se/product-tag/productive/), [PROfessional](https://www.bondtech.se/product-tag/professional/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders
 

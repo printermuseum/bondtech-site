@@ -15,8 +15,8 @@ ON SALE
 
 EAN13: 7350011410538
 SKU: EXT-MKB-5
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Flashforge](https://www.bondtech.se/product-category/upgrade-kits/flashforge/), [Creator Pro](https://www.bondtech.se/product-category/upgrade-kits/flashforge/creator-pro/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Flashforge](../../product-category/upgrade-kits/flashforge/index.html), [Creator Pro](../../product-category/upgrade-kits/flashforge/creator-pro/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

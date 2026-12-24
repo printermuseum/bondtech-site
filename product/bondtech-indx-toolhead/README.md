@@ -17,9 +17,9 @@
 
 EAN13: 7350011418381
 SKU: THD01IDX41838
-Category: [INDX](https://www.bondtech.se/product-category/indx/)
+Category: [INDX](../../product-category/indx/index.html)
 Tags: [INDX](https://www.bondtech.se/product-tag/indx/), [Smart Tool Head](https://www.bondtech.se/product-tag/smart-tool-head/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # INDX Toolhead for Induction Toolchanging and High-Performance 3D Printing
 

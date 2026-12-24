@@ -14,9 +14,9 @@
 [![Mosquito Magnum+ Air-cooled 2.85mm - Image 4](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0505.jpg)](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0505-scaled.jpg)
 
 SKU: 14302
-Categories: [Hotends](https://www.bondtech.se/product-category/hotends/), [Slice Engineering](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/), [Magnum+](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/magnum-plus/)
+Categories: [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Magnum+](../../product-category/hotends/slice-engineering-hotends/magnum-plus/index.html)
 Tags: [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [high melt flow](https://www.bondtech.se/product-tag/high-melt-flow/), [hotend](https://www.bondtech.se/product-tag/hotend/), [Magnum+](https://www.bondtech.se/product-tag/magnum/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends
 

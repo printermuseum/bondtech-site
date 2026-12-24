@@ -12,8 +12,8 @@
 [![DDS Extension Cable 40cm - Image 3](../../wp-content/uploads/2019/05/DDS-Extension-Cable-0415-W1200px.jpg)](../../wp-content/uploads/2019/05/DDS-Extension-Cable-0415-W1200px.jpg)
 
 SKU: 15043
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Cables](https://www.bondtech.se/product-category/accessories/bondtech-accessories/cables/), [CR-10 S4](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr-10-s4/), [CR-10 S5](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr-10-s5/), [For DDS (Direct Drive System)](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-dds/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html), [CR-10 S4](../../product-category/upgrade-kits/creality3d/cr-10-s4/index.html), [CR-10 S5](../../product-category/upgrade-kits/creality3d/cr-10-s5/index.html), [For DDS (Direct Drive System)](../../product-category/spare-parts/bondtech-spare-parts/for-dds/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

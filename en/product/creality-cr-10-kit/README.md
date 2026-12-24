@@ -15,8 +15,8 @@
 
 EAN13: 7350011412402
 SKU: EXT-KIT-48
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Creality3D](https://www.bondtech.se/product-category/upgrade-kits/creality3d/), [Ender-3](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ender-3/), [Ender-3 Pro](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ender-3-pro/), [Ender-3 V2](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ender-3-v2/), [CR-10](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr-10/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Upgrade Kits](../../../product-category/upgrade-kits/index.html), [Creality3D](../../../product-category/upgrade-kits/creality3d/index.html), [Ender-3](../../../product-category/upgrade-kits/creality3d/ender-3/index.html), [Ender-3 Pro](../../../product-category/upgrade-kits/creality3d/ender-3-pro/index.html), [Ender-3 V2](../../../product-category/upgrade-kits/creality3d/ender-3-v2/index.html), [CR-10](../../../product-category/upgrade-kits/creality3d/cr-10/index.html)
+Brand: [Bondtech](../../../brand/bondtech/index.html)
 
 Upgrade Kits
 

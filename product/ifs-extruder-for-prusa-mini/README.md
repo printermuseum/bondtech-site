@@ -19,9 +19,9 @@
 
 EAN13: 7350011413942
 SKU: EXT-KIT-82
-Categories: [BMG Series](https://www.bondtech.se/product-category/extruders/bmg-series/), [Extruders](https://www.bondtech.se/product-category/extruders/), [Mini](https://www.bondtech.se/product-category/upgrade-kits/prusa/mini/), [Prusa](https://www.bondtech.se/product-category/upgrade-kits/prusa/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/)
+Categories: [BMG Series](../../product-category/extruders/bmg-series/index.html), [Extruders](../../product-category/extruders/index.html), [Mini](../../product-category/upgrade-kits/prusa/mini/index.html), [Prusa](../../product-category/upgrade-kits/prusa/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html)
 Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [BMG series](https://www.bondtech.se/product-tag/bmg-series/), [Bowden extruder](https://www.bondtech.se/product-tag/bowden-extruder/), [IFS](https://www.bondtech.se/product-tag/ifs/), [Internal Filament Sensor](https://www.bondtech.se/product-tag/internal-filament-sensor/), [Prusa Mini](https://www.bondtech.se/product-tag/prusa-mini/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders
 

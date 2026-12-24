@@ -17,9 +17,9 @@
 
 EAN13: 7350011414055
 SKU: 15157
-Categories: [LGX for Artillery](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-for-artillery/), [LGX Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-accessories/), [Genius](https://www.bondtech.se/product-category/upgrade-kits/artillery/genius/), [SideWinder X1](https://www.bondtech.se/product-category/upgrade-kits/artillery/sidewinder-x1/), [SideWinder X2](https://www.bondtech.se/product-category/upgrade-kits/artillery/sidewinder-x2/), [Upgrade to 2.85](https://www.bondtech.se/product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/), [Accessories](https://www.bondtech.se/product-category/accessories/)
+Categories: [LGX for Artillery](../../product-category/upgrade-kits/lgx/lgx-for-artillery/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Genius](../../product-category/upgrade-kits/artillery/genius/index.html), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/index.html), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/index.html), [Upgrade to 2.85](../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/index.html), [Accessories](../../product-category/accessories/index.html)
 Tags: [ACE Magnum Plus](https://www.bondtech.se/product-tag/ace-magnum-plus/), [Artillery](https://www.bondtech.se/product-tag/artillery/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [Genius](https://www.bondtech.se/product-tag/genius/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Mosquito Magnum](https://www.bondtech.se/product-tag/mosquito-magnum/), [Sidewinder X1](https://www.bondtech.se/product-tag/sidewinder-x1/), [sidewinder x2](https://www.bondtech.se/product-tag/sidewinder-x2/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

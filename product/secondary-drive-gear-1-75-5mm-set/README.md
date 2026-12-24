@@ -9,9 +9,9 @@
 
 EAN13: 7350011417193
 SKU: 15178
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [For OEM & Open Source](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-oem-open-source-projects/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html)
 Tags: [BMG](https://www.bondtech.se/product-tag/bmg/), [BMG for Prusa i3](https://www.bondtech.se/product-tag/bmg-for-prusa-i3/), [BMG for Prusa Mini](https://www.bondtech.se/product-tag/bmg-for-prusa-mini/), [BMG-HT](https://www.bondtech.se/product-tag/bmg-ht/), [Bondtech Dual Drive](https://www.bondtech.se/product-tag/bondtech-dual-drive/), [CLockWork](https://www.bondtech.se/product-tag/clockwork/), [ClockWork2](https://www.bondtech.se/product-tag/clockwork2/), [CW1](https://www.bondtech.se/product-tag/cw1/), [CW2](https://www.bondtech.se/product-tag/cw2/), [DDX](https://www.bondtech.se/product-tag/ddx/), [for IDGA](https://www.bondtech.se/product-tag/for-idga/), [for RIDGA](https://www.bondtech.se/product-tag/for-ridga/), [Galileo](https://www.bondtech.se/product-tag/galileo/), [HextrudORT](https://www.bondtech.se/product-tag/hextrudort/), [M4 Mobius](https://www.bondtech.se/product-tag/m4-mobius/), [Mini AfterBurner](https://www.bondtech.se/product-tag/mini-afterburner/), [Mini StealthBurner](https://www.bondtech.se/product-tag/mini-stealthburner/), [MiniAB](https://www.bondtech.se/product-tag/miniab/), [MiniSB](https://www.bondtech.se/product-tag/minisb/), [Pocket Watch](https://www.bondtech.se/product-tag/pocket-watch/), [secondary drive gear](https://www.bondtech.se/product-tag/secondary-drive-gear/), [SherpaMini](https://www.bondtech.se/product-tag/sherpamini/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

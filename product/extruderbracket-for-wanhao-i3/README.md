@@ -9,8 +9,8 @@
 
 EAN13: 200-000
 SKU: 200-000
-Categories: [i3](https://www.bondtech.se/product-category/upgrade-kits/wanhao/i3/), [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [Mounts](https://www.bondtech.se/product-category/accessories/bondtech-accessories/mounts/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [i3](../../product-category/upgrade-kits/wanhao/i3/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Mounts](../../product-category/accessories/bondtech-accessories/mounts/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

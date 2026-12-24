@@ -320,7 +320,7 @@ CR10-S / S4 / S5 and CR-10 V2/V3 don't need separate screen firmware.
 >
 > **We remind everyone there are now 625 combinations available. Tests were performed on all the available printer models for each specific feature. Most of the combinations available were not tested together.**
 >
-> We ask **for** any **Customer Support questions** to be sent to us with [**this form**](https://www.bondtech.se/en/contact/#tab_technical-support-requests "Technical Support Form").
+> We ask **for** any **Customer Support questions** to be sent to us with [**this form**](../../contact/index.html#tab_technical-support-requests "Technical Support Form").
 
 > #### Final Firmware Update Notes
 >

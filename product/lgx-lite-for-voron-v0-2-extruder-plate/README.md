@@ -13,9 +13,9 @@ ON SALE
 
 EAN13: 7350011411047
 SKU: SPR01HSP41104
-Categories: [Spare Parts](https://www.bondtech.se/product-category/on-sale/legacy-store/spare-parts-legacy-store/), [Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/), [Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v0-2/spare-parts-voron-v0-2/), [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [Bondtech Spare Parts](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Spare Parts](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/index.html), [Spare Parts](../../product-category/upgrade-kits/voron/voron-v0-2/spare-parts-voron-v0-2/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [extruder plate](https://www.bondtech.se/product-tag/extruder-plate/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [V0.2](https://www.bondtech.se/product-tag/v0-2/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron V0.2](https://www.bondtech.se/product-tag/voron-v0-2/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

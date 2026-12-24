@@ -11,9 +11,9 @@
 
 EAN13: 7350011411368
 SKU: 10079-51
-Categories: [DDX Elements](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/), [Bondtech Spare Parts](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/)
+Categories: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [DDX Adapter](https://www.bondtech.se/product-tag/ddx-adapter/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Mosquito Magnum](https://www.bondtech.se/product-tag/mosquito-magnum/), [SLS](https://www.bondtech.se/product-tag/sls/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

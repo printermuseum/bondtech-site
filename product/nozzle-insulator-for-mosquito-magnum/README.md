@@ -22,8 +22,8 @@
 [![Nozzle Insulator for Mosquito Magnum+ - Image 8](../../wp-content/uploads/2019/01/sliceEngineeringLogo_Stacked_Master_GrayText.png)](../../wp-content/uploads/2019/01/sliceEngineeringLogo_Stacked_Master_GrayText.png)
 
 SKU: 14297
-Categories: [Magnum+ Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/), [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Categories: [Magnum+ Elements](../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories
 

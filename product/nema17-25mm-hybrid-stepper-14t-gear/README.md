@@ -13,9 +13,9 @@
 
 EAN13: 7350011410484
 SKU: ACC01STM41048
-Categories: [LGX Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-spare-parts/), [Motors](https://www.bondtech.se/product-category/accessories/bondtech-accessories/motors/), [For LGX](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-lgx/)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Motors](../../product-category/accessories/bondtech-accessories/motors/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
 Tags: [25mm](https://www.bondtech.se/product-tag/25mm/), [LGX](https://www.bondtech.se/product-tag/lgx/), [pancake](https://www.bondtech.se/product-tag/pancake/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [stepper motor](https://www.bondtech.se/product-tag/stepper-motor/)
-Brand: [LDO](https://www.bondtech.se/brand/ldo/)
+Brand: [LDO](../../brand/ldo/index.html)
 
 Upgrade Kits
 

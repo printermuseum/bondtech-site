@@ -3,31 +3,15 @@
 
 # Bondtech Technology Blog - Products
 
-[Bondtech](https://www.bondtech.se/)
+[Bondtech](../../../index.html)
 
 /
 
-[Home](https://www.bondtech.se/)
+[Home](../../../index.html)
 
 /
 
-[Bondtech Blog](https://www.bondtech.se/home/bondtech-blog/)
-
-/
-
-**Products**
-
-# Bondtech Technology Blog - Products
-
-[Bondtech](https://www.bondtech.se/)
-
-/
-
-[Home](https://www.bondtech.se/)
-
-/
-
-[Bondtech Blog](https://www.bondtech.se/home/bondtech-blog/)
+[Bondtech Blog](../index.html)
 
 /
 
@@ -35,15 +19,15 @@
 
 # Bondtech Technology Blog - Products
 
-[Bondtech](https://www.bondtech.se/)
+[Bondtech](../../../index.html)
 
 /
 
-[Home](https://www.bondtech.se/)
+[Home](../../../index.html)
 
 /
 
-[Bondtech Blog](https://www.bondtech.se/home/bondtech-blog/)
+[Bondtech Blog](../index.html)
 
 /
 
@@ -51,29 +35,45 @@
 
 # Bondtech Technology Blog - Products
 
-[All](https://www.bondtech.se/home/bondtech-blog/)
+[Bondtech](../../../index.html)
 
-[Events](https://www.bondtech.se/home/bondtech-blog/events/)
+/
 
-[Learn](https://www.bondtech.se/home/bondtech-blog/learn/)
+[Home](../../../index.html)
 
-[News](https://www.bondtech.se/home/bondtech-blog/news/)
+/
+
+[Bondtech Blog](../index.html)
+
+/
+
+**Products**
+
+# Bondtech Technology Blog - Products
+
+[All](../index.html)
+
+[Events](../events/index.html)
+
+[Learn](../learn/index.html)
+
+[News](../news/index.html)
 
 [Team](https://www.bondtech.se/home/bondtech-blog/team/)
 
 [Products](index.html)
 
-[Sharing](https://www.bondtech.se/home/bondtech-blog/sharing/)
+[Sharing](../sharing/index.html)
 
-[Stories](https://www.bondtech.se/home/bondtech-blog/stories/)
+[Stories](../stories/index.html)
 
 Search for:
 
-[![](../../../wp-content/uploads/2023/09/LGX-PRO-Teaser-A1.jpg)](https://www.bondtech.se/2023/09/29/industrial-dual-drive-technology/)
+[![](../../../wp-content/uploads/2023/09/LGX-PRO-Teaser-A1.jpg)](../../../2023/09/29/industrial-dual-drive-technology/index.html)
 
 PRODUCT NEWS
 
-##### [Industrial Dual Drive Technology](https://www.bondtech.se/2023/09/29/industrial-dual-drive-technology/)
+##### [Industrial Dual Drive Technology](../../../2023/09/29/industrial-dual-drive-technology/index.html)
 
 September 29, 2023
 
@@ -89,21 +89,21 @@ October 27, 2021
 
 Know more about the new ultra compact form factor large drive gears Bondtech extruder. An alternative to Orbiter, Sharpa Mini and HextrudORT.
 
-[![](../../../wp-content/uploads/2021/10/1200x628_post_images_2021.jpg)](https://www.bondtech.se/2021/10/15/where-can-you-buy-bondtech-cht/)
+[![](../../../wp-content/uploads/2021/10/1200x628_post_images_2021.jpg)](../../../2021/10/15/where-can-you-buy-bondtech-cht/index.html)
 
 PRODUCT NEWS
 
-##### [Where Can You Buy Bondtech CHT ®](https://www.bondtech.se/2021/10/15/where-can-you-buy-bondtech-cht/)
+##### [Where Can You Buy Bondtech CHT ®](../../../2021/10/15/where-can-you-buy-bondtech-cht/index.html)
 
 October 15, 2021
 
 Find in this post where may you find a Bondtech Sales Partner near you to save on shipping costs when buying Bondtech CHT ® nozzles.
 
-[![](../../../wp-content/uploads/2021/09/CHT-30-percent-more-flow-FB.jpg)](https://www.bondtech.se/2021/09/30/the-bondtech-cht-nozzles-are-available-now/)
+[![](../../../wp-content/uploads/2021/09/CHT-30-percent-more-flow-FB.jpg)](../../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/index.html)
 
 PRODUCT NEWS
 
-##### [More info about the Bondtech CHT ® nozzles](https://www.bondtech.se/2021/09/30/the-bondtech-cht-nozzles-are-available-now/)
+##### [More info about the Bondtech CHT ® nozzles](../../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/index.html)
 
 September 30, 2021
 

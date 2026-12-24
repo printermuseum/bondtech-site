@@ -21,9 +21,9 @@
 
 EAN13: 7350011415083
 SKU: 600-C-CHT-VOL-175-T
-Categories: [Nozzle Packs](https://www.bondtech.se/product-category/on-sale/nozzle-packs/), [Nozzles](https://www.bondtech.se/product-category/nozzles/), [For Non-Abrasive Materials](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/)
+Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/index.html), [Nozzles](../../product-category/nozzles/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
 Tags: [Anycubic Vyper](https://www.bondtech.se/product-tag/anycubic-vyper/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bondtech CHT](https://www.bondtech.se/product-tag/bondtech-cht/), [brass](https://www.bondtech.se/product-tag/brass/), [coated](https://www.bondtech.se/product-tag/coated/), [FL Sun SR](https://www.bondtech.se/product-tag/fl-sun-sr/), [M6x1x6x12.5](https://www.bondtech.se/product-tag/m6x1x6x12-5/), [Nickel](https://www.bondtech.se/product-tag/nickel/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [sidewinder x2](https://www.bondtech.se/product-tag/sidewinder-x2/), [sidewinderX1](https://www.bondtech.se/product-tag/sidewinderx1/), [Volcan](https://www.bondtech.se/product-tag/volcan/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Nozzles
 
@@ -356,7 +356,7 @@ Nozzles for 3D printers made of metal with at least **one or a multitude of hole
 
 "Increasing Melt Capacity With 3 Nozzle Features"
 
-#### [Click here](https://www.bondtech.se/2021/09/30/the-bondtech-cht-nozzles-are-available-now/) to know more about the Bondtech CHT ® nozzles.
+#### [Click here](../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/index.html) to know more about the Bondtech CHT ® nozzles.
 
 #### Advantages of the Bondtech CHT ® technology:
 

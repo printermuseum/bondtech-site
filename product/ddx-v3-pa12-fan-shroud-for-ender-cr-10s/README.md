@@ -15,9 +15,9 @@
 
 EAN13: 7350011414185
 SKU: 10079-3-T
-Categories: [Spare Parts](https://www.bondtech.se/product-category/on-sale/legacy-store/spare-parts-legacy-store/), [DDX Accessories](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
 Tags: [CR-10](https://www.bondtech.se/product-tag/cr-10/), [CR-10 Mini](https://www.bondtech.se/product-tag/cr-10-mini/), [CR-10 S4](https://www.bondtech.se/product-tag/cr-10-s4/), [CR-10 S5](https://www.bondtech.se/product-tag/cr-10-s5/), [CR-10S](https://www.bondtech.se/product-tag/cr-10s/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX v3](https://www.bondtech.se/product-tag/ddx-v3/), [DirectDriveeXtruder](https://www.bondtech.se/product-tag/directdriveextruder/), [Ender-3](https://www.bondtech.se/product-tag/ender-3/), [Ender-3 Pro](https://www.bondtech.se/product-tag/ender-3-pro/), [Ender-3 v2](https://www.bondtech.se/product-tag/ender-3-v2/), [Ender-5 Plus](https://www.bondtech.se/product-tag/ender-5-plus/), [Ender-5 Pro](https://www.bondtech.se/product-tag/ender-5-pro/), [Ender-6](https://www.bondtech.se/product-tag/ender-6/), [fan shroud](https://www.bondtech.se/product-tag/fan-shroud/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

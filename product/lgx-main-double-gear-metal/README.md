@@ -9,8 +9,8 @@
 
 EAN13: 7350011417957
 SKU: 15187
-Categories: [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [For LGX](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-lgx/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Spare Parts](../../product-category/spare-parts/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts
 

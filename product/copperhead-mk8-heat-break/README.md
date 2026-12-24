@@ -14,9 +14,9 @@
 [![Copperhead MK8 Heat Break - Image 4](../../wp-content/uploads/2020/05/Copperhead-MK8-1200x800-1.jpg)](../../wp-content/uploads/2020/05/Copperhead-MK8-1200x800-1.jpg)
 
 SKU: 14237
-Category: [Copperhead Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/)
+Category: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html)
 Tags: [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/), [MK8](https://www.bondtech.se/product-tag/mk8/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends
 

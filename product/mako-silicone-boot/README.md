@@ -17,8 +17,8 @@
 
 EAN13: 7350011417575
 SKU: ACC02MAK41757
-Categories: [Mako](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/mako/), [P1P](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/p1p/), [P1S](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/p1s/), [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/), [X1](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/x1/), [X1C](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/x1c/), [X1E](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/x1e/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Categories: [Mako](../../product-category/hotends/slice-engineering-hotends/mako/index.html), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/index.html), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html), [X1](../../product-category/upgrade-kits/bambu-lab/x1/index.html), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/index.html), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/index.html)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories
 

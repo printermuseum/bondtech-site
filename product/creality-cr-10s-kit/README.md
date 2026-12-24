@@ -19,8 +19,8 @@ ON SALE
 
 EAN13: 7350011412419
 SKU: EXT-KIT-49
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/on-sale/legacy-store/upgrade-kits-legacy-store/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Creality3D](https://www.bondtech.se/product-category/upgrade-kits/creality3d/), [CR-10S](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr-10s/), [CR-10 S4](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr-10-s4/), [CR-10 S5](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr-10-s5/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Creality3D](../../product-category/upgrade-kits/creality3d/index.html), [CR-10S](../../product-category/upgrade-kits/creality3d/cr-10s/index.html), [CR-10 S4](../../product-category/upgrade-kits/creality3d/cr-10-s4/index.html), [CR-10 S5](../../product-category/upgrade-kits/creality3d/cr-10-s5/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

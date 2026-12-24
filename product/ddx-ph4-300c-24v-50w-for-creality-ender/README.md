@@ -15,7 +15,7 @@ EAN13: 7350011411696
 SKU: 14276
 Category: [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
 Tags: [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [Ender-3 Pro](https://www.bondtech.se/product-tag/ender-3-pro/), [Ender-5 Plus](https://www.bondtech.se/product-tag/ender-5-plus/), [Ender-5 Pro](https://www.bondtech.se/product-tag/ender-5-pro/), [heater](https://www.bondtech.se/product-tag/heater/), [PH4](https://www.bondtech.se/product-tag/ph4/), [Phase 4](https://www.bondtech.se/product-tag/phase-4/), [Thermistor](https://www.bondtech.se/product-tag/thermistor/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # DDX PH4 300°C Thermistor 24V 50W Heater for Creality Ender 5 Models
 

@@ -10,9 +10,9 @@
 [![View of anti-rotation features for mating with Bondtech BMG-M](../../wp-content/uploads/2019/10/MosquitoHeatSinkTopView1200pxH.jpg)](../../wp-content/uploads/2019/10/MosquitoHeatSinkTopView1200pxH.jpg)
 
 SKU: 14232
-Category: [Slice Engineering Spare Parts](https://www.bondtech.se/product-category/spare-parts/se-spare-parts/)
+Category: [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
 Tags: [heat sink](https://www.bondtech.se/product-tag/heat-sink/), [heatsink](https://www.bondtech.se/product-tag/heatsink/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Spare Parts
 

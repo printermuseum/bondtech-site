@@ -19,8 +19,8 @@
 
 EAN13: 7350011410644
 SKU: EXT-KIT-67
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Intamsys](https://www.bondtech.se/product-category/upgrade-kits/intamsys/), [Extruders](https://www.bondtech.se/product-category/extruders/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Intamsys](../../product-category/upgrade-kits/intamsys/index.html), [Extruders](../../product-category/extruders/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders
 

@@ -19,9 +19,9 @@ ON SALE
 
 EAN13: 7350011415366
 SKU: BDL01VRN41536
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/on-sale/legacy-store/upgrade-kits-legacy-store/), [Bundles](https://www.bondtech.se/product-category/on-sale/bundles/)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Bundles](../../product-category/on-sale/bundles/index.html)
 Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Extruder](https://www.bondtech.se/product-tag/extruder/), [hotend](https://www.bondtech.se/product-tag/hotend/), [LGX Lite PRO](https://www.bondtech.se/product-tag/lgx-lite-pro/), [Magnum+](https://www.bondtech.se/product-tag/magnum/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [nozzle camera](https://www.bondtech.se/product-tag/nozzle-camera/), [StealthBurner](https://www.bondtech.se/product-tag/stealthburner/), [Switchwire](https://www.bondtech.se/product-tag/switchwire/), [Trident](https://www.bondtech.se/product-tag/trident/), [V2.4](https://www.bondtech.se/product-tag/v2-4/), [Voron](https://www.bondtech.se/product-tag/voron/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/), [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../brand/slice-engineering/index.html)
 
 # Free Nozzle Camera Kit on StealthBurner PLUS 5015 Special with LGX Lite Pro
 

@@ -15,9 +15,9 @@
 
 EAN13: 7350011416226
 SKU: 10090-9
-Categories: [Spare Parts](https://www.bondtech.se/product-category/on-sale/legacy-store/spare-parts-legacy-store/), [Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/), [Accessories](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/), [Bondtech Spare Parts](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/index.html), [Accessories](../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Klicky Mount](https://www.bondtech.se/product-tag/klicky-mount/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Mini After LGX Lite](https://www.bondtech.se/product-tag/mini-after-lgx-lite/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron V0](https://www.bondtech.se/product-tag/voron-v0/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

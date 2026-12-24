@@ -9,9 +9,9 @@
 
 EAN13: 7350011417353
 SKU: EXT-KIT-99
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [For OEM & Open Source](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-oem-open-source-projects/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html)
 Tags: [HextrudORT](https://www.bondtech.se/product-tag/hextrudort/), [OEM](https://www.bondtech.se/product-tag/oem/), [Open Source](https://www.bondtech.se/product-tag/open-source/), [RIDGA V2](https://www.bondtech.se/product-tag/ridga-v2/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

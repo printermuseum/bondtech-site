@@ -11,9 +11,9 @@ ON SALE
 
 EAN13: 7350011415731
 SKU: 10087-1D
-Categories: [Legacy Store](https://www.bondtech.se/product-category/on-sale/legacy-store/), [For LGX Lite](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-lgx-lite/)
+Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Desert](https://www.bondtech.se/product-tag/desert/), [Direct Drive Setup](../../product-tag/direct-drive-setup/index.html), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

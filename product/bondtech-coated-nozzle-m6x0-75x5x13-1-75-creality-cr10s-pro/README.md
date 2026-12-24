@@ -17,9 +17,9 @@
 
 EAN13:
 SKU: 600-C-PRO-175
-Categories: [Coated Brass Nozzles](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/coated-brass-nozzles/), [Nozzles](https://www.bondtech.se/product-category/nozzles/), [Bondtech Nozzles](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/), [Coated Nozzles](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/coated-nozzles/), [Creality Max/Pro](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/coated-nozzles/creality-max-pro-2/)
+Categories: [Coated Brass Nozzles](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/coated-brass-nozzles/index.html), [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Coated Nozzles](../../product-category/nozzles/bondtech-nozzles/coated-nozzles/index.html), [Creality Max/Pro](../../product-category/nozzles/bondtech-nozzles/coated-nozzles/creality-max-pro-2/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [brass](https://www.bondtech.se/product-tag/brass/), [coated](https://www.bondtech.se/product-tag/coated/), [Creality CR-10 Max](https://www.bondtech.se/product-tag/creality-cr-10-max/), [Creality CR-10S Pro](https://www.bondtech.se/product-tag/creality-cr-10s-pro/), [Creality CR-10S Pro V2](https://www.bondtech.se/product-tag/creality-cr-10s-pro-v2/), [Nickel](https://www.bondtech.se/product-tag/nickel/), [nozzle](https://www.bondtech.se/product-tag/nozzle/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Nozzles
 

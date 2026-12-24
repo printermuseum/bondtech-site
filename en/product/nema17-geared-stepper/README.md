@@ -9,7 +9,7 @@
 
 EAN13: 7350011410576
 SKU: 13001A
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [Motors](https://www.bondtech.se/product-category/accessories/bondtech-accessories/motors/)
+Categories: [Accessories](../../../product-category/accessories/index.html), [Bondtech Accessories](../../../product-category/accessories/bondtech-accessories/index.html), [Motors](../../../product-category/accessories/bondtech-accessories/motors/index.html)
 
 Accessories
 

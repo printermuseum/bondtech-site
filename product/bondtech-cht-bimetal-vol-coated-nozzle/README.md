@@ -11,9 +11,9 @@
 
 EAN13: 7350011416813
 SKU: 600-A-CHT-VOL-175
-Categories: [K1 Max](https://www.bondtech.se/product-category/upgrade-kits/creality3d/k1-max/), [Nozzles](https://www.bondtech.se/product-category/nozzles/), [Bondtech Nozzles](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/), [Bondtech CHT](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/), [For Abrasive Materials](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/)
+Categories: [K1 Max](../../product-category/upgrade-kits/creality3d/k1-max/index.html), [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html), [For Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/index.html)
 Tags: [abrasive materials](https://www.bondtech.se/product-tag/abrasive-materials/), [Anycubic](https://www.bondtech.se/product-tag/anycubic/), [Artillery](https://www.bondtech.se/product-tag/artillery/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bondtech CHT](https://www.bondtech.se/product-tag/bondtech-cht/), [brass](https://www.bondtech.se/product-tag/brass/), [coated](https://www.bondtech.se/product-tag/coated/), [Copper](https://www.bondtech.se/product-tag/copper/), [FLSUN](https://www.bondtech.se/product-tag/flsun/), [genius pro](https://www.bondtech.se/product-tag/genius-pro/), [kobra](https://www.bondtech.se/product-tag/kobra/), [kobra max](https://www.bondtech.se/product-tag/kobra-max/), [Nickel](https://www.bondtech.se/product-tag/nickel/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [Sidewinder X1](https://www.bondtech.se/product-tag/sidewinder-x1/), [sidewinder x2](https://www.bondtech.se/product-tag/sidewinder-x2/), [Super Racer](https://www.bondtech.se/product-tag/super-racer/), [vanadium steel](https://www.bondtech.se/product-tag/vanadium-steel/), [Volcano](https://www.bondtech.se/product-tag/volcano/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Nozzles
 

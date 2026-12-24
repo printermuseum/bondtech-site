@@ -11,8 +11,8 @@
 
 EAN13: 7350011410743
 SKU: 15058
-Categories: [i3 MK2.5S](https://www.bondtech.se/product-category/upgrade-kits/prusa/i3-mk25s/), [i3 MK3S](https://www.bondtech.se/product-category/upgrade-kits/prusa/i3-mk3s/), [For Prusa Upgrade Kits](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [i3 MK2.5S](../../../product-category/upgrade-kits/prusa/i3-mk25s/index.html), [i3 MK3S](../../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [For Prusa Upgrade Kits](../../../product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/index.html)
+Brand: [Bondtech](../../../brand/bondtech/index.html)
 
 Spare Parts
 

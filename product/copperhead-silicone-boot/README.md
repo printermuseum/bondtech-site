@@ -17,8 +17,8 @@
 
 EAN13: 0850035484234
 SKU: 14299
-Categories: [Copperhead Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/), [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories
 

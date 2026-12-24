@@ -25,9 +25,9 @@
 
 EAN13: 7350011415960
 SKU: EXT-LGX-SM-PH
-Categories: [LGX Shortcut](https://www.bondtech.se/product-category/printheads/lgx-shortcut-printheads/), [Based on LGX](https://www.bondtech.se/product-category/upgrade-kits/lgx/), [LGX for Anycubic](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-for-anycubic/), [Mega-S](https://www.bondtech.se/product-category/upgrade-kits/anycubic/mega-s/), [Mega-X](https://www.bondtech.se/product-category/upgrade-kits/anycubic/mega-x/), [Mega-P(ro)](https://www.bondtech.se/product-category/upgrade-kits/anycubic/mega-pro/), [Printheads](https://www.bondtech.se/product-category/printheads/)
+Categories: [LGX Shortcut](../../product-category/printheads/lgx-shortcut-printheads/index.html), [Based on LGX](../../product-category/upgrade-kits/lgx/index.html), [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html), [Printheads](../../product-category/printheads/index.html)
 Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [LGX Shortcut](https://www.bondtech.se/product-tag/lgx-shortcut/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Printhead](https://www.bondtech.se/product-tag/printhead/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Printheads
 
@@ -362,7 +362,7 @@ Our tests suggest a 4010 fan is enough to cool down the cold block and the cold 
 
 + [Standard Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass RepRap nozzles")
 + [Standard Coated Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Coated Brass RepRap nozzles")
-+ [CHT Coated Brass](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/ "Bondtech CHT Coated Brass RepRap nozzles")
++ [CHT Coated Brass](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html "Bondtech CHT Coated Brass RepRap nozzles")
 
 * From **Slice Engineering**
   + [BridgeMaster (Copper)](../bridgemaster-nozzle/index.html "Slice Engineering Carbide Copper RepRap nozzles")

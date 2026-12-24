@@ -11,9 +11,9 @@
 
 EAN13: 7350011411160
 SKU: ACC01ADP41116
-Categories: [Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/), [Accessories](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v0-2/accessories-voron-v0-2/), [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [Bondtech Spare Parts](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/)
+Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/index.html), [Accessories](../../product-category/upgrade-kits/voron/voron-v0-2/accessories-voron-v0-2/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [hotend adapter](https://www.bondtech.se/product-tag/hotend-adapter/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Mosquito Magnum](https://www.bondtech.se/product-tag/mosquito-magnum/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [V0.2](https://www.bondtech.se/product-tag/v0-2/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron V0.2](https://www.bondtech.se/product-tag/voron-v0-2/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts
 

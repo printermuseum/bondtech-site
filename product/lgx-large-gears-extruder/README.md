@@ -31,9 +31,9 @@
 
 EAN13: 7350011413607
 SKU: EXT-LGX
-Categories: [LGX for Creality](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-for-creality/), [LGX Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-accessories/), [Mega-S](https://www.bondtech.se/product-category/upgrade-kits/anycubic/mega-s/), [Mega-X](https://www.bondtech.se/product-category/upgrade-kits/anycubic/mega-x/), [Mega-P(ro)](https://www.bondtech.se/product-category/upgrade-kits/anycubic/mega-pro/), [Chiron](https://www.bondtech.se/product-category/upgrade-kits/anycubic/chiron/), [Vyper](https://www.bondtech.se/product-category/upgrade-kits/anycubic/vyper/), [Genius](https://www.bondtech.se/product-category/upgrade-kits/artillery/genius/), [SideWinder X1](https://www.bondtech.se/product-category/upgrade-kits/artillery/sidewinder-x1/), [SideWinder X2](https://www.bondtech.se/product-category/upgrade-kits/artillery/sidewinder-x2/), [Accessories / Elements](https://www.bondtech.se/product-category/upgrade-kits/creality3d/lgx-sk-creality3d/accessories-elements/), [Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/), [Extruders](https://www.bondtech.se/product-category/extruders/), [LGX Series](https://www.bondtech.se/product-category/extruders/lgx-series/)
+Categories: [LGX for Creality](../../product-category/upgrade-kits/lgx/lgx-for-creality/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html), [Chiron](../../product-category/upgrade-kits/anycubic/chiron/index.html), [Vyper](../../product-category/upgrade-kits/anycubic/vyper/index.html), [Genius](../../product-category/upgrade-kits/artillery/genius/index.html), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/index.html), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/index.html), [Accessories / Elements](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/accessories-elements/index.html), [Spare Parts](../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/index.html), [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html)
 Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [Bowden extruder](https://www.bondtech.se/product-tag/bowden-extruder/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders
 
@@ -359,7 +359,7 @@ The Bondtech **LGX®** Large Gears eXtruder is the first of our filament feeders
 * Multiple mounting hole patterns, for easy and flexible setup;
 * A small step for a greener Future, craft boxes without bleaching & no coating.
 
-#### You can read more about the new features by [clicking here](https://www.bondtech.se/about-the-lgx-large-gears-extruder/).
+#### You can read more about the new features by [clicking here](../../about-the-lgx-large-gears-extruder/index.html).
 
 ##### 3D Printed Housing using PA12
 

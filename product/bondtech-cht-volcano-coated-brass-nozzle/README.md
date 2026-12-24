@@ -19,9 +19,9 @@
 
 EAN13: 600-C-CHT-VOL-175
 SKU: 600-C-CHT-VOL-175
-Categories: [Nozzles](https://www.bondtech.se/product-category/nozzles/), [Bondtech Nozzles](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/), [Bondtech CHT](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/), [For Non-Abrasive Materials](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/)
+Categories: [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
 Tags: [Anycubic](https://www.bondtech.se/product-tag/anycubic/), [Artillery](https://www.bondtech.se/product-tag/artillery/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bondtech CHT](https://www.bondtech.se/product-tag/bondtech-cht/), [brass](https://www.bondtech.se/product-tag/brass/), [coated](https://www.bondtech.se/product-tag/coated/), [FLSUN](https://www.bondtech.se/product-tag/flsun/), [genius pro](https://www.bondtech.se/product-tag/genius-pro/), [kobra](https://www.bondtech.se/product-tag/kobra/), [kobra max](https://www.bondtech.se/product-tag/kobra-max/), [Nickel](https://www.bondtech.se/product-tag/nickel/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [Sidewinder X1](https://www.bondtech.se/product-tag/sidewinder-x1/), [sidewinder x2](https://www.bondtech.se/product-tag/sidewinder-x2/), [Super Racer](https://www.bondtech.se/product-tag/super-racer/), [Volcano](https://www.bondtech.se/product-tag/volcano/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Nozzles
 
@@ -356,7 +356,7 @@ Nozzles for 3D printers made of metal with at least **one or a multitude of hole
 
 "Increasing Melt Capacity With 3 Nozzle Features"
 
-#### [Click here](https://www.bondtech.se/2021/09/30/the-bondtech-cht-nozzles-are-available-now/) to know more about the Bondtech CHT ® nozzles.
+#### [Click here](../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/index.html) to know more about the Bondtech CHT ® nozzles.
 
 #### Advantages of the Bondtech CHT ® technology:
 

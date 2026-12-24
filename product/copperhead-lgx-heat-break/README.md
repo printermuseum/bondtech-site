@@ -13,9 +13,9 @@
 
 EAN13: 0850005423737
 SKU: 14264
-Categories: [LGX Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-spare-parts/), [Spare Parts](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/), [Spare Parts](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/), [Copperhead Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/), [For LGX](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-lgx/)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/index.html), [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
 Tags: [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [FF](https://www.bondtech.se/product-tag/ff/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Upgrade Kits
 

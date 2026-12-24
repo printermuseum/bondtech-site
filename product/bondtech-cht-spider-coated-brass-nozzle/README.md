@@ -17,9 +17,9 @@
 
 EAN13: 600-C-CHT-CSP-175
 SKU: 600-C-CHT-CSP-175
-Categories: [Nozzles](https://www.bondtech.se/product-category/nozzles/), [Bondtech Nozzles](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/), [Bondtech CHT](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/), [For Non-Abrasive Materials](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/)
+Categories: [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bondtech CHT](https://www.bondtech.se/product-tag/bondtech-cht/), [brass](https://www.bondtech.se/product-tag/brass/), [coated](https://www.bondtech.se/product-tag/coated/), [Creality](https://www.bondtech.se/product-tag/creality/), [Ender-3](https://www.bondtech.se/product-tag/ender-3/), [Ender-3 Pro](https://www.bondtech.se/product-tag/ender-3-pro/), [Ender-3 v2](https://www.bondtech.se/product-tag/ender-3-v2/), [Ender-3max](https://www.bondtech.se/product-tag/ender-3max/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [Spider](https://www.bondtech.se/product-tag/spider/), [Spider hotend](https://www.bondtech.se/product-tag/spider-hotend/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Nozzles
 
@@ -351,7 +351,7 @@ Flow Rate gains may vary. Results depend on the hardware, materials and print se
 
 “Increasing Melt Capacity With 3 Nozzle Features”
 
-#### [Click here](https://www.bondtech.se/2021/09/30/the-bondtech-cht-nozzles-are-available-now/) to know more about the Bondtech CHT® nozzles.
+#### [Click here](../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/index.html) to know more about the Bondtech CHT® nozzles.
 
 #### Advantages of the Bondtech CHT® technology:
 

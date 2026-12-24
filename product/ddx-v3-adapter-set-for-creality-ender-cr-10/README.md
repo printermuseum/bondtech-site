@@ -17,9 +17,9 @@
 
 EAN13: 7350011414086
 SKU: EXT-KIT-77-A-V3
-Category: [DDX Elements](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/)
+Category: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html)
 Tags: [CR-10 S4](https://www.bondtech.se/product-tag/cr-10-s4/), [CR-10S](https://www.bondtech.se/product-tag/cr-10s/), [CR-10S5](https://www.bondtech.se/product-tag/cr-10s5/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [DDX Adapter set](https://www.bondtech.se/product-tag/ddx-adapter-set/), [Ender-3](https://www.bondtech.se/product-tag/ender-3/), [Ender-3 Pro](https://www.bondtech.se/product-tag/ender-3-pro/), [Ender-3 v2](https://www.bondtech.se/product-tag/ender-3-v2/), [Ender-5](https://www.bondtech.se/product-tag/ender-5/), [Ender-5 Plus](https://www.bondtech.se/product-tag/ender-5-plus/), [Ender-5 Pro](https://www.bondtech.se/product-tag/ender-5-pro/), [Ender-6](https://www.bondtech.se/product-tag/ender-6/), [SLS](https://www.bondtech.se/product-tag/sls/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

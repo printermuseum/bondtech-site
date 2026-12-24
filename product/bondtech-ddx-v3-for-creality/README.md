@@ -19,9 +19,9 @@
 
 EAN13: 7350011414079
 SKU: EXT-KIT-77-V3
-Categories: [DDX Elements](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/), [Extruders](https://www.bondtech.se/product-category/extruders/), [DDX Series](https://www.bondtech.se/product-category/extruders/bmg-series/ddx-type/)
+Categories: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Extruders](../../product-category/extruders/index.html), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [CR-10 S4](https://www.bondtech.se/product-tag/cr-10-s4/), [CR-10 S5](https://www.bondtech.se/product-tag/cr-10-s5/), [CR-10S](https://www.bondtech.se/product-tag/cr-10s/), [CR-10S Pro](https://www.bondtech.se/product-tag/cr-10s-pro/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX v3](https://www.bondtech.se/product-tag/ddx-v3/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [Ender-3](https://www.bondtech.se/product-tag/ender-3/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders
 

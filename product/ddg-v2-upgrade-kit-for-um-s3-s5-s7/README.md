@@ -25,9 +25,9 @@
 
 EAN13: 7350011410422
 SKU: UPG01LTM41042
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [UltiMaker](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/), [3](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/3/), [3 Extended](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/3-extended/), [S3](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/s3/), [S5](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/s5/), [S7](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/s7/), [Extruders](https://www.bondtech.se/product-category/extruders/), [DDG Series](https://www.bondtech.se/product-category/extruders/ddg-series/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [UltiMaker](../../product-category/upgrade-kits/ultimaker/index.html), [3](../../product-category/upgrade-kits/ultimaker/3/index.html), [3 Extended](../../product-category/upgrade-kits/ultimaker/3-extended/index.html), [S3](../../product-category/upgrade-kits/ultimaker/s3/index.html), [S5](../../product-category/upgrade-kits/ultimaker/s5/index.html), [S7](../../product-category/upgrade-kits/ultimaker/s7/index.html), [Extruders](../../product-category/extruders/index.html), [DDG Series](../../product-category/extruders/ddg-series/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [DDG](https://www.bondtech.se/product-tag/ddg/), [Dual Drive Gear](https://www.bondtech.se/product-tag/dual-drive-gear/), [Extruder](https://www.bondtech.se/product-tag/extruder/), [UltiMaker](https://www.bondtech.se/product-tag/ultimaker/), [UM S3](https://www.bondtech.se/product-tag/um-s3/), [UM S5](https://www.bondtech.se/product-tag/um-s5/), [UM S7](https://www.bondtech.se/product-tag/um-s7/), [upgrade](https://www.bondtech.se/product-tag/upgrade/), [V2](https://www.bondtech.se/product-tag/v2/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders
 

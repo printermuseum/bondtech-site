@@ -15,9 +15,9 @@
 
 EAN13: 0850005423928
 SKU: 14291
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Copperhead Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/), [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
 Tags: [BMG](https://www.bondtech.se/product-tag/bmg/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [Groove Mount](https://www.bondtech.se/product-tag/groove-mount/), [heat sink](https://www.bondtech.se/product-tag/heat-sink/), [heatsink](https://www.bondtech.se/product-tag/heatsink/), [QR](https://www.bondtech.se/product-tag/qr/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories
 

@@ -9,9 +9,9 @@
 
 EAN13: 7350011411511
 SKU: 14115
-Categories: [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [For DDS (Direct Drive System)](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-dds/)
+Categories: [Spare Parts](../../product-category/spare-parts/index.html), [For DDS (Direct Drive System)](../../product-category/spare-parts/bondtech-spare-parts/for-dds/index.html)
 Tags: [12v 50w](https://www.bondtech.se/product-tag/12v-50w/), [DDS for CR-10S](https://www.bondtech.se/product-tag/dds-for-cr-10s/), [DDS Gen II](https://www.bondtech.se/product-tag/dds-gen-ii/), [Heater Cartridge](https://www.bondtech.se/product-tag/heater-cartridge/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts
 

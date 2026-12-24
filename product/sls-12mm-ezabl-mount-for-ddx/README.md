@@ -15,9 +15,9 @@ ON SALE
 
 EAN13: 7350011411832
 SKU: 10079-63A
-Categories: [Legacy Store](https://www.bondtech.se/product-category/on-sale/legacy-store/), [DDX Accessories](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/)
+Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
 Tags: [12mm](https://www.bondtech.se/product-tag/12mm/), [bed levelling sensor](https://www.bondtech.se/product-tag/bed-levelling-sensor/), [CR-10S Pro](https://www.bondtech.se/product-tag/cr-10s-pro/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [EZABL](https://www.bondtech.se/product-tag/ezabl/), [mount](https://www.bondtech.se/product-tag/mount/), [SLS](https://www.bondtech.se/product-tag/sls/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

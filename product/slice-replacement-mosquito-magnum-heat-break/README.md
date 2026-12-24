@@ -12,9 +12,9 @@
 [![Replacement Mosquito® Magnum Heat Break (retired) - Image 3](../../wp-content/uploads/2019/10/HeatBreakWallThicknessDetail.jpg)](../../wp-content/uploads/2019/10/HeatBreakWallThicknessDetail.jpg)
 
 SKU: 14225
-Category: [Slice Engineering Spare Parts](https://www.bondtech.se/product-category/spare-parts/se-spare-parts/)
+Category: [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
 Tags: [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Spare Parts
 

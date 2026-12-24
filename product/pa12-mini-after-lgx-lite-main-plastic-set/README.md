@@ -21,9 +21,9 @@ ON SALE
 
 EAN13: 7350011415861
 SKU: 15307
-Categories: [Accessories](https://www.bondtech.se/product-category/on-sale/legacy-store/accessories-legacy-store/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/), [Voron V0](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v0/)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/index.html), [Voron V0](../../product-category/upgrade-kits/voron/voron-v0/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Mini After LGX Lite](https://www.bondtech.se/product-tag/mini-after-lgx-lite/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron V0](https://www.bondtech.se/product-tag/voron-v0/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 
@@ -39,7 +39,7 @@ Plastic parts made of grey Polyamide (PA12) with no dyeing featuring a wax prote
 **This set reached EOL (End Of Life) and is NOT compatible with LGX Lite V2.**
 
 **A hotend/fan adapter is required to use this kit.**
-Find them all [**here**](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/ "Mini After LGX Lite Accessories")
+Find them all [**here**](../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/index.html "Mini After LGX Lite Accessories")
 
 **Price:**
 
@@ -359,7 +359,7 @@ Find STL files in the article mentioned in the description.
 Disassemble current extruder. Some screws and the hotend will be reused.
 
 Add hotend of your choice to the hotend adapter
-[(click here to check all available models)](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/).
+[(click here to check all available models)](../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/index.html).
 
 [
 

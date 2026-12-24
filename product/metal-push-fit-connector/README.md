@@ -9,7 +9,7 @@
 
 EAN13:
 SKU: PUSHFIT-M
-Categories: [LGX Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-spare-parts/), [For LGX](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-lgx/), [Push-Fit Connectors](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/push-fit-connectors/)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html), [Push-Fit Connectors](../../product-category/spare-parts/bondtech-spare-parts/push-fit-connectors/index.html)
 
 Spare Parts
 

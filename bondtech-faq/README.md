@@ -23,7 +23,7 @@ Browse answers to the most common questions about using, upgrading, and troubles
 
 We have a Contact Form where you can submit your general comments, suggestions, feedback or any other message to us.
 
-[Take me to Contact Form](https://www.bondtech.se/en/contact/#tab_send-bondtech-a-message)
+[Take me to Contact Form](../en/contact/index.html#tab_send-bondtech-a-message)
 
 [How to send Bondtech feedback or questions about your website?](#accordion-item-how-to-send-bondtech-feedback-or-questions-about-your-website?)
 
@@ -39,7 +39,7 @@ You can also use the Pre-Sales Form to submit to us your questions or feedback a
 * cart and payents;
 * and more.
 
-[Take me to Pre-Sales Form](https://www.bondtech.se/en/contact/#tab_pre-sales-related-questions)
+[Take me to Pre-Sales Form](../en/contact/index.html#tab_pre-sales-related-questions)
 
 [How to ask Bondtech about one or more products I may want to buy?](#accordion-item-how-to-ask-bondtech-about-one-or-more-products-i-may-want-to-buy?)
 
@@ -57,7 +57,7 @@ You can also use the Pre-Sales Form to submit to us your questions about our pro
 
 Click the button to go there.
 
-[Take me to Pre-Sales Form](https://www.bondtech.se/en/contact/#tab_pre-sales-related-questions)
+[Take me to Pre-Sales Form](../en/contact/index.html#tab_pre-sales-related-questions)
 
 [How to contact Bondtech because of my order?](#accordion-item-how-to-contact-bondtech-because-of-my-order?)
 
@@ -69,7 +69,7 @@ You can also use the Order Related Form to submit to us your questions and reque
 **This form is for bondtech.se customers only** and exclusively takes care of orders placed at our own webshop.
 Click the button to go there.
 
-[Take me to Order Related Form](https://www.bondtech.se/en/contact/#tab_order-related-requests)
+[Take me to Order Related Form](../en/contact/index.html#tab_order-related-requests)
 
 [How to contact Bondtech to get technical assistance?](#accordion-item-how-to-contact-bondtech-to-get-technical-assistance?)
 
@@ -83,7 +83,7 @@ You can also use the Technical Support Form to submit to us your questions or re
 * product not working;
 * other **technical** issues.
 
-[Take me to Technical Support Form](https://www.bondtech.se/en/contact/#tab_technical-support-requests)
+[Take me to Technical Support Form](../en/contact/index.html#tab_technical-support-requests)
 
 [Where can I find my Tracking Number?](#accordion-item-where-can-i-find-my-tracking-number?)
 
@@ -113,7 +113,7 @@ Click on the chat icon at the right hand bottom of the page to initiate chat. If
 
 You can also use the Order Related Form to submit to us a description of what is missing in your order.
 
-[Take me to Order Related Form](https://www.bondtech.se/en/contact/#tab_order-related-requests)
+[Take me to Order Related Form](../en/contact/index.html#tab_order-related-requests)
 
 [Where does my order ships from?](#accordion-item-where-does-my-order-ships-from?)
 
@@ -126,7 +126,7 @@ The high resolution and push force of our BMG and BMG based extruders is achieve
 In many of the Bondtech upgrade kits we don’t supply the wiring and stepper motors. The originals are used. Because our extruders are connected where the original extruders were, there is a need to swap wires in the connection pins.
 
 You can find information on how to reverse the direction of the stepper motors here:
-<https://www.bondtech.se/en/customer-service/troubleshooting/#tab_extrusion>
+[https://www.bondtech.se/en/customer-service/troubleshooting/#tab\_extrusion](../en/customer-service/troubleshooting/index.html#tab_extrusion)
 
 If you are using an Upgrade Kit supplied by Bondtech, that includes the stepper motor and wiring, this reversing will not be necessary.
 

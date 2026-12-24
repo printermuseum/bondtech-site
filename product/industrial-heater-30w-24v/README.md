@@ -13,9 +13,9 @@
 
 EAN13: 7350011417414
 SKU: ACC02HTR41741
-Categories: [Mosquito Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/), [Magnum+ Elements](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/), [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/), [Heaters](https://www.bondtech.se/product-category/accessories/se-accessories/heaters/)
+Categories: [Mosquito Elements](../../product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/index.html), [Magnum+ Elements](../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html), [Heaters](../../product-category/accessories/se-accessories/heaters/index.html)
 Tags: [2.0m leads](https://www.bondtech.se/product-tag/2-0m-leads/), [24v](https://www.bondtech.se/product-tag/24v/), [30W](https://www.bondtech.se/product-tag/30w/), [ferrules](https://www.bondtech.se/product-tag/ferrules/), [heater](https://www.bondtech.se/product-tag/heater/), [industrial](https://www.bondtech.se/product-tag/industrial/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories
 

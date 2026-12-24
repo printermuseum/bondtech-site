@@ -13,9 +13,9 @@
 
 EAN13: 7350011414161
 SKU: 10079-1-V3-T
-Categories: [DDX Accessories](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/), [For DDX](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-ddx/)
+Categories: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html), [For DDX](../../product-category/spare-parts/bondtech-spare-parts/for-ddx/index.html)
 Tags: [compatible](https://www.bondtech.se/product-tag/compatible/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [Direct Drive eXtruder](https://www.bondtech.se/product-tag/direct-drive-extruder/), [hotend](https://www.bondtech.se/product-tag/hotend/), [Micro Swiss](https://www.bondtech.se/product-tag/micro-swiss/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 
@@ -316,7 +316,7 @@ DDX v3 Front Housing PA12 quantity
 * Other spare parts…
 
 If you are missing any spare parts please find them here:
-[Bondtech Spare Parts](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/ "Bondtech Spare Parts")
+[Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html "Bondtech Spare Parts")
 
 ### The DDX v3 is much easier to install
 

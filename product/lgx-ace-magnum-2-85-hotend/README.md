@@ -19,9 +19,9 @@
 
 EAN13: 7350011416264
 SKU: EXT-LGX-ACE-MMP-2.85
-Categories: [LGX Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-accessories/), [Upgrade to 2.85](https://www.bondtech.se/product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/), [Hotends](https://www.bondtech.se/product-category/hotends/), [Bondtech & Slice](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/), [LGX ACE](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/lgx-ace/)
+Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Upgrade to 2.85](../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/index.html), [Hotends](../../product-category/hotends/index.html), [Bondtech & Slice](../../product-category/hotends/bondtech-and-slice/index.html), [LGX ACE](../../product-category/hotends/bondtech-and-slice/lgx-ace/index.html)
 Tags: [ACE](https://www.bondtech.se/product-tag/ace/), [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/), [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends
 
@@ -364,7 +364,7 @@ The **LGX**ACE Magnum+ 2.85 Hotend is **not compatible** with the following item
 
 + [Standard Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass RepRap nozzles")
 + [Standard Coated Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Coated Brass RepRap nozzles")
-+ [CHT Coated Brass](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/ "Bondtech CHT Coated Brass RepRap nozzles")
++ [CHT Coated Brass](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html "Bondtech CHT Coated Brass RepRap nozzles")
 
 * From **Slice Engineering**
   + [BridgeMaster (Copper)](../bridgemaster-nozzle/index.html "Slice Engineering Carbide Copper RepRap nozzles")

@@ -11,9 +11,9 @@
 
 EAN13: 7350011418169
 SKU: ACC01STS41816
-Categories: [INDX](https://www.bondtech.se/product-category/indx/), [Accessories](https://www.bondtech.se/product-category/indx/accessories-indx/)
+Categories: [INDX](../../product-category/indx/index.html), [Accessories](../../product-category/indx/accessories-indx/index.html)
 Tags: [84859090](https://www.bondtech.se/product-tag/84859090/), [dock](https://www.bondtech.se/product-tag/dock/), [holder](https://www.bondtech.se/product-tag/holder/), [INDX](https://www.bondtech.se/product-tag/indx/), [Rat Rig](https://www.bondtech.se/product-tag/rat-rig/), [RatRig](https://www.bondtech.se/product-tag/ratrig/), [Tool](https://www.bondtech.se/product-tag/tool/), [tool dock](https://www.bondtech.se/product-tag/tool-dock/), [toolholder](https://www.bondtech.se/product-tag/toolholder/), [Voron](https://www.bondtech.se/product-tag/voron/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 INDX
 

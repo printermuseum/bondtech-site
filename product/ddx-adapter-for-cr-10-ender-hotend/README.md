@@ -13,9 +13,9 @@ ON SALE
 
 EAN13: 7350011411481
 SKU: 10079-33
-Categories: [Spare Parts](https://www.bondtech.se/product-category/on-sale/legacy-store/spare-parts-legacy-store/), [DDX Accessories](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
 Tags: [AllMetal](https://www.bondtech.se/product-tag/allmetal/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [DDX Adapter](https://www.bondtech.se/product-tag/ddx-adapter/), [hotend](https://www.bondtech.se/product-tag/hotend/), [MicroSwiss](https://www.bondtech.se/product-tag/microswiss/), [SLS](https://www.bondtech.se/product-tag/sls/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

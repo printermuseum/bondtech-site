@@ -14,9 +14,9 @@
 [![Bare leads](../../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6273-2500px.jpg)](../../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6273-2500px-scaled.jpg)
 
 SKU: 14206
-Category: [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/)
+Category: [Slice Engineering Accessories](../../../product-category/accessories/se-accessories/index.html)
 Tags: [450C](https://www.bondtech.se/product-tag/450c/), [High Temperature](https://www.bondtech.se/product-tag/high-temperature/), [HT Thermistor](https://www.bondtech.se/product-tag/ht-thermistor/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../../brand/slice-engineering/index.html)
 
 Accessories
 

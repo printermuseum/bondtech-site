@@ -10,8 +10,8 @@
 [![Mosquito® Hotend Mounting Kit - Image 2](../../wp-content/uploads/2020/05/SliceMountingKit-bag-1200x800-1.jpg)](../../wp-content/uploads/2020/05/SliceMountingKit-bag-1200x800-1.jpg)
 
 SKU: 14229
-Categories: [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/), [Slice Engineering Spare Parts](https://www.bondtech.se/product-category/spare-parts/se-spare-parts/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Categories: [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Spare Parts
 

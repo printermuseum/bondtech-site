@@ -8,8 +8,8 @@
 [![Assembly Kit Ultimaker 2](../../wp-content/uploads/2018/08/Assembly-kit-Ultimaker-2.jpg)](../../wp-content/uploads/2018/08/Assembly-kit-Ultimaker-2.jpg)
 
 SKU: 10056-1-1-3
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [UltiMaker](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Accessories](../../product-category/accessories/index.html), [UltiMaker](../../product-category/upgrade-kits/ultimaker/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

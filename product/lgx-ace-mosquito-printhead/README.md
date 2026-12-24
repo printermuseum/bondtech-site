@@ -21,9 +21,9 @@
 
 EAN13: 7350011416080
 SKU: EXT-LGX-ACE-MPH
-Categories: [LGX ACE](https://www.bondtech.se/product-category/printheads/lgx-ace-printheads/), [Printheads](https://www.bondtech.se/product-category/printheads/)
+Categories: [LGX ACE](../../product-category/printheads/lgx-ace-printheads/index.html), [Printheads](../../product-category/printheads/index.html)
 Tags: [ACE](https://www.bondtech.se/product-tag/ace/), [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Printheads
 
@@ -368,7 +368,7 @@ The **LGX** ACE Mosquito Printhead is **not compatible** with the following item
 
 + [Standard Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass RepRap nozzles")
 + [Standard Coated Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Coated Brass RepRap nozzles")
-+ [CHT Coated Brass](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/ "Bondtech CHT Coated Brass RepRap nozzles")
++ [CHT Coated Brass](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html "Bondtech CHT Coated Brass RepRap nozzles")
 
 * From **Slice Engineering**
   + [BridgeMaster (Copper)](../bridgemaster-nozzle/index.html "Slice Engineering Carbide Copper RepRap nozzles")

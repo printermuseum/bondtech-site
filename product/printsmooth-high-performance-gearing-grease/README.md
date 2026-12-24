@@ -11,9 +11,9 @@
 
 EAN13: 7350011417162
 SKU: 15189
-Categories: [LGX Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-accessories/), [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [For LGX Lite](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-lgx-lite/), [For LGX](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-lgx-pro/), [Drivegears](https://www.bondtech.se/product-category/accessories/bondtech-accessories/drivegears/)
+Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html), [For LGX](../../product-category/accessories/bondtech-accessories/for-lgx-pro/index.html), [Drivegears](../../product-category/accessories/bondtech-accessories/drivegears/index.html)
 Tags: [gearing](https://www.bondtech.se/product-tag/gearing/), [grease](https://www.bondtech.se/product-tag/grease/), [LGX](https://www.bondtech.se/product-tag/lgx/), [LGX Lite PRO](https://www.bondtech.se/product-tag/lgx-lite-pro/), [LGX PRO](https://www.bondtech.se/product-tag/lgx-pro/), [LGX PRO 2.85](https://www.bondtech.se/product-tag/lgx-pro-2-85/), [steel drive train](https://www.bondtech.se/product-tag/steel-drive-train/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

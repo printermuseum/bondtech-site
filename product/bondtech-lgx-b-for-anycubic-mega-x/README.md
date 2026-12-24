@@ -21,7 +21,7 @@ EAN13: 7350011413737
 SKU: EXT-KIT-81
 Category: [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
 Tags: [Anycubic](https://www.bondtech.se/product-tag/anycubic/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bowden Setup](../../product-tag/bowden-setup/index.html), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Mega-X](https://www.bondtech.se/product-tag/mega-x/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # Bondtech LGX Bowden eXtruder Upgrade Kit for Anycubic Mega-X
 

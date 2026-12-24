@@ -15,8 +15,8 @@
 
 EAN13: 7350011414376
 SKU: 14214
-Categories: [Hotends](https://www.bondtech.se/product-category/hotends/), [Slice Engineering](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/), [Mosquito](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/mosquito/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Categories: [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Mosquito](../../product-category/hotends/slice-engineering-hotends/mosquito/index.html)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends
 

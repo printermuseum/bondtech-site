@@ -15,9 +15,9 @@
 
 EAN13: 7350011415984
 SKU: 13014A
-Category: [Motors](https://www.bondtech.se/product-category/accessories/bondtech-accessories/motors/)
+Category: [Motors](../../product-category/accessories/bondtech-accessories/motors/index.html)
 Tags: [30mm](https://www.bondtech.se/product-tag/30mm/), [LGX PRO](https://www.bondtech.se/product-tag/lgx-pro/), [Nema17](https://www.bondtech.se/product-tag/nema17/), [pancake](https://www.bondtech.se/product-tag/pancake/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [stepper motor](https://www.bondtech.se/product-tag/stepper-motor/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

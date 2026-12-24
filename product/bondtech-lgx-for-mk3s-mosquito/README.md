@@ -25,9 +25,9 @@
 
 EAN13: 7350011414789
 SKU: EXT-KIT-84
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Based on LGX](https://www.bondtech.se/product-category/upgrade-kits/lgx/), [LGX for Prusa](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-for-prusa/), [i3 MK3S](https://www.bondtech.se/product-category/upgrade-kits/prusa/i3-mk3s/), [i3 MK3S Plus](https://www.bondtech.se/product-category/upgrade-kits/prusa/i3-mk3s-plus/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX](../../product-category/upgrade-kits/lgx/index.html), [LGX for Prusa](../../product-category/upgrade-kits/lgx/lgx-for-prusa/index.html), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [i3 MK3S Plus](../../product-category/upgrade-kits/prusa/i3-mk3s-plus/index.html)
 Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [MK3S](https://www.bondtech.se/product-tag/mk3s/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Mosquito Magnum](https://www.bondtech.se/product-tag/mosquito-magnum/), [Prusa](https://www.bondtech.se/product-tag/prusa/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

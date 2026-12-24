@@ -11,9 +11,9 @@
 
 EAN13:
 SKU: NZ-3DS-HRDC-EVRL-285
-Categories: [Nozzles](https://www.bondtech.se/product-category/nozzles/), [3D Solex Nozzles](https://www.bondtech.se/product-category/nozzles/3d-solex-nozzles/), [For Hardcore](https://www.bondtech.se/product-category/nozzles/3d-solex-nozzles/for-hardcore/), [For UltiMaker S3](https://www.bondtech.se/product-category/nozzles/3d-solex-nozzles/for-ultimaker-s3/), [For UltiMaker S5](https://www.bondtech.se/product-category/nozzles/3d-solex-nozzles/for-um-s5/), [For UltiMaker 3](https://www.bondtech.se/product-category/nozzles/3d-solex-nozzles/for-um3/), [For UltiMaker 3 Extended](https://www.bondtech.se/product-category/nozzles/3d-solex-nozzles/for-um3-extended/)
+Categories: [Nozzles](../../product-category/nozzles/index.html), [3D Solex Nozzles](../../product-category/nozzles/3d-solex-nozzles/index.html), [For Hardcore](../../product-category/nozzles/3d-solex-nozzles/for-hardcore/index.html), [For UltiMaker S3](../../product-category/nozzles/3d-solex-nozzles/for-ultimaker-s3/index.html), [For UltiMaker S5](../../product-category/nozzles/3d-solex-nozzles/for-um-s5/index.html), [For UltiMaker 3](../../product-category/nozzles/3d-solex-nozzles/for-um3/index.html), [For UltiMaker 3 Extended](../../product-category/nozzles/3d-solex-nozzles/for-um3-extended/index.html)
 Tags: [2.85mm](https://www.bondtech.se/product-tag/2-85mm/), [3Dsolex](https://www.bondtech.se/product-tag/3dsolex/), [brass](https://www.bondtech.se/product-tag/brass/), [coated](https://www.bondtech.se/product-tag/coated/), [CoreHeating](https://www.bondtech.se/product-tag/coreheating/), [Everlast](https://www.bondtech.se/product-tag/everlast/), [Hardcore](https://www.bondtech.se/product-tag/hardcore/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [UltimakerS3](https://www.bondtech.se/product-tag/ultimakers3/), [UltimakerS5](https://www.bondtech.se/product-tag/ultimakers5/), [UM3](https://www.bondtech.se/product-tag/um3/), [UM3Extended](https://www.bondtech.se/product-tag/um3extended/)
-Brand: [3Dsolex](https://www.bondtech.se/brand/3dsolex/)
+Brand: [3Dsolex](../../brand/3dsolex/index.html)
 
 Nozzles
 

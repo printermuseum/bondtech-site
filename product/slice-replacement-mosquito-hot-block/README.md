@@ -10,8 +10,8 @@
 [![Replacement Mosquito Hot Block - Image 2](../../wp-content/uploads/2019/10/MosquitoHotBlockBottomView1200x800px.jpg)](../../wp-content/uploads/2019/10/MosquitoHotBlockBottomView1200x800px.jpg)
 
 SKU: 14221
-Categories: [Spare Parts](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/), [Spare Parts](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/), [Slice Engineering Spare Parts](https://www.bondtech.se/product-category/spare-parts/se-spare-parts/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Categories: [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends
 

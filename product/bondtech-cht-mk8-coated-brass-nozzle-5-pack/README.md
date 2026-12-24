@@ -23,9 +23,9 @@ ON SALE
 
 EAN13: 7350011414918
 SKU: 600-C-CHT-MK8-175-T
-Categories: [Nozzle Packs](https://www.bondtech.se/product-category/on-sale/nozzle-packs/), [For Non-Abrasive Materials](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/)
+Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bondtech CHT](https://www.bondtech.se/product-tag/bondtech-cht/), [brass](https://www.bondtech.se/product-tag/brass/), [coated](https://www.bondtech.se/product-tag/coated/), [CR-10](https://www.bondtech.se/product-tag/cr-10/), [CR-10 Pro](https://www.bondtech.se/product-tag/cr-10-pro/), [CR-10 Smart](https://www.bondtech.se/product-tag/cr-10-smart/), [CR-10S](https://www.bondtech.se/product-tag/cr-10s/), [Craftbot](https://www.bondtech.se/product-tag/craftbot/), [Creality](https://www.bondtech.se/product-tag/creality/), [Ender-2](https://www.bondtech.se/product-tag/ender-2/), [Ender-3 Pro](https://www.bondtech.se/product-tag/ender-3-pro/), [Ender-5](https://www.bondtech.se/product-tag/ender-5/), [M6x1x5x13](https://www.bondtech.se/product-tag/m6x1x5x13/), [MK8](https://www.bondtech.se/product-tag/mk8/), [Nickel](https://www.bondtech.se/product-tag/nickel/), [nozzle](https://www.bondtech.se/product-tag/nozzle/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Nozzles
 

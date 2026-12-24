@@ -13,9 +13,9 @@
 
 EAN13: 7350011414802
 SKU: EXT-KIT-86
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [For OEM & Open Source](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-oem-open-source-projects/), [Drivegears](https://www.bondtech.se/product-category/accessories/bondtech-accessories/drivegears/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [Drivegears](../../product-category/accessories/bondtech-accessories/drivegears/index.html)
 Tags: [Annex Engineering](https://www.bondtech.se/product-tag/annex-engineering/), [BMG](https://www.bondtech.se/product-tag/bmg/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Hardened Steel Drive Gears](https://www.bondtech.se/product-tag/hardened-steel-drive-gears/), [internals set](https://www.bondtech.se/product-tag/internals-set/), [Sherpa Mini](https://www.bondtech.se/product-tag/sherpa-mini/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

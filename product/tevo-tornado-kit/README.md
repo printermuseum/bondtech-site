@@ -11,8 +11,8 @@ ON SALE
 
 EAN13: 7350011412396
 SKU: EXT-KIT-48-1
-Categories: [Legacy Store](https://www.bondtech.se/product-category/on-sale/legacy-store/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Tevo](https://www.bondtech.se/product-category/upgrade-kits/tevo/), [Tornado](https://www.bondtech.se/product-category/upgrade-kits/tevo/tornado/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Tevo](../../product-category/upgrade-kits/tevo/index.html), [Tornado](../../product-category/upgrade-kits/tevo/tornado/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

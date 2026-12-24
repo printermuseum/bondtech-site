@@ -3,23 +3,11 @@
 
 # Find the most Frequently Asked Questions here - Bondtech FAQ
 
-[Bondtech](https://www.bondtech.se/)
+[Bondtech](../../index.html)
 
 /
 
-[Customer Service](https://www.bondtech.se/customer-service/)
-
-/
-
-**Most common questions and their answers**
-
-# Find the most Frequently Asked Questions here - Bondtech FAQ
-
-[Bondtech](https://www.bondtech.se/)
-
-/
-
-[Customer Service](https://www.bondtech.se/customer-service/)
+[Customer Service](../index.html)
 
 /
 
@@ -27,11 +15,23 @@
 
 # Find the most Frequently Asked Questions here - Bondtech FAQ
 
-[Bondtech](https://www.bondtech.se/)
+[Bondtech](../../index.html)
 
 /
 
-[Customer Service](https://www.bondtech.se/customer-service/)
+[Customer Service](../index.html)
+
+/
+
+**Most common questions and their answers**
+
+# Find the most Frequently Asked Questions here - Bondtech FAQ
+
+[Bondtech](../../index.html)
+
+/
+
+[Customer Service](../index.html)
 
 /
 

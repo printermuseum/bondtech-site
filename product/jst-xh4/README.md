@@ -9,7 +9,7 @@
 
 EAN13: 7350011413096
 SKU: 14002
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [Cables](https://www.bondtech.se/product-category/accessories/bondtech-accessories/cables/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html)
 
 Accessories
 

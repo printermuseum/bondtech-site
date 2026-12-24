@@ -17,8 +17,8 @@
 
 EAN13: 7350011412433
 SKU: EXT-KIT-75
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Creality3D](https://www.bondtech.se/product-category/upgrade-kits/creality3d/), [CR-10 V2](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr10-v2/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Creality3D](../../product-category/upgrade-kits/creality3d/index.html), [CR-10 V2](../../product-category/upgrade-kits/creality3d/cr10-v2/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

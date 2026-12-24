@@ -19,9 +19,9 @@
 
 EAN13: 7350011416325
 SKU: ACC01STS41632
-Categories: [K1 and K1C](https://www.bondtech.se/product-category/upgrade-kits/creality3d/k1-and-k1c/), [K1 Max](https://www.bondtech.se/product-category/upgrade-kits/creality3d/k1-max/), [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [For LGX Lite](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-lgx-lite/), [Cables](https://www.bondtech.se/product-category/accessories/bondtech-accessories/cables/), [Motors](https://www.bondtech.se/product-category/accessories/bondtech-accessories/motors/)
+Categories: [K1 and K1C](../../product-category/upgrade-kits/creality3d/k1-and-k1c/index.html), [K1 Max](../../product-category/upgrade-kits/creality3d/k1-max/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html), [Motors](../../product-category/accessories/bondtech-accessories/motors/index.html)
 Tags: [extend cable](https://www.bondtech.se/product-tag/extend-cable/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [shorten cable](https://www.bondtech.se/product-tag/shorten-cable/), [solder sleeves](https://www.bondtech.se/product-tag/solder-sleeves/), [stepper motor](https://www.bondtech.se/product-tag/stepper-motor/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

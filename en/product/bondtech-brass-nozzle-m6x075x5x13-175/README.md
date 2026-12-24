@@ -9,9 +9,9 @@
 
 EAN13:
 SKU: 600-B-PRO-175
-Categories: [Brass Nozzles](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/brass-nozzles-2/), [Nozzles](https://www.bondtech.se/product-category/nozzles/), [Bondtech Nozzles](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/), [Brass Nozzles](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/brass-nozzles/), [Creality Max/Pro](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/brass-nozzles/creality-max-pro/)
+Categories: [Brass Nozzles](../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/brass-nozzles-2/index.html), [Nozzles](../../../product-category/nozzles/index.html), [Bondtech Nozzles](../../../product-category/nozzles/bondtech-nozzles/index.html), [Brass Nozzles](../../../product-category/nozzles/bondtech-nozzles/brass-nozzles/index.html), [Creality Max/Pro](../../../product-category/nozzles/bondtech-nozzles/brass-nozzles/creality-max-pro/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [brass](https://www.bondtech.se/product-tag/brass/), [Creality CR-10 Max](https://www.bondtech.se/product-tag/creality-cr-10-max/), [Creality CR-10S Pro](https://www.bondtech.se/product-tag/creality-cr-10s-pro/), [Creality CR-10S Pro V2](https://www.bondtech.se/product-tag/creality-cr-10s-pro-v2/), [nozzle](https://www.bondtech.se/product-tag/nozzle/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../../brand/bondtech/index.html)
 
 Nozzles
 

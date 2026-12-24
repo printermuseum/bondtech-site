@@ -13,9 +13,9 @@
 
 EAN13: 7350011413959
 SKU: EXT-KIT-83
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Prusa](https://www.bondtech.se/product-category/upgrade-kits/prusa/), [Mini](https://www.bondtech.se/product-category/upgrade-kits/prusa/mini/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Prusa](../../product-category/upgrade-kits/prusa/index.html), [Mini](../../product-category/upgrade-kits/prusa/mini/index.html)
 Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [BMG series](https://www.bondtech.se/product-tag/bmg-series/), [extruder upgrade](https://www.bondtech.se/product-tag/extruder-upgrade/), [IFS](https://www.bondtech.se/product-tag/ifs/), [Internal Filament Sensor](https://www.bondtech.se/product-tag/internal-filament-sensor/), [Prusa Mini](https://www.bondtech.se/product-tag/prusa-mini/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

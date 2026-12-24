@@ -11,9 +11,9 @@
 
 EAN13: 7350011417841
 SKU: ACC01MT41784
-Categories: [INDX](https://www.bondtech.se/product-category/indx/), [Accessories](https://www.bondtech.se/product-category/indx/accessories-indx/)
+Categories: [INDX](../../product-category/indx/index.html), [Accessories](../../product-category/indx/accessories-indx/index.html)
 Tags: [bed leveling sensor](https://www.bondtech.se/product-tag/bed-leveling-sensor/), [eddy currents](https://www.bondtech.se/product-tag/eddy-currents/), [INDX](https://www.bondtech.se/product-tag/indx/), [scanner](https://www.bondtech.se/product-tag/scanner/), [surface](https://www.bondtech.se/product-tag/surface/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 INDX
 

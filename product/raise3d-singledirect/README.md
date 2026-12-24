@@ -11,8 +11,8 @@ ON SALE
 
 EAN13: 7350011412181
 SKU: EXT-KIT-53
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/on-sale/legacy-store/upgrade-kits-legacy-store/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Raise3D](https://www.bondtech.se/product-category/upgrade-kits/raise3d/), [N1](https://www.bondtech.se/product-category/upgrade-kits/raise3d/n1/), [N2](https://www.bondtech.se/product-category/upgrade-kits/raise3d/n2/), [N2+](https://www.bondtech.se/product-category/upgrade-kits/raise3d/n2-plus/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Raise3D](../../product-category/upgrade-kits/raise3d/index.html), [N1](../../product-category/upgrade-kits/raise3d/n1/index.html), [N2](../../product-category/upgrade-kits/raise3d/n2/index.html), [N2+](../../product-category/upgrade-kits/raise3d/n2-plus/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

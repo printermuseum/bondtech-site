@@ -9,9 +9,9 @@
 
 EAN13: 0850005423898
 SKU: 14307
-Categories: [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [Slice Engineering Spare Parts](https://www.bondtech.se/product-category/spare-parts/se-spare-parts/)
+Categories: [Spare Parts](../../product-category/spare-parts/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
 Tags: [2.85mm](https://www.bondtech.se/product-tag/2-85mm/), [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/), [Magnum Plus](https://www.bondtech.se/product-tag/magnum-plus/), [Magnum+](https://www.bondtech.se/product-tag/magnum/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [replacement part](https://www.bondtech.se/product-tag/replacement-part/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Spare Parts
 

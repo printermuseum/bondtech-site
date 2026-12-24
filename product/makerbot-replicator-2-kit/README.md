@@ -13,8 +13,8 @@ ON SALE
 
 EAN13: 7350011410514
 SKU: EXT-MKB-4
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/on-sale/legacy-store/upgrade-kits-legacy-store/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Makerbot](https://www.bondtech.se/product-category/upgrade-kits/makerbot/), [Replicator 2](https://www.bondtech.se/product-category/upgrade-kits/makerbot/replicator-2/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Makerbot](../../product-category/upgrade-kits/makerbot/index.html), [Replicator 2](../../product-category/upgrade-kits/makerbot/replicator-2/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

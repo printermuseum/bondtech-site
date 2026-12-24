@@ -39,20 +39,20 @@ Firmware Updates For Wanhao 3D Printers
 
 [Visit the page](../../../knowledge-base/firmware-updates-for-wanhao/index.html)
 
-[![](../../../wp-content/uploads/2019/11/Simple-Measures-To-Prevent-Errors-article-Grey.jpg)](https://www.bondtech.se/knowledge-base/simple-measures-to-prevent-3d-printing-issues/)
+[![](../../../wp-content/uploads/2019/11/Simple-Measures-To-Prevent-Errors-article-Grey.jpg)](../../../knowledge-base/simple-measures-to-prevent-3d-printing-issues/index.html)
 
 Simple Measures To Prevent 3D Printing Issues
 
-[Visit the page](https://www.bondtech.se/knowledge-base/simple-measures-to-prevent-3d-printing-issues/)
+[Visit the page](../../../knowledge-base/simple-measures-to-prevent-3d-printing-issues/index.html)
 
-[![](../../../wp-content/uploads/2019/11/Ninjaflex-On-Prusa-I3-article-1.jpg)](https://www.bondtech.se/knowledge-base/bondtech-how-to-ninjaflex-on-prusa-i3/)
+[![](../../../wp-content/uploads/2019/11/Ninjaflex-On-Prusa-I3-article-1.jpg)](../../../knowledge-base/bondtech-how-to-ninjaflex-on-prusa-i3/index.html)
 
 Tweaking Prusa i3 With Mosquito To Use Ninjaflex
 
-[Visit the page](https://www.bondtech.se/knowledge-base/bondtech-how-to-ninjaflex-on-prusa-i3/)
+[Visit the page](../../../knowledge-base/bondtech-how-to-ninjaflex-on-prusa-i3/index.html)
 
-[![](../../../wp-content/uploads/2019/11/Bondtech-Lexikon-1.jpg)](https://www.bondtech.se/knowledge-base/bondtech-terms-and-names/)
+[![](../../../wp-content/uploads/2019/11/Bondtech-Lexikon-1.jpg)](../../../knowledge-base/bondtech-terms-and-names/index.html)
 
 Bondtech Lexikon Of Terms And Names
 
-[Visit the page](https://www.bondtech.se/knowledge-base/bondtech-terms-and-names/)
+[Visit the page](../../../knowledge-base/bondtech-terms-and-names/index.html)

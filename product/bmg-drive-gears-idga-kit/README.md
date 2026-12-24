@@ -13,9 +13,9 @@
 
 EAN13: 7350011414727
 SKU: EXT-KIT-96
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [For OEM & Open Source](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-oem-open-source-projects/), [Bondtech Spare Parts](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html)
 Tags: [assembly](../../product-tag/assembly/index.html), [BMG](https://www.bondtech.se/product-tag/bmg/), [BMG-HT](https://www.bondtech.se/product-tag/bmg-ht/), [BMG-M](https://www.bondtech.se/product-tag/bmg-m/), [BMG-X2](https://www.bondtech.se/product-tag/bmg-x2/), [BMG-X2-M](https://www.bondtech.se/product-tag/bmg-x2-m/), [DDX](https://www.bondtech.se/product-tag/ddx/), [drive gear](https://www.bondtech.se/product-tag/drive-gear/), [EXT-KIT-62](https://www.bondtech.se/product-tag/ext-kit-62/), [EXT-KIT-68](https://www.bondtech.se/product-tag/ext-kit-68/), [EXT-KIT-69](https://www.bondtech.se/product-tag/ext-kit-69/), [IDGA](https://www.bondtech.se/product-tag/idga/), [IFS](https://www.bondtech.se/product-tag/ifs/), [integrated](https://www.bondtech.se/product-tag/integrated/), [Prusa Mini](https://www.bondtech.se/product-tag/prusa-mini/), [retro-fit](https://www.bondtech.se/product-tag/retro-fit/), [upgrade](https://www.bondtech.se/product-tag/upgrade/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

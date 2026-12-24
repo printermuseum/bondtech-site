@@ -11,9 +11,9 @@
 
 EAN13: 7350011411474
 SKU: 14260
-Categories: [Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/), [DDX Elements](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/), [Hotends](https://www.bondtech.se/product-category/hotends/), [Slice Engineering](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/), [Copperhead](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/copperhead/)
+Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/index.html)
 Tags: [BMG](https://www.bondtech.se/product-tag/bmg/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [DDX](https://www.bondtech.se/product-tag/ddx/), [heat sink](https://www.bondtech.se/product-tag/heat-sink/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [Hot Block](https://www.bondtech.se/product-tag/hot-block/), [Hot End](https://www.bondtech.se/product-tag/hot-end/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends
 
@@ -356,7 +356,7 @@ If you want to use the Heat Sink you currently have in your printer, just select
 
 + [Standard Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass RepRap nozzles")
 + [Standard Coated Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Coated Brass RepRap nozzles")
-+ [CHT Coated Brass](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/ "Bondtech CHT Coated Brass RepRap nozzles")
++ [CHT Coated Brass](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html "Bondtech CHT Coated Brass RepRap nozzles")
 
 * From **Slice Engineering**
   + [BridgeMaster (Copper)](../bridgemaster-nozzle/index.html "Slice Engineering Carbide Copper RepRap nozzles")

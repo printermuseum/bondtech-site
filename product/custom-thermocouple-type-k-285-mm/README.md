@@ -8,8 +8,8 @@
 [![Custom Thermocouple – Type K / 285 mm](../../wp-content/uploads/2023/01/CustomThermocouple-TypeK.jpg)](../../wp-content/uploads/2023/01/CustomThermocouple-TypeK-scaled.jpg)
 
 SKU: 14326
-Categories: [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [Slice Engineering Spare Parts](https://www.bondtech.se/product-category/spare-parts/se-spare-parts/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Categories: [Spare Parts](../../product-category/spare-parts/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Spare Parts
 

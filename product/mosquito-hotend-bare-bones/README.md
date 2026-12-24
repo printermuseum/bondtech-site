@@ -15,9 +15,9 @@
 
 EAN13: 7350011412709
 SKU: HOT02MSQ41270
-Categories: [Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/), [Vyper](https://www.bondtech.se/product-category/upgrade-kits/anycubic/vyper/), [Kobra Plus](https://www.bondtech.se/product-category/upgrade-kits/anycubic/kobra-plus/), [Kobra Max](https://www.bondtech.se/product-category/upgrade-kits/anycubic/kobra-max/), [Voron V2.4](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v24/), [Voron SwitchWire](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-switchwire/), [Voron Trident](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-trident/), [Hotends](https://www.bondtech.se/product-category/hotends/), [Slice Engineering](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/), [Mosquito](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/mosquito/), [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/)
+Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [Vyper](../../product-category/upgrade-kits/anycubic/vyper/index.html), [Kobra Plus](../../product-category/upgrade-kits/anycubic/kobra-plus/index.html), [Kobra Max](../../product-category/upgrade-kits/anycubic/kobra-max/index.html), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/index.html), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/index.html), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/index.html), [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Mosquito](../../product-category/hotends/slice-engineering-hotends/mosquito/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
 Tags: [affordable](https://www.bondtech.se/product-tag/affordable/), [barebones](https://www.bondtech.se/product-tag/barebones/), [hotend](https://www.bondtech.se/product-tag/hotend/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends
 
@@ -35,7 +35,7 @@ Hotends
 
 * Mosquito Hotend\** M1.3 hex key* (x2) M2.5 mounting screws
 
-**Not compatible with DDX. Hotends for DDX are [here](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/ "DDX PH3 hotend upgrades").**
+**Not compatible with DDX. Hotends for DDX are [here](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/index.html "DDX PH3 hotend upgrades").**
 
 **Mosquito is only available for 1.75 mm filament at this time.**
 
@@ -345,7 +345,7 @@ Mosquito® Hotend - Bare Bones quantity
 
 + [Standard Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass RepRap nozzles")
 + [Standard Coated Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Coated Brass RepRap nozzles")
-+ [CHT Coated Brass](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/ "Bondtech CHT Coated Brass RepRap nozzles")
++ [CHT Coated Brass](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html "Bondtech CHT Coated Brass RepRap nozzles")
 
 * From **Slice Engineering**
   + [BridgeMaster (Copper)](../bridgemaster-nozzle/index.html "Slice Engineering Carbide Copper RepRap nozzles")

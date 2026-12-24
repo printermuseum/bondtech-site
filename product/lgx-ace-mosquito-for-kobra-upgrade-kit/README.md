@@ -27,9 +27,9 @@ ON SALE
 
 EAN13: 7350011410293
 SKU: UPG01NYC41029
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/on-sale/legacy-store/upgrade-kits-legacy-store/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Based on LGX](https://www.bondtech.se/product-category/upgrade-kits/lgx/), [LGX for Anycubic](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-for-anycubic/), [Anycubic](https://www.bondtech.se/product-category/upgrade-kits/anycubic/), [Kobra](https://www.bondtech.se/product-category/upgrade-kits/anycubic/kobra/)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX](../../product-category/upgrade-kits/lgx/index.html), [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html), [Anycubic](../../product-category/upgrade-kits/anycubic/index.html), [Kobra](../../product-category/upgrade-kits/anycubic/kobra/index.html)
 Tags: [Anycubic](https://www.bondtech.se/product-tag/anycubic/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [kobra](https://www.bondtech.se/product-tag/kobra/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX ACE](https://www.bondtech.se/product-tag/lgx-ace/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

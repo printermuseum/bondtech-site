@@ -11,9 +11,9 @@
 
 EAN13: 7350011411887
 SKU: ACC01FAN41188
-Categories: [Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/), [Printheads](https://www.bondtech.se/product-category/printheads/), [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [Fans](https://www.bondtech.se/product-category/accessories/bondtech-accessories/fans-bondtech-accessories/), [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [Fans](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/fans/), [For LGX ACE](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/)
+Categories: [Spare Parts](../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/index.html), [Printheads](../../product-category/printheads/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Fans](../../product-category/accessories/bondtech-accessories/fans-bondtech-accessories/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Fans](../../product-category/spare-parts/bondtech-spare-parts/fans/index.html), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/index.html)
 Tags: [5015](https://www.bondtech.se/product-tag/5015/), [blower](https://www.bondtech.se/product-tag/blower/), [fan](https://www.bondtech.se/product-tag/fan/), [PHR-2 connector](https://www.bondtech.se/product-tag/phr-2-connector/), [radial](https://www.bondtech.se/product-tag/radial/)
-Brand: [Delta](https://www.bondtech.se/brand/delta/)
+Brand: [Delta](../../brand/delta/index.html)
 
 Accessories
 

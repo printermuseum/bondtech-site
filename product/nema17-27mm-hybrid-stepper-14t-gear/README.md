@@ -15,9 +15,9 @@
 
 EAN13: 7350011416660
 SKU: ACC01STM41666
-Category: [Motors](https://www.bondtech.se/product-category/accessories/bondtech-accessories/motors/)
+Category: [Motors](../../product-category/accessories/bondtech-accessories/motors/index.html)
 Tags: [30mm](https://www.bondtech.se/product-tag/30mm/), [LGX PRO](https://www.bondtech.se/product-tag/lgx-pro/), [Nema17](https://www.bondtech.se/product-tag/nema17/), [pancake](https://www.bondtech.se/product-tag/pancake/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [stepper motor](https://www.bondtech.se/product-tag/stepper-motor/)
-Brand: [LDO](https://www.bondtech.se/brand/ldo/)
+Brand: [LDO](../../brand/ldo/index.html)
 
 Accessories
 

@@ -17,9 +17,9 @@
 
 EAN13: 7350011415847
 SKU: 15305
-Category: [For LGX Lite](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-lgx-lite/)
+Category: [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [carriage](https://www.bondtech.se/product-tag/carriage/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [linear motion](https://www.bondtech.se/product-tag/linear-motion/), [MGN9C](https://www.bondtech.se/product-tag/mgn9c/), [MGN9H](https://www.bondtech.se/product-tag/mgn9h/), [mount](https://www.bondtech.se/product-tag/mount/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

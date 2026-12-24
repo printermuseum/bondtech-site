@@ -11,9 +11,9 @@ ON SALE
 
 EAN13: 7350011414222
 SKU: 10079-44
-Categories: [Spare Parts](https://www.bondtech.se/product-category/on-sale/legacy-store/spare-parts-legacy-store/), [DDX Accessories](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
 Tags: [CR-10 Max](https://www.bondtech.se/product-tag/cr-10-max/), [CR-10S Pro](https://www.bondtech.se/product-tag/cr-10s-pro/), [CR-10S Pro v2](https://www.bondtech.se/product-tag/cr-10s-pro-v2/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX v3](https://www.bondtech.se/product-tag/ddx-v3/), [DirectDriveeXtruder](https://www.bondtech.se/product-tag/directdriveextruder/), [fan shroud](https://www.bondtech.se/product-tag/fan-shroud/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

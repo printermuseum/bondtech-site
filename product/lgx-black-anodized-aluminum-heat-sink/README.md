@@ -9,9 +9,9 @@
 
 EAN13: 7350011413812
 SKU: 15080
-Categories: [For LGX](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-lgx/), [LGX Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-spare-parts/), [Spare Parts](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/)
+Categories: [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html), [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/index.html)
 Tags: [aluminum](https://www.bondtech.se/product-tag/aluminum/), [black anodized](https://www.bondtech.se/product-tag/black-anodized/), [FF](https://www.bondtech.se/product-tag/ff/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [heat sink](https://www.bondtech.se/product-tag/heat-sink/), [heatsink](https://www.bondtech.se/product-tag/heatsink/), [LGX](https://www.bondtech.se/product-tag/lgx/), [LGX Shortcut](https://www.bondtech.se/product-tag/lgx-shortcut/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

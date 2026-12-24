@@ -13,9 +13,9 @@
 
 EAN13: 7350011410316
 SKU: 14065
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Cables](https://www.bondtech.se/product-category/accessories/bondtech-accessories/cables/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html)
 Tag: [85444993](https://www.bondtech.se/product-tag/85444993/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

@@ -8,9 +8,9 @@
 [![Spare Mosquito Heat-break 1.75mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Standard.jpg)](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Standard.jpg)
 
 SKU: 14230
-Category: [Slice Engineering Spare Parts](https://www.bondtech.se/product-category/spare-parts/se-spare-parts/)
+Category: [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
 Tags: [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Spare Parts
 

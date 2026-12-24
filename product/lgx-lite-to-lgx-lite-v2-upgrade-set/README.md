@@ -15,9 +15,9 @@
 
 EAN13: 7350011410132
 SKU: ACC01STS41013
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [For LGX Lite](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-lgx-lite/)
+Categories: [Accessories](../../product-category/accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
 Tags: [compact](https://www.bondtech.se/product-tag/compact/), [Extruder](https://www.bondtech.se/product-tag/extruder/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [light](https://www.bondtech.se/product-tag/light/), [upgrade set](https://www.bondtech.se/product-tag/upgrade-set/), [V2](https://www.bondtech.se/product-tag/v2/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

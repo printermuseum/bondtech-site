@@ -9,9 +9,9 @@
 
 EAN13: 7350011412976
 SKU: 14056-T
-Categories: [LGX Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-spare-parts/), [Genius](https://www.bondtech.se/product-category/upgrade-kits/artillery/genius/), [SideWinder X1](https://www.bondtech.se/product-category/upgrade-kits/artillery/sidewinder-x1/), [SideWinder X2](https://www.bondtech.se/product-category/upgrade-kits/artillery/sidewinder-x2/), [Upgrade to 2.85](https://www.bondtech.se/product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/), [Spare Parts](https://www.bondtech.se/product-category/spare-parts/)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Genius](../../product-category/upgrade-kits/artillery/genius/index.html), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/index.html), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/index.html), [Upgrade to 2.85](../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/index.html), [Spare Parts](../../product-category/spare-parts/index.html)
 Tags: [24v](https://www.bondtech.se/product-tag/24v/), [50W](https://www.bondtech.se/product-tag/50w/), [Artillery](https://www.bondtech.se/product-tag/artillery/), [Genius](https://www.bondtech.se/product-tag/genius/), [heater](https://www.bondtech.se/product-tag/heater/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Mosquito Magnum](https://www.bondtech.se/product-tag/mosquito-magnum/), [Sidewinder X1](https://www.bondtech.se/product-tag/sidewinder-x1/), [sidewinder x2](https://www.bondtech.se/product-tag/sidewinder-x2/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts
 

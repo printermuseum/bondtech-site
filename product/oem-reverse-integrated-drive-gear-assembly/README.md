@@ -13,9 +13,9 @@
 
 EAN13: 7350011414734
 SKU: 15149
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [For OEM & Open Source](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-oem-open-source-projects/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html)
 Tags: [assembly](../../product-tag/assembly/index.html), [drive gear](https://www.bondtech.se/product-tag/drive-gear/), [HextrudORT](https://www.bondtech.se/product-tag/hextrudort/), [integrated](https://www.bondtech.se/product-tag/integrated/), [replacement part](https://www.bondtech.se/product-tag/replacement-part/), [ReversORT](https://www.bondtech.se/product-tag/reversort/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

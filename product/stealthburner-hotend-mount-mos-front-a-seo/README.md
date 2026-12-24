@@ -15,9 +15,9 @@
 
 EAN13: 7350011417148
 SKU: 10100-13-T
-Categories: [Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v24/spare-parts-voron-v24/), [Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-switchwire/spare-parts-voron-switchwire/), [Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-trident/spare-parts-voron-trident/)
+Categories: [Spare Parts](../../product-category/upgrade-kits/voron/voron-v24/spare-parts-voron-v24/index.html), [Spare Parts](../../product-category/upgrade-kits/voron/voron-switchwire/spare-parts-voron-switchwire/index.html), [Spare Parts](../../product-category/upgrade-kits/voron/voron-trident/spare-parts-voron-trident/index.html)
 Tags: [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [Voron AfterBurner](https://www.bondtech.se/product-tag/voron-afterburner/), [Voron SwitchWire](https://www.bondtech.se/product-tag/voron-switchwire/), [Voron Trident](https://www.bondtech.se/product-tag/voron-trident/), [Voron v2.4](https://www.bondtech.se/product-tag/voron-v2-4/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

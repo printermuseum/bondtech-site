@@ -13,9 +13,9 @@
 
 EAN13: 7350011410057
 SKU: EXT01LGX41005
-Categories: [LGX Lite for Creality](https://www.bondtech.se/product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/), [Voron V0](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v0/), [Voron V2.4](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v24/), [Voron SwitchWire](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-switchwire/), [Voron Trident](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-trident/), [Extruders](https://www.bondtech.se/product-category/extruders/), [LGX Series](https://www.bondtech.se/product-category/extruders/lgx-series/)
+Categories: [LGX Lite for Creality](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/index.html), [Voron V0](../../product-category/upgrade-kits/voron/voron-v0/index.html), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/index.html), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/index.html), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/index.html), [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html)
 Tags: [compact](https://www.bondtech.se/product-tag/compact/), [Extruder](https://www.bondtech.se/product-tag/extruder/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [light](https://www.bondtech.se/product-tag/light/), [V2](https://www.bondtech.se/product-tag/v2/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders
 

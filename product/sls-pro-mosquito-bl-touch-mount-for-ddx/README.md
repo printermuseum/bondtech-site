@@ -17,9 +17,9 @@
 
 EAN13: 7350011411818
 SKU: 10079-61
-Category: [DDX Accessories](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/)
+Category: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
 Tags: [bed levelling sensor](https://www.bondtech.se/product-tag/bed-levelling-sensor/), [BL Touch](https://www.bondtech.se/product-tag/bl-touch/), [CR-10S Pro](https://www.bondtech.se/product-tag/cr-10s-pro/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [mount](https://www.bondtech.se/product-tag/mount/), [SLS](https://www.bondtech.se/product-tag/sls/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

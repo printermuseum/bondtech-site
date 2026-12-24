@@ -17,9 +17,9 @@
 
 EAN13: 7350011416431
 SKU: DB22-002
-Categories: [On Sale](https://www.bondtech.se/product-category/on-sale/), [Bundles](https://www.bondtech.se/product-category/on-sale/bundles/)
+Categories: [On Sale](../../product-category/on-sale/index.html), [Bundles](../../product-category/on-sale/bundles/index.html)
 Tags: [2.85mm](https://www.bondtech.se/product-tag/2-85mm/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Ender-3](https://www.bondtech.se/product-tag/ender-3/), [FREE CHT nozzles](https://www.bondtech.se/product-tag/free-cht-nozzles/), [Magnum Plus](https://www.bondtech.se/product-tag/magnum-plus/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [QR-M](https://www.bondtech.se/product-tag/qr-m/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/), [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../brand/slice-engineering/index.html)
 
 # Free CHT Nozzles | QR-M & Magnum Plus 2.85 | Industrial High Flow Special
 

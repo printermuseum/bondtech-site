@@ -21,8 +21,8 @@
 
 EAN13: 7350011416875
 SKU: GNOZZLE-2
-Categories: [Bambu Lab](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/), [P1P](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/p1p/), [P1S](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/p1s/), [X1](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/x1/), [X1C](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/x1c/), [X1E](https://www.bondtech.se/product-category/upgrade-kits/bambu-lab/x1e/), [Copper Nozzles](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/copper-nozzles/), [Nozzles](https://www.bondtech.se/product-category/nozzles/), [Slice Engineering Nozzles](https://www.bondtech.se/product-category/nozzles/slice-engineering-nozzles/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Categories: [Bambu Lab](../../product-category/upgrade-kits/bambu-lab/index.html), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/index.html), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/index.html), [X1](../../product-category/upgrade-kits/bambu-lab/x1/index.html), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/index.html), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/index.html), [Copper Nozzles](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/copper-nozzles/index.html), [Nozzles](../../product-category/nozzles/index.html), [Slice Engineering Nozzles](../../product-category/nozzles/slice-engineering-nozzles/index.html)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Nozzles
 

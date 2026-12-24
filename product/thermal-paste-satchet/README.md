@@ -9,7 +9,7 @@
 
 EAN13: 7350011411139
 SKU: 14117
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
 Tags: [paste](https://www.bondtech.se/product-tag/paste/), [thermal](https://www.bondtech.se/product-tag/thermal/)
 
 Accessories

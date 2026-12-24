@@ -9,9 +9,9 @@
 
 EAN13: 7350011411450
 SKU: 15090
-Categories: [Spare Parts](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/), [Spare Parts](https://www.bondtech.se/product-category/printheads/spare-parts-printheads/), [For LGX ACE](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/)
+Categories: [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/index.html), [Spare Parts](../../product-category/printheads/spare-parts-printheads/index.html), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/index.html)
 Tags: [aluminum](https://www.bondtech.se/product-tag/aluminum/), [black anodized](https://www.bondtech.se/product-tag/black-anodized/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [heat sink](https://www.bondtech.se/product-tag/heat-sink/), [heatsink](https://www.bondtech.se/product-tag/heatsink/), [LGX](https://www.bondtech.se/product-tag/lgx/), [LGX ACE](https://www.bondtech.se/product-tag/lgx-ace/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Hotends
 

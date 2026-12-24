@@ -16,9 +16,9 @@
 [![Bondtech Heat-break Kit for Prusa Mini - Image 5](../../wp-content/uploads/2020/03/HeatBreak-PrusaMini-ThermalPaste-20210423_100603-3750x2500-1.jpg)](../../wp-content/uploads/2020/03/HeatBreak-PrusaMini-ThermalPaste-20210423_100603-3750x2500-1-scaled.jpg)
 
 SKU: 15067
-Categories: [Mini](https://www.bondtech.se/product-category/upgrade-kits/prusa/mini/), [Prusa](https://www.bondtech.se/product-category/upgrade-kits/prusa/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/)
+Categories: [Mini](../../product-category/upgrade-kits/prusa/mini/index.html), [Prusa](../../product-category/upgrade-kits/prusa/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html)
 Tags: [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/), [Mini](https://www.bondtech.se/product-tag/mini/), [Prusa](https://www.bondtech.se/product-tag/prusa/), [Prusa Mini](https://www.bondtech.se/product-tag/prusa-mini/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

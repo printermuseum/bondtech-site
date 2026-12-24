@@ -21,9 +21,9 @@
 
 EAN13: 7350011417384
 SKU: EXT-KIT-101-01
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Based on LGX](https://www.bondtech.se/product-category/upgrade-kits/lgx/), [LGX for Anycubic](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-for-anycubic/), [Anycubic](https://www.bondtech.se/product-category/upgrade-kits/anycubic/), [Mega-S](https://www.bondtech.se/product-category/upgrade-kits/anycubic/mega-s/), [Mega-X](https://www.bondtech.se/product-category/upgrade-kits/anycubic/mega-x/), [Mega-P(ro)](https://www.bondtech.se/product-category/upgrade-kits/anycubic/mega-pro/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX](../../product-category/upgrade-kits/lgx/index.html), [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html), [Anycubic](../../product-category/upgrade-kits/anycubic/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html)
 Tags: [Anycubic](https://www.bondtech.se/product-tag/anycubic/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Mega-P](https://www.bondtech.se/product-tag/mega-p/), [Mega-Pro](https://www.bondtech.se/product-tag/mega-pro/), [Mega-S](https://www.bondtech.se/product-tag/mega-s/), [Mega-X](https://www.bondtech.se/product-tag/mega-x/), [Shortcut](https://www.bondtech.se/product-tag/shortcut/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

@@ -13,9 +13,9 @@
 
 EAN13: 7350011411634
 SKU: UPG01LG41163
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [LGX for Elegoo](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-for-elegoo/), [Elegoo](https://www.bondtech.se/product-category/upgrade-kits/elegoo/), [Neptune 3 Plus](https://www.bondtech.se/product-category/upgrade-kits/elegoo/neptune-3-plus/), [Neptune 3 Pro](https://www.bondtech.se/product-category/upgrade-kits/elegoo/neptune-3-pro/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX for Elegoo](../../product-category/upgrade-kits/lgx/lgx-for-elegoo/index.html), [Elegoo](../../product-category/upgrade-kits/elegoo/index.html), [Neptune 3 Plus](../../product-category/upgrade-kits/elegoo/neptune-3-plus/index.html), [Neptune 3 Pro](../../product-category/upgrade-kits/elegoo/neptune-3-pro/index.html)
 Tags: [ACE](https://www.bondtech.se/product-tag/ace/), [budget](https://www.bondtech.se/product-tag/budget/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Elegoo](https://www.bondtech.se/product-tag/elegoo/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Neptune 3 Plus](https://www.bondtech.se/product-tag/neptune-3-plus/), [Neptune 3 PRO](https://www.bondtech.se/product-tag/neptune-3-pro/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

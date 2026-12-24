@@ -15,9 +15,9 @@
 
 EAN13: 7350011417391
 SKU: UPG01LG41739
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Elegoo](https://www.bondtech.se/product-category/upgrade-kits/elegoo/), [Neptune 4](https://www.bondtech.se/product-category/upgrade-kits/elegoo/neptune-4/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Elegoo](../../product-category/upgrade-kits/elegoo/index.html), [Neptune 4](../../product-category/upgrade-kits/elegoo/neptune-4/index.html)
 Tags: [ACE](https://www.bondtech.se/product-tag/ace/), [budget](https://www.bondtech.se/product-tag/budget/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Elegoo](https://www.bondtech.se/product-tag/elegoo/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Neptune 3 PRO](https://www.bondtech.se/product-tag/neptune-3-pro/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

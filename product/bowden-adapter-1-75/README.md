@@ -9,8 +9,8 @@
 
 EAN13:
 SKU: BWD-ADP
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/), [Bowden Adapter](https://www.bondtech.se/product-category/accessories/bondtech-accessories/bowden-adapter/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Bowden Adapter](../../product-category/accessories/bondtech-accessories/bowden-adapter/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

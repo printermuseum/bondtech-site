@@ -23,6 +23,7 @@
 - [Surprising Improvement From Simple Maintenance Task - Bondtech](2019/08/07/surprising-improvement-from-simple-maintenance-task/README.md)
 - [Independent Review of DDS for CR-10S on a S5 - Bondtech](2019/08/08/independent-review-of-dds-for-cr-10s-on-a-s5/README.md)
 - [German 3D Printer Manufacturer CR3D Chooses Bondtech](2019/08/28/german-manufacturer-cr3d-chooses-bondtech/README.md)
+- [Mosquito Lands On Prusa i3 MK3S By Bondtech's Hand](2019/08/29/mosquito-lands-on-prusa-i3-mk3s/README.md)
 - [Surfing is faster now, here at Bondtech's new website](2019/09/10/surfing-is-much-faster-here-now/README.md)
 - [A new and improved Bondtech Mini Geared BMG™ extruder is coming.](2019/09/13/the-bmg-is-dead-long-live-the-bmg/README.md)
 - [Bondtech Interviews Ian Pegg aka "Deckingman", CoreXYUVAB's creator](2019/10/06/the-corexyuvab-3d-printer/README.md)
@@ -51,11 +52,15 @@
 
 ## 2021
 
+- [Designer Luminaires Manufacturer Gantri upgrades with Bondtech BMG](2021/01/28/gantri-adopts-bondtech-bmg-extruder-upgrades-at-their-3d-print-farm/README.md)
 - [PTFE To Use With Bondtech Heat Break Upgrade For Prusa Mini? DIY.](2021/03/12/a-diy-solution-for-prusa-mini-ptfe-replacement/README.md)
 - [Download, adjust & 3D print a snap-in 40x40x10 fan shroud for LGX™ FF](2021/03/16/40x40x10-fan-shroud-for-lgx-ff/README.md)
 - [Bondtech shares STEP & STLs of the LGX FF For Prusa Accessories Set](2021/04/08/stl-step-models-bondtech-lgx-ff-for-prusa-accessories-set/README.md)
 - [Bondtech shares models and instructions to install the LGX on a CR-6 SE](2021/05/17/how-to-install-a-lgx-on-the-cr-6-se/README.md)
+- [Bondtech shares STL models - 5015 fan shroud & mount for LGX Shortcut](2021/06/09/free-5015-fan-shroud-for-lgx-ff/README.md)
 - [Latest Prusa Mini firmware 4.3.3 RC supports Bondtech extruders](2021/09/10/no-more-difficulty-with-bondtech-on-prusa-mini/README.md)
+- [Bondtech CHT ® High Flow Coated Brass Nozzles Releases](2021/09/30/the-bondtech-cht-nozzles-are-available-now/README.md)
+- [Save On Shipping Costs - Buy Bondtech CHT ® nozzles in your region](2021/10/15/where-can-you-buy-bondtech-cht/README.md)
 - [Bondtech extends extruder range with ultra compact feeder LGX® Lite](2021/10/27/ultra-compact-bondtech-large-gears-extruder/README.md)
 - [Bondtech Black Weekend 2021 Covers Extruders, Upgrade Kits & Nozzles](2021/11/24/bondtech-black-weekend-is-back/README.md)
 - [A Setup For The Bondtech LGX Lite On Voron V0.1 by Olof Ogland](2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/README.md)
@@ -63,19 +68,83 @@
 ## 2022
 
 - [Install a LGX Lite on Creality CR-6 SE, CR-6 Max, and CR-10 Smart](2022/03/07/how-to-install-the-lgx-lite-on-creality-strain-gauge-carriages/README.md)
+- [How to choose the right nozzle size, material and type for your 3D prints](2022/03/29/how-to-choose-a-nozzle/README.md)
+- [Bondtech Shares The Arrow For Creality With The Community](2022/09/27/make-your-own-lgx-lite-arrow-set/README.md)
 
 ## 2023
 
+- [The Success Story of How We Improved Our Main Gear](2023/01/26/how-we-improved-our-plastic-main-gear/README.md)
+- [How to properly tighten a Bondtech CHT BiMetal ™ nozzle](2023/01/27/how-to-properly-tighten-a-bimetal-cht-nozzle/README.md)
+- [Know more about the Bondtech CHT BiMetal ™ nozzles](2023/02/24/the-bondtech-cht-bimetal-nozzles/README.md)
 - [Bondtech Shipping - Fast, cheaper, more options - Bondtech](2023/03/03/bondtech-shipping-fast-cheaper-more-options/README.md)
 - [The rise of the BMG Reverse Integrated Drive Gear Assembly](2023/03/09/turning-lemons-into-lemonade-chapter-two/README.md)
+- [Bondtech Team Finishes Tough Viking Obstacle Course](2023/04/24/bondtech-team-does-tough-viking-gothenburg/README.md)
+- [Bondtech releases large gears' Industrial Dual Drive Technology](2023/09/29/industrial-dual-drive-technology/README.md)
+
+## 2024
+
+- [The power of Core Heating Technology's Bondtech CHT ® nozzle](2024/03/04/unleashing-core-heating-technology-cht-in-3d-printing-a-game-changer-for-all-scales/README.md)
+- [Bondtech to exhibit at 3D Meetup 2024 the latest upgrade kits](2024/03/11/bondtech-3d-meetup-2024/README.md)
+- [Beat our spinning top. Win prizes: Design & Engineering contest.](2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/README.md)
+
+## 2025
+
+- [DX, as in Bondtech INDX, what does it stands for?](2025/04/04/what-dx-means-in-bondtech-indx/README.md)
+- [IN, as in Bondtech INDX, what does it stands for?](2025/04/25/what-in-means-in-bondtech-indx/README.md)
+- [Understanding US Import Tariffs and EU's Value Added Tax](2025/09/02/why-extra-costs-may-apply-to-your-order/README.md)
+- [The Next Generation of Tool Changing is Coming](2025/09/26/good-things-take-time/README.md)
+- [Lower Prices in EUR, SEK. Lower costs in GBP, CHF, NOK and DKK.](2025/10/08/new-currency-exchange-policy/README.md)
+
+## 2026
+
+- [All Duties Included at Checkout for US Customers - Bondtech](2026/01/23/all-duties-included-at-checkout-for-us-customers/README.md)
+- [INDX - Hardened Nozzles Update - Bondtech](2026/07/29/indx-hardened-nozzles-update/README.md)
+
+## about-the-lgx-large-gears-extruder
+
+- [The LGX Extruder Features Bondtech's New Dual Drive Technology](about-the-lgx-large-gears-extruder/README.md)
+
+## affiliate-reset-password
+
+- [Affiliate Reset Password - Bondtech](affiliate-reset-password/README.md)
+
+## author
+
+- [Extruders, Nozzles and Upgrade Kits for FDM 3D Printers   Bondtech](author/martin/README.md)
+- [Extruders, Nozzles and Upgrade Kits for FDM 3D Printers   Bondtech](author/nunobondtech-se/README.md)
+
+## black-week
+
+- [Black Week 2026 - Bondtech](black-week/README.md)
+
+## bondtech-ddx-direct-drive-extruder-for-creality
+
+- [Meet the Bondtech DDX Direct Drive eXtruder for Creality Ecosystem](bondtech-ddx-direct-drive-extruder-for-creality/README.md)
 
 ## bondtech-faq
 
 - [Bondtech FAQ - Bondtech](bondtech-faq/README.md)
 
+## brand
+
+- [3Dsolex Archives - Bondtech](brand/3dsolex/README.md)
+- [Bondtech Archives - Bondtech](brand/bondtech/README.md)
+- [Delta Archives - Bondtech](brand/delta/README.md)
+- [LDO Archives - Bondtech](brand/ldo/README.md)
+- [Slice Engineering Archives - Bondtech](brand/slice-engineering/README.md)
+
+## comparisons
+
+- [Comparisons - Bondtech](comparisons/README.md)
+
+## contact
+
+- [Contact Bondtech for support or to send us a message](contact/README.md)
+
 ## customer-service
 
 - [Find the most Frequently Asked Questions here - Bondtech FAQ](customer-service/faq/README.md)
+- [Customer Service - Support Center for Bondtech Customers and Users](customer-service/README.md)
 
 ## customer-support
 
@@ -86,7 +155,9 @@
 
 ## en
 
+- [Contact Bondtech for support or to send us a message](en/contact/README.md)
 - [Find the most Frequently Asked Questions here - Bondtech FAQ](en/customer-service/faq/README.md)
+- [Troubleshooting Bondtech extruders and Upgrade Kits setup and operation](en/customer-service/troubleshooting/README.md)
 - [Bondtech Firmware Updates For Bondtech Extruders](en/knowledge-base/firmware-updates-for-bondtech-extruders/README.md)
 - [Bondtech Firmware Updates For Creality 3D Printers](en/knowledge-base/firmware-updates-for-creality3d/README.md)
 - [Bondtech Firmware Variation Updates For Prusa 3D Printers](en/knowledge-base/firmware-updates-for-prusa-i3/README.md)
@@ -117,7 +188,9 @@
 - [Bondtech Presents Slice Engineering's Mosquito Magnum Hotend](en/product/mosquito-magnum/README.md)
 - [High Temperature Thermistor 450°C for Mosquito Hotends](en/product/mosquito-thermistor/README.md)
 - [Bondtech Brass 17 Teeth Motor Gear](en/product/motor-gear/README.md)
+- [Nema17 25mm Stepper Motor 18mm O-Shaft - Bondtech](en/product/nema-17-motor-slim-power-ldo-42sth25-1404mac-0-9-degree/README.md)
 - [Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft - Bondtech](en/product/nema17-geared-stepper/README.md)
+- [Nema17 22mm Stepper Motor 18mm D-Shaft - Bondtech](en/product/nema17-pancake-stepper-22mm/README.md)
 - [Nema17 25mm Stepper Motor 18mm O-Shaft - Bondtech](en/product/nema17-pancake-stepper-25mm/README.md)
 - [Bondtech Upgrade Kit for Prusa i3 MK2.5 & MK3](en/product/prusa-i3-mk2-5-mk3-extruder-upgrade/README.md)
 - [Bondtech Upgrade Kit - BMG Extruder - Prusa i3 MK3S+/MK3S & MK2.5S](en/product/prusa-i3-mk3s-extruder-upgrade/README.md)
@@ -132,27 +205,334 @@
 
 ## home
 
+- [Want to know how can we be small and lead?](home/about-us/bondtech-team/README.md)
+- [Looking for more smart, devoted & hard working people to join Bondtech](home/about-us/careers-at-bondtech/README.md)
+- [About Bondtech, The Dual Drive Extruder Manufacturer](home/about-us/README.md)
+- [Become a Bondtech Sales Partner or a OEM Partner](home/become-a-reseller-or-oem/README.md)
+- [OEM Partner Application - Bondtech](home/become-a-reseller-or-oem/oem-application/README.md)
+- [Sales Partner Application - Bondtech](home/become-a-reseller-or-oem/reseller-application/README.md)
+- [Bondtech Technology Blog - Events](home/bondtech-blog/events/README.md)
+- [Bondtech Technology Blog](home/bondtech-blog/README.md)
+- [Bondtech Technology Blog - Learn](home/bondtech-blog/learn/README.md)
+- [Bondtech Technology Blog - News](home/bondtech-blog/news/README.md)
 - [Bondtech Technology Blog - Products](home/bondtech-blog/products/README.md)
+- [Bondtech Technology Blog - Sharing](home/bondtech-blog/sharing/README.md)
+- [Sign-up To Bondtech's Newsletter And Stay Updated On The Latest](home/bondtech-blog/sign-up-to-bondtech-newsletter/README.md)
+- [Bondtech Technology Blog - Success Stories](home/bondtech-blog/stories/README.md)
+- [Pack of 4 Bondtech CHT BiMetal™ Coated MK8 Nozzles](home/tech/bondtech-cht-bimetal/README.md)
+- [Bondtech CHT - Core Heating Technology - Bondtech](home/tech/bondtech-cht/README.md)
+- [Dual Drive Technology Gen2 - Mini Drive Gears - Bondtech](home/tech/dual-drive-technology-gen2/README.md)
+- [Dual Drive Technology Gen3 - Large Drive Gears - Bondtech](home/tech/dual-drive-technology-gen3/README.md)
+- [Bondtech's Original Dual Drive Technology For Filament Extruders](home/tech/dual-drive-technology/README.md)
+- [Full Steel Drive Train - Bondtech](home/tech/full-steel-drive-train/README.md)
+- [We've been innovating in the 3D printing industry from the start](home/tech/README.md)
+- [INtroducing the INDX, INduction Dynamic eXtruder & Automatic Tool Changer](home/tech/induction-dynamic-extruder-automatic-tool-changer/README.md)
 - [Bondtech's Integrated Drive Gear Assembly for DDX Extruders](home/tech/integrated-drive-gear-assembly/README.md)
+- [Pre-tension Lever - Bondtech](home/tech/pre-tension-lever/README.md)
+- [Quick Release - Bondtech](home/tech/quick-release/README.md)
+- [Shortcut Toolheads - Short Filament Path - Bondtech](home/tech/shortcut-toolheads/README.md)
+- [Bondtech Technology is trusted by so many amazing partners](home/trusted-by-makers/README.md)
+- [Why should you use Bondtech solutions for filament 3D printers](home/why-bondtech/README.md)
+
+## Home
+
+- [Extruders, Nozzles and Upgrade Kits for FDM 3D Printers   Bondtech](HOME.md)
+
+## indx-by-bondtech
+
+- [INDX By Bondtech - tool-changer solution for multimaterial 3D printing](indx-by-bondtech/README.md)
+- [INDX By Bondtech - tool-changer solution for multimaterial 3D printing](indx-by-bondtech/pre-order/README.md)
+
+## intranet
+
+- [How to increase hotends' melt capacity using 3 key nozzle features](intranet/white-paper-max-flow-rate/README.md)
 
 ## knowledge-base
 
+- [Tweaking Prusa i3 With Bondtech Mosquito Upgrade To Use Ninjaflex - Bondtech](knowledge-base/bondtech-how-to-ninjaflex-on-prusa-i3/README.md)
+- [Sharing Bondtech Terms And Names For Easier Customer Support](knowledge-base/bondtech-terms-and-names/README.md)
 - [Bondtech Firmware Updates For Bondtech Extruders](knowledge-base/firmware-updates-for-bondtech-extruders/README.md)
 - [Bondtech Firmware Updates For Creality 3D Printers](knowledge-base/firmware-updates-for-creality3d/README.md)
 - [Extended list of firmware update options for Creality 3D printers using DDX](knowledge-base/firmware-updates-for-creality3d/using-ddx/README.md)
 - [Bondtech Firmware Variation Updates For Prusa 3D Printers](knowledge-base/firmware-updates-for-prusa-i3/README.md)
 - [Bondtech Firmware Updates For Ultimaker 3D Printers](knowledge-base/firmware-updates-for-ultimaker/README.md)
 - [Bondtech Firmware Updates For Wanhao 3D Printers](knowledge-base/firmware-updates-for-wanhao/README.md)
+- [Bondtech's Knowledge Base For Customer eXperience Improvement](knowledge-base/README.md)
+- [Simple Measures To Prevent 3D Printing Issues From Happening](knowledge-base/simple-measures-to-prevent-3d-printing-issues/README.md)
 
 ## news
 
 - [Bondtech's Blog with News, Product launches, Tips and Tricks, and more](news/README.md)
 
+## online-print-job-calculator
+
+- [Calculate 3D Print Speed and Flow depending on Extrusion Width & Height](online-print-job-calculator/README.md)
+
+## patents
+
+- [Patents - Bondtech](patents/README.md)
+
 ## product-category
 
+- [Bowden Adapter - Bondtech](product-category/accessories/bondtech-accessories/bowden-adapter/README.md)
+- [Multiple Stepper Motor And Adapter Cable Standards](product-category/accessories/bondtech-accessories/cables/README.md)
+- [Drivegears - Bondtech](product-category/accessories/bondtech-accessories/drivegears/README.md)
+- [Fans - Bondtech](product-category/accessories/bondtech-accessories/fans-bondtech-accessories/README.md)
 - [Filament Guides - Bondtech](product-category/accessories/bondtech-accessories/filament-guides/README.md)
+- [For LGX Lite - Bondtech](product-category/accessories/bondtech-accessories/for-lgx-lite/README.md)
+- [For LGX - Bondtech](product-category/accessories/bondtech-accessories/for-lgx-pro/README.md)
+- [Bondtech Accessories for OEM & Open Source filament extruders](product-category/accessories/bondtech-accessories/for-oem-open-source-projects/README.md)
+- [Bondtech HeatLink is a product range of plug&play heaters and thermistors](product-category/accessories/bondtech-accessories/heatlink/README.md)
+- [Heatsink - Bondtech](product-category/accessories/bondtech-accessories/heatsink/README.md)
+- [Bondtech accessories for extruders, hotends & upgrade kits for 3D printers](product-category/accessories/bondtech-accessories/README.md)
+- [Motors - Bondtech](product-category/accessories/bondtech-accessories/motors/README.md)
+- [Mounts - Bondtech](product-category/accessories/bondtech-accessories/mounts/README.md)
+- [PTFE Tube - Bondtech](product-category/accessories/bondtech-accessories/ptfe-tube/README.md)
+- [Thread Inserts - Bondtech](product-category/accessories/bondtech-accessories/thread-inserts/README.md)
+- [Bondtech and Slice Engineering accessories for extruders and hotends](product-category/accessories/README.md)
+- [Slice Engineering Heater Cartridges For 3D Printers](product-category/accessories/se-accessories/heaters/README.md)
+- [Original Slice Engineering accessories for Mako, Copperhead & Mosquito hotends](product-category/accessories/se-accessories/README.md)
+- [Slice Engineering Temperature Sensor Cartridges for 3D Printers](product-category/accessories/se-accessories/temperature-sensors/README.md)
+- [DDX Series - Bondtech](product-category/extruders/bmg-series/ddx-type/README.md)
+- [BMG Series - Bondtech](product-category/extruders/bmg-series/README.md)
+- [DDG Series - Bondtech](product-category/extruders/ddg-series/README.md)
+- [Bondtech Dual Drive extruders QR, DDG, V2, BMG, BMG-X2, & LGX (Lite)](product-category/extruders/README.md)
+- [LGX Large Gears eXtruders, Bondtech new Dual Drive Technology](product-category/extruders/lgx-series/README.md)
+- [Pro Metal - Bondtech](product-category/extruders/lgx-series/pro-metal/README.md)
+- [Pro - Bondtech](product-category/extruders/lgx-series/pro/README.md)
+- [QR Series - Bondtech](product-category/extruders/qr-series/README.md)
+- [AA and BB nozzle swap print-cores from 3D Solex for Ultimaker 3D printers](product-category/hotends/3dsolex-print-cores/README.md)
+- [Hotends for LGX extruder developed by Bondtech and Slice Engineering](product-category/hotends/bondtech-and-slice/README.md)
+- [LGX ACE hotends co-developed by Bondtech and Slice Engineering](product-category/hotends/bondtech-and-slice/lgx-ace/README.md)
+- [Spare Parts - Bondtech](product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/README.md)
+- [LGX Shortcut hotends co-developed by Bondtech and Slice Engineering](product-category/hotends/bondtech-and-slice/lgx-shortcut/README.md)
+- [Spare Parts - Bondtech](product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/README.md)
+- [LGX SK - Bondtech](product-category/hotends/bondtech-and-slice/lgx-sk/README.md)
+- [Spare Parts - Bondtech](product-category/hotends/bondtech-and-slice/lgx-sk/spare-parts-lgx-sk/README.md)
+- [Hotends from Slice Engineering and Bondtech plus 3D Solex Print Cores](product-category/hotends/README.md)
+- [Hot-block, heat-breaks and heat-sinks to make Copperhead hotends](product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/README.md)
+- [Modular construction Copperhead hotends from Slice Engineering for 3D printers](product-category/hotends/slice-engineering-hotends/copperhead/README.md)
+- [Bi-metallic hotends and other related items from Slice Engineering](product-category/hotends/slice-engineering-hotends/README.md)
+- [Mosquito Magnum+ the high performance hotends for serious users](product-category/hotends/slice-engineering-hotends/magnum-plus/README.md)
+- [Heaters, sensors, fans and other complements for Mosquito Magnum+ hotends](product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/README.md)
+- [Slice Engineering Mako Hotend for Bambu Lab's P1 and X1 series](product-category/hotends/slice-engineering-hotends/mako/README.md)
+- [Mosquito hotends from Slice Engineering give 3D printers top performance](product-category/hotends/slice-engineering-hotends/mosquito/README.md)
+- [Heaters, sensors, fans and other complements for Mosquito hotends](product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/README.md)
+- [Accessories - Bondtech](product-category/indx/accessories-indx/README.md)
+- [Development Kit - Bondtech](product-category/indx/development-kit/README.md)
+- [INDX - Bondtech](product-category/indx/README.md)
+- [Merchandising - Bondtech](product-category/indx/merchandising-indx/README.md)
+- [Spare Parts - Bondtech](product-category/indx/spare-parts-indx/README.md)
+- [Tools - Bondtech](product-category/indx/tools/README.md)
+- [For E3D V6 - Bondtech](product-category/nozzles/3d-solex-nozzles/for-e3d-v6/README.md)
+- [For Hardcore - Bondtech](product-category/nozzles/3d-solex-nozzles/for-hardcore/README.md)
+- [For Olsson Block - Bondtech](product-category/nozzles/3d-solex-nozzles/for-olsson-block/README.md)
+- [For Raise3D Pro2 - Bondtech](product-category/nozzles/3d-solex-nozzles/for-raise3d-pro2/README.md)
+- [For UltiMaker S3 - Bondtech](product-category/nozzles/3d-solex-nozzles/for-ultimaker-s3/README.md)
+- [For UltiMaker 2 Extended+ - Bondtech](product-category/nozzles/3d-solex-nozzles/for-um-2-extended-plus/README.md)
+- [For UltiMaker S5 - Bondtech](product-category/nozzles/3d-solex-nozzles/for-um-s5/README.md)
+- [For UltiMaker 2+ - Bondtech](product-category/nozzles/3d-solex-nozzles/for-um2-plus/README.md)
+- [For UltiMaker 2 - Bondtech](product-category/nozzles/3d-solex-nozzles/for-um2/README.md)
+- [For UltiMaker 3 Extended - Bondtech](product-category/nozzles/3d-solex-nozzles/for-um3-extended/README.md)
+- [For UltiMaker 3 - Bondtech](product-category/nozzles/3d-solex-nozzles/for-um3/README.md)
+- [For V3 Matchless Block - Bondtech](product-category/nozzles/3d-solex-nozzles/for-v3-matchless-block/README.md)
+- [Everlast, Matchless and Hardcore nozzles from 3DSolex](product-category/nozzles/3d-solex-nozzles/README.md)
+- [Bondtech BiMetal CHT nozzles for flow gains with abrasive filament](product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/README.md)
+- [Bondtech CHT Nozzles for flow gains with non-abrasive filaments](product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/README.md)
+- [Bondtech CHT ® Nozzles for high flow applications and strong parts](product-category/nozzles/bondtech-nozzles/bondtech-cht/README.md)
+- [Rep-Rap M6 - Bondtech](product-category/nozzles/bondtech-nozzles/brass-nozzles/brass-rep-rap-m6/README.md)
+- [Creality Max/Pro - Bondtech](product-category/nozzles/bondtech-nozzles/brass-nozzles/creality-max-pro/README.md)
+- [Ultra-precision Bondtech Brass nozzles for 3D printers](product-category/nozzles/bondtech-nozzles/brass-nozzles/README.md)
+- [MK8 - Bondtech](product-category/nozzles/bondtech-nozzles/brass-nozzles/mk8/README.md)
+- [Rep-Rap M6 - Bondtech](product-category/nozzles/bondtech-nozzles/coated-nozzles/coated-rep-rap-m6/README.md)
+- [Creality Max/Pro - Bondtech](product-category/nozzles/bondtech-nozzles/coated-nozzles/creality-max-pro-2/README.md)
+- [Ultra-precision Bondtech Nickel coated Brass nozzles for 3D printers](product-category/nozzles/bondtech-nozzles/coated-nozzles/README.md)
+- [MK8 - Bondtech](product-category/nozzles/bondtech-nozzles/coated-nozzles/mk8-2/README.md)
+- [Ultra-precision Bondtech Brass, Coated and Bi-Metal nozzles for 3D printers](product-category/nozzles/bondtech-nozzles/README.md)
+- [Nozzles made by Bondtech, Slice Engineering and 3D Solex](product-category/nozzles/README.md)
+- [Vanadium (steel) and BridgeMaster (copper) nozzles by Slice Engineering](product-category/nozzles/slice-engineering-nozzles/README.md)
+- [Bundles - Bondtech](product-category/on-sale/bundles/README.md)
+- [Find here Bondtech Specials and Legacy Store products](product-category/on-sale/README.md)
+- [Bondtech and Slice Engineering Accessories Legacy Store](product-category/on-sale/legacy-store/accessories-legacy-store/README.md)
+- [Bondtech and Slice Engineering Legacy Store Special Offers](product-category/on-sale/legacy-store/README.md)
+- [Bondtech and Slice Engineering Spare Parts Legacy Store](product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md)
+- [Bondtech Upgrade Kits for 3D printers Legacy Store](product-category/on-sale/legacy-store/upgrade-kits-legacy-store/README.md)
+- [Nozzle Packs - Bondtech](product-category/on-sale/nozzle-packs/README.md)
+- [Printheads featuring Bondtech extruders and Slice's hotend technology](product-category/printheads/README.md)
+- [Bondtech LGX eXtruder & ACE hotends based toolheads](product-category/printheads/lgx-ace-printheads/README.md)
+- [Bondtech LGX eXtruder & Shortcut hotends based toolheads](product-category/printheads/lgx-shortcut-printheads/README.md)
+- [Spare Parts - Bondtech](product-category/printheads/spare-parts-printheads/README.md)
+- [Bearings - Bondtech](product-category/spare-parts/bondtech-spare-parts/bearing/README.md)
+- [Fans - Bondtech](product-category/spare-parts/bondtech-spare-parts/fans/README.md)
+- [For DDS (Direct Drive System) - Bondtech](product-category/spare-parts/bondtech-spare-parts/for-dds/README.md)
+- [For DDX - Bondtech](product-category/spare-parts/bondtech-spare-parts/for-ddx/README.md)
+- [For LGX ACE - Bondtech](product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/README.md)
+- [For LGX Shortcut - Bondtech](product-category/spare-parts/bondtech-spare-parts/for-lgx-shortcut/README.md)
+- [For LGX SK - Bondtech](product-category/spare-parts/bondtech-spare-parts/for-lgx-sk/README.md)
+- [For LGX - Bondtech](product-category/spare-parts/bondtech-spare-parts/for-lgx/README.md)
+- [For Prusa Upgrade Kits - Bondtech](product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/README.md)
+- [Bondtech spare parts for dual drive extruders and 3D printer upgrade kits](product-category/spare-parts/bondtech-spare-parts/README.md)
+- [Motor Gear - Bondtech](product-category/spare-parts/bondtech-spare-parts/motor-gear/README.md)
+- [Push-Fit Connectors - Bondtech](product-category/spare-parts/bondtech-spare-parts/push-fit-connectors/README.md)
+- [Set Screws - Bondtech](product-category/spare-parts/bondtech-spare-parts/set-screws/README.md)
 - [Shaft Assembly - Bondtech](product-category/spare-parts/bondtech-spare-parts/shaft-assembly/README.md)
+- [Shafts - Bondtech](product-category/spare-parts/bondtech-spare-parts/shafts/README.md)
 - [Thumbscrew Assembly - Bondtech](product-category/spare-parts/bondtech-spare-parts/thumbscrew-assembly/README.md)
+- [Bondtech and Slice Engineering spare parts for extruders and hotends](product-category/spare-parts/README.md)
+- [Original Slice Engineering spare parts for Copperhead / Mosquito hotends](product-category/spare-parts/se-spare-parts/README.md)
+- [Bundles - Bondtech](product-category/specials/bundles/README.md)
+- [Find here Bondtech Specials and Legacy Store products](product-category/specials/README.md)
+- [Bondtech and Slice Engineering Legacy Store Special Offers](product-category/specials/legacy-store/README.md)
+- [Nozzle Packs - Bondtech](product-category/specials/nozzle-packs/README.md)
+- [Chiron - Bondtech](product-category/upgrade-kits/anycubic/chiron/README.md)
+- [Bondtech Upgrade Kits for Anycubic](product-category/upgrade-kits/anycubic/README.md)
+- [Bondtech Upgrade Kits for Anycubic Kobra Max](product-category/upgrade-kits/anycubic/kobra-max/README.md)
+- [Bondtech Upgrade Kits for Anycubic Kobra Plus](product-category/upgrade-kits/anycubic/kobra-plus/README.md)
+- [Bondtech Upgrade Kits for Anycubic Kobra 3D printers](product-category/upgrade-kits/anycubic/kobra/README.md)
+- [Mega-P(ro) - Bondtech](product-category/upgrade-kits/anycubic/mega-pro/README.md)
+- [Mega-S - Bondtech](product-category/upgrade-kits/anycubic/mega-s/README.md)
+- [Mega-X - Bondtech](product-category/upgrade-kits/anycubic/mega-x/README.md)
+- [Bondtech Upgrade Kits for Anycubic Vyper 3D printers](product-category/upgrade-kits/anycubic/vyper/README.md)
+- [List of Bondtech upgrade Kits for Artillery Genius](product-category/upgrade-kits/artillery/genius/README.md)
+- [Bondtech Upgrade Kits for Artillery](product-category/upgrade-kits/artillery/README.md)
+- [SideWinder X1 - Bondtech](product-category/upgrade-kits/artillery/sidewinder-x1/README.md)
+- [SideWinder X2 - Bondtech](product-category/upgrade-kits/artillery/sidewinder-x2/README.md)
+- [Extruder, hotend and accessories to upgrade Artillery SideWinder to use 2.85mm](product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/README.md)
+- [Bondtech and Slice Engineering Upgrade Kits for Bambu Lab](product-category/upgrade-kits/bambu-lab/README.md)
+- [List of Bondtech upgrade Kits for Bambu Lab P1P 3D printers](product-category/upgrade-kits/bambu-lab/p1p/README.md)
+- [List of Bondtech upgrade Kits for Bambu Lab P1S 3D printers](product-category/upgrade-kits/bambu-lab/p1s/README.md)
+- [List of Bondtech upgrade Kits for Bambu Lab X1 3D printers](product-category/upgrade-kits/bambu-lab/x1/README.md)
+- [List of Bondtech upgrade Kits for Bambu Lab X1C 3D printers](product-category/upgrade-kits/bambu-lab/x1c/README.md)
+- [List of Bondtech upgrade Kits for Bambu Lab X1E 3D printers](product-category/upgrade-kits/bambu-lab/x1e/README.md)
+- [Bondtech extruder upgrade kits for BCN3D Epsilon 3D printers](product-category/upgrade-kits/bcn3d/epsilon/README.md)
+- [Bondtech upgrade kits with Dual Drive extruders for BCN3D 3D printers](product-category/upgrade-kits/bcn3d/README.md)
+- [Bondtech extruder upgrade kits for BCN3D Sigma 3D printers](product-category/upgrade-kits/bcn3d/sigma/README.md)
+- [CR-10 Max - Bondtech](product-category/upgrade-kits/creality3d/cr-10-max/README.md)
+- [CR-10 S4 - Bondtech](product-category/upgrade-kits/creality3d/cr-10-s4/README.md)
+- [CR-10 S5 - Bondtech](product-category/upgrade-kits/creality3d/cr-10-s5/README.md)
+- [CR-10 Smart Pro - Bondtech](product-category/upgrade-kits/creality3d/cr-10-smart-pro/README.md)
+- [CR-10 Smart - Bondtech](product-category/upgrade-kits/creality3d/cr-10-smart/README.md)
+- [CR-10 - Bondtech](product-category/upgrade-kits/creality3d/cr-10/README.md)
+- [CR-10S Pro V2 - Bondtech](product-category/upgrade-kits/creality3d/cr-10s-pro-v2/README.md)
+- [CR-10S Pro - Bondtech](product-category/upgrade-kits/creality3d/cr-10s-pro/README.md)
+- [CR-10S - Bondtech](product-category/upgrade-kits/creality3d/cr-10s/README.md)
+- [CR-6 - Bondtech](product-category/upgrade-kits/creality3d/cr-6/README.md)
+- [CR-10 V2 - Bondtech](product-category/upgrade-kits/creality3d/cr10-v2/README.md)
+- [Accessories for Bondtech DDX Direct Drive eXtruder](product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/README.md)
+- [DDX Elements - Bondtech](product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/README.md)
+- [Brass Nozzles - Bondtech](product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/brass-nozzles-2/README.md)
+- [Coated Brass Nozzles - Bondtech](product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/coated-brass-nozzles/README.md)
+- [Copper Nozzles - Bondtech](product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/copper-nozzles/README.md)
+- [DDX Nozzles - Bondtech](product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/README.md)
+- [Vanadium Nozzles - Bondtech](product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/vanadium-nozzles/README.md)
+- [Bondtech DDX Direct Drive eXtruder for Creality Phase 1 Upgrade Kits](product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/README.md)
+- [Bondtech DDX Direct Drive eXtruder for Creality Phase 2 Upgrade Kits](product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-2/README.md)
+- [Bondtech DDX Direct Drive eXtruder for Creality Phase 3 Upgrade Kits](product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/README.md)
+- [Bondtech DDX Direct Drive eXtruder for Creality Phase 4 Upgrade Kits](product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/README.md)
+- [Bondtech DDX Direct Drive eXtruder upgrade kits for Creality 3D printers](product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/README.md)
+- [Ender-3 Pro - Bondtech](product-category/upgrade-kits/creality3d/ender-3-pro/README.md)
+- [Ender-3 S1 Pro - Bondtech](product-category/upgrade-kits/creality3d/ender-3-s1-pro/README.md)
+- [Ender-3 S1 - Bondtech](product-category/upgrade-kits/creality3d/ender-3-s1/README.md)
+- [Ender-3 V2 - Bondtech](product-category/upgrade-kits/creality3d/ender-3-v2/README.md)
+- [Ender-3 - Bondtech](product-category/upgrade-kits/creality3d/ender-3/README.md)
+- [Ender-5 Plus - Bondtech](product-category/upgrade-kits/creality3d/ender-5-plus/README.md)
+- [Ender-5 Pro - Bondtech](product-category/upgrade-kits/creality3d/ender-5-pro/README.md)
+- [Ender-5 - Bondtech](product-category/upgrade-kits/creality3d/ender-5/README.md)
+- [Ender-6 - Bondtech](product-category/upgrade-kits/creality3d/ender-6/README.md)
+- [Extruder Upgrade Kits based on the LGX Lite for Creality Ender-7](product-category/upgrade-kits/creality3d/ender-7/README.md)
+- [Bondtech Upgrade Kits For Creality3D 3D Printers](product-category/upgrade-kits/creality3d/README.md)
+- [Bondtech Upgrade Kits for Creality K1 and K1C 3D printers](product-category/upgrade-kits/creality3d/k1-and-k1c/README.md)
+- [Bondtech Upgrade Kits for Creality K1 Max 3D printers](product-category/upgrade-kits/creality3d/k1-max/README.md)
+- [Accessories and elements of the LGX SK toolhead for Creality](product-category/upgrade-kits/creality3d/lgx-sk-creality3d/accessories-elements/README.md)
+- [Upgrade Kits for Creality based on the Bondtech LGX SK toolhead](product-category/upgrade-kits/creality3d/lgx-sk-creality3d/README.md)
+- [Spare or replacement parts for the LGX SK toolhead for Creality](product-category/upgrade-kits/creality3d/lgx-sk-creality3d/spare-parts-lgx-sk-creality3d/README.md)
+- [Bondtech Upgrade Kits For Elegoo FDM / FFF 3D Printers](product-category/upgrade-kits/elegoo/README.md)
+- [Extruder Upgrade Kits based on the LGX ACE for Elegoo Neptune 3 Plus](product-category/upgrade-kits/elegoo/neptune-3-plus/README.md)
+- [Extruder Upgrade Kits based on the LGX ACE for Elegoo Neptune 3 Pro](product-category/upgrade-kits/elegoo/neptune-3-pro/README.md)
+- [Spare Parts - Bondtech](product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/README.md)
+- [Bondtech LGX Lite Pro Upgrade Kits for Elegoo Neptune 4 3D printers](product-category/upgrade-kits/elegoo/neptune-4/README.md)
+- [Creator Pro - Bondtech](product-category/upgrade-kits/flashforge/creator-pro/README.md)
+- [Bondtech upgrade kits with Dual Drive extruders for Flashforge 3D printers](product-category/upgrade-kits/flashforge/README.md)
+- [Extrusion Upgrade Kits based on Bondtech Dual Drive Extruders](product-category/upgrade-kits/README.md)
+- [Bondtech Upgrade Kit For Intamsys High Temperature 3D Printers](product-category/upgrade-kits/intamsys/README.md)
+- [Upgrade Kits based on the LGX Lite eXtruder](product-category/upgrade-kits/lgx-lite/README.md)
+- [LGX Lite for Anycubic - Bondtech](product-category/upgrade-kits/lgx-lite/lgx-lite-for-anycubic/README.md)
+- [Accessories for the Bondtech Upgrade Kits to use with Creality 3D](product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/README.md)
+- [Upgrade Kits based on LGX Lite for Creality3D](product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/README.md)
+- [Accessories for the Bondtech Upgrade Kits to use with Voron V0](product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/README.md)
+- [Bondtech Upgrade Kits for Voron based on the LGX Lite extruder](product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/README.md)
+- [Spare parts for Upgrade Kits to use the LGX Lite on the Voron V0](product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/README.md)
+- [Upgrade Kits based on the Bondtech LGX Large Gears eXtruder](product-category/upgrade-kits/lgx/README.md)
+- [Accessories for upgrade kits based on Bondtech LGX Large Gears eXtruder](product-category/upgrade-kits/lgx/lgx-accessories/README.md)
+- [Upgrade Kits for Anycubic based on Bondtech LGX Large Gears eXtruder](product-category/upgrade-kits/lgx/lgx-for-anycubic/README.md)
+- [Upgrade Kits for Artillery based on Bondtech LGX Large Gears eXtruder](product-category/upgrade-kits/lgx/lgx-for-artillery/README.md)
+- [Upgrade Kits for Creality based on the Bondtech LGX eXtruder](product-category/upgrade-kits/lgx/lgx-for-creality/README.md)
+- [LGX for Elegoo - Bondtech](product-category/upgrade-kits/lgx/lgx-for-elegoo/README.md)
+- [Upgrade Kits for Prusa based on Bondtech LGX Large Gears eXtruder](product-category/upgrade-kits/lgx/lgx-for-prusa/README.md)
+- [Spare parts for upgrade kits based on Bondtech LGX Large Gears eXtruder](product-category/upgrade-kits/lgx/lgx-spare-parts/README.md)
+- [Bondtech upgrade kits with Dual Drive extruders for Makerbot 3D printers](product-category/upgrade-kits/makerbot/README.md)
+- [Replicator 2 - Bondtech](product-category/upgrade-kits/makerbot/replicator-2/README.md)
+- [Replicator 2X - Bondtech](product-category/upgrade-kits/makerbot/replicator-2x/README.md)
+- [i3 MK2 - Bondtech](product-category/upgrade-kits/prusa/i3-mk2/README.md)
+- [i3 MK2.5 - Bondtech](product-category/upgrade-kits/prusa/i3-mk25/README.md)
+- [i3 MK2.5S - Bondtech](product-category/upgrade-kits/prusa/i3-mk25s/README.md)
+- [i3 MK2S - Bondtech](product-category/upgrade-kits/prusa/i3-mk2s/README.md)
+- [i3 MK3 - Bondtech](product-category/upgrade-kits/prusa/i3-mk3/README.md)
+- [i3 MK3S Plus - Bondtech](product-category/upgrade-kits/prusa/i3-mk3s-plus/README.md)
+- [i3 MK3S - Bondtech](product-category/upgrade-kits/prusa/i3-mk3s/README.md)
+- [Bondtech upgrade kits with BMG or LGX extruders for Prusa 3D printers](product-category/upgrade-kits/prusa/README.md)
+- [All the Bondtech Extruders and Upgrade Kits for Prusa Mini](product-category/upgrade-kits/prusa/mini/README.md)
+- [E2 - Bondtech](product-category/upgrade-kits/raise3d/e2/README.md)
+- [Bondtech upgrade kits with Dual Drive extruders for Raise3D 3D printers](product-category/upgrade-kits/raise3d/README.md)
+- [N1 - Bondtech](product-category/upgrade-kits/raise3d/n1/README.md)
+- [N2+ - Bondtech](product-category/upgrade-kits/raise3d/n2-plus/README.md)
+- [N2 - Bondtech](product-category/upgrade-kits/raise3d/n2/README.md)
+- [Pro2+ - Bondtech](product-category/upgrade-kits/raise3d/pro2-plus/README.md)
+- [Pro2 - Bondtech](product-category/upgrade-kits/raise3d/pro2/README.md)
+- [Bondtech upgrade kits with Dual Drive extruders for Tevo 3D printers](product-category/upgrade-kits/tevo/README.md)
+- [Tornado - Bondtech](product-category/upgrade-kits/tevo/tornado/README.md)
+- [Extruder Upgrades for Tronxy 3D D01 PLUS GUARD V2](product-category/upgrade-kits/tronxy/d01-plus-guard-v2/README.md)
+- [Extruder upgrade for Tronxy 3D Gemini IDEX S](product-category/upgrade-kits/tronxy/gemini-idex-s/README.md)
+- [Extruder upgrade for Tronxy 3D Gemini IDEX XS 3D printers](product-category/upgrade-kits/tronxy/gemini-idex-xs/README.md)
+- [Tronxy - Bondtech](product-category/upgrade-kits/tronxy/README.md)
+- [Extruder upgrade for Tronxy 3D VEHO 1000 3D printers](product-category/upgrade-kits/tronxy/veho-1000/README.md)
+- [Extruder upgrade for Tronxy 3D VEHO 600 3D printers](product-category/upgrade-kits/tronxy/veho-600/README.md)
+- [Extruder upgrade for Tronxy 3D VEHO 800 3D printers](product-category/upgrade-kits/tronxy/veho-800/README.md)
+- [Extruder upgrade for Tronxy 3D XY-3 Pro V2 3D printers](product-category/upgrade-kits/tronxy/xy-3-pro-v2/README.md)
+- [Bondtech Upgrade Kits for UltiMaker 2+ Extended 3D printers](product-category/upgrade-kits/ultimaker/2-extended-plus/README.md)
+- [2 Extended - Bondtech](product-category/upgrade-kits/ultimaker/2-extended/README.md)
+- [2 Go - Bondtech](product-category/upgrade-kits/ultimaker/2-go/README.md)
+- [Bondtech Upgrade Kits for UltiMaker 2+ 3D printers](product-category/upgrade-kits/ultimaker/2-plus/README.md)
+- [2 - Bondtech](product-category/upgrade-kits/ultimaker/2/README.md)
+- [Bondtech Upgrade Kits for UltiMaker 3 Extended](product-category/upgrade-kits/ultimaker/3-extended/README.md)
+- [Bondtech Upgrade Kits for UltiMaker 3 3D printers](product-category/upgrade-kits/ultimaker/3/README.md)
+- [Bondtech upgrade kits with Dual Drive extruders for Ultimaker 3D printers](product-category/upgrade-kits/ultimaker/README.md)
+- [Bondtech Upgrade Kits for UltiMaker S3](product-category/upgrade-kits/ultimaker/s3/README.md)
+- [Bondtech Upgrade Kits for UltiMaker S5](product-category/upgrade-kits/ultimaker/s5/README.md)
+- [Bondtech Upgrade Kits for UltiMaker S7](product-category/upgrade-kits/ultimaker/s7/README.md)
+- [Bondtech Upgrade Kits for Voron 3D printers](product-category/upgrade-kits/voron/README.md)
+- [Accessory Kits for Bondtech LGX Lite StealthBurner Upgrade Kits for Voron SwitchWire](product-category/upgrade-kits/voron/voron-switchwire/accessory-kits-voron-switchwire/README.md)
+- [Housing Sets for Bondtech LGX Lite StealthBurner Upgrade Kits for Voron SwitchWire](product-category/upgrade-kits/voron/voron-switchwire/housing-sets-voron-switchwire/README.md)
+- [Bondtech Upgrade Kits for Voron SwitchWire](product-category/upgrade-kits/voron/voron-switchwire/README.md)
+- [Spare Parts for Bondtech LGX Lite StealthBurner Upgrade Kits for Voron SwitchWire](product-category/upgrade-kits/voron/voron-switchwire/spare-parts-voron-switchwire/README.md)
+- [Accessory Kits for Bondtech StealthBurner Upgrade Kits for Voron Trident](product-category/upgrade-kits/voron/voron-trident/accessory-kits-voron-trident/README.md)
+- [Housing Sets for Bondtech LGX Lite StealthBurner Upgrade Kits for Voron Trident](product-category/upgrade-kits/voron/voron-trident/housing-sets-voron-trident/README.md)
+- [Bondtech LGX Lite StealthBurner Upgrade Kits for Voron Trident](product-category/upgrade-kits/voron/voron-trident/README.md)
+- [Spare Parts for Bondtech LGX Lite StealthBurner Upgrade Kits for Voron Trident](product-category/upgrade-kits/voron/voron-trident/spare-parts-voron-trident/README.md)
+- [Accessories for Bondtech LGX Lite eXtruder on Voron V0.2 3D printers](product-category/upgrade-kits/voron/voron-v0-2/accessories-voron-v0-2/README.md)
+- [Bondtech Upgrade Kits based on the LGX Lite for Voron V0.2 3D printers](product-category/upgrade-kits/voron/voron-v0-2/README.md)
+- [Spare parts for Bondtech LGX Lite eXtruder on Voron V0.2 3D printers](product-category/upgrade-kits/voron/voron-v0-2/spare-parts-voron-v0-2/README.md)
+- [List of Upgrade Kits based on the Bondtech LGX Lite for Voron V0](product-category/upgrade-kits/voron/voron-v0/README.md)
+- [List of Accessories for the Mini After LGX Lite Upgrade Kit for Voron](product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/README.md)
+- [List of Spare Parts for the Mini After LGX Lite Upgrade Kit for Voron](product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-spare-parts/README.md)
+- [Accessory Kits for Bondtech LGX Lite StealthBurner Upgrade Kits for Voron v2.4](product-category/upgrade-kits/voron/voron-v24/accessory-kits-voron-v24/README.md)
+- [Housing Sets for Bondtech LGX Lite StealthBurner Upgrade Kits for Voron v2.4](product-category/upgrade-kits/voron/voron-v24/housing-sets-voron-v24/README.md)
+- [Bondtech Upgrade Kits for Voron v2.4](product-category/upgrade-kits/voron/voron-v24/README.md)
+- [Spare Parts for Bondtech LGX Lite StealthBurner Upgrade Kits for Voron v2.4](product-category/upgrade-kits/voron/voron-v24/spare-parts-voron-v24/README.md)
+- [D6 - Bondtech](product-category/upgrade-kits/wanhao/d6/README.md)
+- [D9 - Bondtech](product-category/upgrade-kits/wanhao/d9/README.md)
+- [i3 - Bondtech](product-category/upgrade-kits/wanhao/i3/README.md)
+- [Bondtech upgrade kits with Dual Drive extruders for Wanhao 3D printers](product-category/upgrade-kits/wanhao/README.md)
 
 ## product-tag
 
@@ -353,6 +733,7 @@
 - [INDX Passive Tool Front   Bondtech](product/indx-passive-tool-front/README.md)
 - [Build Custom Docking with the INDX Tool Dock Hardware Kit.](product/indx-tool-dock-hardware-accessories/README.md)
 - [Secure Tool Parking with the INDX Tool Dock 1515 Series](product/indx-tool-holder-2020/README.md)
+- [IDGA for DDX eXtruder for Creality and BMG-HT for FunMat HT](product/integrated-drive-gear-assembly/README.md)
 - [Bondtech JST-XH4 to JST-XH6 Sleeved Stepper Motor Cable](product/jst-xh4-sleeved/README.md)
 - [JST-XH4 - Bondtech](product/jst-xh4/README.md)
 - [Round Nema14 1.8 Degrees Pancake 20mm Stepper Motor](product/ldo-nema14-round-20mm-pancake-motor/README.md)
@@ -643,6 +1024,7 @@
 - [Hardened and Tempered Vanadium HSS Nozzles by Slice Engineering](product/vanadium-nozzle/README.md)
 - [Bondtech Upgrade Kit for Wanhao D6 Based on BMG Extruder](product/wanhao-d6-kit/README.md)
 - [Wanhao D9 Kit - Bondtech](product/wanhao-d9-kit/README.md)
+- [i3 - Bondtech](product/wanhao-i3-extruder/README.md)
 - [Bondtech Spare Z-Belt Tensioner for Creality K1 K1C and K1 Max](product/z-belt-tensioner/README.md)
 
 ## products
@@ -655,8 +1037,61 @@
 - [Software and Other Resources](resources/software-and-other-resources/README.md)
 - [STEP Models - Bondtech](resources/step-models/README.md)
 
+## shop
+
+- [Imprint - Bondtech](shop/imprint/README.md)
+- [Shop - Bondtech](shop/README.md)
+- [Privacy policy - Bondtech](shop/privacy-policy/README.md)
+- [Quick Order Page](shop/quick-order-page/README.md)
+- [Terms & Conditions - Bondtech](shop/terms-conditions/README.md)
+- [Bondtech's World Wide Sales Network](shop/where-to-buy/README.md)
+- [Whistleblower Program - Bondtech](shop/whistleblower-program/README.md)
+
+## stl-models
+
+- [STL Models - Bondtech](stl-models/README.md)
+
 ## tag
 
+- [3.9.0 - Bondtech](tag/3-9-0/README.md)
+- [3d printing community - Bondtech](tag/3d-printing-community/README.md)
+- [Bondtech - Bondtech](tag/bondtech/README.md)
+- [CR-10 Smart - Bondtech](tag/cr-10-smart/README.md)
+- [CR-6 Max - Bondtech](tag/cr-6-max/README.md)
+- [CR-6 SE - Bondtech](tag/cr-6-se/README.md)
+- [Creality - Bondtech](tag/creality/README.md)
+- [Creality3D - Bondtech](tag/creality3d/README.md)
+- [DaveR - Bondtech](tag/daver/README.md)
+- [Direct Extruder - Bondtech](tag/direct-extruder/README.md)
 - [download - Bondtech](tag/download/README.md)
 - [Firmware - Bondtech](tag/firmware/README.md)
+- [free download - Bondtech](tag/free-download/README.md)
+- [How To - Bondtech](tag/how-to-2/README.md)
 - [How To Setup - Bondtech](tag/how-to-setup/README.md)
+- [JosAr - Bondtech](tag/josar/README.md)
+- [LGX Lite - Bondtech](tag/lgx-lite/README.md)
+- [LGX - Bondtech](tag/lgx/README.md)
+- [Main Gear Assembly - Bondtech](tag/main-gear-assembly/README.md)
+- [models - Bondtech](tag/models/README.md)
+- [Nemgrea - Bondtech](tag/nemgrea/README.md)
+- [Olof Ogland - Bondtech](tag/olof-ogland/README.md)
+- [Open Source - Bondtech](tag/open-source/README.md)
+- [Prusa - Bondtech](tag/prusa/README.md)
+- [STL - Bondtech](tag/stl/README.md)
+- [Upgrade Kit - Bondtech](tag/upgrade-kit/README.md)
+- [Voron V0.1 - Bondtech](tag/voron-v0-1/README.md)
+
+## team
+
+- [Bondtech Technology Blog - Team](team/README.md)
+
+## topics
+
+- [Bondtech - Bondtech](topics/bondtech-articles/README.md)
+- [LEARN - Bondtech](topics/learn/README.md)
+- [NEWS - Bondtech](topics/news/README.md)
+- [SHARING - Bondtech](topics/sharing/README.md)
+
+## troubleshooting
+
+- [Troubleshooting Bondtech extruders and Upgrade Kits setup and operation](troubleshooting/README.md)

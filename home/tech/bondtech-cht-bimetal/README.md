@@ -1,0 +1,688 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://www.bondtech.se/home/tech/bondtech-cht-bimetal/ from 2026-12-24. Text and pictures belong to Bondtech AB.
+
+# Pack of 4 Bondtech CHT BiMetal™ Coated MK8 Nozzles
+
+[**Filter**](#product-sidebar)
+
+ON SALE
+
+[![Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-4-pack_3750x3750_3750x2500.jpg)](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)
+
+[![Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack - Image 2](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1.jpg)](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg)
+
+[![Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack - Image 3](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-100_cht-bimetal-mk8-coated-nozzle_3750x2500.jpg)](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-100_cht-bimetal-mk8-coated-nozzle_3750x2500-scaled.jpg)
+
+[![Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack - Image 4](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-80_cht-bimetal-mk8-coated-nozzle_3750x2500.jpg)](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-80_cht-bimetal-mk8-coated-nozzle_3750x2500-scaled.jpg)
+
+[![Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack - Image 5](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-60_cht-bimetal-mk8-coated-nozzle_3750x2500.jpg)](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-60_cht-bimetal-mk8-coated-nozzle_3750x2500-scaled.jpg)
+
+[![Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack - Image 6](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-40_cht-bimetal-mk8-coated-nozzle_3750x2500.jpg)](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-40_cht-bimetal-mk8-coated-nozzle_3750x2500-scaled.jpg)
+
+EAN13: 7350011416288
+SKU: 600-A-CHT-MK8-175-T
+Categories: [Nozzle Packs](../../../product-category/on-sale/nozzle-packs/index.html), [Nozzles](../../../product-category/nozzles/index.html), [For Abrasive Materials](../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/index.html)
+Tags: [abrasive materials](https://www.bondtech.se/product-tag/abrasive-materials/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bondtech CHT](https://www.bondtech.se/product-tag/bondtech-cht/), [BQ](https://www.bondtech.se/product-tag/bq/), [coated](https://www.bondtech.se/product-tag/coated/), [Copper](https://www.bondtech.se/product-tag/copper/), [Creality](https://www.bondtech.se/product-tag/creality/), [Makerbot](https://www.bondtech.se/product-tag/makerbot/), [MK8](https://www.bondtech.se/product-tag/mk8/), [Nickel](https://www.bondtech.se/product-tag/nickel/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [vanadium steel](https://www.bondtech.se/product-tag/vanadium-steel/)
+Brand: [Bondtech](../../../brand/bondtech/index.html)
+
+Nozzles
+
+# Pack of 4 Bondtech CHT BiMetal™ Coated MK8 Nozzles
+
+* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-mk8-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle 5 pack")
+* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack")
+
+All nozzles in this Bondtech CHT BiMetal ™ MK8 nozzle pack **increase the melting capacity** of your hotend, to **build faster** and to **save your time**. They also **improve the layer adhesion** of your 3D prints to create **stronger parts**. Important to notice these nozzles are **resistant to particle or fiber loaded abrasive materials**.
+Find the compatibility list and product alerts tabs below.
+
+**Features:**
+
+* **Copper body**;
+* **Hardened Steel inserts**;
+* **Nickel Coating**;
+* **1 unit per pack**;
+* Available sizes : 0.40, 0.60, 0.80, and 1.0mm;
+* **Optimized** for 1.75mm filament;
+* **Compatible with** 2.85mm filament.
+* Requires 6mm wrench
+
+> **Buy the Pack, Save 10%**
+
+**Price:**
+
+~~$159.60~~ Original price was: $159.60.$143.64Current price is: $143.64.
+
+Only 18 left in stock (can be backordered)
+
+Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack quantity
+
+### You may need
+
+* [![Slice Engineering Thermal Paste](../../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../../../product/mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
+  From: $4.99
+
+  [Select options](../../../product/mosquito-boron-nitride-paste/index.html)
+  This product has multiple variants. The options may be chosen on the product page
+* [![Torque Wrench 1,5 Nm](../../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../../../product/torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
+  $29.99
+* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../../../product/plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+  $14.99
+
+[Choose Currency / Country](#accordion-item-choose-currency-/-country)
+
+**Select Currency**
+
+* Euro
+* Swedish krona
+* United States (US) dollar
+
+**Select Country**
+
+* Afghanistan
+* Åland Islands
+* Albania
+* Algeria
+* American Samoa
+* Andorra
+* Angola
+* Anguilla
+* Antarctica
+* Antigua and Barbuda
+* Argentina
+* Armenia
+* Aruba
+* Australia
+* Austria
+* Azerbaijan
+* Bahamas
+* Bahrain
+* Bangladesh
+* Barbados
+* Belarus
+* Belau
+* Belgium
+* Belize
+* Benin
+* Bermuda
+* Bhutan
+* Bolivia
+* Bonaire, Saint Eustatius and Saba
+* Bosnia and Herzegovina
+* Botswana
+* Bouvet Island
+* Brazil
+* British Indian Ocean Territory
+* Brunei
+* Bulgaria
+* Burkina Faso
+* Burundi
+* Cambodia
+* Cameroon
+* Canada
+* Cape Verde
+* Cayman Islands
+* Central African Republic
+* Chad
+* Chile
+* China
+* Christmas Island
+* Cocos (Keeling) Islands
+* Colombia
+* Comoros
+* Congo (Brazzaville)
+* Congo (Kinshasa)
+* Cook Islands
+* Costa Rica
+* Croatia
+* Cuba
+* Curaçao
+* Cyprus
+* Czech Republic
+* Denmark
+* Djibouti
+* Dominica
+* Dominican Republic
+* Ecuador
+* Egypt
+* El Salvador
+* Equatorial Guinea
+* Eritrea
+* Estonia
+* Eswatini
+* Ethiopia
+* Falkland Islands
+* Faroe Islands
+* Fiji
+* Finland
+* France
+* French Guiana
+* French Polynesia
+* French Southern Territories
+* Gabon
+* Gambia
+* Georgia
+* Germany
+* Ghana
+* Gibraltar
+* Greece
+* Greenland
+* Grenada
+* Guadeloupe
+* Guam
+* Guatemala
+* Guernsey
+* Guinea
+* Guinea-Bissau
+* Guyana
+* Haiti
+* Heard Island and McDonald Islands
+* Honduras
+* Hong Kong
+* Hungary
+* Iceland
+* India
+* Indonesia
+* Iran
+* Iraq
+* Ireland
+* Isle of Man
+* Israel
+* Italy
+* Ivory Coast
+* Jamaica
+* Japan
+* Jersey
+* Jordan
+* Kazakhstan
+* Kenya
+* Kiribati
+* Kuwait
+* Kyrgyzstan
+* Laos
+* Latvia
+* Lebanon
+* Lesotho
+* Liberia
+* Libya
+* Liechtenstein
+* Lithuania
+* Luxembourg
+* Macao
+* Madagascar
+* Malawi
+* Malaysia
+* Maldives
+* Mali
+* Malta
+* Marshall Islands
+* Martinique
+* Mauritania
+* Mauritius
+* Mayotte
+* Mexico
+* Micronesia
+* Moldova
+* Monaco
+* Mongolia
+* Montenegro
+* Montserrat
+* Morocco
+* Mozambique
+* Myanmar
+* Namibia
+* Nauru
+* Nepal
+* Netherlands
+* New Caledonia
+* New Zealand
+* Nicaragua
+* Niger
+* Nigeria
+* Niue
+* Norfolk Island
+* North Korea
+* North Macedonia
+* Northern Mariana Islands
+* Norway
+* Oman
+* Pakistan
+* Palestinian Territory
+* Panama
+* Papua New Guinea
+* Paraguay
+* Peru
+* Philippines
+* Pitcairn
+* Poland
+* Portugal
+* Puerto Rico
+* Qatar
+* Reunion
+* Romania
+* Russia
+* Rwanda
+* São Tomé and Príncipe
+* Saint Barthélemy
+* Saint Helena
+* Saint Kitts and Nevis
+* Saint Lucia
+* Saint Martin (Dutch part)
+* Saint Martin (French part)
+* Saint Pierre and Miquelon
+* Saint Vincent and the Grenadines
+* Samoa
+* San Marino
+* Saudi Arabia
+* Senegal
+* Serbia
+* Seychelles
+* Sierra Leone
+* Singapore
+* Slovakia
+* Slovenia
+* Solomon Islands
+* Somalia
+* South Africa
+* South Georgia/Sandwich Islands
+* South Korea
+* South Sudan
+* Spain
+* Sri Lanka
+* Sudan
+* Suriname
+* Svalbard and Jan Mayen
+* Sweden
+* Switzerland
+* Syria
+* Taiwan
+* Tajikistan
+* Tanzania
+* Thailand
+* Timor-Leste
+* Togo
+* Tokelau
+* Tonga
+* Trinidad and Tobago
+* Tunisia
+* Türkiye
+* Turkmenistan
+* Turks and Caicos Islands
+* Tuvalu
+* Uganda
+* Ukraine
+* United Arab Emirates
+* United Kingdom (UK)
+* United States (US)
+* United States (US) Minor Outlying Islands
+* Uruguay
+* Uzbekistan
+* Vanuatu
+* Vatican
+* Venezuela
+* Vietnam
+* Virgin Islands (British)
+* Virgin Islands (US)
+* Wallis and Futuna
+* Western Sahara
+* Yemen
+* Zambia
+* Zimbabwe
+
+[Description](#accordion-item-description)
+
+![](../../../wp-content/uploads/2021/09/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_1920x1080.jpg)
+
+#### Core Heating Technology is patented.
+
+In Europe : Registration number: [EP3445568A1](https://worldwide.espacenet.com/patent/search/family/058772617/publication/EP3445568A1?q=pn%3DEP3445568A1 "CHT nozzles patent") : Publication Date: 2021-12-01
+In the U.S. : Registration Number : [US11712847B2](https://worldwide.espacenet.com/patent/search/family/058772617/publication/US11712847B2?q=pn%3DUS11712847B2 "CHT nozzles patent") : Publication Date: 2023-08-01
+
+Nozzles for 3D printers made of metal with at least **one or a multitude of holes to increase the standard circular surface area of the heating walls**.
+
+#### Bondtech CHT BiMetal ™ MK8 Coated Nozzle Advantages
+
+* Abrasive-resistant to work with Carbon and Glass fiber composite materials;* Higher melt capacity by increasing the surface area of the heating walls* Flow Rate gains between 25 and **65%*** Competitive price/performance price* Machined with ultra-precision* Copper body and Hardened Steel inserts nozzle with Nickel coated surface* Follows nozzle standard:
+              + MK8 (M6×1×5×13)* **May be used with 1.75 or 2.85mm hotends.**
+
+Flow Rate gains may vary. Results depend on the hardware, materials and print settings used.
+
+[Additional information](#accordion-item-additional_information)
+
+|  |  |
+| --- | --- |
+| Freight Weight | 13.3 g |
+| Dimensions | 3.5 × 3.5 × 1.5 cm |
+| Nozzle size | 0.40, 0.60, 0.80, 1.00 |
+
+[Product ALERTS](#accordion-item-product-alerts)
+
+## Product ALERTS
+
+> #### ALERT : Avoid Cold Bondtech CHT BiMetal MK8 Nozzles Change
+>
+> Heat up the heat block up to 280C, or at least above 250C, before removing or tightening any Bondtech CHT BiMetal nozzle. **Use at most 1.5 Nm torque**.
+
+[Technical Data Sheet](#accordion-item-technical-data-sheet)
+
+## Technical Data Sheet
+
+[![](../../../wp-content/uploads/2023/08/PDF_file_icon.svg)](../../../downloads/TDS/Bondtech_600-A-CHT-MK8-175-XX.pdf)
+
+[Click the icon to download this **T**echnical **D**ata **S**heet](../../../downloads/TDS/Bondtech_600-A-CHT-MK8-175-XX.pdf)
+
+[Compatibility List](#accordion-item-compatibility-list)
+
+## Compatibility List
+
+This Bondtech CHT nozzle fits the following hotends/blocks:
+
+* bq Hephestos
+* Hephestos 2
+* bq Prusa i3 Hephestos
+* bq Witbox
+* bq Witbox 2
+* Craftbot family
+* Creality CR-10
+* Creality CR-10-S4
+* Creality CR-10-S5
+* Creality CR-10S
+* Creality Ender 2
+* Creality Ender 3 Pro
+* Creality CR-20 Pro
+* Creality Ender 5
+* Creality CR-10 V2
+* Creality CR-6 SE
+* Creality CR-10 Smart
+* Creality Spider HT hotend (v2)
+* Creality Spider HT & HF hotend (v3)
+* Creality Spider Ceramic hotend (v4)
+* MakerBot Replicator
+* MakerBot Replicator 2
+* MakerBot Replicator 2X
+* Tevo Tornado
+
+[Product Videos](#accordion-item-product-videos)
+
+## Product Videos
+
+**Standard Nozzle vs. Bondtech CHT®**
+
+[Video](https://www.youtube.com/embed/MfmNLdmHa7U)
+
+Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this video.
+
+[Reviews (0)](#accordion-item-reviews)
+
+### You may need
+
+* [![Slice Engineering Thermal Paste](../../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../../../product/mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
+  From: $4.99
+
+  [Select options](../../../product/mosquito-boron-nitride-paste/index.html)
+  This product has multiple variants. The options may be chosen on the product page
+* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../../../product/plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+  $14.99
+* [![Torque Wrench 1,5 Nm](../../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../../../product/torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
+  $29.99
+
+---
+
+Currency
+
+* Euro
+* Swedish krona
+* United States (US) dollar
+
+Tax/VAT
+
+* Afghanistan
+* Åland Islands
+* Albania
+* Algeria
+* American Samoa
+* Andorra
+* Angola
+* Anguilla
+* Antarctica
+* Antigua and Barbuda
+* Argentina
+* Armenia
+* Aruba
+* Australia
+* Austria
+* Azerbaijan
+* Bahamas
+* Bahrain
+* Bangladesh
+* Barbados
+* Belarus
+* Belau
+* Belgium
+* Belize
+* Benin
+* Bermuda
+* Bhutan
+* Bolivia
+* Bonaire, Saint Eustatius and Saba
+* Bosnia and Herzegovina
+* Botswana
+* Bouvet Island
+* Brazil
+* British Indian Ocean Territory
+* Brunei
+* Bulgaria
+* Burkina Faso
+* Burundi
+* Cambodia
+* Cameroon
+* Canada
+* Cape Verde
+* Cayman Islands
+* Central African Republic
+* Chad
+* Chile
+* China
+* Christmas Island
+* Cocos (Keeling) Islands
+* Colombia
+* Comoros
+* Congo (Brazzaville)
+* Congo (Kinshasa)
+* Cook Islands
+* Costa Rica
+* Croatia
+* Cuba
+* Curaçao
+* Cyprus
+* Czech Republic
+* Denmark
+* Djibouti
+* Dominica
+* Dominican Republic
+* Ecuador
+* Egypt
+* El Salvador
+* Equatorial Guinea
+* Eritrea
+* Estonia
+* Eswatini
+* Ethiopia
+* Falkland Islands
+* Faroe Islands
+* Fiji
+* Finland
+* France
+* French Guiana
+* French Polynesia
+* French Southern Territories
+* Gabon
+* Gambia
+* Georgia
+* Germany
+* Ghana
+* Gibraltar
+* Greece
+* Greenland
+* Grenada
+* Guadeloupe
+* Guam
+* Guatemala
+* Guernsey
+* Guinea
+* Guinea-Bissau
+* Guyana
+* Haiti
+* Heard Island and McDonald Islands
+* Honduras
+* Hong Kong
+* Hungary
+* Iceland
+* India
+* Indonesia
+* Iran
+* Iraq
+* Ireland
+* Isle of Man
+* Israel
+* Italy
+* Ivory Coast
+* Jamaica
+* Japan
+* Jersey
+* Jordan
+* Kazakhstan
+* Kenya
+* Kiribati
+* Kuwait
+* Kyrgyzstan
+* Laos
+* Latvia
+* Lebanon
+* Lesotho
+* Liberia
+* Libya
+* Liechtenstein
+* Lithuania
+* Luxembourg
+* Macao
+* Madagascar
+* Malawi
+* Malaysia
+* Maldives
+* Mali
+* Malta
+* Marshall Islands
+* Martinique
+* Mauritania
+* Mauritius
+* Mayotte
+* Mexico
+* Micronesia
+* Moldova
+* Monaco
+* Mongolia
+* Montenegro
+* Montserrat
+* Morocco
+* Mozambique
+* Myanmar
+* Namibia
+* Nauru
+* Nepal
+* Netherlands
+* New Caledonia
+* New Zealand
+* Nicaragua
+* Niger
+* Nigeria
+* Niue
+* Norfolk Island
+* North Korea
+* North Macedonia
+* Northern Mariana Islands
+* Norway
+* Oman
+* Pakistan
+* Palestinian Territory
+* Panama
+* Papua New Guinea
+* Paraguay
+* Peru
+* Philippines
+* Pitcairn
+* Poland
+* Portugal
+* Puerto Rico
+* Qatar
+* Reunion
+* Romania
+* Russia
+* Rwanda
+* São Tomé and Príncipe
+* Saint Barthélemy
+* Saint Helena
+* Saint Kitts and Nevis
+* Saint Lucia
+* Saint Martin (Dutch part)
+* Saint Martin (French part)
+* Saint Pierre and Miquelon
+* Saint Vincent and the Grenadines
+* Samoa
+* San Marino
+* Saudi Arabia
+* Senegal
+* Serbia
+* Seychelles
+* Sierra Leone
+* Singapore
+* Slovakia
+* Slovenia
+* Solomon Islands
+* Somalia
+* South Africa
+* South Georgia/Sandwich Islands
+* South Korea
+* South Sudan
+* Spain
+* Sri Lanka
+* Sudan
+* Suriname
+* Svalbard and Jan Mayen
+* Sweden
+* Switzerland
+* Syria
+* Taiwan
+* Tajikistan
+* Tanzania
+* Thailand
+* Timor-Leste
+* Togo
+* Tokelau
+* Tonga
+* Trinidad and Tobago
+* Tunisia
+* Türkiye
+* Turkmenistan
+* Turks and Caicos Islands
+* Tuvalu
+* Uganda
+* Ukraine
+* United Arab Emirates
+* United Kingdom (UK)
+* United States (US)
+* United States (US) Minor Outlying Islands
+* Uruguay
+* Uzbekistan
+* Vanuatu
+* Vatican
+* Venezuela
+* Vietnam
+* Virgin Islands (British)
+* Virgin Islands (US)
+* Wallis and Futuna
+* Western Sahara
+* Yemen
+* Zambia
+* Zimbabwe
+
+Prices excl. tax

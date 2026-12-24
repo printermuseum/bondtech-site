@@ -23,9 +23,9 @@
 
 EAN13:
 SKU: EXT\_UNI\_QR
-Categories: [Extruders](https://www.bondtech.se/product-category/extruders/), [QR Series](https://www.bondtech.se/product-category/extruders/qr-series/)
+Categories: [Extruders](../../product-category/extruders/index.html), [QR Series](../../product-category/extruders/qr-series/index.html)
 Tags: [1:5.18 gearing ratio](https://www.bondtech.se/product-tag/15-18-gearing-ratio/), [8.0mm drive gears](https://www.bondtech.se/product-tag/8-0mm-drive-gears/), [high push force](https://www.bondtech.se/product-tag/high-push-force/), [quick release](https://www.bondtech.se/product-tag/quick-release/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders
 

@@ -13,9 +13,9 @@
 
 EAN13: 7350011415618
 SKU: EXT-LGX-MG
-Categories: [Extruders](https://www.bondtech.se/product-category/extruders/), [LGX Series](https://www.bondtech.se/product-category/extruders/lgx-series/)
+Categories: [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html)
 Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [Bowden extruder](https://www.bondtech.se/product-tag/bowden-extruder/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [steel drive train](https://www.bondtech.se/product-tag/steel-drive-train/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders
 
@@ -335,7 +335,7 @@ The Bondtech **LGX®** Large Gears eXtruder With Steel Drive Train is a filament
 * Multiple mounting hole patterns, for easy and flexible setup;
 * A small step for a greener Future, craft boxes without bleaching & no coating.
 
-#### You can read more about the new features by [clicking here](https://www.bondtech.se/about-the-lgx-large-gears-extruder/).
+#### You can read more about the new features by [clicking here](../../about-the-lgx-large-gears-extruder/index.html).
 
 ##### 3D Printed Housing using PA12
 

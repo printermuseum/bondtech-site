@@ -17,9 +17,9 @@
 
 EAN13: 7350011416448
 SKU: DB22-003
-Categories: [On Sale](https://www.bondtech.se/product-category/on-sale/), [Bundles](https://www.bondtech.se/product-category/on-sale/bundles/)
+Categories: [On Sale](../../product-category/on-sale/index.html), [Bundles](../../product-category/on-sale/bundles/index.html)
 Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [BMG-M](https://www.bondtech.se/product-tag/bmg-m/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [FREE CHT nozzles](https://www.bondtech.se/product-tag/free-cht-nozzles/), [Magnum+](https://www.bondtech.se/product-tag/magnum/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/), [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../brand/slice-engineering/index.html)
 
 # Free CHT Nozzles | BMG-M & Mosquito Magnum | High Flow Special
 

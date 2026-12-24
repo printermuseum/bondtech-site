@@ -23,9 +23,9 @@
 
 EAN13: 7350011417544
 SKU: NOZ01CHT417
-Categories: [Neptune 4](https://www.bondtech.se/product-category/upgrade-kits/elegoo/neptune-4/), [Nozzles](https://www.bondtech.se/product-category/nozzles/), [Bondtech Nozzles](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/), [Bondtech CHT](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/), [For Non-Abrasive Materials](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/)
+Categories: [Neptune 4](../../product-category/upgrade-kits/elegoo/neptune-4/index.html), [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bondtech CHT](https://www.bondtech.se/product-tag/bondtech-cht/), [coated](https://www.bondtech.se/product-tag/coated/), [Elegoo](https://www.bondtech.se/product-tag/elegoo/), [Neptune 4 Max](https://www.bondtech.se/product-tag/neptune-4-max/), [Neptune 4 Plus](https://www.bondtech.se/product-tag/neptune-4-plus/), [Nickel](https://www.bondtech.se/product-tag/nickel/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Nozzles
 

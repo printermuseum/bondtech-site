@@ -10,7 +10,7 @@
 SKU: 99-1
 Category: [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
 Tags: [pre-printed parts](https://www.bondtech.se/product-tag/pre-printed-parts/), [print service](https://www.bondtech.se/product-tag/print-service/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # Special Service to Supply Bondtech Customers with Setup Required Parts
 

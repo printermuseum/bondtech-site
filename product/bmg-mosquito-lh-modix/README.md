@@ -10,7 +10,7 @@
 SKU: EXT-BMG-M-LH-MODIX
 Category: [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
 Tags: [BMG](https://www.bondtech.se/product-tag/bmg/), [Bondtech Mini Geared](https://www.bondtech.se/product-tag/bondtech-mini-geared/), [bowden](https://www.bondtech.se/product-tag/bowden/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [Extruder](https://www.bondtech.se/product-tag/extruder/), [feeder](https://www.bondtech.se/product-tag/feeder/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # BMG Mosquito LH Modix
 

@@ -9,9 +9,9 @@
 
 EAN13: 7350011410255
 SKU: ACC01NYC41025
-Categories: [Vyper](https://www.bondtech.se/product-category/upgrade-kits/anycubic/vyper/), [Kobra Plus](https://www.bondtech.se/product-category/upgrade-kits/anycubic/kobra-plus/), [Kobra Max](https://www.bondtech.se/product-category/upgrade-kits/anycubic/kobra-max/), [Accessories](https://www.bondtech.se/product-category/accessories/), [For LGX Lite](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-lgx-lite/)
+Categories: [Vyper](../../product-category/upgrade-kits/anycubic/vyper/index.html), [Kobra Plus](../../product-category/upgrade-kits/anycubic/kobra-plus/index.html), [Kobra Max](../../product-category/upgrade-kits/anycubic/kobra-max/index.html), [Accessories](../../product-category/accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
 Tags: [Anycubic](https://www.bondtech.se/product-tag/anycubic/), [kobra max](https://www.bondtech.se/product-tag/kobra-max/), [Kobra Plus](https://www.bondtech.se/product-tag/kobra-plus/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [light](https://www.bondtech.se/product-tag/light/), [mounting set](https://www.bondtech.se/product-tag/mounting-set/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/), [V2](https://www.bondtech.se/product-tag/v2/), [Vyper](https://www.bondtech.se/product-tag/vyper/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # Accessories to Install LGX Lite V2 & PRO on Anycubic Vyper, Kobra Max and Kobra Plus
 

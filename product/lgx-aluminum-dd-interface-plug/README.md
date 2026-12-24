@@ -19,9 +19,9 @@
 
 EAN13: 7350011413997
 SKU: 15116
-Categories: [LGX Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-accessories/), [LGX Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-spare-parts/), [For LGX](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-lgx/)
+Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
 Tags: [accessory](https://www.bondtech.se/product-tag/accessory/), [aluminum](https://www.bondtech.se/product-tag/aluminum/), [black anodized](https://www.bondtech.se/product-tag/black-anodized/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [high flow applications](https://www.bondtech.se/product-tag/high-flow-applications/), [Interface Plug](https://www.bondtech.se/product-tag/interface-plug/), [LGX](https://www.bondtech.se/product-tag/lgx/), [long hotends](https://www.bondtech.se/product-tag/long-hotends/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

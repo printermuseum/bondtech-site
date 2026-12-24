@@ -23,9 +23,9 @@
 
 EAN13: 7350011414390
 SKU: 14300
-Categories: [Hotends](https://www.bondtech.se/product-category/hotends/), [Slice Engineering](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/), [Magnum+](https://www.bondtech.se/product-category/hotends/slice-engineering-hotends/magnum-plus/)
+Categories: [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Magnum+](../../product-category/hotends/slice-engineering-hotends/magnum-plus/index.html)
 Tags: [high melt flow](https://www.bondtech.se/product-tag/high-melt-flow/), [hotend](https://www.bondtech.se/product-tag/hotend/), [liquid cooled](https://www.bondtech.se/product-tag/liquid-cooled/), [Magnum+](https://www.bondtech.se/product-tag/magnum/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends
 

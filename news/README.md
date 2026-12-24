@@ -180,9 +180,9 @@ We remain committed to helping our US customers navigate this process as smoothl
 
 Multi-color, multi-material, and multi-nozzle applications found the smartest solution available, and we believe it will influence the whole filament 3D printing market from now on.
 
-[Visit the INDX info page](https://www.bondtech.se/indx-by-bondtech)
+[Visit the INDX info page](../indx-by-bondtech/index.html)
 
-Two weeks ago we revealed what [**DX**](https://www.bondtech.se/2025/04/04/what-dx-means-in-bondtech-indx/ "INDX by Bondtech") in **INDX** means. The Dynamic eXtruder is reactive, it self-adjusts to filament type, volumetric flow and other printing conditions. It sets the proper filament pre-tension on its own.
+Two weeks ago we revealed what [**DX**](../2025/04/04/what-dx-means-in-bondtech-indx/index.html "INDX by Bondtech") in **INDX** means. The Dynamic eXtruder is reactive, it self-adjusts to filament type, volumetric flow and other printing conditions. It sets the proper filament pre-tension on its own.
 
 The **DX** is based on our latest patent pending, filament feeding technology, now named **Dynamic Dual Drive**.
 
@@ -233,9 +233,9 @@ Basicaly the wheel re-invented. Not totaly new, but never used this way either. 
 It took us that much to get here, and the path is far from ending. The **INDX** is still in a state of flux. The geometries are not frozen. Much feedback is being received from our community of makers and creators.
 
 As a proof of concept, we believe the **INDX** earned its stripes already, but work continues.
-We also need your creativity and ingenuity to implement the **INDX** the best we can. Drop on us some (good : ) ideas [here](https://www.bondtech.se/contact/#tab_other-messages-or-requests).
+We also need your creativity and ingenuity to implement the **INDX** the best we can. Drop on us some (good : ) ideas [here](../contact/index.html#tab_other-messages-or-requests).
 
-Also visit our [**INDX**](https://www.bondtech.se/indx-by-bondtech "All about the Bondtech INDX") page and talk to us about multi-material printing.
+Also visit our [**INDX**](../indx-by-bondtech/index.html "All about the Bondtech INDX") page and talk to us about multi-material printing.
 Join our [**Discord**](https://discord.gg/YX78J235JD "Join the Bondtech Discord server") or our [**Facebook group**](https://www.facebook.com/groups/bondtech "Join the Bondtech Facebook group").
 
 Thank you.
@@ -249,17 +249,17 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 Multi-color, multi-material, and multi-nozzle applications found the smartest solution available, and we believe it will influence the whole filament 3D printing market from now on.
 
 **16th of March 2025,**
-a date for the 3D Printing History books. Bondtech unveils over two years of research&development in the shape of a video portraying the [Bondtech **INDX**](https://www.bondtech.se/indx-by-bondtech/ "INDX by Bondtech").
+a date for the 3D Printing History books. Bondtech unveils over two years of research&development in the shape of a video portraying the [Bondtech **INDX**](../indx-by-bondtech/index.html "INDX by Bondtech").
 
 The reaction was huge. **INDX** was very well received, and of course hundreds of questions were asked.
 
-Some have already been answered [here](https://www.bondtech.se/indx-by-bondtech/ "INDX by Bondtech"). Today we want to begin answering what **INDX** means. The **DX** half first.
+Some have already been answered [here](../indx-by-bondtech/index.html "INDX by Bondtech"). Today we want to begin answering what **INDX** means. The **DX** half first.
 
 #### The Filament Feeders Pre-Tension Management Evolution
 
 Since the [QR extruder](../product/qr-extruder/index.html "Bondtech Quick Release extruder") Bondtech reveiled a better way to manage the filament pre-tension, a critical setting to ensure reliable extrusion. The **Quick Release** flexible hinge and spring loaded thumbscrew was a first and was later adopted by nearly everyone in the filament 3D printing space.
 
-Later, with the [LGX Large Gears eXtruder](../product/lgx-large-gears-extruder/index.html "Bondtech LGX Large Gears eXtruder") Bondtech created a novel approach to allow a cam enabled [**LGX lever**](https://www.bondtech.se/about-the-lgx-large-gears-extruder/ "About the Bondtech LGX Large Gears eXtruder") to define filament pre-tension in discrete steps to ensure reliable and repeatable results. The red capped lever was a success. Users all over the world welcomed this easy to use feature. In a simple and objective way, we could select the right pre-tension setting to the type of filament in use.
+Later, with the [LGX Large Gears eXtruder](../product/lgx-large-gears-extruder/index.html "Bondtech LGX Large Gears eXtruder") Bondtech created a novel approach to allow a cam enabled [**LGX lever**](../about-the-lgx-large-gears-extruder/index.html "About the Bondtech LGX Large Gears eXtruder") to define filament pre-tension in discrete steps to ensure reliable and repeatable results. The red capped lever was a success. Users all over the world welcomed this easy to use feature. In a simple and objective way, we could select the right pre-tension setting to the type of filament in use.
 
 Now, Bondtech created something entirely new once again.
 

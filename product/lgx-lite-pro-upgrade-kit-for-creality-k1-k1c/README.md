@@ -13,9 +13,9 @@
 
 EAN13: 7350011412600
 SKU: UPG01CRL41260
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [LGX Lite for Creality](https://www.bondtech.se/product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/), [Creality3D](https://www.bondtech.se/product-category/upgrade-kits/creality3d/), [K1 and K1C](https://www.bondtech.se/product-category/upgrade-kits/creality3d/k1-and-k1c/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX Lite for Creality](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/index.html), [Creality3D](../../product-category/upgrade-kits/creality3d/index.html), [K1 and K1C](../../product-category/upgrade-kits/creality3d/k1-and-k1c/index.html)
 Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Creality](https://www.bondtech.se/product-tag/creality/), [K1](https://www.bondtech.se/product-tag/k1/), [K1C](https://www.bondtech.se/product-tag/k1c/), [LGX Lite PRO](https://www.bondtech.se/product-tag/lgx-lite-pro/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/), [xy-axis](https://www.bondtech.se/product-tag/xy-axis/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

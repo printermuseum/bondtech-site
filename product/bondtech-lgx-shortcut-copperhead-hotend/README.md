@@ -19,9 +19,9 @@
 
 EAN13: 7350011413614
 SKU: EXT-LGX-H
-Categories: [LGX for Anycubic](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-for-anycubic/), [LGX Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-accessories/), [Mega-S](https://www.bondtech.se/product-category/upgrade-kits/anycubic/mega-s/), [Mega-X](https://www.bondtech.se/product-category/upgrade-kits/anycubic/mega-x/), [Mega-P(ro)](https://www.bondtech.se/product-category/upgrade-kits/anycubic/mega-pro/), [Hotends](https://www.bondtech.se/product-category/hotends/), [Bondtech & Slice](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/), [LGX Shortcut](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/lgx-shortcut/)
+Categories: [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html), [Hotends](../../product-category/hotends/index.html), [Bondtech & Slice](../../product-category/hotends/bondtech-and-slice/index.html), [LGX Shortcut](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/index.html)
 Tags: [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Special Setup](../../product-tag/special-setup/index.html)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Hotends
 
@@ -372,7 +372,7 @@ The **LGX** Shortcut Copperhead Hotend is **not compatible** with the following 
 
 + [Standard Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass RepRap nozzles")
 + [Standard Coated Brass](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Coated Brass RepRap nozzles")
-+ [CHT Coated Brass](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/ "Bondtech CHT Coated Brass RepRap nozzles")
++ [CHT Coated Brass](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html "Bondtech CHT Coated Brass RepRap nozzles")
 
 * From **Slice Engineering**
   + [BridgeMaster (Copper)](../bridgemaster-nozzle/index.html "Slice Engineering Carbide Copper RepRap nozzles")

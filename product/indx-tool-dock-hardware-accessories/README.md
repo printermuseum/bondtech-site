@@ -9,9 +9,9 @@
 
 EAN13: 7350011418176
 SKU: ACC01STS41817
-Categories: [Accessories](https://www.bondtech.se/product-category/indx/accessories-indx/), [INDX](https://www.bondtech.se/product-category/indx/)
+Categories: [Accessories](../../product-category/indx/accessories-indx/index.html), [INDX](../../product-category/indx/index.html)
 Tags: [custom](https://www.bondtech.se/product-tag/custom/), [docking](https://www.bondtech.se/product-tag/docking/), [hardware](https://www.bondtech.se/product-tag/hardware/), [INDX](https://www.bondtech.se/product-tag/indx/), [mounting](https://www.bondtech.se/product-tag/mounting/), [Open](https://www.bondtech.se/product-tag/open/), [station](https://www.bondtech.se/product-tag/station/), [Tool](https://www.bondtech.se/product-tag/tool/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 INDX
 

@@ -15,8 +15,8 @@ ON SALE
 
 EAN13: 7350011412204
 SKU: EXT-SIGMA-3.0
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/on-sale/legacy-store/upgrade-kits-legacy-store/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [BCN3D](https://www.bondtech.se/product-category/upgrade-kits/bcn3d/), [Epsilon](https://www.bondtech.se/product-category/upgrade-kits/bcn3d/epsilon/), [Sigma](https://www.bondtech.se/product-category/upgrade-kits/bcn3d/sigma/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [BCN3D](../../product-category/upgrade-kits/bcn3d/index.html), [Epsilon](../../product-category/upgrade-kits/bcn3d/epsilon/index.html), [Sigma](../../product-category/upgrade-kits/bcn3d/sigma/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

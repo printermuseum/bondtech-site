@@ -13,9 +13,9 @@
 
 EAN13: 7350011412969
 SKU: 15161
-Categories: [For Abrasive Materials](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/), [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/)
+Categories: [For Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
 Tags: [BiMetal](https://www.bondtech.se/product-tag/bimetal/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [CHT](https://www.bondtech.se/product-tag/cht/), [CHT BiMetal Nozzles](https://www.bondtech.se/product-tag/cht-bimetal-nozzles/), [Nozzles](https://www.bondtech.se/product-tag/nozzles/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

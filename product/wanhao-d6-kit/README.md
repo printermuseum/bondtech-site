@@ -15,8 +15,8 @@
 
 EAN13: 7350011410262
 SKU: EXT-KIT-39
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Wanhao](https://www.bondtech.se/product-category/upgrade-kits/wanhao/), [D6](https://www.bondtech.se/product-category/upgrade-kits/wanhao/d6/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Wanhao](../../product-category/upgrade-kits/wanhao/index.html), [D6](../../product-category/upgrade-kits/wanhao/d6/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

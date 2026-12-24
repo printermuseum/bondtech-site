@@ -15,8 +15,8 @@ ON SALE
 
 EAN13: 7350011412006
 SKU: EXT\_UM2
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/on-sale/legacy-store/upgrade-kits-legacy-store/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [UltiMaker](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/), [2 Go](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/2-go/), [2](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/2/), [2 Extended](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/2-extended/), [2+](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/2-plus/), [2 Extended +](https://www.bondtech.se/product-category/upgrade-kits/ultimaker/2-extended-plus/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [UltiMaker](../../product-category/upgrade-kits/ultimaker/index.html), [2 Go](../../product-category/upgrade-kits/ultimaker/2-go/index.html), [2](../../product-category/upgrade-kits/ultimaker/2/index.html), [2 Extended](../../product-category/upgrade-kits/ultimaker/2-extended/index.html), [2+](../../product-category/upgrade-kits/ultimaker/2-plus/index.html), [2 Extended +](../../product-category/upgrade-kits/ultimaker/2-extended-plus/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

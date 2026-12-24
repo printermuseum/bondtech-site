@@ -9,9 +9,9 @@
 
 EAN13: 0850005423904
 SKU: 14306
-Category: [Slice Engineering Spare Parts](https://www.bondtech.se/product-category/spare-parts/se-spare-parts/)
+Category: [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
 Tags: [2.85mm](https://www.bondtech.se/product-tag/2-85mm/), [conduct](https://www.bondtech.se/product-tag/conduct/), [conduction](https://www.bondtech.se/product-tag/conduction/), [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/), [hotend](https://www.bondtech.se/product-tag/hotend/), [LGX ACE](https://www.bondtech.se/product-tag/lgx-ace/), [LGX Shortcut](https://www.bondtech.se/product-tag/lgx-shortcut/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [replacement part](https://www.bondtech.se/product-tag/replacement-part/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Spare Parts
 

@@ -8,8 +8,8 @@
 ![Awaiting product image](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjEyMDAiIHZpZXdCb3g9IjAgMCAxMjAwIDEyMDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
 
 SKU: 10056-1-1
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Mounts](https://www.bondtech.se/product-category/accessories/bondtech-accessories/mounts/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Mounts](../../product-category/accessories/bondtech-accessories/mounts/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

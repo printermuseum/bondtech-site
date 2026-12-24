@@ -11,9 +11,9 @@
 
 EAN13: 7350011414284
 SKU: ACC01CRL41428
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [LGX for Creality](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-for-creality/), [LGX Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-accessories/), [Accessories / Elements](https://www.bondtech.se/product-category/upgrade-kits/creality3d/lgx-sk-creality3d/accessories-elements/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX for Creality](../../product-category/upgrade-kits/lgx/lgx-for-creality/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Accessories / Elements](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/accessories-elements/index.html)
 Tags: [accessories set](https://www.bondtech.se/product-tag/accessories-set/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Creality](https://www.bondtech.se/product-tag/creality/), [LGX SK](https://www.bondtech.se/product-tag/lgx-sk/), [mounting accessories](https://www.bondtech.se/product-tag/mounting-accessories/), [Sprite](https://www.bondtech.se/product-tag/sprite/), [Sprite Pro](https://www.bondtech.se/product-tag/sprite-pro/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

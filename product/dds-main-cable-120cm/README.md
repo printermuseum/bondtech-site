@@ -11,9 +11,9 @@ ON SALE
 
 EAN13: 7350011411085
 SKU: 15042
-Categories: [Spare Parts](https://www.bondtech.se/product-category/on-sale/legacy-store/spare-parts-legacy-store/), [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [Bondtech Spare Parts](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/), [For DDS (Direct Drive System)](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-dds/)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html), [For DDS (Direct Drive System)](../../product-category/spare-parts/bondtech-spare-parts/for-dds/index.html)
 Tags: [DDS Gen II](https://www.bondtech.se/product-tag/dds-gen-ii/), [Main Cable](https://www.bondtech.se/product-tag/main-cable/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts
 

@@ -13,8 +13,8 @@
 
 EAN13: 7350011413645
 SKU: 15105
-Category: [LGX Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-accessories/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Category: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

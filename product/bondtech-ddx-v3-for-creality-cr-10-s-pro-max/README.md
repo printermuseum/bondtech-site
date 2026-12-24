@@ -25,9 +25,9 @@
 
 EAN13: 7350011414130
 SKU: EXT-KIT-77-02-V3
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Creality3D](https://www.bondtech.se/product-category/upgrade-kits/creality3d/), [Direct Drive eXtruder](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/), [DDX Phase 1](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/), [CR-10 Max](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr-10-max/), [CR-10S Pro](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr-10s-pro/), [CR-10S Pro V2](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr-10s-pro-v2/), [DDX Series](https://www.bondtech.se/product-category/extruders/bmg-series/ddx-type/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Creality3D](../../product-category/upgrade-kits/creality3d/index.html), [Direct Drive eXtruder](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/index.html), [DDX Phase 1](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/index.html), [CR-10 Max](../../product-category/upgrade-kits/creality3d/cr-10-max/index.html), [CR-10S Pro](../../product-category/upgrade-kits/creality3d/cr-10s-pro/index.html), [CR-10S Pro V2](../../product-category/upgrade-kits/creality3d/cr-10s-pro-v2/index.html), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/index.html)
 Tags: [CR-10 Max](https://www.bondtech.se/product-tag/cr-10-max/), [CR-10S Pro](https://www.bondtech.se/product-tag/cr-10s-pro/), [CR-10S Pro v2](https://www.bondtech.se/product-tag/cr-10s-pro-v2/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

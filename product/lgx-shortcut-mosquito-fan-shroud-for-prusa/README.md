@@ -13,9 +13,9 @@ ON SALE
 
 EAN13: 7350011414352
 SKU: 10083-51
-Categories: [Spare Parts](https://www.bondtech.se/product-category/on-sale/legacy-store/spare-parts-legacy-store/), [LGX Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-spare-parts/), [For Prusa Upgrade Kits](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For Prusa Upgrade Kits](../../product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/index.html)
 Tags: [fan shroud](https://www.bondtech.se/product-tag/fan-shroud/), [LGX Shortcut](https://www.bondtech.se/product-tag/lgx-shortcut/), [Prusa MK3S](https://www.bondtech.se/product-tag/prusa-mk3s/), [Shortcut accessory](https://www.bondtech.se/product-tag/shortcut-accessory/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

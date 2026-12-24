@@ -19,9 +19,9 @@
 
 EAN13: 7350011416820
 SKU: 600-A-CHT-MOS-175
-Categories: [Nozzles](https://www.bondtech.se/product-category/nozzles/), [Bondtech Nozzles](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/), [Bondtech CHT](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/), [For Abrasive Materials](https://www.bondtech.se/product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/)
+Categories: [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html), [For Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/index.html)
 Tags: [abrasive materials](https://www.bondtech.se/product-tag/abrasive-materials/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bondtech CHT](https://www.bondtech.se/product-tag/bondtech-cht/), [coated](https://www.bondtech.se/product-tag/coated/), [Copper](https://www.bondtech.se/product-tag/copper/), [E3D V4](https://www.bondtech.se/product-tag/e3d-v4/), [E3D V5](https://www.bondtech.se/product-tag/e3d-v5/), [E3D-V6](https://www.bondtech.se/product-tag/e3d-v6/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Nickel](https://www.bondtech.se/product-tag/nickel/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [Prusa Mini](https://www.bondtech.se/product-tag/prusa-mini/), [Prusa MK3S](https://www.bondtech.se/product-tag/prusa-mk3s/), [vanadium steel](https://www.bondtech.se/product-tag/vanadium-steel/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Nozzles
 

@@ -13,8 +13,8 @@
 
 EAN13: 0850005423300
 SKU: 14212
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories
 

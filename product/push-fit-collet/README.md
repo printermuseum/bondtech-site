@@ -9,8 +9,8 @@
 
 EAN13:
 SKU: COLLAR
-Categories: [LGX Spare Parts](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-spare-parts/), [For OEM & Open Source](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-oem-open-source-projects/), [For LGX](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-lgx/), [Push-Fit Connectors](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/push-fit-connectors/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html), [Push-Fit Connectors](../../product-category/spare-parts/bondtech-spare-parts/push-fit-connectors/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts
 

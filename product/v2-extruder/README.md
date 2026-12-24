@@ -13,8 +13,8 @@
 
 EAN13: 7350011410453
 SKU: CHOOSE-A-V2-VERSION
-Category: [Extruders](https://www.bondtech.se/product-category/extruders/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Category: [Extruders](../../product-category/extruders/index.html)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders
 

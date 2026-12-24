@@ -13,9 +13,9 @@
 
 EAN13: 7350011416165
 SKU: 10090-3
-Categories: [Legacy Store](https://www.bondtech.se/product-category/on-sale/legacy-store/), [Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/), [Accessories](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/)
+Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/index.html), [Accessories](../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/index.html)
 Tags: [3007 fan](https://www.bondtech.se/product-tag/3007-fan/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [hotend mount](https://www.bondtech.se/product-tag/hotend-mount/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Mini After LGX Lite](https://www.bondtech.se/product-tag/mini-after-lgx-lite/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron V0](https://www.bondtech.se/product-tag/voron-v0/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

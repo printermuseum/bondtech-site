@@ -15,9 +15,9 @@
 
 EAN13: 0850005423706
 SKU: 14261
-Categories: [Accessories](https://www.bondtech.se/product-category/accessories/), [Slice Engineering Accessories](https://www.bondtech.se/product-category/accessories/se-accessories/)
+Categories: [Accessories](../../product-category/accessories/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
 Tags: [Coat](https://www.bondtech.se/product-tag/coat/), [Hot Block](https://www.bondtech.se/product-tag/hot-block/), [Nozzles](https://www.bondtech.se/product-tag/nozzles/), [Paint](https://www.bondtech.se/product-tag/paint/), [Plastic](https://www.bondtech.se/product-tag/plastic/), [Repellent](https://www.bondtech.se/product-tag/repellent/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories
 

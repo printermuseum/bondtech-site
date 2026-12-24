@@ -18,9 +18,9 @@
 [![LGX ACE Magnum+ Slice OEM - Image 6](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px.jpg)](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px-scaled.jpg)
 
 SKU: EXT-LGX-ACE-MMP-SLI
-Category: [LGX ACE](https://www.bondtech.se/product-category/hotends/bondtech-and-slice/lgx-ace/)
+Category: [LGX ACE](../../product-category/hotends/bondtech-and-slice/lgx-ace/index.html)
 Tags: [ACE](https://www.bondtech.se/product-tag/ace/), [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Hotends
 

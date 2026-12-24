@@ -9,7 +9,7 @@
 
 EAN13: 7350011413225
 SKU: MR85ZZ
-Categories: [For OEM & Open Source](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-oem-open-source-projects/), [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [Bearings](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/bearing/)
+Categories: [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Bearings](../../product-category/spare-parts/bondtech-spare-parts/bearing/index.html)
 
 Spare Parts
 

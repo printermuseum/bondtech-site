@@ -19,9 +19,9 @@
 
 EAN13: 7350011414147
 SKU: EXT-KIT-77-03-V3
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [DDX Phase 1](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/), [CR-10 V2](https://www.bondtech.se/product-category/upgrade-kits/creality3d/cr10-v2/), [DDX Series](https://www.bondtech.se/product-category/extruders/bmg-series/ddx-type/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [DDX Phase 1](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/index.html), [CR-10 V2](../../product-category/upgrade-kits/creality3d/cr10-v2/index.html), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/index.html)
 Tags: [CR-10 v2](https://www.bondtech.se/product-tag/cr-10-v2/), [CR-10 v3](https://www.bondtech.se/product-tag/cr-10-v3/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX v3](https://www.bondtech.se/product-tag/ddx-v3/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [extruder upgrade](https://www.bondtech.se/product-tag/extruder-upgrade/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

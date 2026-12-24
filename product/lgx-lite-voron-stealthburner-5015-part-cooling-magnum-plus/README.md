@@ -13,9 +13,9 @@
 
 EAN13: EXT-KIT-97D
 SKU: EXT-KIT-97D
-Categories: [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Voron V2.4](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v24/), [Housing Sets](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v24/housing-sets-voron-v24/), [Voron SwitchWire](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-switchwire/), [Housing Sets](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-switchwire/housing-sets-voron-switchwire/), [Voron Trident](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-trident/), [Housing Sets](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-trident/housing-sets-voron-trident/)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/index.html), [Housing Sets](../../product-category/upgrade-kits/voron/voron-v24/housing-sets-voron-v24/index.html), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/index.html), [Housing Sets](../../product-category/upgrade-kits/voron/voron-switchwire/housing-sets-voron-switchwire/index.html), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/index.html), [Housing Sets](../../product-category/upgrade-kits/voron/voron-trident/housing-sets-voron-trident/index.html)
 Tags: [5015 part cooling](https://www.bondtech.se/product-tag/5015-part-cooling/), [AfterBurner](https://www.bondtech.se/product-tag/afterburner/), [housing set](https://www.bondtech.se/product-tag/housing-set/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Switchwire](https://www.bondtech.se/product-tag/switchwire/), [Trident](https://www.bondtech.se/product-tag/trident/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron 2.4](https://www.bondtech.se/product-tag/voron-2-4/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

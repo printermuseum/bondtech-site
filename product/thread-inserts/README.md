@@ -9,7 +9,7 @@
 
 EAN13:
 SKU: THR-IST
-Categories: [For OEM & Open Source](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-oem-open-source-projects/), [Thread Inserts](https://www.bondtech.se/product-category/accessories/bondtech-accessories/thread-inserts/)
+Categories: [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [Thread Inserts](../../product-category/accessories/bondtech-accessories/thread-inserts/index.html)
 
 Accessories
 

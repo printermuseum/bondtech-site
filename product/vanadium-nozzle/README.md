@@ -13,8 +13,8 @@ ON SALE
 
 EAN13: 0123456789012
 SKU: VNOZZLE
-Categories: [Legacy Store](https://www.bondtech.se/product-category/on-sale/legacy-store/), [Vanadium Nozzles](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/vanadium-nozzles/), [Nozzles](https://www.bondtech.se/product-category/nozzles/), [Slice Engineering Nozzles](https://www.bondtech.se/product-category/nozzles/slice-engineering-nozzles/)
-Brand: [Slice Engineering](https://www.bondtech.se/brand/slice-engineering/)
+Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [Vanadium Nozzles](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/vanadium-nozzles/index.html), [Nozzles](../../product-category/nozzles/index.html), [Slice Engineering Nozzles](../../product-category/nozzles/slice-engineering-nozzles/index.html)
+Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Nozzles
 

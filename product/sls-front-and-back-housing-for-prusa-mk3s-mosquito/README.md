@@ -15,9 +15,9 @@
 
 EAN13: 7350011411016
 SKU: EXT-KIT-74
-Categories: [Accessories](https://www.bondtech.se/product-category/on-sale/legacy-store/accessories-legacy-store/), [Upgrade Kits](https://www.bondtech.se/product-category/upgrade-kits/), [Prusa](https://www.bondtech.se/product-category/upgrade-kits/prusa/), [i3 MK2.5S](https://www.bondtech.se/product-category/upgrade-kits/prusa/i3-mk25s/), [i3 MK3S](https://www.bondtech.se/product-category/upgrade-kits/prusa/i3-mk3s/), [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [Bondtech Spare Parts](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/), [For Prusa Upgrade Kits](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Prusa](../../product-category/upgrade-kits/prusa/index.html), [i3 MK2.5S](../../product-category/upgrade-kits/prusa/i3-mk25s/index.html), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html), [For Prusa Upgrade Kits](../../product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/index.html)
 Tags: [Housing](https://www.bondtech.se/product-tag/housing/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Prusa MK3S](https://www.bondtech.se/product-tag/prusa-mk3s/), [SLS](https://www.bondtech.se/product-tag/sls/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

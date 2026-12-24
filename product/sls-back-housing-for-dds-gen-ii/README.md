@@ -9,9 +9,9 @@
 
 EAN13: 7350011411566
 SKU: 10067-1
-Categories: [Spare Parts](https://www.bondtech.se/product-category/spare-parts/), [Bondtech Spare Parts](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/), [For DDS (Direct Drive System)](https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/for-dds/)
+Categories: [Spare Parts](../../product-category/spare-parts/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html), [For DDS (Direct Drive System)](../../product-category/spare-parts/bondtech-spare-parts/for-dds/index.html)
 Tags: [DDS Gen II](https://www.bondtech.se/product-tag/dds-gen-ii/), [SLS](https://www.bondtech.se/product-tag/sls/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts
 

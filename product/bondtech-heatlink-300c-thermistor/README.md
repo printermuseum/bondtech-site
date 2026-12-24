@@ -25,9 +25,9 @@
 
 EAN13: 7350011412365
 SKU: 14055
-Categories: [DDX Phase 4](https://www.bondtech.se/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/), [HeatLink](https://www.bondtech.se/product-category/accessories/bondtech-accessories/heatlink/)
+Categories: [DDX Phase 4](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/index.html), [HeatLink](../../product-category/accessories/bondtech-accessories/heatlink/index.html)
 Tags: [300C](https://www.bondtech.se/product-tag/300c/), [HeatLink](https://www.bondtech.se/product-tag/heatlink/), [Thermistor](https://www.bondtech.se/product-tag/thermistor/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
 

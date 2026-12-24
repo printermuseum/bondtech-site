@@ -9,7 +9,7 @@
 
 SKU: slask
 Category: [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # ProductPhotos
 

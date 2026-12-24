@@ -25,9 +25,9 @@
 
 EAN13: 7350011414772
 SKU: 15115
-Categories: [Accessories](https://www.bondtech.se/product-category/on-sale/legacy-store/accessories-legacy-store/), [LGX Accessories](https://www.bondtech.se/product-category/upgrade-kits/lgx/lgx-accessories/), [Accessories](https://www.bondtech.se/product-category/accessories/), [Bondtech Accessories](https://www.bondtech.se/product-category/accessories/bondtech-accessories/)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
 Tags: [accessories](https://www.bondtech.se/product-tag/accessories/), [LGX upgrade kit](https://www.bondtech.se/product-tag/lgx-upgrade-kit/), [MK3S](https://www.bondtech.se/product-tag/mk3s/), [MK3S plus](https://www.bondtech.se/product-tag/mk3s-plus/), [Prusa](https://www.bondtech.se/product-tag/prusa/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
 

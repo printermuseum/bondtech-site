@@ -9,9 +9,9 @@
 
 EAN13: 7350011413119
 SKU: 15026
-Categories: [For OEM & Open Source](https://www.bondtech.se/product-category/accessories/bondtech-accessories/for-oem-open-source-projects/), [Thumbscrew Assembly](../../product-category/spare-parts/bondtech-spare-parts/thumbscrew-assembly/index.html)
+Categories: [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [Thumbscrew Assembly](../../product-category/spare-parts/bondtech-spare-parts/thumbscrew-assembly/index.html)
 Tags: [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [thumbscrew](https://www.bondtech.se/product-tag/thumbscrew/)
-Brand: [Bondtech](https://www.bondtech.se/brand/bondtech/)
+Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts
 
