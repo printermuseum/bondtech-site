@@ -14,7 +14,7 @@
 EAN13: EXT-KIT-97A
 SKU: EXT-KIT-97A
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/index.html), [Housing Sets](../../product-category/upgrade-kits/voron/voron-v24/housing-sets-voron-v24/index.html), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/index.html), [Housing Sets](../../product-category/upgrade-kits/voron/voron-switchwire/housing-sets-voron-switchwire/index.html), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/index.html), [Housing Sets](../../product-category/upgrade-kits/voron/voron-trident/housing-sets-voron-trident/index.html)
-Tags: [5015 part cooling](https://www.bondtech.se/product-tag/5015-part-cooling/), [AfterBurner](https://www.bondtech.se/product-tag/afterburner/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Switchwire](https://www.bondtech.se/product-tag/switchwire/), [Trident](https://www.bondtech.se/product-tag/trident/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron 2.4](https://www.bondtech.se/product-tag/voron-2-4/)
+Tags: [5015 part cooling](../../product-tag/5015-part-cooling/index.html), [AfterBurner](../../product-tag/afterburner/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Switchwire](../../product-tag/switchwire/index.html), [Trident](../../product-tag/trident/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [Voron](../../product-tag/voron/index.html), [Voron 2.4](../../product-tag/voron-2-4/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

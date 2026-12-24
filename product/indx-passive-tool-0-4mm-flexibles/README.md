@@ -12,7 +12,7 @@
 EAN13: 7350011418121
 SKU: TOL01STD41812
 Categories: [INDX](../../product-category/indx/index.html), [Tools](../../product-category/indx/tools/index.html)
-Tags: [INDX](https://www.bondtech.se/product-tag/indx/), [Standard](https://www.bondtech.se/product-tag/standard/), [tools](https://www.bondtech.se/product-tag/tools/)
+Tags: [INDX](../../product-tag/indx/index.html), [Standard](../../product-tag/standard/index.html), [tools](../../product-tag/tools/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # INDX Passive Tool 0.4mm Standard Flow – Made for Flexibles.

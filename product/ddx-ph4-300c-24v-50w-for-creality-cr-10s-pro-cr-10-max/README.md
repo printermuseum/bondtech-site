@@ -13,8 +13,8 @@
 
 EAN13: 7350011411702
 SKU: 14277
-Category: [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
-Tags: [CR-10 Max](https://www.bondtech.se/product-tag/cr-10-max/), [CR-10S Pro](https://www.bondtech.se/product-tag/cr-10s-pro/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [heater](https://www.bondtech.se/product-tag/heater/), [PH4](https://www.bondtech.se/product-tag/ph4/), [Phase 4](https://www.bondtech.se/product-tag/phase-4/), [Thermistor](https://www.bondtech.se/product-tag/thermistor/)
+Category: [Uncategorized](../../product-category/uncategorized/index.html)
+Tags: [CR-10 Max](../../product-tag/cr-10-max/index.html), [CR-10S Pro](../../product-tag/cr-10s-pro/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [heater](../../product-tag/heater/index.html), [PH4](../../product-tag/ph4/index.html), [Phase 4](../../product-tag/phase-4/index.html), [Thermistor](../../product-tag/thermistor/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # DDX PH4 300°C Thermistor 24V 50W Heater for Creality CR-10(S)Pro/Max
@@ -300,7 +300,7 @@ Out of stock
 
 > Using this product requires updating the firmware.
 > Check for firmware files compatible with your unit at the bottom of the
-> [Phase 4 Category page](https://www.bondtech.se/en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/ "Open DDX Phase 4 Category Page")
+> [Phase 4 Category page](../../en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/index.html "Open DDX Phase 4 Category Page")
 
 #### Marlin 2.0 Customization
 

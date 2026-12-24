@@ -10,7 +10,7 @@
 EAN13: 7350011415717
 SKU: 10087-1B
 Category: [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [BeeHive](https://www.bondtech.se/product-tag/beehive/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Direct Drive Setup](../../product-tag/direct-drive-setup/index.html), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
+Tags: [BeeHive](../../product-tag/beehive/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Direct Drive Setup](../../product-tag/direct-drive-setup/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Spare Part](../../product-tag/spare-part/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories

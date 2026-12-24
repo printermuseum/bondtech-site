@@ -18,7 +18,7 @@
 EAN13: 7350011416424
 SKU: DB22-001
 Categories: [On Sale](../../product-category/on-sale/index.html), [Bundles](../../product-category/on-sale/bundles/index.html)
-Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Ender-3](https://www.bondtech.se/product-tag/ender-3/), [FREE CHT nozzles](https://www.bondtech.se/product-tag/free-cht-nozzles/), [Magnum Plus](https://www.bondtech.se/product-tag/magnum-plus/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [QR-M](https://www.bondtech.se/product-tag/qr-m/)
+Tags: [1.75mm](../../product-tag/1-75mm/index.html), [Bondtech](../../product-tag/bondtech/index.html), [direct drive](../../product-tag/direct-drive/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Ender-3](../../product-tag/ender-3/index.html), [FREE CHT nozzles](../../product-tag/free-cht-nozzles/index.html), [Magnum Plus](../../product-tag/magnum-plus/index.html), [Mosquito](../../product-tag/mosquito/index.html), [QR-M](../../product-tag/qr-m/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../brand/slice-engineering/index.html)
 
 # Free CHT Nozzles | QR-M & Magnum Plus 1.75 | Industrial High Flow Special

@@ -12,7 +12,7 @@
 EAN13: 7350011415748
 SKU: 10087-1E
 Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Spare Parts](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/index.html), [Spare Parts](../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-spare-parts/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Direct Drive Setup](../../product-tag/direct-drive-setup/index.html), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [Voron](https://www.bondtech.se/product-tag/voron/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [Direct Drive Setup](../../product-tag/direct-drive-setup/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Spare Part](../../product-tag/spare-part/index.html), [Voron](../../product-tag/voron/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

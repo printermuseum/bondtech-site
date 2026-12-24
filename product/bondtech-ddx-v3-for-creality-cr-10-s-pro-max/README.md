@@ -26,7 +26,7 @@
 EAN13: 7350011414130
 SKU: EXT-KIT-77-02-V3
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Creality3D](../../product-category/upgrade-kits/creality3d/index.html), [Direct Drive eXtruder](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/index.html), [DDX Phase 1](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/index.html), [CR-10 Max](../../product-category/upgrade-kits/creality3d/cr-10-max/index.html), [CR-10S Pro](../../product-category/upgrade-kits/creality3d/cr-10s-pro/index.html), [CR-10S Pro V2](../../product-category/upgrade-kits/creality3d/cr-10s-pro-v2/index.html), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/index.html)
-Tags: [CR-10 Max](https://www.bondtech.se/product-tag/cr-10-max/), [CR-10S Pro](https://www.bondtech.se/product-tag/cr-10s-pro/), [CR-10S Pro v2](https://www.bondtech.se/product-tag/cr-10s-pro-v2/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/)
+Tags: [CR-10 Max](../../product-tag/cr-10-max/index.html), [CR-10S Pro](../../product-tag/cr-10s-pro/index.html), [CR-10S Pro v2](../../product-tag/cr-10s-pro-v2/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [direct drive](../../product-tag/direct-drive/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
@@ -353,7 +353,7 @@ The **DDX** was designed to allow space for the bed probe to be attached to the 
 
 #### **Bondtech **DDX v3** Direct Drive eXtruder**
 
-This Direct Drive eXtruder from Bondtech is a high performance, high reliability 1,75mm Dual Drive extruder for Creality 3D printers, based on our very popular BMG. Bondtech’s unique Dual-Drive technology combined with either the factory hotend or for even better performance the industry leading hotends [Copperhead™](https://www.bondtech.se/en/product-category/hotends/slice-engineering-hotends/copperhead/) or [Mosquito™](https://www.bondtech.se/en/product-category/hotends/slice-engineering-hotends/mosquito/) from Slice Engineering, gives you a direct drive extruder with trouble free material feeding and enables the use of a wider range of materials. The housing parts are printed with PA12 (polyamide) for maximum strength and precision using industrial grade SLS technology.
+This Direct Drive eXtruder from Bondtech is a high performance, high reliability 1,75mm Dual Drive extruder for Creality 3D printers, based on our very popular BMG. Bondtech’s unique Dual-Drive technology combined with either the factory hotend or for even better performance the industry leading hotends [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/index.html) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/index.html) from Slice Engineering, gives you a direct drive extruder with trouble free material feeding and enables the use of a wider range of materials. The housing parts are printed with PA12 (polyamide) for maximum strength and precision using industrial grade SLS technology.
 
 #### **Make your 3D printer even better**
 
@@ -388,7 +388,7 @@ For ease of setup the kit is attached to the carriage with only 2 screws.
 #### When upgrading your Creality with **DDX v3**
 
 Know more about the different ways to upgrade your Creality with **DDX v3** here:
-[**The 4 Phases of Bondtech DDX for Creality**](https://www.bondtech.se/en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/ "The 4 Phases of Bondtech DDX for Creality")
+[**The 4 Phases of Bondtech DDX for Creality**](../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/index.html "The 4 Phases of Bondtech DDX for Creality")
 
 [Additional information](#accordion-item-additional_information)
 

@@ -12,7 +12,7 @@
 EAN13: 7350011418169
 SKU: ACC01STS41816
 Categories: [INDX](../../product-category/indx/index.html), [Accessories](../../product-category/indx/accessories-indx/index.html)
-Tags: [84859090](https://www.bondtech.se/product-tag/84859090/), [dock](https://www.bondtech.se/product-tag/dock/), [holder](https://www.bondtech.se/product-tag/holder/), [INDX](https://www.bondtech.se/product-tag/indx/), [Rat Rig](https://www.bondtech.se/product-tag/rat-rig/), [RatRig](https://www.bondtech.se/product-tag/ratrig/), [Tool](https://www.bondtech.se/product-tag/tool/), [tool dock](https://www.bondtech.se/product-tag/tool-dock/), [toolholder](https://www.bondtech.se/product-tag/toolholder/), [Voron](https://www.bondtech.se/product-tag/voron/)
+Tags: [84859090](../../product-tag/84859090/index.html), [dock](../../product-tag/dock/index.html), [holder](../../product-tag/holder/index.html), [INDX](../../product-tag/indx/index.html), [Rat Rig](../../product-tag/rat-rig/index.html), [RatRig](../../product-tag/ratrig/index.html), [Tool](../../product-tag/tool/index.html), [tool dock](../../product-tag/tool-dock/index.html), [toolholder](../../product-tag/toolholder/index.html), [Voron](../../product-tag/voron/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 INDX

@@ -22,7 +22,7 @@
 EAN13: 7350011416707
 SKU: 15171
 Categories: [Accessory Kits](../../product-category/upgrade-kits/voron/voron-v24/accessory-kits-voron-v24/index.html), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-switchwire/accessory-kits-voron-switchwire/index.html), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-trident/accessory-kits-voron-trident/index.html)
-Tags: [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [StealthBurner](https://www.bondtech.se/product-tag/stealthburner/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/), [Voron 2.4](https://www.bondtech.se/product-tag/voron-2-4/)
+Tags: [LGX Lite](../../product-tag/lgx-lite/index.html), [StealthBurner](../../product-tag/stealthburner/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [Voron 2.4](../../product-tag/voron-2-4/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

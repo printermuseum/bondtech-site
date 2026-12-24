@@ -19,8 +19,8 @@
 
 EAN13: 7350011413737
 SKU: EXT-KIT-81
-Category: [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
-Tags: [Anycubic](https://www.bondtech.se/product-tag/anycubic/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bowden Setup](../../product-tag/bowden-setup/index.html), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Mega-X](https://www.bondtech.se/product-tag/mega-x/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
+Category: [Uncategorized](../../product-category/uncategorized/index.html)
+Tags: [Anycubic](../../product-tag/anycubic/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Bowden Setup](../../product-tag/bowden-setup/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [Mega-X](../../product-tag/mega-x/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # Bondtech LGX Bowden eXtruder Upgrade Kit for Anycubic Mega-X
@@ -334,7 +334,7 @@ Start using our newest extruder with our new Dual Drive Technology based on larg
 * Multiple mounting hole patterns, for easy and flexible setup;
 * A small step for a greener Future, craft boxes without bleaching & no coating.
 
-You can read more about the new features by clicking [here](https://bondtech.se/en/LGX).
+You can read more about the new features by clicking [here](../../en/LGX/index.html).
 
 ##### 3D Printed Housing using PA12
 

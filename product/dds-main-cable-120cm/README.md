@@ -12,7 +12,7 @@ ON SALE
 EAN13: 7350011411085
 SKU: 15042
 Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html), [For DDS (Direct Drive System)](../../product-category/spare-parts/bondtech-spare-parts/for-dds/index.html)
-Tags: [DDS Gen II](https://www.bondtech.se/product-tag/dds-gen-ii/), [Main Cable](https://www.bondtech.se/product-tag/main-cable/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
+Tags: [DDS Gen II](../../product-tag/dds-gen-ii/index.html), [Main Cable](../../product-tag/main-cable/index.html), [Spare Part](../../product-tag/spare-part/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts
@@ -29,7 +29,7 @@ Spare Parts
 #### DDS Gen I and Gen II. What’s the difference?
 
 Please check differences between both versions here:
-[Design Upgrade on the DDS](https://www.bondtech.se/en/2019/11/20/design-upgrade-on-dds-for-cr-10s/ "Design Upgrade on the DDS")
+[Design Upgrade on the DDS](../../en/2019/11/20/design-upgrade-on-dds-for-cr-10s/index.html "Design Upgrade on the DDS")
 
 **Price:**
 

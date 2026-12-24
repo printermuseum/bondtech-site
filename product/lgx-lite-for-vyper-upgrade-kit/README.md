@@ -20,7 +20,7 @@
 EAN13: 7350011410170
 SKU: UPG01NYC41017
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX Lite for Anycubic](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-anycubic/index.html), [Anycubic](../../product-category/upgrade-kits/anycubic/index.html), [Vyper](../../product-category/upgrade-kits/anycubic/vyper/index.html), [Kobra Plus](../../product-category/upgrade-kits/anycubic/kobra-plus/index.html), [Kobra Max](../../product-category/upgrade-kits/anycubic/kobra-max/index.html)
-Tags: [3d printer](https://www.bondtech.se/product-tag/3d-printer/), [Anycubic](https://www.bondtech.se/product-tag/anycubic/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [kobra max](https://www.bondtech.se/product-tag/kobra-max/), [Kobra Plus](https://www.bondtech.se/product-tag/kobra-plus/), [LGX Lite V2](https://www.bondtech.se/product-tag/lgx-lite-v2/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/), [Vyper](https://www.bondtech.se/product-tag/vyper/)
+Tags: [3d printer](../../product-tag/3d-printer/index.html), [Anycubic](../../product-tag/anycubic/index.html), [Bondtech](../../product-tag/bondtech/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [kobra max](../../product-tag/kobra-max/index.html), [Kobra Plus](../../product-tag/kobra-plus/index.html), [LGX Lite V2](../../product-tag/lgx-lite-v2/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [Vyper](../../product-tag/vyper/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

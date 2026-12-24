@@ -14,7 +14,7 @@ ON SALE
 EAN13: 7350011411481
 SKU: 10079-33
 Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
-Tags: [AllMetal](https://www.bondtech.se/product-tag/allmetal/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [DDX Adapter](https://www.bondtech.se/product-tag/ddx-adapter/), [hotend](https://www.bondtech.se/product-tag/hotend/), [MicroSwiss](https://www.bondtech.se/product-tag/microswiss/), [SLS](https://www.bondtech.se/product-tag/sls/)
+Tags: [AllMetal](../../product-tag/allmetal/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [DDX Adapter](../../product-tag/ddx-adapter/index.html), [hotend](../../product-tag/hotend/index.html), [MicroSwiss](../../product-tag/microswiss/index.html), [SLS](../../product-tag/sls/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
@@ -308,7 +308,7 @@ DDX Adapter For CR-10/Ender Hotend quantity
 [Description](#accordion-item-description)
 
 Know more about the different ways to upgrade the **DDX** here:
-[**The 4 Phases of Bondtech DDX for Creality**](https://www.bondtech.se/en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/ "The 4 Phases of Bondtech DDX for Creality")
+[**The 4 Phases of Bondtech DDX for Creality**](../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/index.html "The 4 Phases of Bondtech DDX for Creality")
 
 #### Using the stock hotend from Creality CR-10 and Ender families with DDX
 

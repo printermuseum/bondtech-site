@@ -14,7 +14,7 @@
 EAN13: 7350011416196
 SKU: 10090-6
 Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/index.html), [Accessories](../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/index.html)
-Tags: [3007 fan](https://www.bondtech.se/product-tag/3007-fan/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [hotend mount](https://www.bondtech.se/product-tag/hotend-mount/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Mini After LGX Lite](https://www.bondtech.se/product-tag/mini-after-lgx-lite/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron V0](https://www.bondtech.se/product-tag/voron-v0/)
+Tags: [3007 fan](../../product-tag/3007-fan/index.html), [Bondtech](../../product-tag/bondtech/index.html), [hotend mount](../../product-tag/hotend-mount/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Mini After LGX Lite](../../product-tag/mini-after-lgx-lite/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Voron](../../product-tag/voron/index.html), [Voron V0](../../product-tag/voron-v0/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
@@ -31,7 +31,7 @@ Hotend mount to use with the Mini After LGX Lite set.
 Plastic part made of grey Polyamide (PA12) with no dyeing featuring a wax protective coating.
 
 > This product reached **E**nd **O**f **L**ife and will be discontinued.
-> From now until end of stock it will be on sale at 30% discount [**here**](https://www.bondtech.se/product-category/specials/eol/ "Product on sale for End Of Life").
+> From now until end of stock it will be on sale at 30% discount [**here**](../../product-category/specials/eol/index.html "Product on sale for End Of Life").
 
 **Price:**
 

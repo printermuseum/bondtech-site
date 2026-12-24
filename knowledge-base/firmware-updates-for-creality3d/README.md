@@ -330,6 +330,6 @@ CR10-S / S4 / S5 and CR-10 V2/V3 don't need separate screen firmware.
 >   [**Level Sensors OffSets for DDX**](../../downloads/firmware/creality/LevelSensorsOffSetsForDDX.pdf "Download a PDF file with the Level Sensors OffSets for DDX")
 >   You can learn about the added User Interface screens and how to change the offset values [here](https://www.ifixit.com/Guide/TM3D+DWIN+Added+Screens/134303 "Added Screens").
 
-###### [Visit the Bondtech DDX Direct Drive eXtruder Ecosystem landing page](https://www.bondtech.se/en/bondtech-ddx-direct-drive-extruder-for-creality/ "Bondtech DDX Ecosystem")
+###### [Visit the Bondtech DDX Direct Drive eXtruder Ecosystem landing page](../../en/bondtech-ddx-direct-drive-extruder-for-creality/index.html "Bondtech DDX Ecosystem")
 
 > **Find the DDX Step By Step Guides by [clicking here](https://support.bondtech.se/c/DDX_for_Creality "Step by step guides for DDX installation").**

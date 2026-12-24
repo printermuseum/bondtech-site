@@ -28,7 +28,7 @@
 EAN13: 7350011412372
 SKU: 14056
 Categories: [DDX Phase 4](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/index.html), [HeatLink](../../product-category/accessories/bondtech-accessories/heatlink/index.html)
-Tags: [heater](https://www.bondtech.se/product-tag/heater/), [HeatLink](https://www.bondtech.se/product-tag/heatlink/)
+Tags: [heater](../../product-tag/heater/index.html), [HeatLink](../../product-tag/heatlink/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories

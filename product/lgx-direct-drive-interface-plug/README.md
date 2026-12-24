@@ -10,7 +10,7 @@
 EAN13: 7350011413744
 SKU: 10098-04
 Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [Interface Plug](https://www.bondtech.se/product-tag/interface-plug/), [LGX](https://www.bondtech.se/product-tag/lgx/), [PA12](https://www.bondtech.se/product-tag/pa12/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
+Tags: [direct drive](../../product-tag/direct-drive/index.html), [Interface Plug](../../product-tag/interface-plug/index.html), [LGX](../../product-tag/lgx/index.html), [PA12](../../product-tag/pa12/index.html), [Spare Part](../../product-tag/spare-part/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

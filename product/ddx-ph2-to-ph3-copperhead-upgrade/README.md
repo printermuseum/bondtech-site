@@ -22,7 +22,7 @@ ON SALE
 EAN13: 7350011411641
 SKU: 14267
 Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [DDX Phase 3](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [heat sink](https://www.bondtech.se/product-tag/heat-sink/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [Hot End](https://www.bondtech.se/product-tag/hot-end/), [PH2](https://www.bondtech.se/product-tag/ph2/), [PH3](https://www.bondtech.se/product-tag/ph3/), [Phase 2](https://www.bondtech.se/product-tag/phase-2/), [Phase 3](https://www.bondtech.se/product-tag/phase-3/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [Copperhead](../../product-tag/copperhead/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [heat sink](../../product-tag/heat-sink/index.html), [heat-break](../../product-tag/heat-break/index.html), [Hot End](../../product-tag/hot-end/index.html), [PH2](../../product-tag/ph2/index.html), [PH3](../../product-tag/ph3/index.html), [Phase 2](../../product-tag/phase-2/index.html), [Phase 3](../../product-tag/phase-3/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

@@ -10,7 +10,7 @@
 EAN13: 7350011413836
 SKU: 15107
 Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [FF](https://www.bondtech.se/product-tag/ff/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [LGX](https://www.bondtech.se/product-tag/lgx/), [LGX Shortcut](https://www.bondtech.se/product-tag/lgx-shortcut/), [mounting hardware](https://www.bondtech.se/product-tag/mounting-hardware/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
+Tags: [Air Cooled](../../product-tag/air-cooled/index.html), [Cold Block](../../product-tag/cold-block/index.html), [FF](../../product-tag/ff/index.html), [For Flexibles](../../product-tag/for-flexibles/index.html), [LGX](../../product-tag/lgx/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html), [mounting hardware](../../product-tag/mounting-hardware/index.html), [Spare Part](../../product-tag/spare-part/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

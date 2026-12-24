@@ -14,7 +14,7 @@
 EAN13: 7350011411528
 SKU: SPR01HSP41152
 Categories: [Spare Parts](../../product-category/upgrade-kits/voron/voron-v24/spare-parts-voron-v24/index.html), [Spare Parts](../../product-category/upgrade-kits/voron/voron-switchwire/spare-parts-voron-switchwire/index.html), [Spare Parts](../../product-category/upgrade-kits/voron/voron-trident/spare-parts-voron-trident/index.html)
-Tags: [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [Voron AfterBurner](https://www.bondtech.se/product-tag/voron-afterburner/), [Voron SwitchWire](https://www.bondtech.se/product-tag/voron-switchwire/), [Voron Trident](https://www.bondtech.se/product-tag/voron-trident/), [Voron v2.4](https://www.bondtech.se/product-tag/voron-v2-4/)
+Tags: [Spare Part](../../product-tag/spare-part/index.html), [Voron AfterBurner](../../product-tag/voron-afterburner/index.html), [Voron SwitchWire](../../product-tag/voron-switchwire/index.html), [Voron Trident](../../product-tag/voron-trident/index.html), [Voron v2.4](../../product-tag/voron-v2-4/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

@@ -14,7 +14,7 @@
 EAN13: ACC01CBL41043
 SKU: ACC01CBL41043
 Categories: [2+](../../product-category/upgrade-kits/ultimaker/2-plus/index.html), [2 Extended +](../../product-category/upgrade-kits/ultimaker/2-extended-plus/index.html), [3](../../product-category/upgrade-kits/ultimaker/3/index.html), [3 Extended](../../product-category/upgrade-kits/ultimaker/3-extended/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html)
-Tags: [mainboard cable](https://www.bondtech.se/product-tag/mainboard-cable/), [UltiMaker](https://www.bondtech.se/product-tag/ultimaker/), [UM2](https://www.bondtech.se/product-tag/um2/), [UM3](https://www.bondtech.se/product-tag/um3/)
+Tags: [mainboard cable](../../product-tag/mainboard-cable/index.html), [UltiMaker](../../product-tag/ultimaker/index.html), [UM2](../../product-tag/um2/index.html), [UM3](../../product-tag/um3/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories

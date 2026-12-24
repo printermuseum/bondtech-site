@@ -14,7 +14,7 @@
 EAN13: 7350011415885
 SKU: 15138
 Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For LGX Shortcut](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-shortcut/index.html), [For Prusa Upgrade Kits](../../product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/index.html)
-Tags: [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [Filament Sensor](https://www.bondtech.se/product-tag/filament-sensor/), [Housing](https://www.bondtech.se/product-tag/housing/), [LGX](https://www.bondtech.se/product-tag/lgx/), [LGX Shortcut](https://www.bondtech.se/product-tag/lgx-shortcut/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
+Tags: [Copperhead](../../product-tag/copperhead/index.html), [Filament Sensor](../../product-tag/filament-sensor/index.html), [Housing](../../product-tag/housing/index.html), [LGX](../../product-tag/lgx/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

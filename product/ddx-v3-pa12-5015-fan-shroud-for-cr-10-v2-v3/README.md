@@ -18,7 +18,7 @@
 EAN13: 7350011414208
 SKU: 10079-5-T
 Category: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
-Tags: [CR-10 v2](https://www.bondtech.se/product-tag/cr-10-v2/), [CR-10 v3](https://www.bondtech.se/product-tag/cr-10-v3/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX v3](https://www.bondtech.se/product-tag/ddx-v3/), [DirectDriveeXtruder](https://www.bondtech.se/product-tag/directdriveextruder/), [fan shroud](https://www.bondtech.se/product-tag/fan-shroud/)
+Tags: [CR-10 v2](../../product-tag/cr-10-v2/index.html), [CR-10 v3](../../product-tag/cr-10-v3/index.html), [Creality](../../product-tag/creality/index.html), [DDX v3](../../product-tag/ddx-v3/index.html), [DirectDriveeXtruder](../../product-tag/directdriveextruder/index.html), [fan shroud](../../product-tag/fan-shroud/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

@@ -18,7 +18,7 @@
 EAN13: 7350011416462
 SKU: DB22-004
 Categories: [On Sale](../../product-category/on-sale/index.html), [Bundles](../../product-category/on-sale/bundles/index.html)
-Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [BMG-M](https://www.bondtech.se/product-tag/bmg-m/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Extruder](https://www.bondtech.se/product-tag/extruder/), [FREE CHT nozzles](https://www.bondtech.se/product-tag/free-cht-nozzles/), [hotend](https://www.bondtech.se/product-tag/hotend/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/)
+Tags: [1.75mm](../../product-tag/1-75mm/index.html), [BMG-M](../../product-tag/bmg-m/index.html), [Bondtech](../../product-tag/bondtech/index.html), [direct drive](../../product-tag/direct-drive/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Extruder](../../product-tag/extruder/index.html), [FREE CHT nozzles](../../product-tag/free-cht-nozzles/index.html), [hotend](../../product-tag/hotend/index.html), [Mosquito](../../product-tag/mosquito/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../brand/slice-engineering/index.html)
 
 # Free CHT Nozzles | BMG-M & Mosquito | Single Extrusion Special

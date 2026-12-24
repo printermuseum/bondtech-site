@@ -11,7 +11,7 @@
 
 SKU: EXT-LGX-H-SLI
 Category: [LGX Shortcut](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/index.html)
-Tags: [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Special Setup](../../product-tag/special-setup/index.html)
+Tags: [Air Cooled](../../product-tag/air-cooled/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Cold Block](../../product-tag/cold-block/index.html), [Copperhead](../../product-tag/copperhead/index.html), [For Flexibles](../../product-tag/for-flexibles/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [Special Setup](../../product-tag/special-setup/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Hotends

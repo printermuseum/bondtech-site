@@ -14,7 +14,7 @@ ON SALE
 EAN13: 7350011411153
 SKU: SPR01HSP41115
 Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Spare Parts](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/index.html), [Spare Parts](../../product-category/upgrade-kits/voron/voron-v0-2/spare-parts-voron-v0-2/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html)
-Tags: [back stabilizer](https://www.bondtech.se/product-tag/back-stabilizer/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [V0.2](https://www.bondtech.se/product-tag/v0-2/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron V0.2](https://www.bondtech.se/product-tag/voron-v0-2/)
+Tags: [back stabilizer](../../product-tag/back-stabilizer/index.html), [Bondtech](../../product-tag/bondtech/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Spare Part](../../product-tag/spare-part/index.html), [V0.2](../../product-tag/v0-2/index.html), [Voron](../../product-tag/voron/index.html), [Voron V0.2](../../product-tag/voron-v0-2/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

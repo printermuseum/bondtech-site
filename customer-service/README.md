@@ -99,9 +99,9 @@ Choose below the reason why you are searching for help and we’ll try our best 
 
 #### You can also explore the following resources:
 
-[How To Prevent Issues](https://www.bondtech.se/en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/)
+[How To Prevent Issues](../en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/index.html)
 
-[Knowledge Base](https://www.bondtech.se/en/knowledge-base/)
+[Knowledge Base](../en/knowledge-base/index.html)
 
 [^ Back to 0 Start](index.html#tab_0-start)
 
@@ -668,7 +668,7 @@ The most probable cause of a leaking hotend is the nozzle is not properly tighte
 
 1. **Nozzle not properly tighten**
    Under pressure the molten material will follow the path of less resistance. Sometimes happens that path is between the heat break and the nozzle because they are not well tighten together.
-   > Properly tighten your nozzle by following [these instructions](https://www.bondtech.se/en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/#tab_properly-tight-your-nozzle).
+   > Properly tighten your nozzle by following [these instructions](../en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/index.html#tab_properly-tight-your-nozzle).
 
 [My POM main gear is worn out](#accordion-item-my-pom-main-gear-is-worn-out)
 
@@ -731,11 +731,11 @@ A missed step during installation or a mistake in the print job preparation can 
 
 [Bondtech FAQ](../en/customer-service/faq/index.html)
 
-[How To Prevent Issues](https://www.bondtech.se/en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/)
+[How To Prevent Issues](../en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/index.html)
 
 [Bondtech Troubleshooting](../en/customer-service/troubleshooting/index.html)
 
-[Knowledge Base](https://www.bondtech.se/en/knowledge-base/)
+[Knowledge Base](../en/knowledge-base/index.html)
 
 ### What Best Describes Your Problem?
 

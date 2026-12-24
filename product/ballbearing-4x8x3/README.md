@@ -10,7 +10,7 @@
 EAN13: 7350011413386
 SKU: MR84ZZ
 Categories: [Spare Parts](../../product-category/spare-parts/index.html), [Bearings](../../product-category/spare-parts/bondtech-spare-parts/bearing/index.html)
-Tags: [DDX](https://www.bondtech.se/product-tag/ddx/), [DDX v2](https://www.bondtech.se/product-tag/ddx-v2/), [DDX v3](https://www.bondtech.se/product-tag/ddx-v3/), [replacement part](https://www.bondtech.se/product-tag/replacement-part/)
+Tags: [DDX](../../product-tag/ddx/index.html), [DDX v2](../../product-tag/ddx-v2/index.html), [DDX v3](../../product-tag/ddx-v3/index.html), [replacement part](../../product-tag/replacement-part/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts

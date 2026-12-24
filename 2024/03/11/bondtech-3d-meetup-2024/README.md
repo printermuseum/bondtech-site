@@ -29,7 +29,7 @@ Systems will be running throughout the entire show.
 
 [![](../../../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41016_DDG-V2-extruder-standard_3348_16x9banner.jpg)](../../../../product-category/upgrade-kits/ultimaker/s3/index.html)
 
-[![](../../../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41090_LGX-Lite-for-Voron-V02-Upgrade-Kit_DSC9228-HDR_1920x1080.jpg)](https://www.bondtech.se/product-category/upgrade-kits/voron/voron-v0-2/category/upgrade-kits/ultimaker/s3/)
+[![](../../../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41090_LGX-Lite-for-Voron-V02-Upgrade-Kit_DSC9228-HDR_1920x1080.jpg)](../../../../product-category/upgrade-kits/voron/voron-v0-2/category/upgrade-kits/ultimaker/s3/index.html)
 
 ## Latest Bondtech Blog Posts
 

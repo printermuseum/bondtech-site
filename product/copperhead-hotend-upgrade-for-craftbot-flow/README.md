@@ -16,7 +16,7 @@
 EAN13: 7350011415465
 SKU: HOT02CPP41546
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/index.html)
-Tags: [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [heat-block](https://www.bondtech.se/product-tag/heat-block/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [Mini](https://www.bondtech.se/product-tag/mini/), [Prusa](https://www.bondtech.se/product-tag/prusa/), [Prusa Mini](https://www.bondtech.se/product-tag/prusa-mini/), [Silicone Boot](https://www.bondtech.se/product-tag/silicone-boot/), [Silicone sock](https://www.bondtech.se/product-tag/silicone-sock/)
+Tags: [Copperhead](../../product-tag/copperhead/index.html), [heat-block](../../product-tag/heat-block/index.html), [heat-break](../../product-tag/heat-break/index.html), [Mini](../../product-tag/mini/index.html), [Prusa](../../product-tag/prusa/index.html), [Prusa Mini](../../product-tag/prusa-mini/index.html), [Silicone Boot](../../product-tag/silicone-boot/index.html), [Silicone sock](../../product-tag/silicone-sock/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Upgrade Kits

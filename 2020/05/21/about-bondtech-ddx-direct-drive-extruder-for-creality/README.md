@@ -6,7 +6,7 @@
 ### DDX Direct Drive eXtruder Phases 1 to 4
 
 We presented recently our new
- [Bondtech DDX for Creality](https://www.bondtech.se/en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ "Bondtech DDX for Creality") solution.
+ [Bondtech DDX for Creality](../../../../en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/index.html "Bondtech DDX for Creality") solution.
 
 The DDX Direct Drive eXtruder is targeting all filament 3D printers from Creality, on the Ender and CR product families, that have these **2 mount points** for the hotend on the X-carriage metal plate.
 

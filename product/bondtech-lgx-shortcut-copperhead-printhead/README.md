@@ -22,7 +22,7 @@
 EAN13: 7350011413621
 SKU: EXT-LGX-PH
 Categories: [LGX Shortcut](../../product-category/printheads/lgx-shortcut-printheads/index.html), [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html), [Printheads](../../product-category/printheads/index.html)
-Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [LGX Shortcut](https://www.bondtech.se/product-tag/lgx-shortcut/)
+Tags: [1.75mm](../../product-tag/1-75mm/index.html), [Air Cooled](../../product-tag/air-cooled/index.html), [Cold Block](../../product-tag/cold-block/index.html), [Copperhead](../../product-tag/copperhead/index.html), [For Flexibles](../../product-tag/for-flexibles/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Printheads

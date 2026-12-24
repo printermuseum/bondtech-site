@@ -16,7 +16,7 @@
 EAN13: 7350011412983
 SKU: 10096-03
 Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html), [Spare Parts](../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/index.html), [i3 MK2.5S](../../product-category/upgrade-kits/prusa/i3-mk25s/index.html), [i3 MK3S Plus](../../product-category/upgrade-kits/prusa/i3-mk3s-plus/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/index.html), [Spare Parts](../../product-category/printheads/spare-parts-printheads/index.html), [For LGX Shortcut](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-shortcut/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [back plate](https://www.bondtech.se/product-tag/back-plate/), [branding](https://www.bondtech.se/product-tag/branding/), [LGX](https://www.bondtech.se/product-tag/lgx/), [LGX ACE](https://www.bondtech.se/product-tag/lgx-ace/), [LGX Shortcut](https://www.bondtech.se/product-tag/lgx-shortcut/)
+Tags: [back plate](../../product-tag/back-plate/index.html), [branding](../../product-tag/branding/index.html), [LGX](../../product-tag/lgx/index.html), [LGX ACE](../../product-tag/lgx-ace/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

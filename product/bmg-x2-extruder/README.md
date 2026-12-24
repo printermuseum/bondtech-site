@@ -26,7 +26,7 @@
 EAN13:
 SKU: EXT-BMGX2
 Categories: [Extruders](../../product-category/extruders/index.html), [BMG Series](../../product-category/extruders/bmg-series/index.html)
-Tags: [BMG](https://www.bondtech.se/product-tag/bmg/), [Dual Extrusion](https://www.bondtech.se/product-tag/dual-extrusion/), [E3D Chimera](https://www.bondtech.se/product-tag/e3d-chimera/), [E3D Cyclops](https://www.bondtech.se/product-tag/e3d-cyclops/)
+Tags: [BMG](../../product-tag/bmg/index.html), [Dual Extrusion](../../product-tag/dual-extrusion/index.html), [E3D Chimera](../../product-tag/e3d-chimera/index.html), [E3D Cyclops](../../product-tag/e3d-cyclops/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders

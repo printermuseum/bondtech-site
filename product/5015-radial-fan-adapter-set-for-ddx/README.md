@@ -18,7 +18,7 @@ ON SALE
 EAN13: 7350011411733
 SKU: 15101
 Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
-Tags: [CR-10 Max](https://www.bondtech.se/product-tag/cr-10-max/), [CR-10S Pro](https://www.bondtech.se/product-tag/cr-10s-pro/), [CR-10S Pro v2](https://www.bondtech.se/product-tag/cr-10s-pro-v2/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [DirectDriveeXtruder](https://www.bondtech.se/product-tag/directdriveextruder/), [Ender-3 Pro](https://www.bondtech.se/product-tag/ender-3-pro/), [Ender-5 Plus](https://www.bondtech.se/product-tag/ender-5-plus/), [Ender-5 Pro](https://www.bondtech.se/product-tag/ender-5-pro/)
+Tags: [CR-10 Max](../../product-tag/cr-10-max/index.html), [CR-10S Pro](../../product-tag/cr-10s-pro/index.html), [CR-10S Pro v2](../../product-tag/cr-10s-pro-v2/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [DirectDriveeXtruder](../../product-tag/directdriveextruder/index.html), [Ender-3 Pro](../../product-tag/ender-3-pro/index.html), [Ender-5 Plus](../../product-tag/ender-5-plus/index.html), [Ender-5 Pro](../../product-tag/ender-5-pro/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

@@ -10,7 +10,7 @@
 EAN13: 7350011418183
 SKU: ACC01CBL41818
 Categories: [INDX](../../product-category/indx/index.html), [Accessories](../../product-category/indx/accessories-indx/index.html)
-Tags: [cable](https://www.bondtech.se/product-tag/cable/), [data](https://www.bondtech.se/product-tag/data/), [harness](https://www.bondtech.se/product-tag/harness/), [INDX](https://www.bondtech.se/product-tag/indx/), [power](https://www.bondtech.se/product-tag/power/)
+Tags: [cable](../../product-tag/cable/index.html), [data](../../product-tag/data/index.html), [harness](../../product-tag/harness/index.html), [INDX](../../product-tag/indx/index.html), [power](../../product-tag/power/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # INDX Toolhead Cable XT30 2+2 for Reliable Power and Data.

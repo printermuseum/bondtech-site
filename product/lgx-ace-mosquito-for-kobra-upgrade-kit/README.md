@@ -28,7 +28,7 @@ ON SALE
 EAN13: 7350011410293
 SKU: UPG01NYC41029
 Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX](../../product-category/upgrade-kits/lgx/index.html), [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html), [Anycubic](../../product-category/upgrade-kits/anycubic/index.html), [Kobra](../../product-category/upgrade-kits/anycubic/kobra/index.html)
-Tags: [Anycubic](https://www.bondtech.se/product-tag/anycubic/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [kobra](https://www.bondtech.se/product-tag/kobra/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX ACE](https://www.bondtech.se/product-tag/lgx-ace/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
+Tags: [Anycubic](../../product-tag/anycubic/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [kobra](../../product-tag/kobra/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX ACE](../../product-tag/lgx-ace/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

@@ -20,7 +20,7 @@
 EAN13: 7350011414079
 SKU: EXT-KIT-77-V3
 Categories: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Extruders](../../product-category/extruders/index.html), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [CR-10 S4](https://www.bondtech.se/product-tag/cr-10-s4/), [CR-10 S5](https://www.bondtech.se/product-tag/cr-10-s5/), [CR-10S](https://www.bondtech.se/product-tag/cr-10s/), [CR-10S Pro](https://www.bondtech.se/product-tag/cr-10s-pro/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX v3](https://www.bondtech.se/product-tag/ddx-v3/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [Ender-3](https://www.bondtech.se/product-tag/ender-3/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [CR-10 S4](../../product-tag/cr-10-s4/index.html), [CR-10 S5](../../product-tag/cr-10-s5/index.html), [CR-10S](../../product-tag/cr-10s/index.html), [CR-10S Pro](../../product-tag/cr-10s-pro/index.html), [Creality](../../product-tag/creality/index.html), [DDX v3](../../product-tag/ddx-v3/index.html), [direct drive](../../product-tag/direct-drive/index.html), [Ender-3](../../product-tag/ender-3/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders
@@ -40,7 +40,7 @@ Extruders
 >
 > #### **Multiple Hotends Compatibility**
 >
-> This model was created to be compatible with the original hotend of each compatible Creality model, except with the hotend in CR-10 V2/V3. Users may upgrade the hotend to [Copperhead™](https://www.bondtech.se/en/product-category/hotends/slice-engineering-hotends/copperhead/) or [Mosquito™](https://www.bondtech.se/en/product-category/hotends/slice-engineering-hotends/mosquito/). It may be used with Micro Swiss hotends if using a hotend adapter, as to use the DDX with any hotend other then stock, a specific adapter set is required.
+> This model was created to be compatible with the original hotend of each compatible Creality model, except with the hotend in CR-10 V2/V3. Users may upgrade the hotend to [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/index.html) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/index.html). It may be used with Micro Swiss hotends if using a hotend adapter, as to use the DDX with any hotend other then stock, a specific adapter set is required.
 
 #### **A DDX v3 Adapter set is required to use this product.**
 
@@ -336,7 +336,7 @@ The DDX was designed to allow space for the bed probe to be attached to the x-ca
 
 #### **Bondtech DDX Direct Drive eXtruder**
 
-This Direct Drive eXtruder from Bondtech is a high performance, high reliability 1,75mm Dual Drive extruder for Creality 3D printers, based on our very popular BMG. Bondtech’s unique Dual-Drive technology combined with either the factory hotend or for even better performance the industry leading hotends [Copperhead™](https://www.bondtech.se/en/product-category/hotends/slice-engineering-hotends/copperhead/) or [Mosquito™](https://www.bondtech.se/en/product-category/hotends/slice-engineering-hotends/mosquito/) from Slice Engineering gives you a direct drive extruder with problems free material feeding and enables the use of a wider range of materials. The housing parts are printed with PA12 (polyamide) for maximum strength and precision using industrial grade SLS technology.
+This Direct Drive eXtruder from Bondtech is a high performance, high reliability 1,75mm Dual Drive extruder for Creality 3D printers, based on our very popular BMG. Bondtech’s unique Dual-Drive technology combined with either the factory hotend or for even better performance the industry leading hotends [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/index.html) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/index.html) from Slice Engineering gives you a direct drive extruder with problems free material feeding and enables the use of a wider range of materials. The housing parts are printed with PA12 (polyamide) for maximum strength and precision using industrial grade SLS technology.
 
 #### **Make your 3D printer even better**
 
@@ -363,7 +363,7 @@ For ease of setup the kit is attached to the carriage with only 2 screws.
 
 Know more about the different ways to upgrade the hotend here:
 
-[**The 4 Phases of Bondtech DDX for Creality**](https://www.bondtech.se/en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/ "The 4 Phases of Bondtech DDX for Creality")
+[**The 4 Phases of Bondtech DDX for Creality**](../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/index.html "The 4 Phases of Bondtech DDX for Creality")
 
 [Additional information](#accordion-item-additional_information)
 

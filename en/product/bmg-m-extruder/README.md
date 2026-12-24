@@ -20,7 +20,7 @@
 EAN13:
 SKU: BMGM
 Categories: [Extruders](../../../product-category/extruders/index.html), [BMG Series](../../../product-category/extruders/bmg-series/index.html)
-Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [BMG](https://www.bondtech.se/product-tag/bmg/), [Bondtech Mini Geared](https://www.bondtech.se/product-tag/bondtech-mini-geared/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/)
+Tags: [1.75mm](../../../product-tag/1-75mm/index.html), [BMG](../../../product-tag/bmg/index.html), [Bondtech Mini Geared](../../../product-tag/bondtech-mini-geared/index.html), [direct extruder](../../../product-tag/direct-extruder/index.html), [Mosquito](../../../product-tag/mosquito/index.html)
 Brand: [Bondtech](../../../brand/bondtech/index.html)
 
 Extruders

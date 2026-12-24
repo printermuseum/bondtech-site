@@ -16,7 +16,7 @@
 EAN13: 7350011415922
 SKU: 15321
 Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [CR-10 Smart](../../product-category/upgrade-kits/creality3d/cr-10-smart/index.html), [Accessories](../../product-category/accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [CR-10 Smart](https://www.bondtech.se/product-tag/cr-10-smart/), [Creality](https://www.bondtech.se/product-tag/creality/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [CR-10 Smart](../../product-tag/cr-10-smart/index.html), [Creality](../../product-tag/creality/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories

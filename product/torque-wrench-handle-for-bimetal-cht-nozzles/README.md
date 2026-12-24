@@ -14,7 +14,7 @@
 EAN13: 7350011412969
 SKU: 15161
 Categories: [For Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
-Tags: [BiMetal](https://www.bondtech.se/product-tag/bimetal/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [CHT](https://www.bondtech.se/product-tag/cht/), [CHT BiMetal Nozzles](https://www.bondtech.se/product-tag/cht-bimetal-nozzles/), [Nozzles](https://www.bondtech.se/product-tag/nozzles/)
+Tags: [BiMetal](../../product-tag/bimetal/index.html), [Bondtech](../../product-tag/bondtech/index.html), [CHT](../../product-tag/cht/index.html), [CHT BiMetal Nozzles](../../product-tag/cht-bimetal-nozzles/index.html), [Nozzles](../../product-tag/nozzles/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories
@@ -27,7 +27,7 @@ Accessories
 **Use this Torque Wrench Handle to tighten your Bondtech CHT BiMetal ™ nozzles.**
 
 > Know more about this tool here:
-> [How To Properly Tighten A Bondtech CHT BiMetal ™ Nozzle](https://www.bondtech.se/2023/01/27/how-to-properly-tighten-a-bondtech-bimetal-cht-nozzle/ "How To Properly Tighten A Bondtech CHT BiMetal ™ Nozzle")
+> [How To Properly Tighten A Bondtech CHT BiMetal ™ Nozzle](../../2023/01/27/how-to-properly-tighten-a-bondtech-bimetal-cht-nozzle/index.html "How To Properly Tighten A Bondtech CHT BiMetal ™ Nozzle")
 
 **Price:**
 

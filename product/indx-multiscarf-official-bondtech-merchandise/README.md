@@ -18,7 +18,7 @@
 EAN13: 7350011418305
 SKU: MRC01WRB41830
 Categories: [Merchandising](../../product-category/indx/merchandising-indx/index.html), [INDX](../../product-category/indx/index.html)
-Tag: [INDX](https://www.bondtech.se/product-tag/indx/)
+Tag: [INDX](../../product-tag/indx/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # INDX Scarf

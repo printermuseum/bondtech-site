@@ -18,7 +18,7 @@
 EAN13: 7350011415823
 SKU: 15303
 Category: [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [carriage](https://www.bondtech.se/product-tag/carriage/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [linear motion](https://www.bondtech.se/product-tag/linear-motion/), [MGN7C](https://www.bondtech.se/product-tag/mgn7c/), [MGN7H](https://www.bondtech.se/product-tag/mgn7h/), [mount](https://www.bondtech.se/product-tag/mount/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [carriage](../../product-tag/carriage/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [linear motion](../../product-tag/linear-motion/index.html), [MGN7C](../../product-tag/mgn7c/index.html), [MGN7H](../../product-tag/mgn7h/index.html), [mount](../../product-tag/mount/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories

@@ -18,7 +18,7 @@
 EAN13: 7350011414277
 SKU: UPG01CRL41427
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX for Creality](../../product-category/upgrade-kits/lgx/lgx-for-creality/index.html), [LGX SK](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/index.html), [Ender-3 S1](../../product-category/upgrade-kits/creality3d/ender-3-s1/index.html), [Ender-3 S1 Pro](../../product-category/upgrade-kits/creality3d/ender-3-s1-pro/index.html), [CR-10 Smart Pro](../../product-category/upgrade-kits/creality3d/cr-10-smart-pro/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Creality](https://www.bondtech.se/product-tag/creality/), [Extruder](https://www.bondtech.se/product-tag/extruder/), [LGX SK](https://www.bondtech.se/product-tag/lgx-sk/), [short filament path hotend](https://www.bondtech.se/product-tag/short-filament-path-hotend/), [Sprite](https://www.bondtech.se/product-tag/sprite/), [Sprite Pro](https://www.bondtech.se/product-tag/sprite-pro/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [Extruder](../../product-tag/extruder/index.html), [LGX SK](../../product-tag/lgx-sk/index.html), [short filament path hotend](../../product-tag/short-filament-path-hotend/index.html), [Sprite](../../product-tag/sprite/index.html), [Sprite Pro](../../product-tag/sprite-pro/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

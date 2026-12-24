@@ -18,7 +18,7 @@
 EAN13: 7350011415953
 SKU: EXT-LGX-SM-H
 Categories: [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html), [Hotends](../../product-category/hotends/index.html), [Bondtech & Slice](../../product-category/hotends/bondtech-and-slice/index.html), [LGX Shortcut](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/index.html)
-Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [hotend](https://www.bondtech.se/product-tag/hotend/), [LGX Shortcut](https://www.bondtech.se/product-tag/lgx-shortcut/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Short Filament Path](https://www.bondtech.se/product-tag/short-filament-path/), [Special Setup](../../product-tag/special-setup/index.html)
+Tags: [1.75mm](../../product-tag/1-75mm/index.html), [Air Cooled](../../product-tag/air-cooled/index.html), [Cold Block](../../product-tag/cold-block/index.html), [hotend](../../product-tag/hotend/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Short Filament Path](../../product-tag/short-filament-path/index.html), [Special Setup](../../product-tag/special-setup/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Hotends

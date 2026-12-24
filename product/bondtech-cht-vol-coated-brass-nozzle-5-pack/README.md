@@ -22,7 +22,7 @@
 EAN13: 7350011415083
 SKU: 600-C-CHT-VOL-175-T
 Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/index.html), [Nozzles](../../product-category/nozzles/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
-Tags: [Anycubic Vyper](https://www.bondtech.se/product-tag/anycubic-vyper/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Bondtech CHT](https://www.bondtech.se/product-tag/bondtech-cht/), [brass](https://www.bondtech.se/product-tag/brass/), [coated](https://www.bondtech.se/product-tag/coated/), [FL Sun SR](https://www.bondtech.se/product-tag/fl-sun-sr/), [M6x1x6x12.5](https://www.bondtech.se/product-tag/m6x1x6x12-5/), [Nickel](https://www.bondtech.se/product-tag/nickel/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [sidewinder x2](https://www.bondtech.se/product-tag/sidewinder-x2/), [sidewinderX1](https://www.bondtech.se/product-tag/sidewinderx1/), [Volcan](https://www.bondtech.se/product-tag/volcan/)
+Tags: [Anycubic Vyper](../../product-tag/anycubic-vyper/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Bondtech CHT](../../product-tag/bondtech-cht/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [FL Sun SR](../../product-tag/fl-sun-sr/index.html), [M6x1x6x12.5](../../product-tag/m6x1x6x12-5/index.html), [Nickel](../../product-tag/nickel/index.html), [nozzle](../../product-tag/nozzle/index.html), [sidewinder x2](../../product-tag/sidewinder-x2/index.html), [sidewinderX1](../../product-tag/sidewinderx1/index.html), [Volcan](../../product-tag/volcan/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Nozzles

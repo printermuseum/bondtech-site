@@ -59,7 +59,7 @@
 
 [News](index.html)
 
-[Team](https://www.bondtech.se/home/bondtech-blog/team/)
+[Team](../team/index.html)
 
 [Products](../products/index.html)
 

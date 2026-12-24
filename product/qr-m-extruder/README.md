@@ -28,7 +28,7 @@
 EAN13:
 SKU: EXT\_UNI\_QR-M
 Categories: [Extruders](../../product-category/extruders/index.html), [QR Series](../../product-category/extruders/qr-series/index.html)
-Tags: [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Mosquito Liquid](https://www.bondtech.se/product-tag/mosquito-liquid/), [Mosquito Magnum](https://www.bondtech.se/product-tag/mosquito-magnum/), [QR-M](https://www.bondtech.se/product-tag/qr-m/)
+Tags: [direct drive](../../product-tag/direct-drive/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Mosquito Liquid](../../product-tag/mosquito-liquid/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [QR-M](../../product-tag/qr-m/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders

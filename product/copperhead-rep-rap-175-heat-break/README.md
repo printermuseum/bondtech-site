@@ -16,7 +16,7 @@
 EAN13: 0850005423652
 SKU: 14235
 Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [Accessories](../../product-category/accessories/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Tags: [1.75](https://www.bondtech.se/product-tag/1-75/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/), [RepRap](https://www.bondtech.se/product-tag/reprap/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
+Tags: [1.75](../../product-tag/1-75/index.html), [Copperhead](../../product-tag/copperhead/index.html), [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [RepRap](../../product-tag/reprap/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories

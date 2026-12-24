@@ -20,7 +20,7 @@
 EAN13: 7350011416332
 SKU: EXT-KIT-95
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX Lite for Creality](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/index.html), [CR-6](../../product-category/upgrade-kits/creality3d/cr-6/index.html), [CR-10 Smart](../../product-category/upgrade-kits/creality3d/cr-10-smart/index.html)
-Tags: [CR-10 Smart](https://www.bondtech.se/product-tag/cr-10-smart/), [CR-6 Max](https://www.bondtech.se/product-tag/cr-6-max/), [CR-6 SE](https://www.bondtech.se/product-tag/cr-6-se/), [Creality](https://www.bondtech.se/product-tag/creality/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [LGX Lite Arrow](https://www.bondtech.se/product-tag/lgx-lite-arrow/), [LGX Lite eXtruder](https://www.bondtech.se/product-tag/lgx-lite-extruder/)
+Tags: [CR-10 Smart](../../product-tag/cr-10-smart/index.html), [CR-6 Max](../../product-tag/cr-6-max/index.html), [CR-6 SE](../../product-tag/cr-6-se/index.html), [Creality](../../product-tag/creality/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [LGX Lite Arrow](../../product-tag/lgx-lite-arrow/index.html), [LGX Lite eXtruder](../../product-tag/lgx-lite-extruder/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

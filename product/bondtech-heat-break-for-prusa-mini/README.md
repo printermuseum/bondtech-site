@@ -17,7 +17,7 @@
 
 SKU: 15067
 Categories: [Mini](../../product-category/upgrade-kits/prusa/mini/index.html), [Prusa](../../product-category/upgrade-kits/prusa/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html)
-Tags: [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/), [Mini](https://www.bondtech.se/product-tag/mini/), [Prusa](https://www.bondtech.se/product-tag/prusa/), [Prusa Mini](https://www.bondtech.se/product-tag/prusa-mini/)
+Tags: [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [Mini](../../product-tag/mini/index.html), [Prusa](../../product-tag/prusa/index.html), [Prusa Mini](../../product-tag/prusa-mini/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

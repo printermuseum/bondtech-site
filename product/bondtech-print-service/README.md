@@ -8,8 +8,8 @@
 ![Awaiting product image](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjEyMDAiIHZpZXdCb3g9IjAgMCAxMjAwIDEyMDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
 
 SKU: 99-1
-Category: [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
-Tags: [pre-printed parts](https://www.bondtech.se/product-tag/pre-printed-parts/), [print service](https://www.bondtech.se/product-tag/print-service/)
+Category: [Uncategorized](../../product-category/uncategorized/index.html)
+Tags: [pre-printed parts](../../product-tag/pre-printed-parts/index.html), [print service](../../product-tag/print-service/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # Special Service to Supply Bondtech Customers with Setup Required Parts

@@ -22,7 +22,7 @@
 EAN13: 7350011411665
 SKU: 14269
 Category: [DDX Phase 3](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [Hot End](https://www.bondtech.se/product-tag/hot-end/), [PH3](https://www.bondtech.se/product-tag/ph3/), [Phase 3](https://www.bondtech.se/product-tag/phase-3/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [Copperhead](../../product-tag/copperhead/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [Hot End](../../product-tag/hot-end/index.html), [PH3](../../product-tag/ph3/index.html), [Phase 3](../../product-tag/phase-3/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

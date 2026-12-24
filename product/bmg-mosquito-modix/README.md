@@ -8,8 +8,8 @@
 ![Awaiting product image](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjEyMDAiIHZpZXdCb3g9IjAgMCAxMjAwIDEyMDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
 
 SKU: EXT-BMG-M-MODIX
-Category: [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
-Tags: [BMG](https://www.bondtech.se/product-tag/bmg/), [Bondtech Mini Geared](https://www.bondtech.se/product-tag/bondtech-mini-geared/), [bowden](https://www.bondtech.se/product-tag/bowden/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [Extruder](https://www.bondtech.se/product-tag/extruder/), [feeder](https://www.bondtech.se/product-tag/feeder/)
+Category: [Uncategorized](../../product-category/uncategorized/index.html)
+Tags: [BMG](../../product-tag/bmg/index.html), [Bondtech Mini Geared](../../product-tag/bondtech-mini-geared/index.html), [bowden](../../product-tag/bowden/index.html), [direct drive](../../product-tag/direct-drive/index.html), [Extruder](../../product-tag/extruder/index.html), [feeder](../../product-tag/feeder/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # BMG Mosquito Modix

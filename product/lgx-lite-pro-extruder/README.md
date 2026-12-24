@@ -18,7 +18,7 @@
 EAN13: 7350011410125
 SKU: EXT01LGX41012
 Categories: [Neptune 4](../../product-category/upgrade-kits/elegoo/neptune-4/index.html), [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html), [Pro](../../product-category/extruders/lgx-series/pro/index.html)
-Tags: [compact](https://www.bondtech.se/product-tag/compact/), [Extruder](https://www.bondtech.se/product-tag/extruder/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [light](https://www.bondtech.se/product-tag/light/), [PRO](https://www.bondtech.se/product-tag/pro/), [steel drive train](https://www.bondtech.se/product-tag/steel-drive-train/), [V2](https://www.bondtech.se/product-tag/v2/)
+Tags: [compact](../../product-tag/compact/index.html), [Extruder](../../product-tag/extruder/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [light](../../product-tag/light/index.html), [PRO](../../product-tag/pro/index.html), [steel drive train](../../product-tag/steel-drive-train/index.html), [V2](../../product-tag/v2/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders

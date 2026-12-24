@@ -14,7 +14,7 @@ ON SALE
 EAN13: 7350011417131
 SKU: NZ-3DS-RSB
 Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Nozzles](../../product-category/nozzles/index.html), [3D Solex Nozzles](../../product-category/nozzles/3d-solex-nozzles/index.html), [For E3D V6](../../product-category/nozzles/3d-solex-nozzles/for-e3d-v6/index.html), [For Olsson Block](../../product-category/nozzles/3d-solex-nozzles/for-olsson-block/index.html), [For UltiMaker 2](../../product-category/nozzles/3d-solex-nozzles/for-um2/index.html), [For V3 Matchless Block](../../product-category/nozzles/3d-solex-nozzles/for-v3-matchless-block/index.html)
-Tags: [3Dsolex](https://www.bondtech.se/product-tag/3dsolex/), [brass](https://www.bondtech.se/product-tag/brass/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [RSB](https://www.bondtech.se/product-tag/rsb/), [UM2](https://www.bondtech.se/product-tag/um2/)
+Tags: [3Dsolex](../../product-tag/3dsolex/index.html), [brass](../../product-tag/brass/index.html), [nozzle](../../product-tag/nozzle/index.html), [RSB](../../product-tag/rsb/index.html), [UM2](../../product-tag/um2/index.html)
 Brand: [3Dsolex](../../brand/3dsolex/index.html)
 
 Nozzles

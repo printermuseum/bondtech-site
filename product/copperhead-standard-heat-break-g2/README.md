@@ -16,7 +16,7 @@
 EAN13: 0850005423935
 SKU: 14298
 Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [Accessories](../../product-category/accessories/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/), [Raise3D E2](https://www.bondtech.se/product-tag/raise3d-e2/), [Raise3D Pro2](https://www.bondtech.se/product-tag/raise3d-pro2/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
+Tags: [Copperhead](../../product-tag/copperhead/index.html), [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [Raise3D E2](../../product-tag/raise3d-e2/index.html), [Raise3D Pro2](../../product-tag/raise3d-pro2/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories

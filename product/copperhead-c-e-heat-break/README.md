@@ -14,7 +14,7 @@
 EAN13: 0850005423799
 SKU: 14263
 Categories: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [Accessories](../../product-category/accessories/index.html)
-Tags: [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [CR-10](https://www.bondtech.se/product-tag/cr-10/), [Creality](https://www.bondtech.se/product-tag/creality/), [Ender](https://www.bondtech.se/product-tag/ender/), [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
+Tags: [Copperhead](../../product-tag/copperhead/index.html), [CR-10](../../product-tag/cr-10/index.html), [Creality](../../product-tag/creality/index.html), [Ender](../../product-tag/ender/index.html), [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories

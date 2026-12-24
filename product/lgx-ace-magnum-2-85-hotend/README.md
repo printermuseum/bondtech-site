@@ -20,7 +20,7 @@
 EAN13: 7350011416264
 SKU: EXT-LGX-ACE-MMP-2.85
 Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Upgrade to 2.85](../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/index.html), [Hotends](../../product-category/hotends/index.html), [Bondtech & Slice](../../product-category/hotends/bondtech-and-slice/index.html), [LGX ACE](../../product-category/hotends/bondtech-and-slice/lgx-ace/index.html)
-Tags: [ACE](https://www.bondtech.se/product-tag/ace/), [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/)
+Tags: [ACE](../../product-tag/ace/index.html), [Air Cooled](../../product-tag/air-cooled/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Cold Block](../../product-tag/cold-block/index.html), [Copperhead](../../product-tag/copperhead/index.html), [For Flexibles](../../product-tag/for-flexibles/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends

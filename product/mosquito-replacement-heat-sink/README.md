@@ -14,7 +14,7 @@ ON SALE
 EAN13: 0850005423249
 SKU: 14220
 Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Tags: [heat sink](https://www.bondtech.se/product-tag/heat-sink/), [heatsink](https://www.bondtech.se/product-tag/heatsink/)
+Tags: [heat sink](../../product-tag/heat-sink/index.html), [heatsink](../../product-tag/heatsink/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Spare Parts

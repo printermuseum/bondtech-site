@@ -14,7 +14,7 @@
 EAN13: 7350011410811
 SKU: 11035A
 Categories: [DDX Elements](../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Bondtech Accessories](../../../product-category/accessories/bondtech-accessories/index.html), [Bondtech Spare Parts](../../../product-category/spare-parts/bondtech-spare-parts/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [DDX Adapter](https://www.bondtech.se/product-tag/ddx-adapter/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Mosquito Magnum](https://www.bondtech.se/product-tag/mosquito-magnum/)
+Tags: [Bondtech](../../../product-tag/bondtech/index.html), [Copperhead](../../../product-tag/copperhead/index.html), [Creality](../../../product-tag/creality/index.html), [DDX](../../../product-tag/ddx/index.html), [DDX Adapter](../../../product-tag/ddx-adapter/index.html), [Mosquito](../../../product-tag/mosquito/index.html), [Mosquito Magnum](../../../product-tag/mosquito-magnum/index.html)
 Brand: [Bondtech](../../../brand/bondtech/index.html)
 
 Upgrade Kits
@@ -31,7 +31,7 @@ Applicable to Phase 2 and Phase 3.
 ---
 
 **Know more about the 4 Phases of DDX here:**
-[The 4 Phases of DDX](https://www.bondtech.se/en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/ "The 4 Phases of DDX")
+[The 4 Phases of DDX](../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/index.html "The 4 Phases of DDX")
 
 ---
 

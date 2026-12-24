@@ -14,7 +14,7 @@
 EAN13: 0850005423720
 SKU: 14262
 Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html)
-Tags: [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [CR-10 Max](https://www.bondtech.se/product-tag/cr-10-max/), [CR-10S Pro v2](https://www.bondtech.se/product-tag/cr-10s-pro-v2/), [Creality](https://www.bondtech.se/product-tag/creality/), [Creality CR-10S Pro V2](https://www.bondtech.se/product-tag/creality-cr-10s-pro-v2/), [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
+Tags: [Copperhead](../../product-tag/copperhead/index.html), [CR-10 Max](../../product-tag/cr-10-max/index.html), [CR-10S Pro v2](../../product-tag/cr-10s-pro-v2/index.html), [Creality](../../product-tag/creality/index.html), [Creality CR-10S Pro V2](../../product-tag/creality-cr-10s-pro-v2/index.html), [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends

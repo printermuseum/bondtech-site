@@ -20,7 +20,7 @@
 EAN13: 7350011413997
 SKU: 15116
 Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [accessory](https://www.bondtech.se/product-tag/accessory/), [aluminum](https://www.bondtech.se/product-tag/aluminum/), [black anodized](https://www.bondtech.se/product-tag/black-anodized/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [high flow applications](https://www.bondtech.se/product-tag/high-flow-applications/), [Interface Plug](https://www.bondtech.se/product-tag/interface-plug/), [LGX](https://www.bondtech.se/product-tag/lgx/), [long hotends](https://www.bondtech.se/product-tag/long-hotends/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
+Tags: [accessory](../../product-tag/accessory/index.html), [aluminum](../../product-tag/aluminum/index.html), [black anodized](../../product-tag/black-anodized/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [high flow applications](../../product-tag/high-flow-applications/index.html), [Interface Plug](../../product-tag/interface-plug/index.html), [LGX](../../product-tag/lgx/index.html), [long hotends](../../product-tag/long-hotends/index.html), [Spare Part](../../product-tag/spare-part/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

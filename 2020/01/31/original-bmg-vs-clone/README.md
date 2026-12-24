@@ -17,7 +17,7 @@ To broadcast an alert.
 
 ### The Broadcast Alert First
 
-As we mentioned in the earlier post [The knockoffs, the clones and the copycats](https://www.bondtech.se/en/2019/12/10/the-knockoffs-the-clones-and-the-copycats/ "The knockoffs, the clones and the copycats"), when referring to the clones,
+As we mentioned in the earlier post [The knockoffs, the clones and the copycats](../../../../en/2019/12/10/the-knockoffs-the-clones-and-the-copycats/index.html "The knockoffs, the clones and the copycats"), when referring to the clones,
 
 > “Although they are called clones, in fact those are not exact replicas of our extruders. There are some small differences, big enough to result in lower reliability and performance.”
 

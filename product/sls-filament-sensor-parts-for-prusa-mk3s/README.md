@@ -10,7 +10,7 @@
 EAN13: 7350011411030
 SKU: 15066
 Categories: [i3 MK2.5S](../../product-category/upgrade-kits/prusa/i3-mk25s/index.html), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [For Prusa Upgrade Kits](../../product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/index.html)
-Tags: [Prusa MK3S](https://www.bondtech.se/product-tag/prusa-mk3s/), [Prusa Mk3S Mosquito](https://www.bondtech.se/product-tag/prusa-mk3s-mosquito/), [SLS](https://www.bondtech.se/product-tag/sls/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
+Tags: [Prusa MK3S](../../product-tag/prusa-mk3s/index.html), [Prusa Mk3S Mosquito](../../product-tag/prusa-mk3s-mosquito/index.html), [SLS](../../product-tag/sls/index.html), [Spare Part](../../product-tag/spare-part/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts

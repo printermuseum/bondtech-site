@@ -26,7 +26,7 @@
 EAN13: 7350011414789
 SKU: EXT-KIT-84
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX](../../product-category/upgrade-kits/lgx/index.html), [LGX for Prusa](../../product-category/upgrade-kits/lgx/lgx-for-prusa/index.html), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [i3 MK3S Plus](../../product-category/upgrade-kits/prusa/i3-mk3s-plus/index.html)
-Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [MK3S](https://www.bondtech.se/product-tag/mk3s/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Mosquito Magnum](https://www.bondtech.se/product-tag/mosquito-magnum/), [Prusa](https://www.bondtech.se/product-tag/prusa/)
+Tags: [1.75mm](../../product-tag/1-75mm/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [MK3S](../../product-tag/mk3s/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [Prusa](../../product-tag/prusa/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
@@ -336,7 +336,7 @@ Add for $38.00 each
 ### Product Includes:
 
 > * [LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html)
-> * [LGX Accessories for MK3S & Mosquito](https://www.bondtech.se/lgx-accessories-for-mk3s-mosquito/)
+> * [LGX Accessories for MK3S & Mosquito](../../lgx-accessories-for-mk3s-mosquito/index.html)
 
 ### Direct Drive Upgrade
 
@@ -380,7 +380,7 @@ Start using our newest extruder with our new Dual Drive Technology based on larg
 * Multiple mounting hole patterns, for easy and flexible setup;
 * A small step for a greener Future, craft boxes without bleaching & no coating.
 
-You can read more about the new features by clicking [here](https://bondtech.se/en/LGX).
+You can read more about the new features by clicking [here](../../en/LGX/index.html).
 
 ##### 3D Printed Housing using PA12
 

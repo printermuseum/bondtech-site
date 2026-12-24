@@ -16,7 +16,7 @@
 EAN13: 7350011412716
 SKU: HOT02MSQ41271
 Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [Vyper](../../product-category/upgrade-kits/anycubic/vyper/index.html), [Kobra Plus](../../product-category/upgrade-kits/anycubic/kobra-plus/index.html), [Kobra Max](../../product-category/upgrade-kits/anycubic/kobra-max/index.html), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/index.html), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/index.html), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/index.html), [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Mosquito](../../product-category/hotends/slice-engineering-hotends/mosquito/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [affordable](https://www.bondtech.se/product-tag/affordable/), [barebones](https://www.bondtech.se/product-tag/barebones/), [hotend](https://www.bondtech.se/product-tag/hotend/), [Magnum+](https://www.bondtech.se/product-tag/magnum/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/)
+Tags: [affordable](../../product-tag/affordable/index.html), [barebones](../../product-tag/barebones/index.html), [hotend](../../product-tag/hotend/index.html), [Magnum+](../../product-tag/magnum/index.html), [Mosquito](../../product-tag/mosquito/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends

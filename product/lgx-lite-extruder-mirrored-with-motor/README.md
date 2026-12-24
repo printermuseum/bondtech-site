@@ -18,7 +18,7 @@
 EAN13: 7350011415656
 SKU: EXT-LGX-LITE-MIR
 Categories: [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Mirrored](https://www.bondtech.se/product-tag/mirrored/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Mirrored](../../product-tag/mirrored/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders

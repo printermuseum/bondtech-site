@@ -253,19 +253,19 @@ This partial report screen capture shows views and unique views of the voting pa
 
 #### Thank you for voting !!
 
-[![](../../../../wp-content/uploads/2021/11/Front-Cover-Annular-v2.png)](https://www.bondtech.se/intranet/i-vote-on-option-a/)
+[![](../../../../wp-content/uploads/2021/11/Front-Cover-Annular-v2.png)](../../../../intranet/i-vote-on-option-a/index.html)
 
 A . Annular
 
-[![](../../../../wp-content/uploads/2021/11/Front-Cover-BeeHive-v2.png)](https://www.bondtech.se/intranet/i-vote-on-option-b/)
+[![](../../../../wp-content/uploads/2021/11/Front-Cover-BeeHive-v2.png)](../../../../intranet/i-vote-on-option-b/index.html)
 
 B . BeeHive
 
-[![](../../../../wp-content/uploads/2021/11/Front-Cover-Cubes-v2.png)](https://www.bondtech.se/intranet/i-vote-on-option-c/)
+[![](../../../../wp-content/uploads/2021/11/Front-Cover-Cubes-v2.png)](../../../../intranet/i-vote-on-option-c/index.html)
 
 C . Cubes
 
-[![](../../../../wp-content/uploads/2021/11/Front-Cover-Desert-v2.png)](https://www.bondtech.se/intranet/i-vote-on-option-d/)
+[![](../../../../wp-content/uploads/2021/11/Front-Cover-Desert-v2.png)](../../../../intranet/i-vote-on-option-d/index.html)
 
 D . Desert
 

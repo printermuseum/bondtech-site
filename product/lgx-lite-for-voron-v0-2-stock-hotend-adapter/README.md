@@ -12,7 +12,7 @@
 EAN13: 7350011411498
 SKU: ACC01ADP41149
 Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/index.html), [Accessories](../../product-category/upgrade-kits/voron/voron-v0-2/accessories-voron-v0-2/index.html), [Spare Parts](../../product-category/upgrade-kits/voron/voron-v0-2/spare-parts-voron-v0-2/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [hotend adapter](https://www.bondtech.se/product-tag/hotend-adapter/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Revo Voron](https://www.bondtech.se/product-tag/revo-voron/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [V0.2](https://www.bondtech.se/product-tag/v0-2/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron V0.2](https://www.bondtech.se/product-tag/voron-v0-2/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [hotend adapter](../../product-tag/hotend-adapter/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Revo Voron](../../product-tag/revo-voron/index.html), [Spare Part](../../product-tag/spare-part/index.html), [V0.2](../../product-tag/v0-2/index.html), [Voron](../../product-tag/voron/index.html), [Voron V0.2](../../product-tag/voron-v0-2/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts

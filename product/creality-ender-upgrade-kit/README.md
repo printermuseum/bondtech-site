@@ -20,7 +20,7 @@
 EAN13: 0850035484531
 SKU: 14309
 Categories: [Ender-3](../../product-category/upgrade-kits/creality3d/ender-3/index.html), [Ender-3 Pro](../../product-category/upgrade-kits/creality3d/ender-3-pro/index.html), [Ender-3 V2](../../product-category/upgrade-kits/creality3d/ender-3-v2/index.html), [Ender-5](../../product-category/upgrade-kits/creality3d/ender-5/index.html), [Ender-5 Pro](../../product-category/upgrade-kits/creality3d/ender-5-pro/index.html), [Ender-5 Plus](../../product-category/upgrade-kits/creality3d/ender-5-plus/index.html), [Hotends](../../product-category/hotends/index.html), [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/index.html)
-Tags: [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [CR-10](https://www.bondtech.se/product-tag/cr-10/), [Creality](https://www.bondtech.se/product-tag/creality/), [Ender](https://www.bondtech.se/product-tag/ender/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [Hot Block](https://www.bondtech.se/product-tag/hot-block/), [Hot End](https://www.bondtech.se/product-tag/hot-end/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
+Tags: [Copperhead](../../product-tag/copperhead/index.html), [CR-10](../../product-tag/cr-10/index.html), [Creality](../../product-tag/creality/index.html), [Ender](../../product-tag/ender/index.html), [heat-break](../../product-tag/heat-break/index.html), [Hot Block](../../product-tag/hot-block/index.html), [Hot End](../../product-tag/hot-end/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends

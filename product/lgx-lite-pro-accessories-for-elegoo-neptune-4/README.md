@@ -12,7 +12,7 @@
 EAN13: 7350011417384
 SKU: ACC01LG41738
 Categories: [Elegoo](../../product-category/upgrade-kits/elegoo/index.html), [Neptune 4](../../product-category/upgrade-kits/elegoo/neptune-4/index.html), [Accessories](../../product-category/accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [Elegoo](https://www.bondtech.se/product-tag/elegoo/), [LGX ACE](https://www.bondtech.se/product-tag/lgx-ace/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [mounting set](https://www.bondtech.se/product-tag/mounting-set/), [Neptune 3 PRO](https://www.bondtech.se/product-tag/neptune-3-pro/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
+Tags: [Copperhead](../../product-tag/copperhead/index.html), [Elegoo](../../product-tag/elegoo/index.html), [LGX ACE](../../product-tag/lgx-ace/index.html), [Mosquito](../../product-tag/mosquito/index.html), [mounting set](../../product-tag/mounting-set/index.html), [Neptune 3 PRO](../../product-tag/neptune-3-pro/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # Accessories to Setup Bondtech LGX Lite Pro eXtruder on Elegoo Neptune 4

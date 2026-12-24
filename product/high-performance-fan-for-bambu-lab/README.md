@@ -12,7 +12,7 @@
 EAN13: 6547890123456
 SKU: SE\_BL\_FAN\_Parent
 Categories: [Bambu Lab](../../product-category/upgrade-kits/bambu-lab/index.html), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/index.html), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/index.html), [X1](../../product-category/upgrade-kits/bambu-lab/x1/index.html), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/index.html), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/index.html), [Mako](../../product-category/hotends/slice-engineering-hotends/mako/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [BambuLab](https://www.bondtech.se/product-tag/bambulab/), [fan](https://www.bondtech.se/product-tag/fan/), [Mako](https://www.bondtech.se/product-tag/mako/), [P1P](https://www.bondtech.se/product-tag/p1p/), [P1S](https://www.bondtech.se/product-tag/p1s/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/), [X1](https://www.bondtech.se/product-tag/x1/), [X1C](https://www.bondtech.se/product-tag/x1c/), [X1E](https://www.bondtech.se/product-tag/x1e/)
+Tags: [BambuLab](../../product-tag/bambulab/index.html), [fan](../../product-tag/fan/index.html), [Mako](../../product-tag/mako/index.html), [P1P](../../product-tag/p1p/index.html), [P1S](../../product-tag/p1s/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html), [X1](../../product-tag/x1/index.html), [X1C](../../product-tag/x1c/index.html), [X1E](../../product-tag/x1e/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories

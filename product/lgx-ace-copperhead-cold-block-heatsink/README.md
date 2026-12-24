@@ -12,7 +12,7 @@
 EAN13: 7350011414482
 SKU: 15088
 Categories: [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/index.html), [Spare Parts](../../product-category/printheads/spare-parts-printheads/index.html), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/index.html)
-Tags: [aluminum](https://www.bondtech.se/product-tag/aluminum/), [black anodized](https://www.bondtech.se/product-tag/black-anodized/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [heat sink](https://www.bondtech.se/product-tag/heat-sink/), [heatsink](https://www.bondtech.se/product-tag/heatsink/), [LGX](https://www.bondtech.se/product-tag/lgx/), [LGX ACE](https://www.bondtech.se/product-tag/lgx-ace/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
+Tags: [aluminum](../../product-tag/aluminum/index.html), [black anodized](../../product-tag/black-anodized/index.html), [Cold Block](../../product-tag/cold-block/index.html), [Copperhead](../../product-tag/copperhead/index.html), [heat sink](../../product-tag/heat-sink/index.html), [heatsink](../../product-tag/heatsink/index.html), [LGX](../../product-tag/lgx/index.html), [LGX ACE](../../product-tag/lgx-ace/index.html), [Spare Part](../../product-tag/spare-part/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Hotends

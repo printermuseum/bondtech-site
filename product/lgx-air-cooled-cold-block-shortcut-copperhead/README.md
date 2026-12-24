@@ -12,7 +12,7 @@ ON SALE
 EAN13: 7350011413829
 SKU: 15081
 Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [aluminum](https://www.bondtech.se/product-tag/aluminum/), [black anodized](https://www.bondtech.se/product-tag/black-anodized/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Shortcut](https://www.bondtech.se/product-tag/shortcut/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
+Tags: [Air Cooled](../../product-tag/air-cooled/index.html), [aluminum](../../product-tag/aluminum/index.html), [black anodized](../../product-tag/black-anodized/index.html), [Cold Block](../../product-tag/cold-block/index.html), [Copperhead](../../product-tag/copperhead/index.html), [For Flexibles](../../product-tag/for-flexibles/index.html), [LGX](../../product-tag/lgx/index.html), [Shortcut](../../product-tag/shortcut/index.html), [Spare Part](../../product-tag/spare-part/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

@@ -14,7 +14,7 @@
 EAN13: 7350011415106
 SKU: 15117
 Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [aluminum](https://www.bondtech.se/product-tag/aluminum/), [black anodized](https://www.bondtech.se/product-tag/black-anodized/), [Cold Block](https://www.bondtech.se/product-tag/cold-block/), [For Flexibles](https://www.bondtech.se/product-tag/for-flexibles/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Shortcut](https://www.bondtech.se/product-tag/shortcut/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
+Tags: [Air Cooled](../../product-tag/air-cooled/index.html), [aluminum](../../product-tag/aluminum/index.html), [black anodized](../../product-tag/black-anodized/index.html), [Cold Block](../../product-tag/cold-block/index.html), [For Flexibles](../../product-tag/for-flexibles/index.html), [LGX](../../product-tag/lgx/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Shortcut](../../product-tag/shortcut/index.html), [Spare Part](../../product-tag/spare-part/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

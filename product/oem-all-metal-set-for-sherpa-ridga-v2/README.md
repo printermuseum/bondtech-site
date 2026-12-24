@@ -10,7 +10,7 @@
 EAN13: 7350011412037
 SKU: DGK01BMG41203
 Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [Drivegears](../../product-category/accessories/bondtech-accessories/drivegears/index.html)
-Tags: [all-metal](https://www.bondtech.se/product-tag/all-metal/), [Annex Engineering](https://www.bondtech.se/product-tag/annex-engineering/), [BMG](https://www.bondtech.se/product-tag/bmg/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Hardened Steel Drive Gears](https://www.bondtech.se/product-tag/hardened-steel-drive-gears/), [internals set](https://www.bondtech.se/product-tag/internals-set/), [RIDGA](https://www.bondtech.se/product-tag/ridga/), [Sherpa Mini](https://www.bondtech.se/product-tag/sherpa-mini/)
+Tags: [all-metal](../../product-tag/all-metal/index.html), [Annex Engineering](../../product-tag/annex-engineering/index.html), [BMG](../../product-tag/bmg/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Hardened Steel Drive Gears](../../product-tag/hardened-steel-drive-gears/index.html), [internals set](../../product-tag/internals-set/index.html), [RIDGA](../../product-tag/ridga/index.html), [Sherpa Mini](../../product-tag/sherpa-mini/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories

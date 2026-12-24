@@ -16,7 +16,7 @@
 EAN13: 7350011410910
 SKU: ACC01VRN41091
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/index.html), [Accessories](../../product-category/upgrade-kits/voron/voron-v0-2/accessories-voron-v0-2/index.html)
-Tags: [accessories set](https://www.bondtech.se/product-tag/accessories-set/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [mounting hardware](https://www.bondtech.se/product-tag/mounting-hardware/), [V0.2](https://www.bondtech.se/product-tag/v0-2/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron V0.2](https://www.bondtech.se/product-tag/voron-v0-2/)
+Tags: [accessories set](../../product-tag/accessories-set/index.html), [Bondtech](../../product-tag/bondtech/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [mounting hardware](../../product-tag/mounting-hardware/index.html), [V0.2](../../product-tag/v0-2/index.html), [Voron](../../product-tag/voron/index.html), [Voron V0.2](../../product-tag/voron-v0-2/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

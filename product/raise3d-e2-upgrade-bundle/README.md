@@ -20,7 +20,7 @@
 EAN13: 7350011414437
 SKU: 14320
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [E2](../../product-category/upgrade-kits/raise3d/e2/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [E2](https://www.bondtech.se/product-tag/e2/), [Hot Block](https://www.bondtech.se/product-tag/hot-block/), [Hot End](https://www.bondtech.se/product-tag/hot-end/), [Hotend Upgrade Bundle](https://www.bondtech.se/product-tag/hotend-upgrade-bundle/), [Raise3D](https://www.bondtech.se/product-tag/raise3d/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [Copperhead](../../product-tag/copperhead/index.html), [E2](../../product-tag/e2/index.html), [Hot Block](../../product-tag/hot-block/index.html), [Hot End](../../product-tag/hot-end/index.html), [Hotend Upgrade Bundle](../../product-tag/hotend-upgrade-bundle/index.html), [Raise3D](../../product-tag/raise3d/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Upgrade Kits

@@ -10,7 +10,7 @@
 EAN13: 0850005423898
 SKU: 14307
 Categories: [Spare Parts](../../product-category/spare-parts/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Tags: [2.85mm](https://www.bondtech.se/product-tag/2-85mm/), [Air Cooled](https://www.bondtech.se/product-tag/air-cooled/), [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/), [Magnum Plus](https://www.bondtech.se/product-tag/magnum-plus/), [Magnum+](https://www.bondtech.se/product-tag/magnum/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [replacement part](https://www.bondtech.se/product-tag/replacement-part/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
+Tags: [2.85mm](../../product-tag/2-85mm/index.html), [Air Cooled](../../product-tag/air-cooled/index.html), [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [Magnum Plus](../../product-tag/magnum-plus/index.html), [Magnum+](../../product-tag/magnum/index.html), [Mosquito](../../product-tag/mosquito/index.html), [replacement part](../../product-tag/replacement-part/index.html), [Spare Part](../../product-tag/spare-part/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Spare Parts

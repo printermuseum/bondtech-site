@@ -20,7 +20,7 @@
 EAN13: 7350011418046
 SKU: BDL01IDX41841
 Categories: [INDX](../../product-category/indx/index.html), [Development Kit](../../product-category/indx/development-kit/index.html)
-Tags: [Development](https://www.bondtech.se/product-tag/development/), [INDX](https://www.bondtech.se/product-tag/indx/), [Kit](https://www.bondtech.se/product-tag/kit/), [multi-tool](https://www.bondtech.se/product-tag/multi-tool/), [Open](https://www.bondtech.se/product-tag/open/), [Smart Tool Head](https://www.bondtech.se/product-tag/smart-tool-head/), [tools](https://www.bondtech.se/product-tag/tools/)
+Tags: [Development](../../product-tag/development/index.html), [INDX](../../product-tag/indx/index.html), [Kit](../../product-tag/kit/index.html), [multi-tool](../../product-tag/multi-tool/index.html), [Open](../../product-tag/open/index.html), [Smart Tool Head](../../product-tag/smart-tool-head/index.html), [tools](../../product-tag/tools/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 INDX

@@ -12,7 +12,7 @@
 EAN13:
 SKU: NZ-3DS-PRO2
 Categories: [Nozzles](../../product-category/nozzles/index.html), [3D Solex Nozzles](../../product-category/nozzles/3d-solex-nozzles/index.html), [For Raise3D Pro2](../../product-category/nozzles/3d-solex-nozzles/for-raise3d-pro2/index.html)
-Tags: [3Dsolex](https://www.bondtech.se/product-tag/3dsolex/), [brass](https://www.bondtech.se/product-tag/brass/), [coated](https://www.bondtech.se/product-tag/coated/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [Pro2](https://www.bondtech.se/product-tag/pro2/), [Raise3D](https://www.bondtech.se/product-tag/raise3d/)
+Tags: [3Dsolex](../../product-tag/3dsolex/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [nozzle](../../product-tag/nozzle/index.html), [Pro2](../../product-tag/pro2/index.html), [Raise3D](../../product-tag/raise3d/index.html)
 Brand: [3Dsolex](../../brand/3dsolex/index.html)
 
 Nozzles

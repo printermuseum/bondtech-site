@@ -10,7 +10,7 @@
 EAN13: 7350011413782
 SKU: 15071
 Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [High Temperature](https://www.bondtech.se/product-tag/high-temperature/), [LGX](https://www.bondtech.se/product-tag/lgx/), [secondary gear](https://www.bondtech.se/product-tag/secondary-gear/), [self-lubricant](https://www.bondtech.se/product-tag/self-lubricant/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
+Tags: [High Temperature](../../product-tag/high-temperature/index.html), [LGX](../../product-tag/lgx/index.html), [secondary gear](../../product-tag/secondary-gear/index.html), [self-lubricant](../../product-tag/self-lubricant/index.html), [Spare Part](../../product-tag/spare-part/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

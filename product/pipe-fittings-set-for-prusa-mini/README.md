@@ -14,7 +14,7 @@
 EAN13: 7350011412952
 SKU: 15160
 Categories: [Mini](../../product-category/upgrade-kits/prusa/mini/index.html), [PTFE Tube](../../product-category/accessories/bondtech-accessories/ptfe-tube/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [bowden tube](https://www.bondtech.se/product-tag/bowden-tube/), [pipe fitting](https://www.bondtech.se/product-tag/pipe-fitting/), [Prusa Mini](https://www.bondtech.se/product-tag/prusa-mini/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [bowden tube](../../product-tag/bowden-tube/index.html), [pipe fitting](../../product-tag/pipe-fitting/index.html), [Prusa Mini](../../product-tag/prusa-mini/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

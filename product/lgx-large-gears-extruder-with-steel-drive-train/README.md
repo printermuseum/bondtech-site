@@ -14,7 +14,7 @@
 EAN13: 7350011415618
 SKU: EXT-LGX-MG
 Categories: [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html)
-Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [Bowden extruder](https://www.bondtech.se/product-tag/bowden-extruder/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [steel drive train](https://www.bondtech.se/product-tag/steel-drive-train/)
+Tags: [1.75mm](../../product-tag/1-75mm/index.html), [Bowden extruder](../../product-tag/bowden-extruder/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [steel drive train](../../product-tag/steel-drive-train/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders

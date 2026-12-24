@@ -39,7 +39,7 @@ These kits offer a higher performance extrusion system because they are enabled 
 
 The housing parts are professionally 3D printed in polyamide for maximum strength and precision.
 
-[Click here to buy this or other extruders at our shop](https://www.bondtech.se/en/product-category/extruders/)
+[Click here to buy this or other extruders at our shop](../../../../en/product-category/extruders/index.html)
 
 [![](../../../../wp-content/uploads/2020/06/BMG-Standard-2019-7019-1200x800-1.jpg)](../../../../en/product/ddg-extruder/index.html)
 

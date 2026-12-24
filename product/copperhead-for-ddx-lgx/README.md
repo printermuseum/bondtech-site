@@ -12,7 +12,7 @@
 EAN13: 7350011411474
 SKU: 14260
 Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/index.html)
-Tags: [BMG](https://www.bondtech.se/product-tag/bmg/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [DDX](https://www.bondtech.se/product-tag/ddx/), [heat sink](https://www.bondtech.se/product-tag/heat-sink/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [Hot Block](https://www.bondtech.se/product-tag/hot-block/), [Hot End](https://www.bondtech.se/product-tag/hot-end/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
+Tags: [BMG](../../product-tag/bmg/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Copperhead](../../product-tag/copperhead/index.html), [DDX](../../product-tag/ddx/index.html), [heat sink](../../product-tag/heat-sink/index.html), [heat-break](../../product-tag/heat-break/index.html), [Hot Block](../../product-tag/hot-block/index.html), [Hot End](../../product-tag/hot-end/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Hotends

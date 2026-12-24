@@ -14,7 +14,7 @@
 EAN13: 7350011415632
 SKU: EXT-LGX-LITE
 Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/index.html), [Spare Parts](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/index.html), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/index.html), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/index.html), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/index.html), [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders

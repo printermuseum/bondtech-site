@@ -35,7 +35,7 @@
 
 [News](../home/bondtech-blog/news/index.html)
 
-[Team](https://www.bondtech.se/home/bondtech-blog/team/)
+[Team](../home/bondtech-blog/team/index.html)
 
 [Products](../home/bondtech-blog/products/index.html)
 

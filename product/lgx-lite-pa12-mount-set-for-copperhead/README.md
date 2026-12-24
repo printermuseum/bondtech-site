@@ -20,7 +20,7 @@
 EAN13: 7350011415816
 SKU: 15302
 Category: [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Mosquito Magnum](https://www.bondtech.se/product-tag/mosquito-magnum/), [Mount Plate](https://www.bondtech.se/product-tag/mount-plate/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [Mount Plate](../../product-tag/mount-plate/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories

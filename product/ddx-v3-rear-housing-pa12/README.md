@@ -14,7 +14,7 @@
 EAN13: 7350011414178
 SKU: 10079-2-V3-T
 Categories: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html), [For DDX](../../product-category/spare-parts/bondtech-spare-parts/for-ddx/index.html)
-Tags: [compatible](https://www.bondtech.se/product-tag/compatible/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [Direct Drive eXtruder](https://www.bondtech.se/product-tag/direct-drive-extruder/), [hotend](https://www.bondtech.se/product-tag/hotend/), [Micro Swiss](https://www.bondtech.se/product-tag/micro-swiss/)
+Tags: [compatible](../../product-tag/compatible/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [Direct Drive eXtruder](../../product-tag/direct-drive-extruder/index.html), [hotend](../../product-tag/hotend/index.html), [Micro Swiss](../../product-tag/micro-swiss/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

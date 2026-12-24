@@ -18,7 +18,7 @@
 EAN13: 7350011411948
 SKU: UPG01VRN41194
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX Lite](../../product-category/upgrade-kits/lgx-lite/index.html), [LGX Lite for Voron](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/index.html), [Voron V0.2](../../product-category/upgrade-kits/voron/voron-v0-2/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [LGX Lite PRO](https://www.bondtech.se/product-tag/lgx-lite-pro/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/), [V0.2](https://www.bondtech.se/product-tag/v0-2/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron V0.2](https://www.bondtech.se/product-tag/voron-v0-2/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [LGX Lite PRO](../../product-tag/lgx-lite-pro/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [V0.2](../../product-tag/v0-2/index.html), [Voron](../../product-tag/voron/index.html), [Voron V0.2](../../product-tag/voron-v0-2/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

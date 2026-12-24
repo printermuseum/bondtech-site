@@ -20,7 +20,7 @@
 EAN13: 7350011416110
 SKU: EXT-KIT-89
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX Lite](../../product-category/upgrade-kits/lgx-lite/index.html), [LGX Lite for Voron](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/index.html), [Voron V0](../../product-category/upgrade-kits/voron/voron-v0/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Mini After LGX Lite](https://www.bondtech.se/product-tag/mini-after-lgx-lite/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron V0](https://www.bondtech.se/product-tag/voron-v0/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Mini After LGX Lite](../../product-tag/mini-after-lgx-lite/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [Voron](../../product-tag/voron/index.html), [Voron V0](../../product-tag/voron-v0/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

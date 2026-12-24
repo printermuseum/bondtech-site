@@ -18,7 +18,7 @@
 EAN13: 7350011414581
 SKU: 15064
 Category: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html)
-Tags: [CR-10 v2](https://www.bondtech.se/product-tag/cr-10-v2/), [Creality](https://www.bondtech.se/product-tag/creality/), [FDM](https://www.bondtech.se/product-tag/fdm/), [Filament Sensor](https://www.bondtech.se/product-tag/filament-sensor/), [mount](https://www.bondtech.se/product-tag/mount/)
+Tags: [CR-10 v2](../../product-tag/cr-10-v2/index.html), [Creality](../../product-tag/creality/index.html), [FDM](../../product-tag/fdm/index.html), [Filament Sensor](../../product-tag/filament-sensor/index.html), [mount](../../product-tag/mount/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

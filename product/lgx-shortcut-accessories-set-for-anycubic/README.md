@@ -26,7 +26,7 @@
 EAN13: 7350011415892
 SKU: 15151
 Categories: [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html), [Accessories](../../product-category/accessories/index.html)
-Tags: [accessories set](https://www.bondtech.se/product-tag/accessories-set/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [LGX Shortcut](https://www.bondtech.se/product-tag/lgx-shortcut/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [mounting set](https://www.bondtech.se/product-tag/mounting-set/)
+Tags: [accessories set](../../product-tag/accessories-set/index.html), [Copperhead](../../product-tag/copperhead/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html), [Mosquito](../../product-tag/mosquito/index.html), [mounting set](../../product-tag/mounting-set/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories

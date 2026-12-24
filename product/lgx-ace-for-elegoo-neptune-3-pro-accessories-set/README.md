@@ -12,7 +12,7 @@
 EAN13: 7350011411559
 SKU: ACC01LG41155
 Categories: [Elegoo](../../product-category/upgrade-kits/elegoo/index.html), [Neptune 3 Plus](../../product-category/upgrade-kits/elegoo/neptune-3-plus/index.html), [Neptune 3 Pro](../../product-category/upgrade-kits/elegoo/neptune-3-pro/index.html), [Accessories](../../product-category/accessories/index.html), [For LGX](../../product-category/accessories/bondtech-accessories/for-lgx-pro/index.html)
-Tags: [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [Elegoo](https://www.bondtech.se/product-tag/elegoo/), [LGX ACE](https://www.bondtech.se/product-tag/lgx-ace/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [mounting set](https://www.bondtech.se/product-tag/mounting-set/), [Neptune 3 Plus](https://www.bondtech.se/product-tag/neptune-3-plus/), [Neptune 3 PRO](https://www.bondtech.se/product-tag/neptune-3-pro/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
+Tags: [Copperhead](../../product-tag/copperhead/index.html), [Elegoo](../../product-tag/elegoo/index.html), [LGX ACE](../../product-tag/lgx-ace/index.html), [Mosquito](../../product-tag/mosquito/index.html), [mounting set](../../product-tag/mounting-set/index.html), [Neptune 3 Plus](../../product-tag/neptune-3-plus/index.html), [Neptune 3 PRO](../../product-tag/neptune-3-pro/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # Accessories to Install a Bondtech LGX ACE on Elegoo Neptune 3 Pro

@@ -12,7 +12,7 @@
 EAN13: 7350011415014
 SKU: 15152
 Categories: [Mini](../../product-category/upgrade-kits/prusa/mini/index.html), [Accessories](../../product-category/accessories/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [heat brake](https://www.bondtech.se/product-tag/heat-brake/), [heat-break](https://www.bondtech.se/product-tag/heat-break/), [heatbreak](https://www.bondtech.se/product-tag/heatbreak/), [Mini](https://www.bondtech.se/product-tag/mini/), [Prusa](https://www.bondtech.se/product-tag/prusa/), [Prusa Mini](https://www.bondtech.se/product-tag/prusa-mini/)
+Tags: [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [Mini](../../product-tag/mini/index.html), [Prusa](../../product-tag/prusa/index.html), [Prusa Mini](../../product-tag/prusa-mini/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories

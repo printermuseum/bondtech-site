@@ -12,7 +12,7 @@
 EAN13: 7350011413546
 SKU: 14062-1
 Category: [HeatLink](../../product-category/accessories/bondtech-accessories/heatlink/index.html)
-Tags: [HeatLink](https://www.bondtech.se/product-tag/heatlink/), [Interface Cable](https://www.bondtech.se/product-tag/interface-cable/)
+Tags: [HeatLink](../../product-tag/heatlink/index.html), [Interface Cable](../../product-tag/interface-cable/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories

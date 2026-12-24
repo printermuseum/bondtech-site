@@ -10,7 +10,7 @@
 EAN13: 7350011416769
 SKU: 15173
 Categories: [Accessory Kits](../../product-category/upgrade-kits/voron/voron-v24/accessory-kits-voron-v24/index.html), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-switchwire/accessory-kits-voron-switchwire/index.html), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-trident/accessory-kits-voron-trident/index.html)
-Tags: [AfterBurner](https://www.bondtech.se/product-tag/afterburner/), [CPAP](https://www.bondtech.se/product-tag/cpap/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [part cooling](https://www.bondtech.se/product-tag/part-cooling/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/), [Voron 2.4](https://www.bondtech.se/product-tag/voron-2-4/), [Voron SwitchWire](https://www.bondtech.se/product-tag/voron-switchwire/), [Voron Trident](https://www.bondtech.se/product-tag/voron-trident/)
+Tags: [AfterBurner](../../product-tag/afterburner/index.html), [CPAP](../../product-tag/cpap/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [part cooling](../../product-tag/part-cooling/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [Voron 2.4](../../product-tag/voron-2-4/index.html), [Voron SwitchWire](../../product-tag/voron-switchwire/index.html), [Voron Trident](../../product-tag/voron-trident/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

@@ -12,7 +12,7 @@
 EAN13: 7350011415267
 SKU: SPR01FSD41526
 Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Spare Parts](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/spare-parts-lgx-sk-creality3d/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-sk/spare-parts-lgx-sk/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [For LGX SK](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-sk/index.html)
-Tags: [4010](https://www.bondtech.se/product-tag/4010/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Creality](https://www.bondtech.se/product-tag/creality/), [fan shroud](https://www.bondtech.se/product-tag/fan-shroud/), [LGX SK](https://www.bondtech.se/product-tag/lgx-sk/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [Sprite](https://www.bondtech.se/product-tag/sprite/), [Sprite Pro](https://www.bondtech.se/product-tag/sprite-pro/)
+Tags: [4010](../../product-tag/4010/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [fan shroud](../../product-tag/fan-shroud/index.html), [LGX SK](../../product-tag/lgx-sk/index.html), [Spare Part](../../product-tag/spare-part/index.html), [Sprite](../../product-tag/sprite/index.html), [Sprite Pro](../../product-tag/sprite-pro/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts

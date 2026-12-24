@@ -16,7 +16,7 @@
 EAN13: EXT-KIT-97C
 SKU: EXT-KIT-97C
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/index.html), [Housing Sets](../../product-category/upgrade-kits/voron/voron-v24/housing-sets-voron-v24/index.html), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/index.html), [Housing Sets](../../product-category/upgrade-kits/voron/voron-switchwire/housing-sets-voron-switchwire/index.html), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/index.html), [Housing Sets](../../product-category/upgrade-kits/voron/voron-trident/housing-sets-voron-trident/index.html)
-Tags: [AfterBurner](https://www.bondtech.se/product-tag/afterburner/), [CPAP part cooling](https://www.bondtech.se/product-tag/cpap-part-cooling/), [housing set](https://www.bondtech.se/product-tag/housing-set/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Switchwire](https://www.bondtech.se/product-tag/switchwire/), [Trident](https://www.bondtech.se/product-tag/trident/), [Voron](https://www.bondtech.se/product-tag/voron/), [Voron 2.4](https://www.bondtech.se/product-tag/voron-2-4/)
+Tags: [AfterBurner](../../product-tag/afterburner/index.html), [CPAP part cooling](../../product-tag/cpap-part-cooling/index.html), [housing set](../../product-tag/housing-set/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Switchwire](../../product-tag/switchwire/index.html), [Trident](../../product-tag/trident/index.html), [Voron](../../product-tag/voron/index.html), [Voron 2.4](../../product-tag/voron-2-4/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

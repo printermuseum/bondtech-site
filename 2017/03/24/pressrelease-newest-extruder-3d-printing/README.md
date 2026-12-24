@@ -21,7 +21,7 @@ He searched the internet for information and realized that the problem with unre
 
 Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this video.
 
-More information [here.](https://www.bondtech.se/en/product-category/extruders/)
+More information [here.](../../../../en/product-category/extruders/index.html)
 
 ## Latest Bondtech Blog Posts
 

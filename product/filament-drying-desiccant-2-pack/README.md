@@ -20,7 +20,7 @@ ON SALE
 EAN13: 7350011415687
 SKU: ACC02CSM41568
 Category: [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [desiccant](https://www.bondtech.se/product-tag/desiccant/), [double pack](https://www.bondtech.se/product-tag/double-pack/), [filament](https://www.bondtech.se/product-tag/filament/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
+Tags: [desiccant](../../product-tag/desiccant/index.html), [double pack](../../product-tag/double-pack/index.html), [filament](../../product-tag/filament/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories

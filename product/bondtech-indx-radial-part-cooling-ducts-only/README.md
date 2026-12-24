@@ -16,7 +16,7 @@
 EAN13: 7350011417889
 SKU: ACC01PC41788
 Categories: [INDX](../../product-category/indx/index.html), [Accessories](../../product-category/indx/accessories-indx/index.html)
-Tags: [4010](https://www.bondtech.se/product-tag/4010/), [accessory](https://www.bondtech.se/product-tag/accessory/), [INDX](https://www.bondtech.se/product-tag/indx/), [part cooling](https://www.bondtech.se/product-tag/part-cooling/), [set](https://www.bondtech.se/product-tag/set/)
+Tags: [4010](../../product-tag/4010/index.html), [accessory](../../product-tag/accessory/index.html), [INDX](../../product-tag/indx/index.html), [part cooling](../../product-tag/part-cooling/index.html), [set](../../product-tag/set/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 INDX

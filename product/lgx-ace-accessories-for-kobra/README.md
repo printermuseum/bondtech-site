@@ -10,7 +10,7 @@
 EAN13: 7350011410323
 SKU: ACC01NYC41032
 Categories: [Kobra](../../product-category/upgrade-kits/anycubic/kobra/index.html), [Accessories](../../product-category/accessories/index.html), [For LGX](../../product-category/accessories/bondtech-accessories/for-lgx-pro/index.html)
-Tags: [Anycubic](https://www.bondtech.se/product-tag/anycubic/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [kobra](https://www.bondtech.se/product-tag/kobra/), [LGX ACE](https://www.bondtech.se/product-tag/lgx-ace/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [mounting set](https://www.bondtech.se/product-tag/mounting-set/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
+Tags: [Anycubic](../../product-tag/anycubic/index.html), [Copperhead](../../product-tag/copperhead/index.html), [kobra](../../product-tag/kobra/index.html), [LGX ACE](../../product-tag/lgx-ace/index.html), [Mosquito](../../product-tag/mosquito/index.html), [mounting set](../../product-tag/mounting-set/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories

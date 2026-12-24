@@ -15,7 +15,7 @@
 
 SKU: 14206
 Category: [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [450C](https://www.bondtech.se/product-tag/450c/), [High Temperature](https://www.bondtech.se/product-tag/high-temperature/), [HT Thermistor](https://www.bondtech.se/product-tag/ht-thermistor/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/)
+Tags: [450C](../../product-tag/450c/index.html), [High Temperature](../../product-tag/high-temperature/index.html), [HT Thermistor](../../product-tag/ht-thermistor/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Accessories

@@ -16,7 +16,7 @@
 EAN13: 7350011415595
 SKU: EXT-LGX-PRO
 Categories: [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html), [Pro](../../product-category/extruders/lgx-series/pro/index.html)
-Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [Bowden extruder](https://www.bondtech.se/product-tag/bowden-extruder/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [industrial](https://www.bondtech.se/product-tag/industrial/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [LGX PRO](https://www.bondtech.se/product-tag/lgx-pro/), [PROduction](https://www.bondtech.se/product-tag/production/), [PROductive](https://www.bondtech.se/product-tag/productive/), [PROfessional](https://www.bondtech.se/product-tag/professional/)
+Tags: [1.75mm](../../product-tag/1-75mm/index.html), [Bowden extruder](../../product-tag/bowden-extruder/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [industrial](../../product-tag/industrial/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [LGX PRO](../../product-tag/lgx-pro/index.html), [PROduction](../../product-tag/production/index.html), [PROductive](../../product-tag/productive/index.html), [PROfessional](../../product-tag/professional/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Extruders

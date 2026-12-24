@@ -12,7 +12,7 @@
 EAN13: 7350011413805
 SKU: 13007A
 Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Motors](../../product-category/accessories/bondtech-accessories/motors/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [25mm](https://www.bondtech.se/product-tag/25mm/), [LGX](https://www.bondtech.se/product-tag/lgx/), [pancake](https://www.bondtech.se/product-tag/pancake/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [stepper motor](https://www.bondtech.se/product-tag/stepper-motor/)
+Tags: [25mm](../../product-tag/25mm/index.html), [LGX](../../product-tag/lgx/index.html), [pancake](../../product-tag/pancake/index.html), [Spare Part](../../product-tag/spare-part/index.html), [stepper motor](../../product-tag/stepper-motor/index.html)
 
 Upgrade Kits
 

@@ -259,7 +259,7 @@ Product categories
     - [For DDS (Direct Drive System)](../../../spare-parts/bondtech-spare-parts/for-dds/index.html)
     - [For Prusa Upgrade Kits](../../../spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/index.html)
   + [Slice Engineering Spare Parts](../../../spare-parts/se-spare-parts/index.html)
-* [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
+* [Uncategorized](../../../uncategorized/index.html)
 
 Currency
 

@@ -14,7 +14,7 @@
 EAN13: 7350011411634
 SKU: UPG01LG41163
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX for Elegoo](../../product-category/upgrade-kits/lgx/lgx-for-elegoo/index.html), [Elegoo](../../product-category/upgrade-kits/elegoo/index.html), [Neptune 3 Plus](../../product-category/upgrade-kits/elegoo/neptune-3-plus/index.html), [Neptune 3 Pro](../../product-category/upgrade-kits/elegoo/neptune-3-pro/index.html)
-Tags: [ACE](https://www.bondtech.se/product-tag/ace/), [budget](https://www.bondtech.se/product-tag/budget/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Elegoo](https://www.bondtech.se/product-tag/elegoo/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Neptune 3 Plus](https://www.bondtech.se/product-tag/neptune-3-plus/), [Neptune 3 PRO](https://www.bondtech.se/product-tag/neptune-3-pro/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
+Tags: [ACE](../../product-tag/ace/index.html), [budget](../../product-tag/budget/index.html), [Copperhead](../../product-tag/copperhead/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Elegoo](../../product-tag/elegoo/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [Neptune 3 Plus](../../product-tag/neptune-3-plus/index.html), [Neptune 3 PRO](../../product-tag/neptune-3-pro/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

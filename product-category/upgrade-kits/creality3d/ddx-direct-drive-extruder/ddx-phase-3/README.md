@@ -259,7 +259,7 @@ Product categories
     - [For DDS (Direct Drive System)](../../../../spare-parts/bondtech-spare-parts/for-dds/index.html)
     - [For Prusa Upgrade Kits](../../../../spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/index.html)
   + [Slice Engineering Spare Parts](../../../../spare-parts/se-spare-parts/index.html)
-* [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
+* [Uncategorized](../../../../uncategorized/index.html)
 
 Currency
 
@@ -606,6 +606,6 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 | DDX PH3 Mosquito Upgrade | All Creality units upgraded with **DDX** |
 | DDX PH3 Mosquito Upgrade | All Creality units upgraded with **DDX** |
 
-###### [Visit the Bondtech DDX Direct Drive eXtruder Ecosystem landing page](https://www.bondtech.se/en/bondtech-ddx-direct-drive-extruder-for-creality/ "Bondtech DDX Ecosystem")
+###### [Visit the Bondtech DDX Direct Drive eXtruder Ecosystem landing page](../../../../../en/bondtech-ddx-direct-drive-extruder-for-creality/index.html "Bondtech DDX Ecosystem")
 
 > **Find the DDX Step By Step Guides by [clicking here](https://support.bondtech.se/c/DDX_for_Creality "Step by step guides for DDX installation").**

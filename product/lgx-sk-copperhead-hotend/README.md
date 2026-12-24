@@ -14,7 +14,7 @@
 EAN13: 7350011414291
 SKU: HOT01CPP41429
 Categories: [LGX for Creality](../../product-category/upgrade-kits/lgx/lgx-for-creality/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Accessories / Elements](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/accessories-elements/index.html), [Hotends](../../product-category/hotends/index.html), [Bondtech & Slice](../../product-category/hotends/bondtech-and-slice/index.html), [LGX SK](../../product-category/hotends/bondtech-and-slice/lgx-sk/index.html)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Creality](https://www.bondtech.se/product-tag/creality/), [hotend](https://www.bondtech.se/product-tag/hotend/), [LGX SK](https://www.bondtech.se/product-tag/lgx-sk/), [Sprite](https://www.bondtech.se/product-tag/sprite/), [Sprite Pro](https://www.bondtech.se/product-tag/sprite-pro/)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [hotend](../../product-tag/hotend/index.html), [LGX SK](../../product-tag/lgx-sk/index.html), [Sprite](../../product-tag/sprite/index.html), [Sprite Pro](../../product-tag/sprite-pro/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Hotends

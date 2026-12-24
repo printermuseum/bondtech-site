@@ -12,7 +12,7 @@
 EAN13: 7350011418114
 SKU: TOL01STD41811
 Categories: [INDX](../../product-category/indx/index.html), [Tools](../../product-category/indx/tools/index.html)
-Tags: [INDX](https://www.bondtech.se/product-tag/indx/), [tools](https://www.bondtech.se/product-tag/tools/)
+Tags: [INDX](../../product-tag/indx/index.html), [tools](../../product-tag/tools/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 INDX

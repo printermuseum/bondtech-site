@@ -14,7 +14,7 @@
 EAN13: 7350011414796
 SKU: EXT-KIT-85
 Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [Drivegears](../../product-category/accessories/bondtech-accessories/drivegears/index.html)
-Tags: [BMG](https://www.bondtech.se/product-tag/bmg/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Hardened Steel Drive Gears](https://www.bondtech.se/product-tag/hardened-steel-drive-gears/), [HevORT](https://www.bondtech.se/product-tag/hevort/), [HextrudORT](https://www.bondtech.se/product-tag/hextrudort/), [internals set](https://www.bondtech.se/product-tag/internals-set/)
+Tags: [BMG](../../product-tag/bmg/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Hardened Steel Drive Gears](../../product-tag/hardened-steel-drive-gears/index.html), [HevORT](../../product-tag/hevort/index.html), [HextrudORT](../../product-tag/hextrudort/index.html), [internals set](../../product-tag/internals-set/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Accessories

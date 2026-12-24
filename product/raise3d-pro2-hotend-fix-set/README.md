@@ -24,7 +24,7 @@
 EAN13: 7350011414642
 SKU: 15148
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Raise3D](../../product-category/upgrade-kits/raise3d/index.html), [Pro2](../../product-category/upgrade-kits/raise3d/pro2/index.html), [Pro2+](../../product-category/upgrade-kits/raise3d/pro2-plus/index.html)
-Tags: [CHT](https://www.bondtech.se/product-tag/cht/), [Copperhead](https://www.bondtech.se/product-tag/copperhead/), [Heat Creep](https://www.bondtech.se/product-tag/heat-creep/), [hotend fix](https://www.bondtech.se/product-tag/hotend-fix/), [PLA](https://www.bondtech.se/product-tag/pla/), [Pro2](https://www.bondtech.se/product-tag/pro2/), [Pro2 Plus](https://www.bondtech.se/product-tag/pro2-plus/), [Raise3D](https://www.bondtech.se/product-tag/raise3d/), [TPU](https://www.bondtech.se/product-tag/tpu/)
+Tags: [CHT](../../product-tag/cht/index.html), [Copperhead](../../product-tag/copperhead/index.html), [Heat Creep](../../product-tag/heat-creep/index.html), [hotend fix](../../product-tag/hotend-fix/index.html), [PLA](../../product-tag/pla/index.html), [Pro2](../../product-tag/pro2/index.html), [Pro2 Plus](../../product-tag/pro2-plus/index.html), [Raise3D](../../product-tag/raise3d/index.html), [TPU](../../product-tag/tpu/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

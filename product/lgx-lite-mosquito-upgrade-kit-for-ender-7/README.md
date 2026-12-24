@@ -22,7 +22,7 @@ ON SALE
 EAN13: 7350011417292
 SKU: EXT-KIT-98-02
 Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX Lite for Creality](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/index.html), [Ender-7](../../product-category/upgrade-kits/creality3d/ender-7/index.html)
-Tags: [3d printer](https://www.bondtech.se/product-tag/3d-printer/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [Creality](https://www.bondtech.se/product-tag/creality/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Ender-7](https://www.bondtech.se/product-tag/ender-7/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
+Tags: [3d printer](../../product-tag/3d-printer/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Ender-7](../../product-tag/ender-7/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

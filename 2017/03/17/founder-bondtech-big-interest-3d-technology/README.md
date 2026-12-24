@@ -25,11 +25,11 @@ Martin realized that he had found a solution to a problem that he shared with a 
 
 ### Extruders for a lot of printers
 
-After a while he got some new observations. People thought it was a bit clumsy to shift materials. Martin took out a new version of the extruder, with a QuickRelease button to easily displace the material, if needed. Martin thought that the design of the extruder was a bit too cute, so he took the opportunity to release the new improved version of the extruder with a new design. After this version, he has also developed a few [different extruder models](https://www.bondtech.se/en/product-category/extruders/), for 1.75 and 3.0 mm and also a right-hand and a left-hand version of theese.
+After a while he got some new observations. People thought it was a bit clumsy to shift materials. Martin took out a new version of the extruder, with a QuickRelease button to easily displace the material, if needed. Martin thought that the design of the extruder was a bit too cute, so he took the opportunity to release the new improved version of the extruder with a new design. After this version, he has also developed a few [different extruder models](../../../../en/product-category/extruders/index.html), for 1.75 and 3.0 mm and also a right-hand and a left-hand version of theese.
 
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NjUiIGhlaWdodD0iNDAwIiB2aWV3Qm94PSIwIDAgNjY1IDQwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
 
-Martin have continued to develop customized feeders for a perfect replacement on several of the most popular 3D-printers on the market and are continuing to create feeding solutions for more and more printers in order to help people all over the world solving their extrusion issues. Today Martin have manufactured [extruders for a lot of different printers](https://www.bondtech.se/en/product-category/extruders/).
+Martin have continued to develop customized feeders for a perfect replacement on several of the most popular 3D-printers on the market and are continuing to create feeding solutions for more and more printers in order to help people all over the world solving their extrusion issues. Today Martin have manufactured [extruders for a lot of different printers](../../../../en/product-category/extruders/index.html).
 
 Martin is really passionate about using technology, he thinks that the most amazing about technology is how quickly it develops. He is absolutely convinced that there soon will be a printer on every development department throughout Sweden.
 

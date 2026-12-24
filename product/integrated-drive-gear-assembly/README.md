@@ -14,7 +14,7 @@
 EAN13: 7350011414048
 SKU: 15119
 Categories: [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [For DDX](../../product-category/spare-parts/bondtech-spare-parts/for-ddx/index.html), [Shaft Assembly](../../product-category/spare-parts/bondtech-spare-parts/shaft-assembly/index.html)
-Tags: [assembly](../../product-tag/assembly/index.html), [BMG-HT](https://www.bondtech.se/product-tag/bmg-ht/), [DDX](https://www.bondtech.se/product-tag/ddx/), [drive gear](https://www.bondtech.se/product-tag/drive-gear/), [integrated](https://www.bondtech.se/product-tag/integrated/), [replacement part](https://www.bondtech.se/product-tag/replacement-part/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [upgrade](https://www.bondtech.se/product-tag/upgrade/)
+Tags: [assembly](../../product-tag/assembly/index.html), [BMG-HT](../../product-tag/bmg-ht/index.html), [DDX](../../product-tag/ddx/index.html), [drive gear](../../product-tag/drive-gear/index.html), [integrated](../../product-tag/integrated/index.html), [replacement part](../../product-tag/replacement-part/index.html), [Spare Part](../../product-tag/spare-part/index.html), [upgrade](../../product-tag/upgrade/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Spare Parts

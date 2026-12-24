@@ -16,7 +16,7 @@
 EAN13: 7350011411016
 SKU: EXT-KIT-74
 Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Prusa](../../product-category/upgrade-kits/prusa/index.html), [i3 MK2.5S](../../product-category/upgrade-kits/prusa/i3-mk25s/index.html), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html), [For Prusa Upgrade Kits](../../product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/index.html)
-Tags: [Housing](https://www.bondtech.se/product-tag/housing/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Prusa MK3S](https://www.bondtech.se/product-tag/prusa-mk3s/), [SLS](https://www.bondtech.se/product-tag/sls/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/)
+Tags: [Housing](../../product-tag/housing/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Prusa MK3S](../../product-tag/prusa-mk3s/index.html), [SLS](../../product-tag/sls/index.html), [Spare Part](../../product-tag/spare-part/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

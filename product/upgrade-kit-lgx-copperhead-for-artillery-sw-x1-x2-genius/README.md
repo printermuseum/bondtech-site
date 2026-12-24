@@ -34,7 +34,7 @@ ON SALE
 EAN13: 7350011416370
 SKU: EXT-KIT-93-C
 Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX](../../product-category/upgrade-kits/lgx/index.html), [LGX for Artillery](../../product-category/upgrade-kits/lgx/lgx-for-artillery/index.html), [Artillery](../../product-category/upgrade-kits/artillery/index.html), [Genius](../../product-category/upgrade-kits/artillery/genius/index.html), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/index.html), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/index.html)
-Tags: [Artillery](https://www.bondtech.se/product-tag/artillery/), [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [direct drive](https://www.bondtech.se/product-tag/direct-drive/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Sidewinder X1](https://www.bondtech.se/product-tag/sidewinder-x1/)
+Tags: [Artillery](../../product-tag/artillery/index.html), [Bondtech](../../product-tag/bondtech/index.html), [direct drive](../../product-tag/direct-drive/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Sidewinder X1](../../product-tag/sidewinder-x1/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
@@ -383,7 +383,7 @@ Start using our premium extruder with our new Dual Drive Technology based on lar
 * Multiple mounting hole patterns, for easy and flexible setup;
 * A small step for a greener Future, craft boxes without bleaching & no coating.
 
-You can read more about the new features by clicking [here](https://bondtech.se/en/LGX).
+You can read more about the new features by clicking [here](../../en/LGX/index.html).
 
 ##### 3D Printed Housing using PA12
 

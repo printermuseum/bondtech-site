@@ -16,7 +16,7 @@
 EAN13: 7350011418329
 SKU: ACC01PC41832
 Categories: [INDX](../../product-category/indx/index.html), [Accessories](../../product-category/indx/accessories-indx/index.html)
-Tags: [accessory](https://www.bondtech.se/product-tag/accessory/), [CPAP](https://www.bondtech.se/product-tag/cpap/), [INDX](https://www.bondtech.se/product-tag/indx/), [part cooling](https://www.bondtech.se/product-tag/part-cooling/), [set](https://www.bondtech.se/product-tag/set/)
+Tags: [accessory](../../product-tag/accessory/index.html), [CPAP](../../product-tag/cpap/index.html), [INDX](../../product-tag/indx/index.html), [part cooling](../../product-tag/part-cooling/index.html), [set](../../product-tag/set/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 INDX

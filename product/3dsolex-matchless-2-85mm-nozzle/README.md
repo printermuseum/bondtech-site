@@ -14,7 +14,7 @@ ON SALE
 EAN13: 7350011416912
 SKU: NZ-3DS-MTCH-285
 Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Nozzles](../../product-category/nozzles/index.html), [3D Solex Nozzles](../../product-category/nozzles/3d-solex-nozzles/index.html), [For E3D V6](../../product-category/nozzles/3d-solex-nozzles/for-e3d-v6/index.html), [For Olsson Block](../../product-category/nozzles/3d-solex-nozzles/for-olsson-block/index.html), [For UltiMaker 2 Extended+](../../product-category/nozzles/3d-solex-nozzles/for-um-2-extended-plus/index.html), [For UltiMaker 2+](../../product-category/nozzles/3d-solex-nozzles/for-um2-plus/index.html), [For V3 Matchless Block](../../product-category/nozzles/3d-solex-nozzles/for-v3-matchless-block/index.html)
-Tags: [3Dsolex](https://www.bondtech.se/product-tag/3dsolex/), [brass](https://www.bondtech.se/product-tag/brass/), [coated](https://www.bondtech.se/product-tag/coated/), [CoreHeating](https://www.bondtech.se/product-tag/coreheating/), [Matchless](https://www.bondtech.se/product-tag/matchless/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [UM2](https://www.bondtech.se/product-tag/um2/)
+Tags: [3Dsolex](../../product-tag/3dsolex/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [CoreHeating](../../product-tag/coreheating/index.html), [Matchless](../../product-tag/matchless/index.html), [nozzle](../../product-tag/nozzle/index.html), [UM2](../../product-tag/um2/index.html)
 Brand: [3Dsolex](../../brand/3dsolex/index.html)
 
 Nozzles

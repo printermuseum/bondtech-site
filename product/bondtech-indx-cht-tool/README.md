@@ -12,7 +12,7 @@
 EAN13: INDX08
 SKU: INDX08
 Categories: [INDX](../../product-category/indx/index.html), [Tools](../../product-category/indx/tools/index.html)
-Tags: [CHT](https://www.bondtech.se/product-tag/cht/), [INDX](https://www.bondtech.se/product-tag/indx/), [nozzle](https://www.bondtech.se/product-tag/nozzle/), [tools](https://www.bondtech.se/product-tag/tools/)
+Tags: [CHT](../../product-tag/cht/index.html), [INDX](../../product-tag/indx/index.html), [nozzle](../../product-tag/nozzle/index.html), [tools](../../product-tag/tools/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # INDX Passive Tool (Steel CHT) for Induction Toolchanging

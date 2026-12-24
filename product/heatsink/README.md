@@ -10,7 +10,7 @@
 EAN13: 7350011413256
 SKU: 13100
 Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Heatsink](../../product-category/accessories/bondtech-accessories/heatsink/index.html)
-Tags: [heat sink](https://www.bondtech.se/product-tag/heat-sink/), [heatsink](https://www.bondtech.se/product-tag/heatsink/)
+Tags: [heat sink](../../product-tag/heat-sink/index.html), [heatsink](../../product-tag/heatsink/index.html)
 
 Accessories
 

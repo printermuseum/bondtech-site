@@ -20,7 +20,7 @@
 EAN13: 7350011411863
 SKU: 10079-66
 Category: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
-Tags: [bed levelling sensor](https://www.bondtech.se/product-tag/bed-levelling-sensor/), [BL Touch](https://www.bondtech.se/product-tag/bl-touch/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [Ender-6](https://www.bondtech.se/product-tag/ender-6/), [mount](https://www.bondtech.se/product-tag/mount/), [SLS](https://www.bondtech.se/product-tag/sls/)
+Tags: [bed levelling sensor](../../product-tag/bed-levelling-sensor/index.html), [BL Touch](../../product-tag/bl-touch/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [Ender-6](../../product-tag/ender-6/index.html), [mount](../../product-tag/mount/index.html), [SLS](../../product-tag/sls/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

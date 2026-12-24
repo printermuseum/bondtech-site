@@ -259,7 +259,7 @@ Product categories
     - [For DDS (Direct Drive System)](../../../spare-parts/bondtech-spare-parts/for-dds/index.html)
     - [For Prusa Upgrade Kits](../../../spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/index.html)
   + [Slice Engineering Spare Parts](../../../spare-parts/se-spare-parts/index.html)
-* [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
+* [Uncategorized](../../../uncategorized/index.html)
 
 Currency
 
@@ -536,7 +536,7 @@ Trash it or **Read** it ...
 
 A light and versatile **Direct Drive eXtruder** that will perfectly fit most of the Ender and CR models from Creality. Easy to install and able to work with the original hotend, this Upgrade Kit can also work with **Copperhead™** and **Mosquito™** hotends.
 
-> [**Know more about the DDX PHases by clicking here.**](https://www.bondtech.se/en/bondtech-ddx-direct-drive-extruder-for-creality/ "DDX Phases and more")
+> [**Know more about the DDX PHases by clicking here.**](../../../../en/bondtech-ddx-direct-drive-extruder-for-creality/index.html "DDX Phases and more")
 
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMjUwIiBoZWlnaHQ9IjEyMDAiIHZpZXdCb3g9IjAgMCAyMjUwIDEyMDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
 

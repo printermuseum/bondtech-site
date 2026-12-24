@@ -14,7 +14,7 @@
 EAN13: 0850005423850
 SKU: 14304
 Category: [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Tags: [Hot Block](https://www.bondtech.se/product-tag/hot-block/), [Magnum+](https://www.bondtech.se/product-tag/magnum/), [mounting hardware](https://www.bondtech.se/product-tag/mounting-hardware/), [Slice Engineering](https://www.bondtech.se/product-tag/slice-engineering/), [Spare Part](https://www.bondtech.se/product-tag/spare-part/)
+Tags: [Hot Block](../../product-tag/hot-block/index.html), [Magnum+](../../product-tag/magnum/index.html), [mounting hardware](../../product-tag/mounting-hardware/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html), [Spare Part](../../product-tag/spare-part/index.html)
 Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 Spare Parts

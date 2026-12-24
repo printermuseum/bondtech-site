@@ -20,7 +20,7 @@
 EAN13: 7350011415946
 SKU: EXT-KIT-87
 Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX](../../product-category/upgrade-kits/lgx/index.html), [LGX for Prusa](../../product-category/upgrade-kits/lgx/lgx-for-prusa/index.html), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [i3 MK3S Plus](../../product-category/upgrade-kits/prusa/i3-mk3s-plus/index.html)
-Tags: [1.75mm](https://www.bondtech.se/product-tag/1-75mm/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX](https://www.bondtech.se/product-tag/lgx/), [LGX Shortcut](https://www.bondtech.se/product-tag/lgx-shortcut/), [MK3S](https://www.bondtech.se/product-tag/mk3s/), [Mosquito](https://www.bondtech.se/product-tag/mosquito/), [Prusa](https://www.bondtech.se/product-tag/prusa/), [Short Filament Path](https://www.bondtech.se/product-tag/short-filament-path/)
+Tags: [1.75mm](../../product-tag/1-75mm/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html), [MK3S](../../product-tag/mk3s/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Prusa](../../product-tag/prusa/index.html), [Short Filament Path](../../product-tag/short-filament-path/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
@@ -380,7 +380,7 @@ Start using our newest extruder with our new Dual Drive Technology based on larg
 * Multiple mounting hole patterns, for easy and flexible setup;
 * A small step for a greener Future, craft boxes without bleaching & no coating.
 
-You can read more about the new features by clicking [here](https://bondtech.se/en/LGX).
+You can read more about the new features by clicking [here](../../en/LGX/index.html).
 
 ##### 3D Printed Housing using PA12
 

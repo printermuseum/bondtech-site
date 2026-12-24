@@ -14,7 +14,7 @@
 EAN13: 7350011414093
 SKU: EXT-KIT-77-B-V3
 Category: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html)
-Tags: [CR-10S Pro](https://www.bondtech.se/product-tag/cr-10s-pro/), [Creality](https://www.bondtech.se/product-tag/creality/), [DDX](https://www.bondtech.se/product-tag/ddx/), [DDX Adapter set](https://www.bondtech.se/product-tag/ddx-adapter-set/), [SLS](https://www.bondtech.se/product-tag/sls/)
+Tags: [CR-10S Pro](../../product-tag/cr-10s-pro/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [DDX Adapter set](../../product-tag/ddx-adapter-set/index.html), [SLS](../../product-tag/sls/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits
@@ -309,9 +309,9 @@ With the integrated fan shroud and mount included in the **DDX v3** adapter sets
 
 To use the **DDX v3** on these models you will need to remove the BL Touch bracket and use one of our STL models to 3D print a BL Touch mount to use it with the DDX.
 
-Search for levelling sensor mounts [here:](https://www.bondtech.se/en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/)
+Search for levelling sensor mounts [here:](../../en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
 
-* [DDX BL Touch Mount](https://www.bondtech.se/en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/ "DDX BL Touch Mount") – attach to DDX
+* [DDX BL Touch Mount](../../en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html "DDX BL Touch Mount") – attach to DDX
 
 ---
 

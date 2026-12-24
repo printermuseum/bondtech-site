@@ -19,8 +19,8 @@
 
 EAN13: 7350011415663
 SKU: EXT-LGX-LITE-T
-Category: [Uncategorized](https://www.bondtech.se/product-category/uncategorized/)
-Tags: [Bondtech](https://www.bondtech.se/product-tag/bondtech/), [direct extruder](https://www.bondtech.se/product-tag/direct-extruder/), [Large Gears eXtruder](https://www.bondtech.se/product-tag/large-gears-extruder/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/)
+Category: [Uncategorized](../../product-category/uncategorized/index.html)
+Tags: [Bondtech](../../product-tag/bondtech/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # Bondtech LGX Lite - Large Gears eXtruder Without Stepper Motor

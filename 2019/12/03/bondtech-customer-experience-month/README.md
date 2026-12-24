@@ -55,7 +55,7 @@ The option “Firmware & More” was added to the top menu to allow access to th
 
 [Guiding Content](#accordion-item-guiding-content)
 
-[![](../../../../wp-content/uploads/2019/11/Simple-Measures-To-Prevent-Errors-article-Grey.jpg)](https://www.bondtech.se/en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/)
+[![](../../../../wp-content/uploads/2019/11/Simple-Measures-To-Prevent-Errors-article-Grey.jpg)](../../../../en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/index.html)
 
 The article “Simple Measures To Prevent 3D Printing Issues From Happening” was added as first content of the new Knowledge Base.
 
@@ -99,7 +99,7 @@ Click the image to zoom in and check the latest stage of design.
 
 [Focus on BCX](#accordion-item-focus-on-bcx)
 
-[![](../../../../wp-content/uploads/2019/11/BCXonDDSforCR-10S-lowprofile.jpg)](https://www.bondtech.se/en/2019/11/20/design-upgrade-on-dds-for-cr-10s/)
+[![](../../../../wp-content/uploads/2019/11/BCXonDDSforCR-10S-lowprofile.jpg)](../../../../en/2019/11/20/design-upgrade-on-dds-for-cr-10s/index.html)
 
 The post”Better Customer eXperience With Design Upgrade On DDS For CR-10S” presents the changes made on the DDS for CR-10S design to improve BCX.
 
@@ -107,7 +107,7 @@ Click the image to know more.
 
 [Support Communication](#accordion-item-support-communication)
 
-[![](../../../../wp-content/uploads/2019/11/Extra-Info-On-Prevention-Article.jpg)](https://www.bondtech.se/en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/)
+[![](../../../../wp-content/uploads/2019/11/Extra-Info-On-Prevention-Article.jpg)](../../../../en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/index.html)
 
 The article “Simple Measures To Prevent 3D Printing Issues From Happening”, has been extended and is now being recommended as first reading to every new Customer at the bottom of each “Order Completed” email we send.
 
@@ -117,13 +117,13 @@ Click the image to know more.
 
 Every time a Bondtech Order is shipped, our system sends our Customers the “Order Completed” email. This email has been updated and extended with a link to the article mentioned above.
 
-[![](../../../../wp-content/uploads/2019/12/BondtechLexikon.jpg)](https://www.bondtech.se/en/knowledge-base/bondtech-terms-and-names/)
+[![](../../../../wp-content/uploads/2019/12/BondtechLexikon.jpg)](../../../../en/knowledge-base/bondtech-terms-and-names/index.html)
 
 The article “Bondtech Lexikon of Terms And Names” was published in its first draft. Terms andexpressions related with 3D printing will be added to be used as a language standard between our team and our community.
 
 Click the image to know more.
 
-[![](../../../../wp-content/uploads/2019/12/KnowledgeBase.jpg)](https://www.bondtech.se/en/knowledge-base/)
+[![](../../../../wp-content/uploads/2019/12/KnowledgeBase.jpg)](../../../../en/knowledge-base/index.html)
 
 As last action of November, Bondtech Customer eXperience month, we updated the Bondtech Knowledge Base page to include links to all articles associated with Knowledge aimed to improve Customer eXperience.
 

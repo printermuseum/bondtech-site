@@ -350,7 +350,7 @@ Like in all other **Bondtech** extruders the BMG-HT also uses our award-winnin
 
 ##### Stepper motor must run below 1A. We recommended to set current to 0.7A.
 
-Different Funmat-HT versions come from factory with different stepper driver setups. Be sure your machine is running the extruder stepper motor at 0.7A by checking the driver DIP switches configuration. In case you don’t know how to perform this check, please contact our [Customer Support](https://www.bondtech.se/en/customer-service/#tab_12-ask-for-technical-support "Contact Bondtech Customer Support"). Thank you.
+Different Funmat-HT versions come from factory with different stepper driver setups. Be sure your machine is running the extruder stepper motor at 0.7A by checking the driver DIP switches configuration. In case you don’t know how to perform this check, please contact our [Customer Support](../../en/customer-service/index.html#tab_12-ask-for-technical-support "Contact Bondtech Customer Support"). Thank you.
 
 [Additional information](#accordion-item-additional_information)
 

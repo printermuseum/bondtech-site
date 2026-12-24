@@ -16,7 +16,7 @@
 EAN13: 7350011416752
 SKU: 15172
 Categories: [Accessory Kits](../../product-category/upgrade-kits/voron/voron-v24/accessory-kits-voron-v24/index.html), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-switchwire/accessory-kits-voron-switchwire/index.html), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-trident/accessory-kits-voron-trident/index.html)
-Tags: [AfterBurner](https://www.bondtech.se/product-tag/afterburner/), [LGX Lite](https://www.bondtech.se/product-tag/lgx-lite/), [nozzle cam](https://www.bondtech.se/product-tag/nozzle-cam/), [Upgrade Kit](https://www.bondtech.se/product-tag/upgrade-kit/), [Voron 2.4](https://www.bondtech.se/product-tag/voron-2-4/), [Voron SwitchWire](https://www.bondtech.se/product-tag/voron-switchwire/), [Voron Trident](https://www.bondtech.se/product-tag/voron-trident/)
+Tags: [AfterBurner](../../product-tag/afterburner/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [nozzle cam](../../product-tag/nozzle-cam/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [Voron 2.4](../../product-tag/voron-2-4/index.html), [Voron SwitchWire](../../product-tag/voron-switchwire/index.html), [Voron Trident](../../product-tag/voron-trident/index.html)
 Brand: [Bondtech](../../brand/bondtech/index.html)
 
 Upgrade Kits

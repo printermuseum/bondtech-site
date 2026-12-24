@@ -10,7 +10,7 @@
 EAN13: 7350011417742
 SKU: PTFE-L
 Category: [PTFE Tube](../../product-category/accessories/bondtech-accessories/ptfe-tube/index.html)
-Tags: [bowden](https://www.bondtech.se/product-tag/bowden/), [bowden tube](https://www.bondtech.se/product-tag/bowden-tube/), [Extruder](https://www.bondtech.se/product-tag/extruder/), [PTFE](https://www.bondtech.se/product-tag/ptfe/)
+Tags: [bowden](../../product-tag/bowden/index.html), [bowden tube](../../product-tag/bowden-tube/index.html), [Extruder](../../product-tag/extruder/index.html), [PTFE](../../product-tag/ptfe/index.html)
 
 Accessories
 
