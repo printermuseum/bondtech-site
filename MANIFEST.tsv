@@ -5,7 +5,7 @@ file	size	sha256	address	copied	from
 2017/03/17/founder-bondtech-big-interest-3d-technology/index.html	103561	7c4e8876aa3b8d3e58978c1d3e05788f7c1a1f1a8cbdfcd56ca26af6d399c139	https://www.bondtech.se/2017/03/17/founder-bondtech-big-interest-3d-technology/	2026-12-24T17:28:26Z	the shop
 2017/03/24/pressrelease-newest-extruder-3d-printing/README.md	6858	b51e5eb407646871f731a74340393cd813edd137270b7b0e5df45b4f319b1428	-	-	made from the page
 2017/03/24/pressrelease-newest-extruder-3d-printing/index.html	101194	32ee6bcce4b4f8b697bf3b639dfcdb152a2dda8d08f29420136294dade3658c5	https://www.bondtech.se/2017/03/24/pressrelease-newest-extruder-3d-printing/	2026-12-24T17:28:36Z	the shop
-2017/04/13/3d-printing-community-helped-michael/README.md	7885	5304756cb995ec48167c92a0a8aa00a67c861694a699cb8b9b80652e8a0c7af1	-	-	made from the page
+2017/04/13/3d-printing-community-helped-michael/README.md	7980	f1a199fc0fd4b6aacdb448de6e5af739f5115bb63e73af336130f680cca00484	-	-	made from the page
 2017/04/13/3d-printing-community-helped-michael/index.html	102615	9f2b5ab60caacf97aba3d62d09b0df2539426132ee2b7ce78a3b159b471f7721	https://www.bondtech.se/2017/04/13/3d-printing-community-helped-michael/	2026-12-24T17:28:46Z	the shop
 2017/04/28/3d-printer-extrusion-problem/README.md	6704	6e7c6de3d469d505389cf644ca702613a3e1c6fe8998a09133c6051c5ef828be	-	-	made from the page
 2017/04/28/3d-printer-extrusion-problem/index.html	99961	44b6e23612923687006159b356d9b8b49fb8f935f7487c984f210732684a8abc	https://www.bondtech.se/2017/04/28/3d-printer-extrusion-problem/	2026-12-24T17:29:01Z	the shop
@@ -190,11 +190,11 @@ comparisons/README.md	59607	f628a1523e56c3ab0a6bc8d4675e658f187d3065c0a729db4b9f
 comparisons/index.html	490277	8cdc795fc230d926288a50e608cb0c70f7dc7dd4bab75378913041f89fd7c094	https://www.bondtech.se/comparisons/	2026-12-24T22:36:11Z	the shop
 contact/README.md	8353	97160cac5a0612a0dfe33c00f8c003078b02e50ac6eecc2e1cb7a9013fd285b3	-	-	made from the page
 contact/index.html	100540	e5b271f19d31362ee0624c3eb28541205c66bccce1e4f1eabb5f16713ce34eff	https://www.bondtech.se/contact/	2026-12-24T21:59:46Z	the shop
-customer-service/README.md	108737	b7e6ca11d3a9a4709e017e7935373b15c4edda17e4a8958df28c98ef17c6cfd2	-	-	made from the page
-customer-service/faq/README.md	36099	67e7d0267b48eaad5a97b11a743de96797e8bf9dc4e389cf6cc3afdf3db3e878	-	-	made from the page
+customer-service/README.md	108905	25881a0b6753d9fccd06eef8fc961052df6c6e899077b14d301decff29b9bcff	-	-	made from the page
+customer-service/faq/README.md	36273	4a3e245e4552e7b106ea32d0c6e3331e49be928541ba1058c430b434f5e97000	-	-	made from the page
 customer-service/faq/index.html	140798	c68df1edc03719888e62ddfc7ac5d2211de16ccd376272f8e94b9ae8743e774d	https://www.bondtech.se/customer-service/faq/	2026-12-24T17:41:29Z	the shop
 customer-service/index.html	290109	5f1b969e94f9100b7cf6d3673d20b16275501b40a2160429a11dcafa3a487477	https://www.bondtech.se/customer-service/	2026-12-24T21:59:55Z	the shop
-customer-service/troubleshooting/README.md	109035	70810ed2d0fab31152d995f3c4b590eefea5a3124966d3e3a26a5324cf352c25	-	-	made from the page
+customer-service/troubleshooting/README.md	109209	21d4310464d81a528fe8e189a34c37a06f0a4d03db44d5aa264caf5280500d3f	-	-	made from the page
 customer-service/troubleshooting/index.html	289836	013ee34c9a68be7a58f5e2c9f7eaa1ec771f0fa5c3f7a4d047d176a639392faa	https://www.bondtech.se/customer-service/troubleshooting/	2026-12-24T23:42:46Z	the shop
 customer-support/resources/online-print-job-calculator/README.md	5686	9e8c6bb406900439bc7773c3b113f6dde618dbb319743db3e4c5da37b05cfe06	-	-	made from the page
 customer-support/resources/online-print-job-calculator/index.html	102371	aebe6fe1960f5f2fb3b9284591c2323228d3ff08262fbc8e93f8c9074f5409b2	https://www.bondtech.se/customer-support/resources/online-print-job-calculator/	2026-12-24T17:55:53Z	the shop
@@ -202,7 +202,7 @@ customer-support/resources/software-and-other-resources/README.md	2676	aa3a63ac7
 customer-support/resources/software-and-other-resources/index.html	84000	459c7e960b29b8d2ec43c488fc4165cce03a1c6b59bfd8e9a20bd113896723c0	https://www.bondtech.se/customer-support/resources/software-and-other-resources/	2026-12-24T17:55:34Z	the shop
 customer-support/resources/step-models/README.md	6030	0fe28a65083f2e716e9330ae3910660f111a9030da2f4a933ffa0ac4e5a5ce37	-	-	made from the page
 customer-support/resources/step-models/index.html	86836	7c2eda07a1d5edc0156d806b8f74e74593488e8114a95cd5cd596629dfe33de2	https://www.bondtech.se/customer-support/resources/step-models/	2026-12-24T17:55:47Z	the shop
-customer-support/resources/stl-models/README.md	11500	1b3111a5617a1bef16d9726e8491ae65431ecf38ad56ed266ca396c89173e7cc	-	-	made from the page
+customer-support/resources/stl-models/README.md	11680	836bef0e7f245c0000b706a055415d08631369cdd4ed68e3a5c8417f4ab37bbc	-	-	made from the page
 customer-support/resources/stl-models/index.html	94917	e68fa9299547e567a623e09eaa9d3e701e3cc5295fea4067573f9a0975cca038	https://www.bondtech.se/customer-support/resources/stl-models/	2026-12-24T17:55:40Z	the shop
 documents/Bondtech E-Motor LDO-42STH25-1004ACGBDT RevB.pdf	238751	0d5ad88645f33118cd38990526f22e03f8a0e4f101c0dbd525414be68fa00ba4	https://www.3dware.ch/files/v230314101640/Product%20Data/Documents/Bondtech/Bondtech-E-Motor-LDO-42STH25-1004ACGBDT-RevB.pdf	2026-12-24T21:22:36Z	another shop
 documents/LGX DD and FF setups, technical drawings.pdf	363983	ae69693d98466a0201259bed4df4eb42d9513b90089669e418edfc4bf2a737fc	https://www.3dware.ch/files/v230314101640/Product%20Data/Documents/Bondtech/LGX-DD-FF-setups-Technical-Drawings.pdf	2026-12-24T21:22:39Z	another shop
@@ -631,11 +631,11 @@ en/bondtech-ddx-direct-drive-extruder-for-creality/README.md	13844	d49b3ed15281f
 en/bondtech-ddx-direct-drive-extruder-for-creality/index.html	141200	579e9ed314d99d88064e4a788c22e312879c98166f59ab641d5f9a4bb3a32f5e	https://www.bondtech.se/en/bondtech-ddx-direct-drive-extruder-for-creality/	2026-12-24T22:40:04Z	the shop
 en/contact/README.md	8401	64229ad6336f7215d6bf97de9ef4cd3df674d6e089ae2a9cf6ee01886324739b	-	-	made from the page
 en/contact/index.html	101216	5928fdc2578d2ebe7581489c651b98e1424b9a257b958742d39bced8fbae8d10	https://www.bondtech.se/en/contact/	2026-12-24T22:39:46Z	the shop
-en/customer-service/README.md	109941	c5516f357477fa0d02a4abec69b47606c3eeb6dba566186a975a45a532a5f6b5	-	-	made from the page
-en/customer-service/faq/README.md	36432	be16c6479e47ec66fcc9cf648fb039a2b3beda0490a96cb7e45a02854196959d	-	-	made from the page
+en/customer-service/README.md	110115	929cf7ab3018e62b6c3aa81b046a943217188eae0eb1ded54b4d76efb9c4972c	-	-	made from the page
+en/customer-service/faq/README.md	36612	ffa8a59dfd09e292cb99dd2b263c4c03e9ed9e04f62f47bf67f5945b0707c445	-	-	made from the page
 en/customer-service/faq/index.html	141834	085f77cc729bb3daf21137a33c0acdf54841f4359a926125b090a8a491c5a936	https://www.bondtech.se/en/customer-service/faq/	2026-12-24T18:25:30Z	the shop
 en/customer-service/index.html	292002	1f555ded8c9fde7fc4850a6357117a9ab4a32b207aaf4ed7efa43ca1829a5c29	https://www.bondtech.se/en/customer-service/	2026-12-24T23:02:51Z	the shop
-en/customer-service/troubleshooting/README.md	110267	11b11617474493211f0925de01721d926cd635085d2c238235b9634155702fcf	-	-	made from the page
+en/customer-service/troubleshooting/README.md	110447	e3998e38ea36bd35bc4d3998b50a3a346d55f007b1ee2baed1507ceb5d50a637	-	-	made from the page
 en/customer-service/troubleshooting/index.html	291760	f7c705699fc8a722b1b1cc6087d31d3bdd377a0ea0c95d46daef0b7cec81177b	https://www.bondtech.se/en/customer-service/troubleshooting/	2026-12-24T22:39:52Z	the shop
 en/knowledge-base/README.md	2858	3fa0d809d320777a108eac2b917c33be81fc7969d5ada29cf7682a44220636e3	-	-	made from the page
 en/knowledge-base/bondtech-terms-and-names/README.md	19719	77830d94c20be1e4de1c93bb4c0a101046fb223d98788943c010427a7bf90495	-	-	made from the page
@@ -856,7 +856,7 @@ news/page/5/README.md	37734	00c075db18b998fdc0e061b31c1ff58ee727312f205d1714f16c
 news/page/5/index.html	186900	b6a03237125e104ddcf2df1c1946cef3592b85b9f663c207169e49a04b856358	https://www.bondtech.se/news/page/5/	2026-12-24T23:48:43Z	the shop
 news/page/6/README.md	31523	a2d7d0a7eafd0f7807cf1db7d967276b13e72c7cc3fa1370aaed01edbae5a25b	-	-	made from the page
 news/page/6/index.html	152936	b5ae59377da8bbc3ba9a9580254b3f27cd4b87684ed41f9cb5e6da63565f58e4	https://www.bondtech.se/news/page/6/	2026-12-24T23:48:54Z	the shop
-news/page/7/README.md	18383	94d7d9542c0dd5c332e1dad82d95467f1b9616b30d7b7540c16522e44c34c677	-	-	made from the page
+news/page/7/README.md	18478	dae10fb17120d8356891d89aaee812e88c601e7999a06bf3f081fb797195f622	-	-	made from the page
 news/page/7/index.html	123454	5fa73f4e65fe22e878e49db8fe8910bb1c54b8bf50cf4dcdefc67014d1f34046	https://www.bondtech.se/news/page/7/	2026-12-24T23:32:56Z	the shop
 online-print-job-calculator/README.md	5485	9e2d658f3800be2f90b217f4cf244e7ce810114f2b22815d288ddaecd6dbe0a1	-	-	made from the page
 online-print-job-calculator/index.html	100886	418c00e18b1a10c4072f42ac06816a90f949ca61ff0512194fdb0b58720deb44	https://www.bondtech.se/online-print-job-calculator/	2026-12-24T21:51:54Z	the shop
@@ -2508,13 +2508,13 @@ product/24v-4010-axial-fan-phr-2/README.md	11637	a5c98e667200a485be7bbdbc1783a6d
 product/24v-4010-axial-fan-phr-2/index.html	119436	96dd2103c9ba732b77f16f6e59a7954d34e12b35d75fde0e50074e1d5b43957b	https://www.bondtech.se/product/24v-4010-axial-fan-phr-2/	2026-12-24T20:45:44Z	the shop
 product/24v-5015-radial-fan-phr-2/README.md	11465	efad7866f2c24857eca2bfb8428aa32bbff5d36cc3f0d8dfb0c23daa63c8663d	-	-	made from the page
 product/24v-5015-radial-fan-phr-2/index.html	115257	021d776e4ce531330bc55193a32773108124ad448f3d08d5b42959dbc62989b4	https://www.bondtech.se/product/24v-5015-radial-fan-phr-2/	2026-12-24T20:46:03Z	the shop
-product/3dsolex-hardcore-2-85-brass-nozzle/README.md	11643	aee7fed02cfecb226704cb8b2c228dd67a4c42d7f2f620f94bbdbdf9fb87a5c7	-	-	made from the page
+product/3dsolex-hardcore-2-85-brass-nozzle/README.md	11755	90fb25634238d0037a5ab45982fd62cc5ad588c35d057ee445d4aec6e80f1689	-	-	made from the page
 product/3dsolex-hardcore-2-85-brass-nozzle/index.html	121042	3db65a1aee6ac0b0fec94a94a9aa53ff394d1ad85a8d54acc4e0cc37a479c529	https://www.bondtech.se/product/3dsolex-hardcore-2-85-brass-nozzle/	2026-12-24T20:31:34Z	the shop
-product/3dsolex-hardcore-ice-for-um3-s3-s5/README.md	11660	03ad86922ad36b707fe32323d629bd1d164329d7de894d96c81707701e8216d8	-	-	made from the page
+product/3dsolex-hardcore-ice-for-um3-s3-s5/README.md	11772	83a1be0e9e01c169dfc8676090b60ae72ee72ccec1256f67b678992dde8e217c	-	-	made from the page
 product/3dsolex-hardcore-ice-for-um3-s3-s5/index.html	122629	590f0cabe82508b79247f2c2c784c21512a1e3396098d45e7130c28396d56b37	https://www.bondtech.se/product/3dsolex-hardcore-ice-for-um3-s3-s5/	2026-12-24T20:31:27Z	the shop
-product/3dsolex-matchless-2-85mm-nozzle/README.md	11505	e07d508dfcc79a93f67632d8faad30cd91414040f7d98159bc224940a376b54f	-	-	made from the page
+product/3dsolex-matchless-2-85mm-nozzle/README.md	11617	e1d9626657e6e6034c5d4fe4f9c460eeaf1e8a177be9dee2c4020122b79bc6dc	-	-	made from the page
 product/3dsolex-matchless-2-85mm-nozzle/index.html	122113	57f68bc69a4c23cd3c4889e74ca7ac0d27d55ae55801382922cf6b4af28500f8	https://www.bondtech.se/product/3dsolex-matchless-2-85mm-nozzle/	2026-12-24T20:31:41Z	the shop
-product/3dsolex-matchless-everlast-285-mm-nozzle/README.md	11659	30efb65d1d14f2e43ee4d2160f050de0ef8605bd28d62654c442ddc39fd72746	-	-	made from the page
+product/3dsolex-matchless-everlast-285-mm-nozzle/README.md	11771	d4f3fcdd4c45312e83f41dde73c101da9dddd23bd66cde4e33f2242846378a1b	-	-	made from the page
 product/3dsolex-matchless-everlast-285-mm-nozzle/index.html	122140	a2c67f06006abe03b0906dbb1c7a502d1339f72a97582e6d715e4f9d8bd3af2b	https://www.bondtech.se/product/3dsolex-matchless-everlast-285-mm-nozzle/	2026-12-24T20:31:12Z	the shop
 product/3dsolex-nozzle-for-raise3d-pro2/README.md	9884	73a0bce1df9f5673e9c77d64b4f93f15450bcfb179d0b6edb70b63eb1e7fa7d2	-	-	made from the page
 product/3dsolex-nozzle-for-raise3d-pro2/index.html	119250	f063058c4abb1d463b3e33afddd9eaca9b3fec075d4c21fbc83d0a961dc953f3	https://www.bondtech.se/product/3dsolex-nozzle-for-raise3d-pro2/	2026-12-24T20:31:50Z	the shop
@@ -3520,7 +3520,7 @@ shop/where-to-buy/README.md	5353	08b7587dbc9fc33e98e52dc5100ea69c69a56a510cd5ad7
 shop/where-to-buy/index.html	98891	5dbd2f1a042fabbc897c68ef55a5b045e6c6ee775c9a23dd59a92d9809c63356	https://www.bondtech.se/shop/where-to-buy/	2026-12-24T21:54:02Z	the shop
 shop/whistleblower-program/README.md	2159	37e9c46cb26817e423754fac591e366ecad4d0dc952640b5fefd7af3d9468721	-	-	made from the page
 shop/whistleblower-program/index.html	78571	b29da0b4b3adf81434a9cdc62e4503167e6abb24db028b3783c04fdc24234e8f	https://www.bondtech.se/shop/whistleblower-program/	2026-12-24T22:37:24Z	the shop
-stl-models/README.md	11143	4191214accab851f2c5666cbea256aac383f0b6d56aa6e43df86ac8c67db0996	-	-	made from the page
+stl-models/README.md	11311	abad20fb0d787343d1c99dafe62f89611cf515f79c5c77de886ee06dcfeec93f	-	-	made from the page
 stl-models/index.html	93329	f4366f67bc063e328bbe620f36f2b8bc4703e8a9b9d12fe3df83c598170a212e	https://www.bondtech.se/stl-models/	2026-12-24T22:36:32Z	the shop
 tag/15-discount/README.md	508	50254d49c70ba732920922b4ec33c319d220d3b9def094d139b0b73f90de0acb	-	-	made from the page
 tag/15-discount/index.html	75307	e8828176fbc8e6e1b9e694751f0f02f32687067547cf76f359a9d076e38c9442	https://www.bondtech.se/tag/15-discount/	2026-12-24T23:37:08Z	the shop
@@ -3852,7 +3852,7 @@ topics/small-fixes-big-results/README.md	473	17efbb7d9350ff61335fa56a0db74badb76
 topics/small-fixes-big-results/index.html	79092	213f9a3ee8573e79f1cfb49796dec83536030a973cce336d2e748c309faf634e	https://www.bondtech.se/topics/small-fixes-big-results/	2026-12-24T23:33:34Z	the shop
 topics/stories/README.md	2314	6eca3527f7ae557de5819c78859b8408894236dfebc7c4ce69561b4fa5f75f61	-	-	made from the page
 topics/stories/index.html	84699	518eba38bd63477504287ae6ba3ebd2d86ce8c6815adf466d45a358147bc451e	https://www.bondtech.se/topics/stories/	2026-12-24T23:29:12Z	the shop
-troubleshooting/README.md	108882	e98e76061f9067716c9ce921466940b876036fca8e60dbdd6b9e04295e9f0216	-	-	made from the page
+troubleshooting/README.md	109050	8a0d5889fae90707a6f9bc728924c9ca5acfcfffcfeb7367f53484597436739b	-	-	made from the page
 troubleshooting/index.html	289127	083546a25186c16065ab664f8e95d2ad6f1740e4e1ff359188bc525b21265ce2	https://www.bondtech.se/troubleshooting/	2026-12-24T21:49:47Z	the shop
 wp-content/bitmaps/timeline_bg_center.png	111	d0ea541471a63ef6a3f06a2b2f00e53b6fb2e7d040c9e57f0378d6a38a44b281	https://b1394146.assetcdn.net/1394146/wp-content/bitmaps/timeline_bg_center.png	2026-12-24T21:55:43Z	the shop
 wp-content/bitmaps/timeline_bg_mobile.png	116	981294bb9ea760b6615f3339438cc5a3da1e07a994508450895b59464aaf0281	https://b1394146.assetcdn.net/1394146/wp-content/bitmaps/timeline_bg_mobile.png	2026-12-24T21:55:47Z	the shop

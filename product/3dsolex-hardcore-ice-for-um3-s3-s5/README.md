@@ -325,7 +325,7 @@ With Core Heating Technology we melt the interior of the filament first. Compare
 
 |  |  |
 | --- | --- |
-|  |  |
+| ![](../../wp-content/uploads/2020/02/CHT-2-channels.jpg) | ![](../../wp-content/uploads/2020/02/CHT-3-channels.jpg) |
 | The 0.1 to 0.25mm nozzles in this product line are not enabled with Core Heating technology. | |
 
 ---

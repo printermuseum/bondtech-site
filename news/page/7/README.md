@@ -71,7 +71,7 @@ I own and run The Eclectic Angler and Reel Lines Press. It is a 1 person company
 
 I focus on both the mechanical and aesthetic design of my 3D printed objects as you can see here.
 
-##
+## ![](https://www.bondtech.se.hemsida.eu/wp-content/uploads/2017/04/3d-printing-community-2.jpg)
 
 ## My discovery of Bondtech
 
