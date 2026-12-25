@@ -2,7 +2,7 @@
 
 **This is not the shop.** It is a copy of [www.bondtech.se](https://www.bondtech.se/), made by the [Printer Museum Archives](https://printermuseum.xyz)
 so that manuals, drawings and product information stay available if they ever go offline. Last updated
-24 December 2026; every page the shop links to is here. Pages found only in the Wayback Machine are still being added.
+25 December 2026; every page the shop links to is here. Pages found only in the Wayback Machine are still being added.
 
 - **Buy there:** [https://www.bondtech.se/](https://www.bondtech.se/). Prices and stock shown here are old.
 - **Rights:** the text, photos, drawings and trademarks belong to Bondtech AB or to whoever is named beside them. Files with
