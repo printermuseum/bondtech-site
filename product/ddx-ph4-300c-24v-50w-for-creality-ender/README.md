@@ -13,9 +13,9 @@
 
 EAN13: 7350011411696
 SKU: 14276
-Category: [Uncategorized](../../product-category/uncategorized/index.html)
-Tags: [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [Ender-3 Pro](../../product-tag/ender-3-pro/index.html), [Ender-5 Plus](../../product-tag/ender-5-plus/index.html), [Ender-5 Pro](../../product-tag/ender-5-pro/index.html), [heater](../../product-tag/heater/index.html), [PH4](../../product-tag/ph4/index.html), [Phase 4](../../product-tag/phase-4/index.html), [Thermistor](../../product-tag/thermistor/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [Uncategorized](../../product-category/uncategorized/README.md)
+Tags: [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [Ender-3 Pro](../../product-tag/ender-3-pro/README.md), [Ender-5 Plus](../../product-tag/ender-5-plus/README.md), [Ender-5 Pro](../../product-tag/ender-5-pro/README.md), [heater](../../product-tag/heater/README.md), [PH4](../../product-tag/ph4/README.md), [Phase 4](../../product-tag/phase-4/README.md), [Thermistor](../../product-tag/thermistor/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # DDX PH4 300°C Thermistor 24V 50W Heater for Creality Ender 5 Models
 

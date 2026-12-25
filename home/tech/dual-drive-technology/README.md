@@ -69,41 +69,41 @@ Extrusion is mastered to the tune of 2 micron feeding resolution.
 
 **Find this tech in these products**
 
-[![V2™ Extruder](../../../wp-content/uploads/2018/08/BondtechV2-0901.jpg)](../../../product/v2-extruder/index.html)
+[![V2™ Extruder](../../../wp-content/uploads/2018/08/BondtechV2-0901.jpg)](../../../product/v2-extruder/README.md)
 
-[V2™ Extruder](../../../product/v2-extruder/index.html)
+[V2™ Extruder](../../../product/v2-extruder/README.md)
 
-[![QR™ Extruder](../../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg)](../../../product/qr-extruder/index.html)
+[![QR™ Extruder](../../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg)](../../../product/qr-extruder/README.md)
 
-[QR™ Extruder](../../../product/qr-extruder/index.html)
+[QR™ Extruder](../../../product/qr-extruder/README.md)
 
-[![QR-M™ Extruder](../../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg)](../../../product/qr-m-extruder/index.html)
+[![QR-M™ Extruder](../../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg)](../../../product/qr-m-extruder/README.md)
 
-[QR-M™ Extruder](../../../product/qr-m-extruder/index.html)
-
-ON SALE
-
-[![QR-M & Magnum Plus 2.85 |  Industrial High Flow Special](../../../wp-content/uploads/2022/11/Industrial-High-Flow-Special-285-4x3-1-scaled.jpg)](../../../product/free-cht-nozzles-qr-m-extruder-magnum-plus-285-hotend-special/index.html)
-
-[QR-M & Magnum Plus 2.85 | Industrial High Flow Special](../../../product/free-cht-nozzles-qr-m-extruder-magnum-plus-285-hotend-special/index.html)
+[QR-M™ Extruder](../../../product/qr-m-extruder/README.md)
 
 ON SALE
 
-[![QR-M & Magnum Plus 1.75 |  Industrial High Flow Special](../../../wp-content/uploads/2022/11/Industrial-High-Flow-Special-175-4x3-1-scaled.jpg)](../../../product/free-cht-nozzles-qr-m-extruder-magnum-plus-175-hotend-special/index.html)
+[![QR-M & Magnum Plus 2.85 |  Industrial High Flow Special](../../../wp-content/uploads/2022/11/Industrial-High-Flow-Special-285-4x3-1-scaled.jpg)](../../../product/free-cht-nozzles-qr-m-extruder-magnum-plus-285-hotend-special/README.md)
 
-[QR-M & Magnum Plus 1.75 | Industrial High Flow Special](../../../product/free-cht-nozzles-qr-m-extruder-magnum-plus-175-hotend-special/index.html)
-
-ON SALE
-
-[![QR Ultimaker 3 Kit](../../../wp-content/uploads/2018/08/QR-UM3_KIT_web.jpg)](../../../product/qr-ultimaker-3-kit/index.html)
-
-[QR Ultimaker 3 Kit](../../../product/qr-ultimaker-3-kit/index.html)
+[QR-M & Magnum Plus 2.85 | Industrial High Flow Special](../../../product/free-cht-nozzles-qr-m-extruder-magnum-plus-285-hotend-special/README.md)
 
 ON SALE
 
-[![QR Ultimaker 2 Kit](../../../wp-content/uploads/2018/08/UM2-QR-KIT_web.jpg)](../../../product/qr-ultimaker-2-kit/index.html)
+[![QR-M & Magnum Plus 1.75 |  Industrial High Flow Special](../../../wp-content/uploads/2022/11/Industrial-High-Flow-Special-175-4x3-1-scaled.jpg)](../../../product/free-cht-nozzles-qr-m-extruder-magnum-plus-175-hotend-special/README.md)
 
-[QR Ultimaker 2 Kit](../../../product/qr-ultimaker-2-kit/index.html)
+[QR-M & Magnum Plus 1.75 | Industrial High Flow Special](../../../product/free-cht-nozzles-qr-m-extruder-magnum-plus-175-hotend-special/README.md)
+
+ON SALE
+
+[![QR Ultimaker 3 Kit](../../../wp-content/uploads/2018/08/QR-UM3_KIT_web.jpg)](../../../product/qr-ultimaker-3-kit/README.md)
+
+[QR Ultimaker 3 Kit](../../../product/qr-ultimaker-3-kit/README.md)
+
+ON SALE
+
+[![QR Ultimaker 2 Kit](../../../wp-content/uploads/2018/08/UM2-QR-KIT_web.jpg)](../../../product/qr-ultimaker-2-kit/README.md)
+
+[QR Ultimaker 2 Kit](../../../product/qr-ultimaker-2-kit/README.md)
 
 Yes sir that is it, thank you for such **great service!**
 Thanks so much for all the assistance getting this **working perfectly**. I really appreciate it and I can't recommend you guys enough.
@@ -112,33 +112,33 @@ Thanks so much for all the assistance getting this **working perfectly**. I real
 
 [General Dual Drive Gen1 Extruders Comparison Chart](#accordion-item-general-dual-drive-gen1-extruders-comparison-chart)
 
-[![V2™ Extruder](../../../wp-content/uploads/2018/08/BondtechV2-0901.jpg)](../../../product/v2-extruder/index.html)
+[![V2™ Extruder](../../../wp-content/uploads/2018/08/BondtechV2-0901.jpg)](../../../product/v2-extruder/README.md)
 
-[**+**](../../../product/v2-extruder/index.html)
+[**+**](../../../product/v2-extruder/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[V2™ Extruder](../../../product/v2-extruder/index.html)
+[V2™ Extruder](../../../product/v2-extruder/README.md)
 
 $145.00
 
-[![QR™ Extruder](../../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg)](../../../product/qr-extruder/index.html)
+[![QR™ Extruder](../../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg)](../../../product/qr-extruder/README.md)
 
-[**+**](../../../product/qr-extruder/index.html)
+[**+**](../../../product/qr-extruder/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[QR™ Extruder](../../../product/qr-extruder/index.html)
+[QR™ Extruder](../../../product/qr-extruder/README.md)
 
 $155.00
 
-[![QR-M™ Extruder](../../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg)](../../../product/qr-m-extruder/index.html)
+[![QR-M™ Extruder](../../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg)](../../../product/qr-m-extruder/README.md)
 
-[**+**](../../../product/qr-m-extruder/index.html)
+[**+**](../../../product/qr-m-extruder/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[QR-M™ Extruder](../../../product/qr-m-extruder/index.html)
+[QR-M™ Extruder](../../../product/qr-m-extruder/README.md)
 
 $155.00
 
@@ -643,7 +643,7 @@ Visit Product PageAdd to cart
 More precision, less filament slipping, tearing and shredding:
 **Better parts.**
 
-[CLICK TO LEARN MORE](index.html)
+[CLICK TO LEARN MORE](README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_38_Bontech_TECH_Photos_0102-768x432-1.jpg)
 
@@ -652,7 +652,7 @@ More precision, less filament slipping, tearing and shredding:
 No need for tools, just two fingers to setup or release:
 **Easier to use.**
 
-[CLICK TO LEARN MORE](../quick-release/index.html)
+[CLICK TO LEARN MORE](../quick-release/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_39_Bontech_TECH_Photos_0130-768x432-1.jpg)
 
@@ -661,7 +661,7 @@ No need for tools, just two fingers to setup or release:
 Smaller drive gears; great grip & control; room for a gearbox:
 **Less extruder weight.**
 
-[CLICK TO LEARN MORE](../dual-drive-technology-gen2/index.html)
+[CLICK TO LEARN MORE](../dual-drive-technology-gen2/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_40_Bontech_TECH_Photos_0098-768x432-1.jpg)
 
@@ -670,7 +670,7 @@ Smaller drive gears; great grip & control; room for a gearbox:
 CAM mechanism that adjusts the distance between drive gears:
 **More repeatability.**
 
-[CLICK TO LEARN MORE](../pre-tension-lever/index.html)
+[CLICK TO LEARN MORE](../pre-tension-lever/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_41_Bontech_TECH_Photos_0147-768x432-1.jpg)
 
@@ -679,7 +679,7 @@ CAM mechanism that adjusts the distance between drive gears:
 Monolithic construction; less run-out:
 **Better print surface quality.**
 
-[CLICK TO LEARN MORE](../integrated-drive-gear-assembly/index.html)
+[CLICK TO LEARN MORE](../integrated-drive-gear-assembly/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_42_Bontech_TECH_Photos_0140-768x432-1.jpg)
 
@@ -688,7 +688,7 @@ Monolithic construction; less run-out:
 Largest drive gears; leading grip & control:
 **Less failed prints and better surface quality.**
 
-[CLICK TO LEARN MORE](../dual-drive-technology-gen3/index.html)
+[CLICK TO LEARN MORE](../dual-drive-technology-gen3/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_43_Bontech_TECH_Photos_0107-768x432-1.jpg)
 
@@ -697,7 +697,7 @@ Largest drive gears; leading grip & control:
 Our solution to print faster with rigid and flexible materials:
 **More flow and less spring effect.**
 
-[CLICK TO LEARN MORE](../shortcut-toolheads/index.html)
+[CLICK TO LEARN MORE](../shortcut-toolheads/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_44_Bontech_TECH_Photos_0162-768x432-1.jpg)
 
@@ -706,7 +706,7 @@ Our solution to print faster with rigid and flexible materials:
 3-ways filament spliter; triple the heat surface contact:
 **Faster prints and stronger parts.**
 
-[CLICK TO LEARN MORE](../bondtech-cht/index.html)
+[CLICK TO LEARN MORE](../bondtech-cht/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_45_Bontech_TECH_Photos_0144-768x432-1.jpg)
 
@@ -715,7 +715,7 @@ Our solution to print faster with rigid and flexible materials:
 Steel gears and drive wheels; metal sliding bearings:
 **Raise application limits higher.**
 
-[CLICK TO LEARN MORE](../full-steel-drive-train/index.html)
+[CLICK TO LEARN MORE](../full-steel-drive-train/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_46_BiMetal_CHT_Environment_0328-768x512-1.jpg)
 
@@ -724,4 +724,4 @@ Steel gears and drive wheels; metal sliding bearings:
 Updated CHT nozzles with Copper bodies and Steel inserts:
 **High flow comes to abrasive materials.**
 
-[CLICK TO LEARN MORE](../bondtech-cht-bimetal/index.html)
+[CLICK TO LEARN MORE](../bondtech-cht-bimetal/README.md)

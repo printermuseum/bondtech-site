@@ -19,9 +19,9 @@
 
 EAN13: 7350011417858
 SKU: ACC01PC41785
-Categories: [INDX](../../product-category/indx/index.html), [Accessories](../../product-category/indx/accessories-indx/index.html)
-Tags: [4010](../../product-tag/4010/index.html), [accessory](../../product-tag/accessory/index.html), [INDX](../../product-tag/indx/index.html), [part cooling](../../product-tag/part-cooling/index.html), [set](../../product-tag/set/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [INDX](../../product-category/indx/README.md), [Accessories](../../product-category/indx/accessories-indx/README.md)
+Tags: [4010](../../product-tag/4010/README.md), [accessory](../../product-tag/accessory/README.md), [INDX](../../product-tag/indx/README.md), [part cooling](../../product-tag/part-cooling/README.md), [set](../../product-tag/set/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 INDX
 
@@ -54,14 +54,14 @@ Bondtech INDX Radial Part Cooling quantity
 * [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
   $45.00
 
-  [Select options](../bondtech-indx-cht-tool/index.html)
+  [Select options](../bondtech-indx-cht-tool/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
   $14.90
 * [![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
   From: $20.90
 
-  [Select options](../indx-cable-harness-short/index.html)
+  [Select options](../indx-cable-harness-short/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Eddy Current Scanner Mount](../../wp-content/uploads/2025/12/bondtech_ACC01MT41784_Scanner-Mount_DSC0540_3750x2500.jpg) Eddy Current Scanner Mount](../eddy-scanner-mount/index.html "Eddy Current Scanner Mount")
   $7.90
@@ -379,12 +379,12 @@ The Self-Contained ChoiceWhile CPAP offers maximum volume, the Dual 4010 setup i
 * [![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
   From: $20.90
 
-  [Select options](../indx-cable-harness-short/index.html)
+  [Select options](../indx-cable-harness-short/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
   $45.00
 
-  [Select options](../bondtech-indx-cht-tool/index.html)
+  [Select options](../bondtech-indx-cht-tool/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
   $14.90

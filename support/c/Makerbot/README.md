@@ -3,17 +3,17 @@
 
 # Bondtech > Makerbot - Step By Step Guides
 
-* [Back To Bondtech Shop](../../../shop/index.html)
+* [Back To Bondtech Shop](../../../shop/README.md)
 * **|**
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
-* [Become a Partner](../../../home/become-a-reseller-or-oem/index.html)
-* [Firmware & More](../../../resources/software-and-other-resources/index.html)
+* [Become a Partner](../../../home/become-a-reseller-or-oem/README.md)
+* [Firmware & More](../../../resources/software-and-other-resources/README.md)
 
 [Bondtech > Makerbot](#main)
 
-* [Bondtech Main](../../index/index.html)
+* [Bondtech Main](../../index/README.md)
 
 ![](../../pictures/Yi3xt4qVVlFaMWuR.jpg)
 
@@ -27,31 +27,31 @@ List of the Setup Guides available to help users of our upgrade kits for Makerbo
 
 [![01. Makerbot Replicator 2](../../pictures/KAbgLMrMnUowItoY.jpg)
 
-01. Makerbot Replicator 2](../../Guide/01.%20Makerbot%20Replicator%202/23/index.html)
+01. Makerbot Replicator 2](../../Guide/01.%20Makerbot%20Replicator%202/23/README.md)
 
 [![02. Makerbot Replicator 2x](../../pictures/XGl2o3HIvktTnfYA.jpg)
 
-02. Makerbot Replicator 2x](../../Guide/02.%20Makerbot%20Replicator%202x/24/index.html)
+02. Makerbot Replicator 2x](../../Guide/02.%20Makerbot%20Replicator%202x/24/README.md)
 
 ###### Products
 
 * [Products](https://www.bondtech.se/en/products/)
 * [Upgrade Kits](https://www.bondtech.se/en/product-category/upgrade-kits/)
-* [Extruders](../../../en/product-category/extruders/index.html)
+* [Extruders](../../../en/product-category/extruders/README.md)
 * [Accessories](https://www.bondtech.se/en/product-category/accessories/)
 * [Spare parts](https://www.bondtech.se/en/product-category/spare-parts/)
 
 ###### Bondtech
 
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
 * [Become a Reseller or OEM Partner](https://www.bondtech.se/en/become-a-reseller-or-oem/)
-* [Customer Service](../../../en/customer-service/index.html)
+* [Customer Service](../../../en/customer-service/README.md)
 
 ###### Customer Service
 
-* [FAQ](../../../customer-service/faq/index.html)
+* [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
 * [Support](https://www.bondtech.se/en/customer-service/support/)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)

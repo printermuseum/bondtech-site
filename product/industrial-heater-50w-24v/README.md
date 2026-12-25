@@ -13,9 +13,9 @@
 
 EAN13: 7350011417407
 SKU: ACC02HTR41740
-Categories: [Mosquito Elements](../../product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/index.html), [Magnum+ Elements](../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html), [Heaters](../../product-category/accessories/se-accessories/heaters/index.html)
-Tags: [2.0m leads](../../product-tag/2-0m-leads/index.html), [24v](../../product-tag/24v/index.html), [50W](../../product-tag/50w/index.html), [ferrules](../../product-tag/ferrules/index.html), [heater](../../product-tag/heater/index.html), [industrial](../../product-tag/industrial/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Mosquito Elements](../../product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/README.md), [Magnum+ Elements](../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md), [Heaters](../../product-category/accessories/se-accessories/heaters/README.md)
+Tags: [2.0m leads](../../product-tag/2-0m-leads/README.md), [24v](../../product-tag/24v/README.md), [50W](../../product-tag/50w/README.md), [ferrules](../../product-tag/ferrules/README.md), [heater](../../product-tag/heater/README.md), [industrial](../../product-tag/industrial/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 

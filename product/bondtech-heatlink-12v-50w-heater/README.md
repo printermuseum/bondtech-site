@@ -27,9 +27,9 @@
 
 EAN13: 7350011412389
 SKU: 14057
-Categories: [DDX Phase 4](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/index.html), [HeatLink](../../product-category/accessories/bondtech-accessories/heatlink/index.html)
-Tags: [12v](../../product-tag/12v/index.html), [50W](../../product-tag/50w/index.html), [heater](../../product-tag/heater/index.html), [HeatLink](../../product-tag/heatlink/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [DDX Phase 4](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/README.md), [HeatLink](../../product-category/accessories/bondtech-accessories/heatlink/README.md)
+Tags: [12v](../../product-tag/12v/README.md), [50W](../../product-tag/50w/README.md), [heater](../../product-tag/heater/README.md), [HeatLink](../../product-tag/heatlink/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -114,7 +114,7 @@ Add for $4.90 each
 * [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
-  [Read more](../bondtech-heatlink-300c-thermistor/index.html)
+  [Read more](../bondtech-heatlink-300c-thermistor/README.md)
 * [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
   $137.00
 * [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-CR-20-Pro-Max-5095-3750x2500-1-scaled.jpg) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
@@ -594,7 +594,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 * [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
-  [Read more](../bondtech-heatlink-300c-thermistor/index.html)
+  [Read more](../bondtech-heatlink-300c-thermistor/README.md)
 * [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-CR-20-Pro-Max-5095-3750x2500-1-scaled.jpg) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
   $142.00
 

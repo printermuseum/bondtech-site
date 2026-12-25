@@ -27,7 +27,7 @@ Flags
 
 0
 
-* [Bondtech > Wanhao](../../../c/Wanhao/index.html)
+* [Bondtech > Wanhao](../../../c/Wanhao/README.md)
 
 ## Introduction
 
@@ -41,9 +41,9 @@ This new revolution in design utilizes the Bondtech Dual Drive Technology with p
 
 ### Tools
 
-* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
 ### Parts
 

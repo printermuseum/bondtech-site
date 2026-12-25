@@ -3,9 +3,9 @@
 
 # upgrade - Bondtech
 
-[![](../../wp-content/uploads/2021/03/DIY-cut-and-chamfer-fixtures-FB.jpg)](../../2021/03/12/a-diy-solution-for-prusa-mini-ptfe-replacement/index.html)
+[![](../../wp-content/uploads/2021/03/DIY-cut-and-chamfer-fixtures-FB.jpg)](../../2021/03/12/a-diy-solution-for-prusa-mini-ptfe-replacement/README.md)
 
-##### [A DIY Solution For Prusa Mini PTFE Replacement](../../2021/03/12/a-diy-solution-for-prusa-mini-ptfe-replacement/index.html)
+##### [A DIY Solution For Prusa Mini PTFE Replacement](../../2021/03/12/a-diy-solution-for-prusa-mini-ptfe-replacement/README.md)
 
 In need for PTFE tube to use with Bondtech Heat Break Upgrade For Prusa Mini? [...]
 

@@ -13,9 +13,9 @@
 
 EAN13: 7350011414291
 SKU: HOT01CPP41429
-Categories: [LGX for Creality](../../product-category/upgrade-kits/lgx/lgx-for-creality/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Accessories / Elements](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/accessories-elements/index.html), [Hotends](../../product-category/hotends/index.html), [Bondtech & Slice](../../product-category/hotends/bondtech-and-slice/index.html), [LGX SK](../../product-category/hotends/bondtech-and-slice/lgx-sk/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [hotend](../../product-tag/hotend/index.html), [LGX SK](../../product-tag/lgx-sk/index.html), [Sprite](../../product-tag/sprite/index.html), [Sprite Pro](../../product-tag/sprite-pro/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX for Creality](../../product-category/upgrade-kits/lgx/lgx-for-creality/README.md), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/README.md), [Accessories / Elements](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/accessories-elements/README.md), [Hotends](../../product-category/hotends/README.md), [Bondtech & Slice](../../product-category/hotends/bondtech-and-slice/README.md), [LGX SK](../../product-category/hotends/bondtech-and-slice/lgx-sk/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Creality](../../product-tag/creality/README.md), [hotend](../../product-tag/hotend/README.md), [LGX SK](../../product-tag/lgx-sk/README.md), [Sprite](../../product-tag/sprite/README.md), [Sprite Pro](../../product-tag/sprite-pro/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Hotends
 
@@ -40,12 +40,12 @@ LGX SK Copperhead Hotend quantity
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -373,12 +373,12 @@ Short filament path hotend to use with the Bondtech **LGX SK** Upgrade Kit to re
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

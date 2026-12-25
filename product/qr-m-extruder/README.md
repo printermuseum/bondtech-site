@@ -27,9 +27,9 @@
 
 EAN13:
 SKU: EXT\_UNI\_QR-M
-Categories: [Extruders](../../product-category/extruders/index.html), [QR Series](../../product-category/extruders/qr-series/index.html)
-Tags: [direct drive](../../product-tag/direct-drive/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Mosquito Liquid](../../product-tag/mosquito-liquid/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [QR-M](../../product-tag/qr-m/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Extruders](../../product-category/extruders/README.md), [QR Series](../../product-category/extruders/qr-series/README.md)
+Tags: [direct drive](../../product-tag/direct-drive/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Mosquito Liquid](../../product-tag/mosquito-liquid/README.md), [Mosquito Magnum](../../product-tag/mosquito-magnum/README.md), [QR-M](../../product-tag/qr-m/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Extruders
 

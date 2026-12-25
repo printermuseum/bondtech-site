@@ -3,18 +3,18 @@
 
 # Prusa Mini - Step By Step Guides
 
-* [Back To Bondtech Shop](../../../shop/index.html)
+* [Back To Bondtech Shop](../../../shop/README.md)
 * **|**
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
-* [Become a Partner](../../../home/become-a-reseller-or-oem/index.html)
-* [Firmware & More](../../../resources/software-and-other-resources/index.html)
+* [Become a Partner](../../../home/become-a-reseller-or-oem/README.md)
+* [Firmware & More](../../../resources/software-and-other-resources/README.md)
 
 [Prusa Mini](#main)
 
-* [Bondtech Main](../../index/index.html)
-* [Prusa](../Prusa/index.html)
+* [Bondtech Main](../../index/README.md)
+* [Prusa](../Prusa/README.md)
 
 ![](../../pictures/INiXfBA2yFKW52F1.jpg)
 
@@ -28,31 +28,31 @@ Step by Step Installation Guides for Bondtech units to upgrade Prusa Mini.
 
 [![0.1 Heat-break Upgrade Kit](../../pictures/sfkGBnHKaZqs2Pkb.jpg)
 
-0.1 Heat-break Upgrade Kit](../../Guide/01.%20Heat-break%20Upgrade%20Kit/60/index.html)
+0.1 Heat-break Upgrade Kit](../../Guide/01.%20Heat-break%20Upgrade%20Kit/60/README.md)
 
 [![01. Feeder Upgrade Kit](../../pictures/fxqwUoU6SqJuWY1v.jpg)
 
-01. Feeder Upgrade Kit](../../Guide/01.%20Feeder%20Upgrade%20Kit/59/index.html)
+01. Feeder Upgrade Kit](../../Guide/01.%20Feeder%20Upgrade%20Kit/59/README.md)
 
 ###### Products
 
 * [Products](https://www.bondtech.se/en/products/)
 * [Upgrade Kits](https://www.bondtech.se/en/product-category/upgrade-kits/)
-* [Extruders](../../../en/product-category/extruders/index.html)
+* [Extruders](../../../en/product-category/extruders/README.md)
 * [Accessories](https://www.bondtech.se/en/product-category/accessories/)
 * [Spare parts](https://www.bondtech.se/en/product-category/spare-parts/)
 
 ###### Bondtech
 
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
 * [Become a Reseller or OEM Partner](https://www.bondtech.se/en/become-a-reseller-or-oem/)
-* [Customer Service](../../../en/customer-service/index.html)
+* [Customer Service](../../../en/customer-service/README.md)
 
 ###### Customer Service
 
-* [FAQ](../../../customer-service/faq/index.html)
+* [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
 * [Support](https://www.bondtech.se/en/customer-service/support/)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)

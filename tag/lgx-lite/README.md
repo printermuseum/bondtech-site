@@ -3,9 +3,9 @@
 
 # LGX Lite - Bondtech
 
-[![](../../wp-content/uploads/2022/09/LGX-Lite-Arrow-FDM-Set.jpg)](../../2022/09/27/make-your-own-lgx-lite-arrow-set/index.html)
+[![](../../wp-content/uploads/2022/09/LGX-Lite-Arrow-FDM-Set.jpg)](../../2022/09/27/make-your-own-lgx-lite-arrow-set/README.md)
 
-##### [Make Your Own LGX Lite Arrow Set](../../2022/09/27/make-your-own-lgx-lite-arrow-set/index.html)
+##### [Make Your Own LGX Lite Arrow Set](../../2022/09/27/make-your-own-lgx-lite-arrow-set/README.md)
 
 Bondtech shares the geometry and mesh models of the LGX Lite Arrow for Creality mounting [...]
 
@@ -14,9 +14,9 @@ Bondtech shares the geometry and mesh models of the LGX Lite Arrow for Creality 
 27
 Sep
 
-[![](../../wp-content/uploads/2022/03/LGX-Lite-on-Strain-Gauge-Crealities.jpg)](../../2022/03/07/how-to-install-the-lgx-lite-on-creality-strain-gauge-carriages/index.html)
+[![](../../wp-content/uploads/2022/03/LGX-Lite-on-Strain-Gauge-Crealities.jpg)](../../2022/03/07/how-to-install-the-lgx-lite-on-creality-strain-gauge-carriages/README.md)
 
-##### [How To Install The LGX Lite On Creality Strain Gauge Carriages](../../2022/03/07/how-to-install-the-lgx-lite-on-creality-strain-gauge-carriages/index.html)
+##### [How To Install The LGX Lite On Creality Strain Gauge Carriages](../../2022/03/07/how-to-install-the-lgx-lite-on-creality-strain-gauge-carriages/README.md)
 
 Learn how to install a LGX Lite extruder on the strain gauge enabled Creality CR-6 [...]
 
@@ -25,9 +25,9 @@ Learn how to install a LGX Lite extruder on the strain gauge enabled Creality CR
 07
 Mar
 
-[![](../../wp-content/uploads/2021/12/mini-after-lgx-lite_header.jpg)](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/index.html)
+[![](../../wp-content/uploads/2021/12/mini-after-lgx-lite_header.jpg)](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/README.md)
 
-##### [LGX Lite Toolhead Setup For Voron V0.1](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/index.html)
+##### [LGX Lite Toolhead Setup For Voron V0.1](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/README.md)
 
 Olof Ogland took the Bondtech LGX Lite extruder and developed a fork of the official [...]
 

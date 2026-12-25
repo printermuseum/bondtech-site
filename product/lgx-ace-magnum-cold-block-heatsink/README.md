@@ -11,9 +11,9 @@
 
 EAN13: 7350011414468
 SKU: 15086
-Categories: [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/index.html), [Spare Parts](../../product-category/printheads/spare-parts-printheads/index.html), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/index.html)
-Tags: [aluminum](../../product-tag/aluminum/index.html), [black anodized](../../product-tag/black-anodized/index.html), [Cold Block](../../product-tag/cold-block/index.html), [heat sink](../../product-tag/heat-sink/index.html), [heatsink](../../product-tag/heatsink/index.html), [LGX](../../product-tag/lgx/index.html), [LGX ACE](../../product-tag/lgx-ace/index.html), [Magnum+](../../product-tag/magnum/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/README.md), [Spare Parts](../../product-category/printheads/spare-parts-printheads/README.md), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/README.md)
+Tags: [aluminum](../../product-tag/aluminum/README.md), [black anodized](../../product-tag/black-anodized/README.md), [Cold Block](../../product-tag/cold-block/README.md), [heat sink](../../product-tag/heat-sink/README.md), [heatsink](../../product-tag/heatsink/README.md), [LGX](../../product-tag/lgx/README.md), [LGX ACE](../../product-tag/lgx-ace/README.md), [Magnum+](../../product-tag/magnum/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Hotends
 

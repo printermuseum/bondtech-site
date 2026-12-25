@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [CR-10S Pro](../../../c/CR-10S_Pro/index.html)
+* [CR-10S Pro](../../../c/CR-10S_Pro/README.md)
 
 ## Introduction
 
@@ -44,7 +44,7 @@ And the CR-10S Pro Adapter Set:
 
 Know more about the DDX here:
 
-[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/index.html)
+[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/README.md)
 
 The upgrade is compatible with the following machine:
 
@@ -52,30 +52,30 @@ The upgrade is compatible with the following machine:
 | --- | --- | --- |
 | **Creality3D CR-10S PRO** | **Creality3D CR-10S PRO V2** | **Creality3D CR-10 Max** |
 
-**If you are using a CR-10 Max or a CR-10S Pro v2, you need to print the [DDX Mount for BL Touch](../../../../en/customer-service/faq/index.html#tab_stl-models).** The metal mount for the levelling sensor on those models is in the way and will have to be replaced. Use this guide: [01. Mechanical Installation Of A BL Touch Levelling Sensor](../../01.%20Mechanical%20Installation%20of%20a%20BL%20Touch%20levelling%20sensor/71/index.html) to know how the mount can be removed and the DDX mount for BL Touch is installed.
+**If you are using a CR-10 Max or a CR-10S Pro v2, you need to print the [DDX Mount for BL Touch](../../../../en/customer-service/faq/README.md#tab_stl-models).** The metal mount for the levelling sensor on those models is in the way and will have to be replaced. Use this guide: [01. Mechanical Installation Of A BL Touch Levelling Sensor](../../01.%20Mechanical%20Installation%20of%20a%20BL%20Touch%20levelling%20sensor/71/README.md) to know how the mount can be removed and the DDX mount for BL Touch is installed.
 
-If you use a BLtouch instead of the Pro bed sensor, 3D print the [DDX Mount for BL Touch](../../../../en/customer-service/faq/index.html#tab_stl-models) model supplied in the STL files list.
+If you use a BLtouch instead of the Pro bed sensor, 3D print the [DDX Mount for BL Touch](../../../../en/customer-service/faq/README.md#tab_stl-models) model supplied in the STL files list.
 
 You will also need the following:
 
 ### Tools
 
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
-* [Wrench](../../../Item/Wrench/index.html)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
+* [Wrench](../../../Item/Wrench/README.md)
 
 ### Parts
 
-* [![](../../../pictures/UXTFDDFgeoc6tnqw.jpg)](../../../Item/STL_model_of_PTFE_cuting_fixture/index.html)
+* [![](../../../pictures/UXTFDDFgeoc6tnqw.jpg)](../../../Item/STL_model_of_PTFE_cuting_fixture/README.md)
 
-  [STL model of PTFE cutting fixture](../../../Item/STL_model_of_PTFE_cuting_fixture/index.html)
+  [STL model of PTFE cutting fixture](../../../Item/STL_model_of_PTFE_cuting_fixture/README.md)
 
-  [View](../../../Item/STL_model_of_PTFE_cuting_fixture/index.html)
-* [![](../../../pictures/sAJUqAVTYbIDMPgc.jpg)](../../../Item/STL_model_of_Pro_Max_Hotend_Spacer/index.html)
+  [View](../../../Item/STL_model_of_PTFE_cuting_fixture/README.md)
+* [![](../../../pictures/sAJUqAVTYbIDMPgc.jpg)](../../../Item/STL_model_of_Pro_Max_Hotend_Spacer/README.md)
 
-  [STL model of Pro/Max Hotend Spacer](../../../Item/STL_model_of_Pro_Max_Hotend_Spacer/index.html)
+  [STL model of Pro/Max Hotend Spacer](../../../Item/STL_model_of_Pro_Max_Hotend_Spacer/README.md)
 
-  [View](../../../Item/STL_model_of_Pro_Max_Hotend_Spacer/index.html)
+  [View](../../../Item/STL_model_of_Pro_Max_Hotend_Spacer/README.md)
 
 - ## [**Step 1** Start your 3D Printer](#s729)
 
@@ -94,9 +94,9 @@ You will also need the following:
 
   * **Before you strip the CR-10S Pro down,**
   * download and 3D print the following STL models:
-  * [PTFE/Capricorn Cutting Fixture.](../../../../en/customer-service/faq/index.html#tab_stl-models)
-  * [Hotend Spacer for Capricorn tube](../../../../en/customer-service/faq/index.html#tab_stl-models)
-  * **In case you use a BL Touch** 3D print also the [DDX BL Touch mount](../../../../en/customer-service/faq/index.html#tab_stl-models).
+  * [PTFE/Capricorn Cutting Fixture.](../../../../en/customer-service/faq/README.md#tab_stl-models)
+  * [Hotend Spacer for Capricorn tube](../../../../en/customer-service/faq/README.md#tab_stl-models)
+  * **In case you use a BL Touch** 3D print also the [DDX BL Touch mount](../../../../en/customer-service/faq/README.md#tab_stl-models).
   * **After 3D printing these models you can continue and strip the CR-10S Pro**
 - ## [**Step 3** Pre-heat Hotend To Unload Filament 1/2](#s730)
 

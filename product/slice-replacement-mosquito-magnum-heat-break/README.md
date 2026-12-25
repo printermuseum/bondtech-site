@@ -12,9 +12,9 @@
 [![Replacement Mosquito® Magnum Heat Break (retired) - Image 3](../../wp-content/uploads/2019/10/HeatBreakWallThicknessDetail.jpg)](../../wp-content/uploads/2019/10/HeatBreakWallThicknessDetail.jpg)
 
 SKU: 14225
-Category: [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Tags: [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Category: [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/README.md)
+Tags: [heat brake](../../product-tag/heat-brake/README.md), [heat-break](../../product-tag/heat-break/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Spare Parts
 

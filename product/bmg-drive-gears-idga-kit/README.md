@@ -13,9 +13,9 @@
 
 EAN13: 7350011414727
 SKU: EXT-KIT-96
-Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html)
-Tags: [assembly](../../product-tag/assembly/index.html), [BMG](../../product-tag/bmg/index.html), [BMG-HT](../../product-tag/bmg-ht/index.html), [BMG-M](../../product-tag/bmg-m/index.html), [BMG-X2](../../product-tag/bmg-x2/index.html), [BMG-X2-M](../../product-tag/bmg-x2-m/index.html), [DDX](../../product-tag/ddx/index.html), [drive gear](../../product-tag/drive-gear/index.html), [EXT-KIT-62](../../product-tag/ext-kit-62/index.html), [EXT-KIT-68](../../product-tag/ext-kit-68/index.html), [EXT-KIT-69](../../product-tag/ext-kit-69/index.html), [IDGA](../../product-tag/idga/index.html), [IFS](../../product-tag/ifs/index.html), [integrated](../../product-tag/integrated/index.html), [Prusa Mini](../../product-tag/prusa-mini/index.html), [retro-fit](../../product-tag/retro-fit/index.html), [upgrade](../../product-tag/upgrade/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/README.md), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/README.md)
+Tags: [assembly](../../product-tag/assembly/README.md), [BMG](../../product-tag/bmg/README.md), [BMG-HT](../../product-tag/bmg-ht/README.md), [BMG-M](../../product-tag/bmg-m/README.md), [BMG-X2](../../product-tag/bmg-x2/README.md), [BMG-X2-M](../../product-tag/bmg-x2-m/README.md), [DDX](../../product-tag/ddx/README.md), [drive gear](../../product-tag/drive-gear/README.md), [EXT-KIT-62](../../product-tag/ext-kit-62/README.md), [EXT-KIT-68](../../product-tag/ext-kit-68/README.md), [EXT-KIT-69](../../product-tag/ext-kit-69/README.md), [IDGA](../../product-tag/idga/README.md), [IFS](../../product-tag/ifs/README.md), [integrated](../../product-tag/integrated/README.md), [Prusa Mini](../../product-tag/prusa-mini/README.md), [retro-fit](../../product-tag/retro-fit/README.md), [upgrade](../../product-tag/upgrade/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -43,17 +43,17 @@ BMG Drive Gears IDGA Kit quantity
 * [![Bondtech CHT ® VOL Coated Brass Nozzle](../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® VOL Coated Brass Nozzle](../bondtech-cht-volcano-coated-brass-nozzle/index.html "Bondtech CHT ® VOL Coated Brass Nozzle")
   $24.90
 
-  [Select options](../bondtech-cht-volcano-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-volcano-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Ballbearing 4x8x3.0](../../wp-content/uploads/2018/09/MR85ZZ_Web.jpg) Ballbearing 4x8x3.0](../ballbearing-4x8x3/index.html "Ballbearing 4x8x3.0")
   $1.50
@@ -528,17 +528,17 @@ Rotate the phone 90 degrees to update the chart.
 * [![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® VOL Coated Brass Nozzle](../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® VOL Coated Brass Nozzle](../bondtech-cht-volcano-coated-brass-nozzle/index.html "Bondtech CHT ® VOL Coated Brass Nozzle")
   $24.90
 
-  [Select options](../bondtech-cht-volcano-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-volcano-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Ballbearing 4x8x3.0](../../wp-content/uploads/2018/09/MR85ZZ_Web.jpg) Ballbearing 4x8x3.0](../ballbearing-4x8x3/index.html "Ballbearing 4x8x3.0")
   $1.50

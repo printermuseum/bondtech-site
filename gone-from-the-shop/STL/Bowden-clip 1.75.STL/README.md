@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240529221354/http://www.bondtech.se/STL/Bowden-clip%201.75.STL from 2024-05-29. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Bondtech Extruders](../../../c/Bondtech_Extruders/index.html)
+* [Bondtech Extruders](../../../c/Bondtech_Extruders/README.md)
 
 ## Introduction
 
@@ -48,16 +48,16 @@ The standard version has the hinge and thumb screw assembly on the right hand si
 
 ### Tools
 
-* [![](../../../pictures/RI51Fhs1ycK5yJdG.jpg)](../../../Item/M1.5_Hex_Key/index.html)
+* [![](../../../pictures/RI51Fhs1ycK5yJdG.jpg)](../../../Item/M1.5_Hex_Key/README.md)
 
-  [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
+  [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
 
-  [View](../../../Item/M1.5_Hex_Key/index.html)
-* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/index.html)
+  [View](../../../Item/M1.5_Hex_Key/README.md)
+* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/README.md)
 
-  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
-  [View](../../../Item/M2.5_Hex_Key/index.html)
+  [View](../../../Item/M2.5_Hex_Key/README.md)
 
 ### Parts
 

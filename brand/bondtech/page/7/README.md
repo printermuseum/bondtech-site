@@ -5,261 +5,261 @@
 
 Product categories
 
-* [INDX](../../../../product-category/indx/index.html)
-  + [Merchandising](../../../../product-category/indx/merchandising-indx/index.html)
-  + [Accessories](../../../../product-category/indx/accessories-indx/index.html)
-  + [Development Kit](../../../../product-category/indx/development-kit/index.html)
-  + [Spare Parts](../../../../product-category/indx/spare-parts-indx/index.html)
-  + [Tools](../../../../product-category/indx/tools/index.html)
-* [On Sale](../../../../product-category/on-sale/index.html)
-  + [Legacy Store](../../../../product-category/on-sale/legacy-store/index.html)
-    - [Accessories](../../../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html)
-    - [Spare Parts](../../../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html)
-    - [Upgrade Kits](../../../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html)
-  + [Bundles](../../../../product-category/on-sale/bundles/index.html)
-  + [Nozzle Packs](../../../../product-category/on-sale/nozzle-packs/index.html)
-* [Upgrade Kits](../../../../product-category/upgrade-kits/index.html)
-  + [Based on LGX](../../../../product-category/upgrade-kits/lgx/index.html)
-    - [LGX for Anycubic](../../../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html)
-    - [LGX for Artillery](../../../../product-category/upgrade-kits/lgx/lgx-for-artillery/index.html)
-    - [LGX for Creality](../../../../product-category/upgrade-kits/lgx/lgx-for-creality/index.html)
-    - [LGX for Elegoo](../../../../product-category/upgrade-kits/lgx/lgx-for-elegoo/index.html)
-    - [LGX for Prusa](../../../../product-category/upgrade-kits/lgx/lgx-for-prusa/index.html)
-    - [LGX Accessories](../../../../product-category/upgrade-kits/lgx/lgx-accessories/index.html)
-    - [LGX Spare Parts](../../../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html)
-  + [Based on LGX Lite](../../../../product-category/upgrade-kits/lgx-lite/index.html)
-    - [LGX Lite for Anycubic](../../../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-anycubic/index.html)
-    - [LGX Lite for Creality](../../../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/index.html)
-      * [Accessories](../../../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html)
-    - [LGX Lite for Voron](../../../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/index.html)
-      * [Accessories](../../../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/index.html)
-      * [Spare Parts](../../../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/index.html)
-  + [Anycubic](../../../../product-category/upgrade-kits/anycubic/index.html)
-    - [Mega-S](../../../../product-category/upgrade-kits/anycubic/mega-s/index.html)
-    - [Mega-X](../../../../product-category/upgrade-kits/anycubic/mega-x/index.html)
-    - [Mega-P(ro)](../../../../product-category/upgrade-kits/anycubic/mega-pro/index.html)
-    - [Chiron](../../../../product-category/upgrade-kits/anycubic/chiron/index.html)
-    - [Vyper](../../../../product-category/upgrade-kits/anycubic/vyper/index.html)
-    - [Kobra](../../../../product-category/upgrade-kits/anycubic/kobra/index.html)
-    - [Kobra Plus](../../../../product-category/upgrade-kits/anycubic/kobra-plus/index.html)
-    - [Kobra Max](../../../../product-category/upgrade-kits/anycubic/kobra-max/index.html)
-  + [Artillery](../../../../product-category/upgrade-kits/artillery/index.html)
-    - [Genius](../../../../product-category/upgrade-kits/artillery/genius/index.html)
-    - [SideWinder X1](../../../../product-category/upgrade-kits/artillery/sidewinder-x1/index.html)
-    - [SideWinder X2](../../../../product-category/upgrade-kits/artillery/sidewinder-x2/index.html)
-      * [Upgrade to 2.85](../../../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/index.html)
-  + [Bambu Lab](../../../../product-category/upgrade-kits/bambu-lab/index.html)
-    - [P1P](../../../../product-category/upgrade-kits/bambu-lab/p1p/index.html)
-    - [P1S](../../../../product-category/upgrade-kits/bambu-lab/p1s/index.html)
-    - [X1](../../../../product-category/upgrade-kits/bambu-lab/x1/index.html)
-    - [X1C](../../../../product-category/upgrade-kits/bambu-lab/x1c/index.html)
-    - [X1E](../../../../product-category/upgrade-kits/bambu-lab/x1e/index.html)
-  + [BCN3D](../../../../product-category/upgrade-kits/bcn3d/index.html)
-    - [Epsilon](../../../../product-category/upgrade-kits/bcn3d/epsilon/index.html)
-    - [Sigma](../../../../product-category/upgrade-kits/bcn3d/sigma/index.html)
-  + [Creality3D](../../../../product-category/upgrade-kits/creality3d/index.html)
-    - [LGX SK](../../../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/index.html)
-      * [Accessories / Elements](../../../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/accessories-elements/index.html)
-      * [Spare Parts](../../../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/spare-parts-lgx-sk-creality3d/index.html)
-    - [Direct Drive eXtruder](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/index.html)
-      * [DDX Phase 1](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/index.html)
-      * [DDX Phase 2](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-2/index.html)
-      * [DDX Phase 3](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/index.html)
-      * [DDX Phase 4](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/index.html)
-      * [DDX Accessories](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
-      * [DDX Elements](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html)
-      * [DDX Nozzles](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/index.html)
-        + [Brass Nozzles](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/brass-nozzles-2/index.html)
-        + [Coated Brass Nozzles](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/coated-brass-nozzles/index.html)
-        + [Copper Nozzles](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/copper-nozzles/index.html)
-        + [Vanadium Nozzles](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/vanadium-nozzles/index.html)
-    - [K1 and K1C](../../../../product-category/upgrade-kits/creality3d/k1-and-k1c/index.html)
-    - [K1 Max](../../../../product-category/upgrade-kits/creality3d/k1-max/index.html)
-    - [Ender-3](../../../../product-category/upgrade-kits/creality3d/ender-3/index.html)
-    - [Ender-3 Pro](../../../../product-category/upgrade-kits/creality3d/ender-3-pro/index.html)
-    - [Ender-3 V2](../../../../product-category/upgrade-kits/creality3d/ender-3-v2/index.html)
-    - [Ender-3 S1](../../../../product-category/upgrade-kits/creality3d/ender-3-s1/index.html)
-    - [Ender-3 S1 Pro](../../../../product-category/upgrade-kits/creality3d/ender-3-s1-pro/index.html)
-    - [Ender-5](../../../../product-category/upgrade-kits/creality3d/ender-5/index.html)
-    - [Ender-5 Pro](../../../../product-category/upgrade-kits/creality3d/ender-5-pro/index.html)
-    - [Ender-5 Plus](../../../../product-category/upgrade-kits/creality3d/ender-5-plus/index.html)
-    - [Ender-6](../../../../product-category/upgrade-kits/creality3d/ender-6/index.html)
-    - [Ender-7](../../../../product-category/upgrade-kits/creality3d/ender-7/index.html)
-    - [CR-6](../../../../product-category/upgrade-kits/creality3d/cr-6/index.html)
-    - [CR-10](../../../../product-category/upgrade-kits/creality3d/cr-10/index.html)
-    - [CR-10 V2](../../../../product-category/upgrade-kits/creality3d/cr10-v2/index.html)
-    - [CR-10 Smart](../../../../product-category/upgrade-kits/creality3d/cr-10-smart/index.html)
-    - [CR-10 Smart Pro](../../../../product-category/upgrade-kits/creality3d/cr-10-smart-pro/index.html)
-    - [CR-10S](../../../../product-category/upgrade-kits/creality3d/cr-10s/index.html)
-    - [CR-10 S4](../../../../product-category/upgrade-kits/creality3d/cr-10-s4/index.html)
-    - [CR-10 S5](../../../../product-category/upgrade-kits/creality3d/cr-10-s5/index.html)
-    - [CR-10 Max](../../../../product-category/upgrade-kits/creality3d/cr-10-max/index.html)
-    - [CR-10S Pro](../../../../product-category/upgrade-kits/creality3d/cr-10s-pro/index.html)
-    - [CR-10S Pro V2](../../../../product-category/upgrade-kits/creality3d/cr-10s-pro-v2/index.html)
-  + [Elegoo](../../../../product-category/upgrade-kits/elegoo/index.html)
-    - [Neptune 4](../../../../product-category/upgrade-kits/elegoo/neptune-4/index.html)
-    - [Neptune 3 Plus](../../../../product-category/upgrade-kits/elegoo/neptune-3-plus/index.html)
-    - [Neptune 3 Pro](../../../../product-category/upgrade-kits/elegoo/neptune-3-pro/index.html)
-      * [Spare Parts](../../../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/index.html)
-  + [Flashforge](../../../../product-category/upgrade-kits/flashforge/index.html)
-    - [Creator Pro](../../../../product-category/upgrade-kits/flashforge/creator-pro/index.html)
-  + [Intamsys](../../../../product-category/upgrade-kits/intamsys/index.html)
-  + [Makerbot](../../../../product-category/upgrade-kits/makerbot/index.html)
-    - [Replicator 2](../../../../product-category/upgrade-kits/makerbot/replicator-2/index.html)
-    - [Replicator 2X](../../../../product-category/upgrade-kits/makerbot/replicator-2x/index.html)
-  + [Prusa](../../../../product-category/upgrade-kits/prusa/index.html)
-    - [Mini](../../../../product-category/upgrade-kits/prusa/mini/index.html)
-    - [i3 MK2](../../../../product-category/upgrade-kits/prusa/i3-mk2/index.html)
-    - [i3 MK2S](../../../../product-category/upgrade-kits/prusa/i3-mk2s/index.html)
-    - [i3 MK2.5](../../../../product-category/upgrade-kits/prusa/i3-mk25/index.html)
-    - [i3 MK2.5S](../../../../product-category/upgrade-kits/prusa/i3-mk25s/index.html)
-    - [i3 MK3](../../../../product-category/upgrade-kits/prusa/i3-mk3/index.html)
-    - [i3 MK3S](../../../../product-category/upgrade-kits/prusa/i3-mk3s/index.html)
-    - [i3 MK3S Plus](../../../../product-category/upgrade-kits/prusa/i3-mk3s-plus/index.html)
-  + [Raise3D](../../../../product-category/upgrade-kits/raise3d/index.html)
-    - [E2](../../../../product-category/upgrade-kits/raise3d/e2/index.html)
-    - [Pro2](../../../../product-category/upgrade-kits/raise3d/pro2/index.html)
-    - [Pro2+](../../../../product-category/upgrade-kits/raise3d/pro2-plus/index.html)
-    - [N1](../../../../product-category/upgrade-kits/raise3d/n1/index.html)
-    - [N2](../../../../product-category/upgrade-kits/raise3d/n2/index.html)
-    - [N2+](../../../../product-category/upgrade-kits/raise3d/n2-plus/index.html)
-  + [Tevo](../../../../product-category/upgrade-kits/tevo/index.html)
-    - [Tornado](../../../../product-category/upgrade-kits/tevo/tornado/index.html)
-  + [Tronxy](../../../../product-category/upgrade-kits/tronxy/index.html)
-    - [D01 PLUS GUARD V2](../../../../product-category/upgrade-kits/tronxy/d01-plus-guard-v2/index.html)
-    - [Gemini IDEX S](../../../../product-category/upgrade-kits/tronxy/gemini-idex-s/index.html)
-    - [Gemini IDEX XS](../../../../product-category/upgrade-kits/tronxy/gemini-idex-xs/index.html)
-    - [VEHO 1000](../../../../product-category/upgrade-kits/tronxy/veho-1000/index.html)
-    - [VEHO 600](../../../../product-category/upgrade-kits/tronxy/veho-600/index.html)
-    - [VEHO 800](../../../../product-category/upgrade-kits/tronxy/veho-800/index.html)
-    - [XY-3 Pro V2](../../../../product-category/upgrade-kits/tronxy/xy-3-pro-v2/index.html)
-  + [UltiMaker](../../../../product-category/upgrade-kits/ultimaker/index.html)
-    - [2 Go](../../../../product-category/upgrade-kits/ultimaker/2-go/index.html)
-    - [2](../../../../product-category/upgrade-kits/ultimaker/2/index.html)
-    - [2 Extended](../../../../product-category/upgrade-kits/ultimaker/2-extended/index.html)
-    - [2+](../../../../product-category/upgrade-kits/ultimaker/2-plus/index.html)
-    - [2 Extended +](../../../../product-category/upgrade-kits/ultimaker/2-extended-plus/index.html)
-    - [3](../../../../product-category/upgrade-kits/ultimaker/3/index.html)
-    - [3 Extended](../../../../product-category/upgrade-kits/ultimaker/3-extended/index.html)
-    - [S3](../../../../product-category/upgrade-kits/ultimaker/s3/index.html)
-    - [S5](../../../../product-category/upgrade-kits/ultimaker/s5/index.html)
-    - [S7](../../../../product-category/upgrade-kits/ultimaker/s7/index.html)
-  + [Voron](../../../../product-category/upgrade-kits/voron/index.html)
-    - [Voron V0](../../../../product-category/upgrade-kits/voron/voron-v0/index.html)
-      * [Accessories](../../../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/index.html)
-      * [Spare Parts](../../../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-spare-parts/index.html)
-    - [Voron V0.2](../../../../product-category/upgrade-kits/voron/voron-v0-2/index.html)
-      * [Accessories](../../../../product-category/upgrade-kits/voron/voron-v0-2/accessories-voron-v0-2/index.html)
-      * [Spare Parts](../../../../product-category/upgrade-kits/voron/voron-v0-2/spare-parts-voron-v0-2/index.html)
-    - [Voron V2.4](../../../../product-category/upgrade-kits/voron/voron-v24/index.html)
-      * [Accessory Kits](../../../../product-category/upgrade-kits/voron/voron-v24/accessory-kits-voron-v24/index.html)
-      * [Housing Sets](../../../../product-category/upgrade-kits/voron/voron-v24/housing-sets-voron-v24/index.html)
-      * [Spare Parts](../../../../product-category/upgrade-kits/voron/voron-v24/spare-parts-voron-v24/index.html)
-    - [Voron SwitchWire](../../../../product-category/upgrade-kits/voron/voron-switchwire/index.html)
-      * [Accessory Kits](../../../../product-category/upgrade-kits/voron/voron-switchwire/accessory-kits-voron-switchwire/index.html)
-      * [Housing Sets](../../../../product-category/upgrade-kits/voron/voron-switchwire/housing-sets-voron-switchwire/index.html)
-      * [Spare Parts](../../../../product-category/upgrade-kits/voron/voron-switchwire/spare-parts-voron-switchwire/index.html)
-    - [Voron Trident](../../../../product-category/upgrade-kits/voron/voron-trident/index.html)
-      * [Accessory Kits](../../../../product-category/upgrade-kits/voron/voron-trident/accessory-kits-voron-trident/index.html)
-      * [Housing Sets](../../../../product-category/upgrade-kits/voron/voron-trident/housing-sets-voron-trident/index.html)
-      * [Spare Parts](../../../../product-category/upgrade-kits/voron/voron-trident/spare-parts-voron-trident/index.html)
-  + [Wanhao](../../../../product-category/upgrade-kits/wanhao/index.html)
-    - [i3](../../../../product-category/upgrade-kits/wanhao/i3/index.html)
-    - [D6](../../../../product-category/upgrade-kits/wanhao/d6/index.html)
-    - [D9](../../../../product-category/upgrade-kits/wanhao/d9/index.html)
-* [Extruders](../../../../product-category/extruders/index.html)
-  + [LGX Series](../../../../product-category/extruders/lgx-series/index.html)
-    - [Pro](../../../../product-category/extruders/lgx-series/pro/index.html)
-    - [Pro Metal](../../../../product-category/extruders/lgx-series/pro-metal/index.html)
-  + [BMG Series](../../../../product-category/extruders/bmg-series/index.html)
-    - [DDX Series](../../../../product-category/extruders/bmg-series/ddx-type/index.html)
-  + [QR Series](../../../../product-category/extruders/qr-series/index.html)
-  + [DDG Series](../../../../product-category/extruders/ddg-series/index.html)
-* [Hotends](../../../../product-category/hotends/index.html)
-  + [Bondtech & Slice](../../../../product-category/hotends/bondtech-and-slice/index.html)
-    - [LGX SK](../../../../product-category/hotends/bondtech-and-slice/lgx-sk/index.html)
-      * [Spare Parts](../../../../product-category/hotends/bondtech-and-slice/lgx-sk/spare-parts-lgx-sk/index.html)
-    - [LGX ACE](../../../../product-category/hotends/bondtech-and-slice/lgx-ace/index.html)
-      * [Spare Parts](../../../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/index.html)
-    - [LGX Shortcut](../../../../product-category/hotends/bondtech-and-slice/lgx-shortcut/index.html)
-      * [Spare Parts](../../../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/index.html)
-  + [Slice Engineering](../../../../product-category/hotends/slice-engineering-hotends/index.html)
-    - [Mako](../../../../product-category/hotends/slice-engineering-hotends/mako/index.html)
-    - [Copperhead](../../../../product-category/hotends/slice-engineering-hotends/copperhead/index.html)
-      * [Copperhead Elements](../../../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html)
-    - [Mosquito](../../../../product-category/hotends/slice-engineering-hotends/mosquito/index.html)
-      * [Mosquito Elements](../../../../product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/index.html)
-    - [Magnum+](../../../../product-category/hotends/slice-engineering-hotends/magnum-plus/index.html)
-      * [Magnum+ Elements](../../../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/index.html)
-* [Nozzles](../../../../product-category/nozzles/index.html)
-  + [Bondtech Nozzles](../../../../product-category/nozzles/bondtech-nozzles/index.html)
-    - [Bondtech CHT](../../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html)
-      * [For Non-Abrasive Materials](../../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
-      * [For Abrasive Materials](../../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/index.html)
-    - [Brass Nozzles](../../../../product-category/nozzles/bondtech-nozzles/brass-nozzles/index.html)
-      * [MK8](../../../../product-category/nozzles/bondtech-nozzles/brass-nozzles/mk8/index.html)
-      * [Rep-Rap M6](../../../../product-category/nozzles/bondtech-nozzles/brass-nozzles/brass-rep-rap-m6/index.html)
-      * [Creality Max/Pro](../../../../product-category/nozzles/bondtech-nozzles/brass-nozzles/creality-max-pro/index.html)
-    - [Coated Nozzles](../../../../product-category/nozzles/bondtech-nozzles/coated-nozzles/index.html)
-      * [MK8](../../../../product-category/nozzles/bondtech-nozzles/coated-nozzles/mk8-2/index.html)
-      * [Rep-Rap M6](../../../../product-category/nozzles/bondtech-nozzles/coated-nozzles/coated-rep-rap-m6/index.html)
-      * [Creality Max/Pro](../../../../product-category/nozzles/bondtech-nozzles/coated-nozzles/creality-max-pro-2/index.html)
-  + [Slice Engineering Nozzles](../../../../product-category/nozzles/slice-engineering-nozzles/index.html)
-  + [3D Solex Nozzles](../../../../product-category/nozzles/3d-solex-nozzles/index.html)
-    - [For E3D V6](../../../../product-category/nozzles/3d-solex-nozzles/for-e3d-v6/index.html)
-    - [For Hardcore](../../../../product-category/nozzles/3d-solex-nozzles/for-hardcore/index.html)
-    - [For Olsson Block](../../../../product-category/nozzles/3d-solex-nozzles/for-olsson-block/index.html)
-    - [For Raise3D Pro2](../../../../product-category/nozzles/3d-solex-nozzles/for-raise3d-pro2/index.html)
-    - [For UltiMaker S3](../../../../product-category/nozzles/3d-solex-nozzles/for-ultimaker-s3/index.html)
-    - [For UltiMaker S5](../../../../product-category/nozzles/3d-solex-nozzles/for-um-s5/index.html)
-    - [For UltiMaker 2](../../../../product-category/nozzles/3d-solex-nozzles/for-um2/index.html)
-    - [For UltiMaker 2 Extended+](../../../../product-category/nozzles/3d-solex-nozzles/for-um-2-extended-plus/index.html)
-    - [For UltiMaker 2+](../../../../product-category/nozzles/3d-solex-nozzles/for-um2-plus/index.html)
-    - [For UltiMaker 3](../../../../product-category/nozzles/3d-solex-nozzles/for-um3/index.html)
-    - [For UltiMaker 3 Extended](../../../../product-category/nozzles/3d-solex-nozzles/for-um3-extended/index.html)
-    - [For V3 Matchless Block](../../../../product-category/nozzles/3d-solex-nozzles/for-v3-matchless-block/index.html)
-* [Printheads](../../../../product-category/printheads/index.html)
-  + [LGX ACE](../../../../product-category/printheads/lgx-ace-printheads/index.html)
-  + [LGX Shortcut](../../../../product-category/printheads/lgx-shortcut-printheads/index.html)
-  + [Spare Parts](../../../../product-category/printheads/spare-parts-printheads/index.html)
-* [Accessories](../../../../product-category/accessories/index.html)
-  + [Bondtech Accessories](../../../../product-category/accessories/bondtech-accessories/index.html)
-    - [Fans](../../../../product-category/accessories/bondtech-accessories/fans-bondtech-accessories/index.html)
-    - [For OEM & Open Source](../../../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html)
-    - [For LGX Lite](../../../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-    - [For LGX](../../../../product-category/accessories/bondtech-accessories/for-lgx-pro/index.html)
-    - [HeatLink](../../../../product-category/accessories/bondtech-accessories/heatlink/index.html)
-    - [Bowden Adapter](../../../../product-category/accessories/bondtech-accessories/bowden-adapter/index.html)
-    - [Cables](../../../../product-category/accessories/bondtech-accessories/cables/index.html)
-    - [Drivegears](../../../../product-category/accessories/bondtech-accessories/drivegears/index.html)
-    - [Filament Guides](../../../../product-category/accessories/bondtech-accessories/filament-guides/index.html)
-    - [Heatsink](../../../../product-category/accessories/bondtech-accessories/heatsink/index.html)
-    - [Motors](../../../../product-category/accessories/bondtech-accessories/motors/index.html)
-    - [Mounts](../../../../product-category/accessories/bondtech-accessories/mounts/index.html)
-    - [PTFE Tube](../../../../product-category/accessories/bondtech-accessories/ptfe-tube/index.html)
-    - [Thread Inserts](../../../../product-category/accessories/bondtech-accessories/thread-inserts/index.html)
-  + [Slice Engineering Accessories](../../../../product-category/accessories/se-accessories/index.html)
-    - [Heaters](../../../../product-category/accessories/se-accessories/heaters/index.html)
-    - [Temperature Sensors](../../../../product-category/accessories/se-accessories/temperature-sensors/index.html)
-* [Spare Parts](../../../../product-category/spare-parts/index.html)
-  + [Bondtech Spare Parts](../../../../product-category/spare-parts/bondtech-spare-parts/index.html)
-    - [For LGX SK](../../../../product-category/spare-parts/bondtech-spare-parts/for-lgx-sk/index.html)
-    - [Fans](../../../../product-category/spare-parts/bondtech-spare-parts/fans/index.html)
-    - [For LGX ACE](../../../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/index.html)
-    - [For LGX Shortcut](../../../../product-category/spare-parts/bondtech-spare-parts/for-lgx-shortcut/index.html)
-    - [For DDX](../../../../product-category/spare-parts/bondtech-spare-parts/for-ddx/index.html)
-    - [For LGX](../../../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-    - [Bearings](../../../../product-category/spare-parts/bondtech-spare-parts/bearing/index.html)
-    - [Motor Gear](../../../../product-category/spare-parts/bondtech-spare-parts/motor-gear/index.html)
-    - [Push-Fit Connectors](../../../../product-category/spare-parts/bondtech-spare-parts/push-fit-connectors/index.html)
-    - [Set Screws](../../../../product-category/spare-parts/bondtech-spare-parts/set-screws/index.html)
-    - [Shaft Assembly](../../../../product-category/spare-parts/bondtech-spare-parts/shaft-assembly/index.html)
-    - [Shafts](../../../../product-category/spare-parts/bondtech-spare-parts/shafts/index.html)
-    - [Thumbscrew Assembly](../../../../product-category/spare-parts/bondtech-spare-parts/thumbscrew-assembly/index.html)
-    - [For DDS (Direct Drive System)](../../../../product-category/spare-parts/bondtech-spare-parts/for-dds/index.html)
-    - [For Prusa Upgrade Kits](../../../../product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/index.html)
-  + [Slice Engineering Spare Parts](../../../../product-category/spare-parts/se-spare-parts/index.html)
-* [Uncategorized](../../../../product-category/uncategorized/index.html)
+* [INDX](../../../../product-category/indx/README.md)
+  + [Merchandising](../../../../product-category/indx/merchandising-indx/README.md)
+  + [Accessories](../../../../product-category/indx/accessories-indx/README.md)
+  + [Development Kit](../../../../product-category/indx/development-kit/README.md)
+  + [Spare Parts](../../../../product-category/indx/spare-parts-indx/README.md)
+  + [Tools](../../../../product-category/indx/tools/README.md)
+* [On Sale](../../../../product-category/on-sale/README.md)
+  + [Legacy Store](../../../../product-category/on-sale/legacy-store/README.md)
+    - [Accessories](../../../../product-category/on-sale/legacy-store/accessories-legacy-store/README.md)
+    - [Spare Parts](../../../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md)
+    - [Upgrade Kits](../../../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/README.md)
+  + [Bundles](../../../../product-category/on-sale/bundles/README.md)
+  + [Nozzle Packs](../../../../product-category/on-sale/nozzle-packs/README.md)
+* [Upgrade Kits](../../../../product-category/upgrade-kits/README.md)
+  + [Based on LGX](../../../../product-category/upgrade-kits/lgx/README.md)
+    - [LGX for Anycubic](../../../../product-category/upgrade-kits/lgx/lgx-for-anycubic/README.md)
+    - [LGX for Artillery](../../../../product-category/upgrade-kits/lgx/lgx-for-artillery/README.md)
+    - [LGX for Creality](../../../../product-category/upgrade-kits/lgx/lgx-for-creality/README.md)
+    - [LGX for Elegoo](../../../../product-category/upgrade-kits/lgx/lgx-for-elegoo/README.md)
+    - [LGX for Prusa](../../../../product-category/upgrade-kits/lgx/lgx-for-prusa/README.md)
+    - [LGX Accessories](../../../../product-category/upgrade-kits/lgx/lgx-accessories/README.md)
+    - [LGX Spare Parts](../../../../product-category/upgrade-kits/lgx/lgx-spare-parts/README.md)
+  + [Based on LGX Lite](../../../../product-category/upgrade-kits/lgx-lite/README.md)
+    - [LGX Lite for Anycubic](../../../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-anycubic/README.md)
+    - [LGX Lite for Creality](../../../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/README.md)
+      * [Accessories](../../../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/README.md)
+    - [LGX Lite for Voron](../../../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/README.md)
+      * [Accessories](../../../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/README.md)
+      * [Spare Parts](../../../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/README.md)
+  + [Anycubic](../../../../product-category/upgrade-kits/anycubic/README.md)
+    - [Mega-S](../../../../product-category/upgrade-kits/anycubic/mega-s/README.md)
+    - [Mega-X](../../../../product-category/upgrade-kits/anycubic/mega-x/README.md)
+    - [Mega-P(ro)](../../../../product-category/upgrade-kits/anycubic/mega-pro/README.md)
+    - [Chiron](../../../../product-category/upgrade-kits/anycubic/chiron/README.md)
+    - [Vyper](../../../../product-category/upgrade-kits/anycubic/vyper/README.md)
+    - [Kobra](../../../../product-category/upgrade-kits/anycubic/kobra/README.md)
+    - [Kobra Plus](../../../../product-category/upgrade-kits/anycubic/kobra-plus/README.md)
+    - [Kobra Max](../../../../product-category/upgrade-kits/anycubic/kobra-max/README.md)
+  + [Artillery](../../../../product-category/upgrade-kits/artillery/README.md)
+    - [Genius](../../../../product-category/upgrade-kits/artillery/genius/README.md)
+    - [SideWinder X1](../../../../product-category/upgrade-kits/artillery/sidewinder-x1/README.md)
+    - [SideWinder X2](../../../../product-category/upgrade-kits/artillery/sidewinder-x2/README.md)
+      * [Upgrade to 2.85](../../../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/README.md)
+  + [Bambu Lab](../../../../product-category/upgrade-kits/bambu-lab/README.md)
+    - [P1P](../../../../product-category/upgrade-kits/bambu-lab/p1p/README.md)
+    - [P1S](../../../../product-category/upgrade-kits/bambu-lab/p1s/README.md)
+    - [X1](../../../../product-category/upgrade-kits/bambu-lab/x1/README.md)
+    - [X1C](../../../../product-category/upgrade-kits/bambu-lab/x1c/README.md)
+    - [X1E](../../../../product-category/upgrade-kits/bambu-lab/x1e/README.md)
+  + [BCN3D](../../../../product-category/upgrade-kits/bcn3d/README.md)
+    - [Epsilon](../../../../product-category/upgrade-kits/bcn3d/epsilon/README.md)
+    - [Sigma](../../../../product-category/upgrade-kits/bcn3d/sigma/README.md)
+  + [Creality3D](../../../../product-category/upgrade-kits/creality3d/README.md)
+    - [LGX SK](../../../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/README.md)
+      * [Accessories / Elements](../../../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/accessories-elements/README.md)
+      * [Spare Parts](../../../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/spare-parts-lgx-sk-creality3d/README.md)
+    - [Direct Drive eXtruder](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/README.md)
+      * [DDX Phase 1](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/README.md)
+      * [DDX Phase 2](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-2/README.md)
+      * [DDX Phase 3](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/README.md)
+      * [DDX Phase 4](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/README.md)
+      * [DDX Accessories](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/README.md)
+      * [DDX Elements](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/README.md)
+      * [DDX Nozzles](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/README.md)
+        + [Brass Nozzles](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/brass-nozzles-2/README.md)
+        + [Coated Brass Nozzles](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/coated-brass-nozzles/README.md)
+        + [Copper Nozzles](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/copper-nozzles/README.md)
+        + [Vanadium Nozzles](../../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/vanadium-nozzles/README.md)
+    - [K1 and K1C](../../../../product-category/upgrade-kits/creality3d/k1-and-k1c/README.md)
+    - [K1 Max](../../../../product-category/upgrade-kits/creality3d/k1-max/README.md)
+    - [Ender-3](../../../../product-category/upgrade-kits/creality3d/ender-3/README.md)
+    - [Ender-3 Pro](../../../../product-category/upgrade-kits/creality3d/ender-3-pro/README.md)
+    - [Ender-3 V2](../../../../product-category/upgrade-kits/creality3d/ender-3-v2/README.md)
+    - [Ender-3 S1](../../../../product-category/upgrade-kits/creality3d/ender-3-s1/README.md)
+    - [Ender-3 S1 Pro](../../../../product-category/upgrade-kits/creality3d/ender-3-s1-pro/README.md)
+    - [Ender-5](../../../../product-category/upgrade-kits/creality3d/ender-5/README.md)
+    - [Ender-5 Pro](../../../../product-category/upgrade-kits/creality3d/ender-5-pro/README.md)
+    - [Ender-5 Plus](../../../../product-category/upgrade-kits/creality3d/ender-5-plus/README.md)
+    - [Ender-6](../../../../product-category/upgrade-kits/creality3d/ender-6/README.md)
+    - [Ender-7](../../../../product-category/upgrade-kits/creality3d/ender-7/README.md)
+    - [CR-6](../../../../product-category/upgrade-kits/creality3d/cr-6/README.md)
+    - [CR-10](../../../../product-category/upgrade-kits/creality3d/cr-10/README.md)
+    - [CR-10 V2](../../../../product-category/upgrade-kits/creality3d/cr10-v2/README.md)
+    - [CR-10 Smart](../../../../product-category/upgrade-kits/creality3d/cr-10-smart/README.md)
+    - [CR-10 Smart Pro](../../../../product-category/upgrade-kits/creality3d/cr-10-smart-pro/README.md)
+    - [CR-10S](../../../../product-category/upgrade-kits/creality3d/cr-10s/README.md)
+    - [CR-10 S4](../../../../product-category/upgrade-kits/creality3d/cr-10-s4/README.md)
+    - [CR-10 S5](../../../../product-category/upgrade-kits/creality3d/cr-10-s5/README.md)
+    - [CR-10 Max](../../../../product-category/upgrade-kits/creality3d/cr-10-max/README.md)
+    - [CR-10S Pro](../../../../product-category/upgrade-kits/creality3d/cr-10s-pro/README.md)
+    - [CR-10S Pro V2](../../../../product-category/upgrade-kits/creality3d/cr-10s-pro-v2/README.md)
+  + [Elegoo](../../../../product-category/upgrade-kits/elegoo/README.md)
+    - [Neptune 4](../../../../product-category/upgrade-kits/elegoo/neptune-4/README.md)
+    - [Neptune 3 Plus](../../../../product-category/upgrade-kits/elegoo/neptune-3-plus/README.md)
+    - [Neptune 3 Pro](../../../../product-category/upgrade-kits/elegoo/neptune-3-pro/README.md)
+      * [Spare Parts](../../../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/README.md)
+  + [Flashforge](../../../../product-category/upgrade-kits/flashforge/README.md)
+    - [Creator Pro](../../../../product-category/upgrade-kits/flashforge/creator-pro/README.md)
+  + [Intamsys](../../../../product-category/upgrade-kits/intamsys/README.md)
+  + [Makerbot](../../../../product-category/upgrade-kits/makerbot/README.md)
+    - [Replicator 2](../../../../product-category/upgrade-kits/makerbot/replicator-2/README.md)
+    - [Replicator 2X](../../../../product-category/upgrade-kits/makerbot/replicator-2x/README.md)
+  + [Prusa](../../../../product-category/upgrade-kits/prusa/README.md)
+    - [Mini](../../../../product-category/upgrade-kits/prusa/mini/README.md)
+    - [i3 MK2](../../../../product-category/upgrade-kits/prusa/i3-mk2/README.md)
+    - [i3 MK2S](../../../../product-category/upgrade-kits/prusa/i3-mk2s/README.md)
+    - [i3 MK2.5](../../../../product-category/upgrade-kits/prusa/i3-mk25/README.md)
+    - [i3 MK2.5S](../../../../product-category/upgrade-kits/prusa/i3-mk25s/README.md)
+    - [i3 MK3](../../../../product-category/upgrade-kits/prusa/i3-mk3/README.md)
+    - [i3 MK3S](../../../../product-category/upgrade-kits/prusa/i3-mk3s/README.md)
+    - [i3 MK3S Plus](../../../../product-category/upgrade-kits/prusa/i3-mk3s-plus/README.md)
+  + [Raise3D](../../../../product-category/upgrade-kits/raise3d/README.md)
+    - [E2](../../../../product-category/upgrade-kits/raise3d/e2/README.md)
+    - [Pro2](../../../../product-category/upgrade-kits/raise3d/pro2/README.md)
+    - [Pro2+](../../../../product-category/upgrade-kits/raise3d/pro2-plus/README.md)
+    - [N1](../../../../product-category/upgrade-kits/raise3d/n1/README.md)
+    - [N2](../../../../product-category/upgrade-kits/raise3d/n2/README.md)
+    - [N2+](../../../../product-category/upgrade-kits/raise3d/n2-plus/README.md)
+  + [Tevo](../../../../product-category/upgrade-kits/tevo/README.md)
+    - [Tornado](../../../../product-category/upgrade-kits/tevo/tornado/README.md)
+  + [Tronxy](../../../../product-category/upgrade-kits/tronxy/README.md)
+    - [D01 PLUS GUARD V2](../../../../product-category/upgrade-kits/tronxy/d01-plus-guard-v2/README.md)
+    - [Gemini IDEX S](../../../../product-category/upgrade-kits/tronxy/gemini-idex-s/README.md)
+    - [Gemini IDEX XS](../../../../product-category/upgrade-kits/tronxy/gemini-idex-xs/README.md)
+    - [VEHO 1000](../../../../product-category/upgrade-kits/tronxy/veho-1000/README.md)
+    - [VEHO 600](../../../../product-category/upgrade-kits/tronxy/veho-600/README.md)
+    - [VEHO 800](../../../../product-category/upgrade-kits/tronxy/veho-800/README.md)
+    - [XY-3 Pro V2](../../../../product-category/upgrade-kits/tronxy/xy-3-pro-v2/README.md)
+  + [UltiMaker](../../../../product-category/upgrade-kits/ultimaker/README.md)
+    - [2 Go](../../../../product-category/upgrade-kits/ultimaker/2-go/README.md)
+    - [2](../../../../product-category/upgrade-kits/ultimaker/2/README.md)
+    - [2 Extended](../../../../product-category/upgrade-kits/ultimaker/2-extended/README.md)
+    - [2+](../../../../product-category/upgrade-kits/ultimaker/2-plus/README.md)
+    - [2 Extended +](../../../../product-category/upgrade-kits/ultimaker/2-extended-plus/README.md)
+    - [3](../../../../product-category/upgrade-kits/ultimaker/3/README.md)
+    - [3 Extended](../../../../product-category/upgrade-kits/ultimaker/3-extended/README.md)
+    - [S3](../../../../product-category/upgrade-kits/ultimaker/s3/README.md)
+    - [S5](../../../../product-category/upgrade-kits/ultimaker/s5/README.md)
+    - [S7](../../../../product-category/upgrade-kits/ultimaker/s7/README.md)
+  + [Voron](../../../../product-category/upgrade-kits/voron/README.md)
+    - [Voron V0](../../../../product-category/upgrade-kits/voron/voron-v0/README.md)
+      * [Accessories](../../../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/README.md)
+      * [Spare Parts](../../../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-spare-parts/README.md)
+    - [Voron V0.2](../../../../product-category/upgrade-kits/voron/voron-v0-2/README.md)
+      * [Accessories](../../../../product-category/upgrade-kits/voron/voron-v0-2/accessories-voron-v0-2/README.md)
+      * [Spare Parts](../../../../product-category/upgrade-kits/voron/voron-v0-2/spare-parts-voron-v0-2/README.md)
+    - [Voron V2.4](../../../../product-category/upgrade-kits/voron/voron-v24/README.md)
+      * [Accessory Kits](../../../../product-category/upgrade-kits/voron/voron-v24/accessory-kits-voron-v24/README.md)
+      * [Housing Sets](../../../../product-category/upgrade-kits/voron/voron-v24/housing-sets-voron-v24/README.md)
+      * [Spare Parts](../../../../product-category/upgrade-kits/voron/voron-v24/spare-parts-voron-v24/README.md)
+    - [Voron SwitchWire](../../../../product-category/upgrade-kits/voron/voron-switchwire/README.md)
+      * [Accessory Kits](../../../../product-category/upgrade-kits/voron/voron-switchwire/accessory-kits-voron-switchwire/README.md)
+      * [Housing Sets](../../../../product-category/upgrade-kits/voron/voron-switchwire/housing-sets-voron-switchwire/README.md)
+      * [Spare Parts](../../../../product-category/upgrade-kits/voron/voron-switchwire/spare-parts-voron-switchwire/README.md)
+    - [Voron Trident](../../../../product-category/upgrade-kits/voron/voron-trident/README.md)
+      * [Accessory Kits](../../../../product-category/upgrade-kits/voron/voron-trident/accessory-kits-voron-trident/README.md)
+      * [Housing Sets](../../../../product-category/upgrade-kits/voron/voron-trident/housing-sets-voron-trident/README.md)
+      * [Spare Parts](../../../../product-category/upgrade-kits/voron/voron-trident/spare-parts-voron-trident/README.md)
+  + [Wanhao](../../../../product-category/upgrade-kits/wanhao/README.md)
+    - [i3](../../../../product-category/upgrade-kits/wanhao/i3/README.md)
+    - [D6](../../../../product-category/upgrade-kits/wanhao/d6/README.md)
+    - [D9](../../../../product-category/upgrade-kits/wanhao/d9/README.md)
+* [Extruders](../../../../product-category/extruders/README.md)
+  + [LGX Series](../../../../product-category/extruders/lgx-series/README.md)
+    - [Pro](../../../../product-category/extruders/lgx-series/pro/README.md)
+    - [Pro Metal](../../../../product-category/extruders/lgx-series/pro-metal/README.md)
+  + [BMG Series](../../../../product-category/extruders/bmg-series/README.md)
+    - [DDX Series](../../../../product-category/extruders/bmg-series/ddx-type/README.md)
+  + [QR Series](../../../../product-category/extruders/qr-series/README.md)
+  + [DDG Series](../../../../product-category/extruders/ddg-series/README.md)
+* [Hotends](../../../../product-category/hotends/README.md)
+  + [Bondtech & Slice](../../../../product-category/hotends/bondtech-and-slice/README.md)
+    - [LGX SK](../../../../product-category/hotends/bondtech-and-slice/lgx-sk/README.md)
+      * [Spare Parts](../../../../product-category/hotends/bondtech-and-slice/lgx-sk/spare-parts-lgx-sk/README.md)
+    - [LGX ACE](../../../../product-category/hotends/bondtech-and-slice/lgx-ace/README.md)
+      * [Spare Parts](../../../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/README.md)
+    - [LGX Shortcut](../../../../product-category/hotends/bondtech-and-slice/lgx-shortcut/README.md)
+      * [Spare Parts](../../../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/README.md)
+  + [Slice Engineering](../../../../product-category/hotends/slice-engineering-hotends/README.md)
+    - [Mako](../../../../product-category/hotends/slice-engineering-hotends/mako/README.md)
+    - [Copperhead](../../../../product-category/hotends/slice-engineering-hotends/copperhead/README.md)
+      * [Copperhead Elements](../../../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/README.md)
+    - [Mosquito](../../../../product-category/hotends/slice-engineering-hotends/mosquito/README.md)
+      * [Mosquito Elements](../../../../product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/README.md)
+    - [Magnum+](../../../../product-category/hotends/slice-engineering-hotends/magnum-plus/README.md)
+      * [Magnum+ Elements](../../../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/README.md)
+* [Nozzles](../../../../product-category/nozzles/README.md)
+  + [Bondtech Nozzles](../../../../product-category/nozzles/bondtech-nozzles/README.md)
+    - [Bondtech CHT](../../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/README.md)
+      * [For Non-Abrasive Materials](../../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/README.md)
+      * [For Abrasive Materials](../../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/README.md)
+    - [Brass Nozzles](../../../../product-category/nozzles/bondtech-nozzles/brass-nozzles/README.md)
+      * [MK8](../../../../product-category/nozzles/bondtech-nozzles/brass-nozzles/mk8/README.md)
+      * [Rep-Rap M6](../../../../product-category/nozzles/bondtech-nozzles/brass-nozzles/brass-rep-rap-m6/README.md)
+      * [Creality Max/Pro](../../../../product-category/nozzles/bondtech-nozzles/brass-nozzles/creality-max-pro/README.md)
+    - [Coated Nozzles](../../../../product-category/nozzles/bondtech-nozzles/coated-nozzles/README.md)
+      * [MK8](../../../../product-category/nozzles/bondtech-nozzles/coated-nozzles/mk8-2/README.md)
+      * [Rep-Rap M6](../../../../product-category/nozzles/bondtech-nozzles/coated-nozzles/coated-rep-rap-m6/README.md)
+      * [Creality Max/Pro](../../../../product-category/nozzles/bondtech-nozzles/coated-nozzles/creality-max-pro-2/README.md)
+  + [Slice Engineering Nozzles](../../../../product-category/nozzles/slice-engineering-nozzles/README.md)
+  + [3D Solex Nozzles](../../../../product-category/nozzles/3d-solex-nozzles/README.md)
+    - [For E3D V6](../../../../product-category/nozzles/3d-solex-nozzles/for-e3d-v6/README.md)
+    - [For Hardcore](../../../../product-category/nozzles/3d-solex-nozzles/for-hardcore/README.md)
+    - [For Olsson Block](../../../../product-category/nozzles/3d-solex-nozzles/for-olsson-block/README.md)
+    - [For Raise3D Pro2](../../../../product-category/nozzles/3d-solex-nozzles/for-raise3d-pro2/README.md)
+    - [For UltiMaker S3](../../../../product-category/nozzles/3d-solex-nozzles/for-ultimaker-s3/README.md)
+    - [For UltiMaker S5](../../../../product-category/nozzles/3d-solex-nozzles/for-um-s5/README.md)
+    - [For UltiMaker 2](../../../../product-category/nozzles/3d-solex-nozzles/for-um2/README.md)
+    - [For UltiMaker 2 Extended+](../../../../product-category/nozzles/3d-solex-nozzles/for-um-2-extended-plus/README.md)
+    - [For UltiMaker 2+](../../../../product-category/nozzles/3d-solex-nozzles/for-um2-plus/README.md)
+    - [For UltiMaker 3](../../../../product-category/nozzles/3d-solex-nozzles/for-um3/README.md)
+    - [For UltiMaker 3 Extended](../../../../product-category/nozzles/3d-solex-nozzles/for-um3-extended/README.md)
+    - [For V3 Matchless Block](../../../../product-category/nozzles/3d-solex-nozzles/for-v3-matchless-block/README.md)
+* [Printheads](../../../../product-category/printheads/README.md)
+  + [LGX ACE](../../../../product-category/printheads/lgx-ace-printheads/README.md)
+  + [LGX Shortcut](../../../../product-category/printheads/lgx-shortcut-printheads/README.md)
+  + [Spare Parts](../../../../product-category/printheads/spare-parts-printheads/README.md)
+* [Accessories](../../../../product-category/accessories/README.md)
+  + [Bondtech Accessories](../../../../product-category/accessories/bondtech-accessories/README.md)
+    - [Fans](../../../../product-category/accessories/bondtech-accessories/fans-bondtech-accessories/README.md)
+    - [For OEM & Open Source](../../../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/README.md)
+    - [For LGX Lite](../../../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md)
+    - [For LGX](../../../../product-category/accessories/bondtech-accessories/for-lgx-pro/README.md)
+    - [HeatLink](../../../../product-category/accessories/bondtech-accessories/heatlink/README.md)
+    - [Bowden Adapter](../../../../product-category/accessories/bondtech-accessories/bowden-adapter/README.md)
+    - [Cables](../../../../product-category/accessories/bondtech-accessories/cables/README.md)
+    - [Drivegears](../../../../product-category/accessories/bondtech-accessories/drivegears/README.md)
+    - [Filament Guides](../../../../product-category/accessories/bondtech-accessories/filament-guides/README.md)
+    - [Heatsink](../../../../product-category/accessories/bondtech-accessories/heatsink/README.md)
+    - [Motors](../../../../product-category/accessories/bondtech-accessories/motors/README.md)
+    - [Mounts](../../../../product-category/accessories/bondtech-accessories/mounts/README.md)
+    - [PTFE Tube](../../../../product-category/accessories/bondtech-accessories/ptfe-tube/README.md)
+    - [Thread Inserts](../../../../product-category/accessories/bondtech-accessories/thread-inserts/README.md)
+  + [Slice Engineering Accessories](../../../../product-category/accessories/se-accessories/README.md)
+    - [Heaters](../../../../product-category/accessories/se-accessories/heaters/README.md)
+    - [Temperature Sensors](../../../../product-category/accessories/se-accessories/temperature-sensors/README.md)
+* [Spare Parts](../../../../product-category/spare-parts/README.md)
+  + [Bondtech Spare Parts](../../../../product-category/spare-parts/bondtech-spare-parts/README.md)
+    - [For LGX SK](../../../../product-category/spare-parts/bondtech-spare-parts/for-lgx-sk/README.md)
+    - [Fans](../../../../product-category/spare-parts/bondtech-spare-parts/fans/README.md)
+    - [For LGX ACE](../../../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/README.md)
+    - [For LGX Shortcut](../../../../product-category/spare-parts/bondtech-spare-parts/for-lgx-shortcut/README.md)
+    - [For DDX](../../../../product-category/spare-parts/bondtech-spare-parts/for-ddx/README.md)
+    - [For LGX](../../../../product-category/spare-parts/bondtech-spare-parts/for-lgx/README.md)
+    - [Bearings](../../../../product-category/spare-parts/bondtech-spare-parts/bearing/README.md)
+    - [Motor Gear](../../../../product-category/spare-parts/bondtech-spare-parts/motor-gear/README.md)
+    - [Push-Fit Connectors](../../../../product-category/spare-parts/bondtech-spare-parts/push-fit-connectors/README.md)
+    - [Set Screws](../../../../product-category/spare-parts/bondtech-spare-parts/set-screws/README.md)
+    - [Shaft Assembly](../../../../product-category/spare-parts/bondtech-spare-parts/shaft-assembly/README.md)
+    - [Shafts](../../../../product-category/spare-parts/bondtech-spare-parts/shafts/README.md)
+    - [Thumbscrew Assembly](../../../../product-category/spare-parts/bondtech-spare-parts/thumbscrew-assembly/README.md)
+    - [For DDS (Direct Drive System)](../../../../product-category/spare-parts/bondtech-spare-parts/for-dds/README.md)
+    - [For Prusa Upgrade Kits](../../../../product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/README.md)
+  + [Slice Engineering Spare Parts](../../../../product-category/spare-parts/se-spare-parts/README.md)
+* [Uncategorized](../../../../product-category/uncategorized/README.md)
 
 Currency
 
@@ -534,302 +534,302 @@ If you are into 3D Printing we will make your time worth while. The **Bondtech N
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX Lite Front Plate Annular](../../../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Annular-6749-2500px-scaled.jpg)](../../../../product/lgx-lite-front-plate-annular/index.html)
+[![LGX Lite Front Plate Annular](../../../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Annular-6749-2500px-scaled.jpg)](../../../../product/lgx-lite-front-plate-annular/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite Front Plate Annular](../../../../product/lgx-lite-front-plate-annular/index.html)
+[LGX Lite Front Plate Annular](../../../../product/lgx-lite-front-plate-annular/README.md)
 
 $5.90
 
-[![Bondtech INDX CPAP Part Cooling - Ducts only](../../../../wp-content/uploads/2025/12/bondtech_ACC01PC41786_INDX-CPAP-Part-Cooling_DSC0524_3750x2500.jpg)](../../../../product/bondtech-indx-cpap-part-cooling-ducts-only/index.html)
+[![Bondtech INDX CPAP Part Cooling - Ducts only](../../../../wp-content/uploads/2025/12/bondtech_ACC01PC41786_INDX-CPAP-Part-Cooling_DSC0524_3750x2500.jpg)](../../../../product/bondtech-indx-cpap-part-cooling-ducts-only/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech INDX CPAP Part Cooling – Ducts only](../../../../product/bondtech-indx-cpap-part-cooling-ducts-only/index.html)
+[Bondtech INDX CPAP Part Cooling – Ducts only](../../../../product/bondtech-indx-cpap-part-cooling-ducts-only/README.md)
 
 $19.90
 
-[![LGX Lite PA12 Mount for MGN12 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN12 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PA12 Mount for MGN12 Carriages](../../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
+[LGX Lite PA12 Mount for MGN12 Carriages](../../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/README.md)
 
 $9.90
 
 ON SALE
 
-[![Singledirect Extruder for Raise3D N Series](../../../../wp-content/uploads/2018/08/SingleDirect_web-1.jpg)](../../../../product/raise3d-singledirect/index.html)
+[![Singledirect Extruder for Raise3D N Series](../../../../wp-content/uploads/2018/08/SingleDirect_web-1.jpg)](../../../../product/raise3d-singledirect/README.md)
 
 [Quick View](#quick-view)
 
-[Singledirect Extruder for Raise3D N Series](../../../../product/raise3d-singledirect/index.html)
+[Singledirect Extruder for Raise3D N Series](../../../../product/raise3d-singledirect/README.md)
 
 ~~$110.00~~ Original price was: $110.00.$77.00Current price is: $77.00.
 
-[![All items in the box](../../../../wp-content/uploads/2023/01/LGX_Sidewinder_Accessories_15157_8992-Rectangle-scaled.jpg)](../../../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
+[![All items in the box](../../../../wp-content/uploads/2023/01/LGX_Sidewinder_Accessories_15157_8992-Rectangle-scaled.jpg)](../../../../product/lgx-accessories-for-artillery-sidewinder-and-genius/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Accessories For Artillery Sidewinder and Genius](../../../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
+[LGX Accessories For Artillery Sidewinder and Genius](../../../../product/lgx-accessories-for-artillery-sidewinder-and-genius/README.md)
 
 $54.90
 
-[![Bondtech DDG V2 Extruder](../../../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41016_DDG-V2-extruder-standard_3069-HDR_3750x2500-scaled.jpg)](../../../../product/bondtech-ddg-v2-extruder/index.html)
+[![Bondtech DDG V2 Extruder](../../../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41016_DDG-V2-extruder-standard_3069-HDR_3750x2500-scaled.jpg)](../../../../product/bondtech-ddg-v2-extruder/README.md)
 
-[**+**](../../../../product/bondtech-ddg-v2-extruder/index.html)
+[**+**](../../../../product/bondtech-ddg-v2-extruder/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech DDG V2 Extruder](../../../../product/bondtech-ddg-v2-extruder/index.html)
+[Bondtech DDG V2 Extruder](../../../../product/bondtech-ddg-v2-extruder/README.md)
 
 $114.90
 
 ON SALE
 
-[![QR™ Standard Mount](../../../../wp-content/uploads/2018/08/Standard_Mount_web.jpg)](../../../../product/fdm-standard-qr-mount/index.html)
+[![QR™ Standard Mount](../../../../wp-content/uploads/2018/08/Standard_Mount_web.jpg)](../../../../product/fdm-standard-qr-mount/README.md)
 
 [Quick View](#quick-view)
 
-[QR™ Standard Mount](../../../../product/fdm-standard-qr-mount/index.html)
+[QR™ Standard Mount](../../../../product/fdm-standard-qr-mount/README.md)
 
 ~~$7.00~~ Original price was: $7.00.$4.90Current price is: $4.90.
 
-[![Heater Cartridge for DDS Gen II](../../../../wp-content/uploads/2020/03/DDS-I-Heat-Cartridge-With-Connector-0876-1200x800-1.jpg)](../../../../product/heater-cartridge-repair-set-for-dds-gen-ii/index.html)
+[![Heater Cartridge for DDS Gen II](../../../../wp-content/uploads/2020/03/DDS-I-Heat-Cartridge-With-Connector-0876-1200x800-1.jpg)](../../../../product/heater-cartridge-repair-set-for-dds-gen-ii/README.md)
 
 [Quick View](#quick-view)
 
-[Heater Cartridge for DDS Gen II](../../../../product/heater-cartridge-repair-set-for-dds-gen-ii/index.html)
+[Heater Cartridge for DDS Gen II](../../../../product/heater-cartridge-repair-set-for-dds-gen-ii/README.md)
 
 $9.90
 
 ON SALE
 
-[![LGX Lite PA12 Mount for MGN9 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN9 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PA12 Mount for MGN9 Carriages](../../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
+[LGX Lite PA12 Mount for MGN9 Carriages](../../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/README.md)
 
 ~~$9.90~~ Original price was: $9.90.$6.93Current price is: $6.93.
 
-[![LGX Air-Cooled Cold Block Mounting Hardware](../../../../wp-content/uploads/2021/01/LGX-air-cooled-cold-block-mounting-hardware-2264-2264px-scaled.jpg)](../../../../product/lgx-air-cooled-cold-block-mounting-hardware/index.html)
+[![LGX Air-Cooled Cold Block Mounting Hardware](../../../../wp-content/uploads/2021/01/LGX-air-cooled-cold-block-mounting-hardware-2264-2264px-scaled.jpg)](../../../../product/lgx-air-cooled-cold-block-mounting-hardware/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Air-Cooled Cold Block Mounting Hardware](../../../../product/lgx-air-cooled-cold-block-mounting-hardware/index.html)
+[LGX Air-Cooled Cold Block Mounting Hardware](../../../../product/lgx-air-cooled-cold-block-mounting-hardware/README.md)
 
 $4.00
 
-[![DDX Tube Mount for CR-10 v2 & v3](../../../../wp-content/uploads/2021/02/DDX-CR-10v2-bowden-mount-5263-3750x2500-1-scaled.jpg)](../../../../product/ddx-tube-mount-for-cr-10-v2-v3/index.html)
+[![DDX Tube Mount for CR-10 v2 & v3](../../../../wp-content/uploads/2021/02/DDX-CR-10v2-bowden-mount-5263-3750x2500-1-scaled.jpg)](../../../../product/ddx-tube-mount-for-cr-10-v2-v3/README.md)
 
 [Quick View](#quick-view)
 
-[DDX Tube Mount for CR-10 v2 & v3](../../../../product/ddx-tube-mount-for-cr-10-v2-v3/index.html)
+[DDX Tube Mount for CR-10 v2 & v3](../../../../product/ddx-tube-mount-for-cr-10-v2-v3/README.md)
 
 $16.00
 
-[![StealthBurner EBB36 Kit](../../../../wp-content/uploads/2023/06/Stealthburner_EBB36_Kit_15171_0003-1-scaled.jpg)](../../../../product/stealthburner-ebb36-kit/index.html)
+[![StealthBurner EBB36 Kit](../../../../wp-content/uploads/2023/06/Stealthburner_EBB36_Kit_15171_0003-1-scaled.jpg)](../../../../product/stealthburner-ebb36-kit/README.md)
 
 [Quick View](#quick-view)
 
-[StealthBurner EBB36 Kit](../../../../product/stealthburner-ebb36-kit/index.html)
+[StealthBurner EBB36 Kit](../../../../product/stealthburner-ebb36-kit/README.md)
 
 $114.90
 
-[![LGX Direct Drive Interface Plug](../../../../wp-content/uploads/2021/01/LGX-direct-drive-plug-4743B-2250x1500-1-scaled.jpg)](../../../../product/lgx-direct-drive-interface-plug/index.html)
+[![LGX Direct Drive Interface Plug](../../../../wp-content/uploads/2021/01/LGX-direct-drive-plug-4743B-2250x1500-1-scaled.jpg)](../../../../product/lgx-direct-drive-interface-plug/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Direct Drive Interface Plug](../../../../product/lgx-direct-drive-interface-plug/index.html)
+[LGX Direct Drive Interface Plug](../../../../product/lgx-direct-drive-interface-plug/README.md)
 
 $6.00
 
 ON SALE
 
-[![Mosquito 3007 Adapter for Mini After LGX Lite](../../../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-2-7044-2500px-scaled.jpg)](../../../../product/mosquito-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Mosquito 3007 Adapter for Mini After LGX Lite](../../../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-2-7044-2500px-scaled.jpg)](../../../../product/mosquito-3007-adapter-for-mini-after-lgx-lite/README.md)
 
 [Quick View](#quick-view)
 
-[Mosquito 3007 Adapter for Mini After LGX Lite](../../../../product/mosquito-3007-adapter-for-mini-after-lgx-lite/index.html)
+[Mosquito 3007 Adapter for Mini After LGX Lite](../../../../product/mosquito-3007-adapter-for-mini-after-lgx-lite/README.md)
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
 ON SALE
 
-[![Fully assembled set](../../../../wp-content/uploads/2023/01/LGX-Sidewinder-Mosquito-EXT-KIT-93-M_9065-Rectangle-scaled.jpg)](../../../../product/upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/index.html)
+[![Fully assembled set](../../../../wp-content/uploads/2023/01/LGX-Sidewinder-Mosquito-EXT-KIT-93-M_9065-Rectangle-scaled.jpg)](../../../../product/upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Mosquito for SideWinder & Genius](../../../../product/upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/index.html)
+[LGX Mosquito for SideWinder & Genius](../../../../product/upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/README.md)
 
 ~~$299.00~~ Original price was: $299.00.$244.00Current price is: $244.00.
 
-[![V1.7 Rebuild Kit for Wanhao D9](../../../../wp-content/uploads/2018/11/Wanhao_D9_9_web.jpg)](../../../../product/v1-7-rebuild-kit-for-wanhao-d9/index.html)
+[![V1.7 Rebuild Kit for Wanhao D9](../../../../wp-content/uploads/2018/11/Wanhao_D9_9_web.jpg)](../../../../product/v1-7-rebuild-kit-for-wanhao-d9/README.md)
 
 [Quick View](#quick-view)
 
-[V1.7 Rebuild Kit for Wanhao D9](../../../../product/v1-7-rebuild-kit-for-wanhao-d9/index.html)
+[V1.7 Rebuild Kit for Wanhao D9](../../../../product/v1-7-rebuild-kit-for-wanhao-d9/README.md)
 
 $12.00
 
-[![DDX PH4 300°C 24v 50W for Ender-5](../../../../wp-content/uploads/2020/11/DDX-PH4-Ender-4200-4205-W-2250x1500-1-scaled.jpg)](../../../../product/ddx-ph4-300c-24v-50w-for-creality-ender/index.html)
+[![DDX PH4 300°C 24v 50W for Ender-5](../../../../wp-content/uploads/2020/11/DDX-PH4-Ender-4200-4205-W-2250x1500-1-scaled.jpg)](../../../../product/ddx-ph4-300c-24v-50w-for-creality-ender/README.md)
 
-[**+**](../../../../product/ddx-ph4-300c-24v-50w-for-creality-ender/index.html)
+[**+**](../../../../product/ddx-ph4-300c-24v-50w-for-creality-ender/README.md)
 
 [Quick View](#quick-view)
 
 Out of stock
 
-[DDX PH4 300°C 24v 50W for Ender-5](../../../../product/ddx-ph4-300c-24v-50w-for-creality-ender/index.html)
+[DDX PH4 300°C 24v 50W for Ender-5](../../../../product/ddx-ph4-300c-24v-50w-for-creality-ender/README.md)
 
 $49.99
 
 ON SALE
 
-[![SLS 18mm EZABL Mount For DDX](../../../../wp-content/uploads/2020/10/DDX-EZABL18mmMount-3957-W-2250x1500-1-scaled.jpg)](../../../../product/sls-18mm-ezabl-mount-for-ddx/index.html)
+[![SLS 18mm EZABL Mount For DDX](../../../../wp-content/uploads/2020/10/DDX-EZABL18mmMount-3957-W-2250x1500-1-scaled.jpg)](../../../../product/sls-18mm-ezabl-mount-for-ddx/README.md)
 
 [Quick View](#quick-view)
 
-[SLS 18mm EZABL Mount For DDX](../../../../product/sls-18mm-ezabl-mount-for-ddx/index.html)
+[SLS 18mm EZABL Mount For DDX](../../../../product/sls-18mm-ezabl-mount-for-ddx/README.md)
 
 ~~$14.90~~ Original price was: $14.90.$10.43Current price is: $10.43.
 
-[![OEM Reverse Set for HextrudORT](../../../../wp-content/uploads/2023/02/Reverse_BMG_Set_for_HextrudORT_EXT-KIT-94_0407-scaled.jpg)](../../../../product/oem-reverse-set-for-hextrudort/index.html)
+[![OEM Reverse Set for HextrudORT](../../../../wp-content/uploads/2023/02/Reverse_BMG_Set_for_HextrudORT_EXT-KIT-94_0407-scaled.jpg)](../../../../product/oem-reverse-set-for-hextrudort/README.md)
 
 [Quick View](#quick-view)
 
-[OEM Reverse Set for HextrudORT](../../../../product/oem-reverse-set-for-hextrudort/index.html)
+[OEM Reverse Set for HextrudORT](../../../../product/oem-reverse-set-for-hextrudort/README.md)
 
 $34.90
 
-[![Bondtech Housing Set StealthBurner 5015](../../../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_EXT-KIT-97-01_2460-scaled.jpg)](../../../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
+[![Bondtech Housing Set StealthBurner 5015](../../../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_EXT-KIT-97-01_2460-scaled.jpg)](../../../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/README.md)
 
-[**+**](../../../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
+[**+**](../../../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech Housing Set StealthBurner 5015](../../../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
+[Bondtech Housing Set StealthBurner 5015](../../../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/README.md)
 
 $169.90
 
-[![LGX Pro Metal 2.85 eXtruder](../../../../wp-content/uploads/2024/04/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder-285-3_3750x2500-1-scaled.jpg)](../../../../product/lgx-pro-metal-2-85-extruder/index.html)
+[![LGX Pro Metal 2.85 eXtruder](../../../../wp-content/uploads/2024/04/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder-285-3_3750x2500-1-scaled.jpg)](../../../../product/lgx-pro-metal-2-85-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Pro Metal 2.85 eXtruder](../../../../product/lgx-pro-metal-2-85-extruder/index.html)
+[LGX Pro Metal 2.85 eXtruder](../../../../product/lgx-pro-metal-2-85-extruder/README.md)
 
 $249.90
 
 ON SALE
 
-[![Motor Cable JST XHP-6 - Dupont-4p Sleeved](../../../../wp-content/uploads/2024/10/bondtech_14081_Motor-Cable-JST-XHP-6-Dupont-4p-Sleeved_9683_3750x2500-scaled.jpg)](../../../../product/motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html)
+[![Motor Cable JST XHP-6 - Dupont-4p Sleeved](../../../../wp-content/uploads/2024/10/bondtech_14081_Motor-Cable-JST-XHP-6-Dupont-4p-Sleeved_9683_3750x2500-scaled.jpg)](../../../../product/motor-cable-jst-xhp-6-dupont-4p-sleeved/README.md)
 
 [Quick View](#quick-view)
 
-[Motor Cable JST XHP-6 – Dupont-4p Sleeved](../../../../product/motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html)
+[Motor Cable JST XHP-6 – Dupont-4p Sleeved](../../../../product/motor-cable-jst-xhp-6-dupont-4p-sleeved/README.md)
 
 ~~$1.50~~ Original price was: $1.50.$1.05Current price is: $1.05.
 
-[![LGX ACE Copperhead Printhead](../../../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg)](../../../../product/lgx-ace-copperhead-printhead/index.html)
+[![LGX ACE Copperhead Printhead](../../../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg)](../../../../product/lgx-ace-copperhead-printhead/README.md)
 
 [Quick View](#quick-view)
 
-[LGX ACE Copperhead Printhead](../../../../product/lgx-ace-copperhead-printhead/index.html)
+[LGX ACE Copperhead Printhead](../../../../product/lgx-ace-copperhead-printhead/README.md)
 
 $178.00
 
-[![LGX Lite PA12 Mount for MGN7 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN7 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PA12 Mount for MGN7 Carriages](../../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
+[LGX Lite PA12 Mount for MGN7 Carriages](../../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/README.md)
 
 $9.90
 
 ON SALE
 
-[![Adapter Raise3D Single](../../../../wp-content/uploads/2018/09/SingleDirect_AdapterCable_web.jpg)](../../../../product/adapter-raise3d-single/index.html)
+[![Adapter Raise3D Single](../../../../wp-content/uploads/2018/09/SingleDirect_AdapterCable_web.jpg)](../../../../product/adapter-raise3d-single/README.md)
 
 [Quick View](#quick-view)
 
-[Adapter Raise3D Single](../../../../product/adapter-raise3d-single/index.html)
+[Adapter Raise3D Single](../../../../product/adapter-raise3d-single/README.md)
 
 ~~$1.50~~ Original price was: $1.50.$1.05Current price is: $1.05.
 
-[![StealthBurner Nozzle Camera Kit](../../../../wp-content/uploads/2023/06/Stealthburner_CameraKit_15172_0003-scaled.jpg)](../../../../product/stealthburner-camera-kit/index.html)
+[![StealthBurner Nozzle Camera Kit](../../../../wp-content/uploads/2023/06/Stealthburner_CameraKit_15172_0003-scaled.jpg)](../../../../product/stealthburner-camera-kit/README.md)
 
 [Quick View](#quick-view)
 
-[StealthBurner Nozzle Camera Kit](../../../../product/stealthburner-camera-kit/index.html)
+[StealthBurner Nozzle Camera Kit](../../../../product/stealthburner-camera-kit/README.md)
 
 $128.90
 
-[![LGX Bowden Interface Plug](../../../../wp-content/uploads/2021/01/LGX-bowden-interface-plug-4845-3750x2500-1-scaled.jpg)](../../../../product/lgx-bowden-interface-plug/index.html)
+[![LGX Bowden Interface Plug](../../../../wp-content/uploads/2021/01/LGX-bowden-interface-plug-4845-3750x2500-1-scaled.jpg)](../../../../product/lgx-bowden-interface-plug/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Bowden Interface Plug](../../../../product/lgx-bowden-interface-plug/index.html)
+[LGX Bowden Interface Plug](../../../../product/lgx-bowden-interface-plug/README.md)
 
 $7.00
 
-[![LGX ACE Copperhead Hotend](../../../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px-scaled.jpg)](../../../../product/lgx-ace-copperhead-hotend/index.html)
+[![LGX ACE Copperhead Hotend](../../../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px-scaled.jpg)](../../../../product/lgx-ace-copperhead-hotend/README.md)
 
 [Quick View](#quick-view)
 
-[LGX ACE Copperhead Hotend](../../../../product/lgx-ace-copperhead-hotend/index.html)
+[LGX ACE Copperhead Hotend](../../../../product/lgx-ace-copperhead-hotend/README.md)
 
 $79.00
 
 ON SALE
 
-[![LGX Lite Upgrade kit for Ender-7](../../../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-01_creality-ender-7-lgx-lite-upgrade-kit_3750x2500-1-scaled.jpg)](../../../../product/lgx-lite-upgrade-kit-for-ender-7/index.html)
+[![LGX Lite Upgrade kit for Ender-7](../../../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-01_creality-ender-7-lgx-lite-upgrade-kit_3750x2500-1-scaled.jpg)](../../../../product/lgx-lite-upgrade-kit-for-ender-7/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite Upgrade kit for Ender-7](../../../../product/lgx-lite-upgrade-kit-for-ender-7/index.html)
+[LGX Lite Upgrade kit for Ender-7](../../../../product/lgx-lite-upgrade-kit-for-ender-7/README.md)
 
 ~~$94.90~~ Original price was: $94.90.$69.00Current price is: $69.00.
 
-[![LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](../../../../wp-content/uploads/2025/06/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4__DSC0401_3750x2500-scaled.jpg)](../../../../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html)
+[![LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](../../../../wp-content/uploads/2025/06/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4__DSC0401_3750x2500-scaled.jpg)](../../../../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](../../../../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html)
+[LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](../../../../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/README.md)
 
 $139.90
 
 ON SALE
 
-[![DDX Adapter For CR-10/Ender Hotend](../../../../wp-content/uploads/2021/02/DDX-v3-5100-3750x2500-1-scaled.jpg)](../../../../product/ddx-adapter-for-cr-10-ender-hotend/index.html)
+[![DDX Adapter For CR-10/Ender Hotend](../../../../wp-content/uploads/2021/02/DDX-v3-5100-3750x2500-1-scaled.jpg)](../../../../product/ddx-adapter-for-cr-10-ender-hotend/README.md)
 
 [Quick View](#quick-view)
 
-[DDX Adapter For CR-10/Ender Hotend](../../../../product/ddx-adapter-for-cr-10-ender-hotend/index.html)
+[DDX Adapter For CR-10/Ender Hotend](../../../../product/ddx-adapter-for-cr-10-ender-hotend/README.md)
 
 ~~$9.00~~ Original price was: $9.00.$6.30Current price is: $6.30.
 
-[![LGX Stepper Motor Back Plate](../../../../wp-content/uploads/2022/10/LGX-Stepper-Motor-Back-Plate-8760-2500px-scaled.jpg)](../../../../product/lgx-stepper-motor-back-plate/index.html)
+[![LGX Stepper Motor Back Plate](../../../../wp-content/uploads/2022/10/LGX-Stepper-Motor-Back-Plate-8760-2500px-scaled.jpg)](../../../../product/lgx-stepper-motor-back-plate/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Stepper Motor Back Plate](../../../../product/lgx-stepper-motor-back-plate/index.html)
+[LGX Stepper Motor Back Plate](../../../../product/lgx-stepper-motor-back-plate/README.md)
 
 $5.90
 
-[![LGX ACE Copperhead Cold Block & Heatsink](../../../../wp-content/uploads/2022/05/LGX-ACE-Copperhead-7292-2500px-scaled.jpg)](../../../../product/lgx-ace-copperhead-cold-block-heatsink/index.html)
+[![LGX ACE Copperhead Cold Block & Heatsink](../../../../wp-content/uploads/2022/05/LGX-ACE-Copperhead-7292-2500px-scaled.jpg)](../../../../product/lgx-ace-copperhead-cold-block-heatsink/README.md)
 
 [Quick View](#quick-view)
 
-[LGX ACE Copperhead Cold Block & Heatsink](../../../../product/lgx-ace-copperhead-cold-block-heatsink/index.html)
+[LGX ACE Copperhead Cold Block & Heatsink](../../../../product/lgx-ace-copperhead-cold-block-heatsink/README.md)
 
 $29.00
 
-[![LGX ACE Mosquito 2.85 Hotend](../../../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-M-2.85_LGX-ACE-Mosquito-285-hotend_3821-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-ace-mosquito-2-85-hotend/index.html)
+[![LGX ACE Mosquito 2.85 Hotend](../../../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-M-2.85_LGX-ACE-Mosquito-285-hotend_3821-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-ace-mosquito-2-85-hotend/README.md)
 
 [Quick View](#quick-view)
 
-[LGX ACE Mosquito 2.85 Hotend](../../../../product/lgx-ace-mosquito-2-85-hotend/index.html)
+[LGX ACE Mosquito 2.85 Hotend](../../../../product/lgx-ace-mosquito-2-85-hotend/README.md)
 
 $149.00

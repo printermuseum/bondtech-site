@@ -62,14 +62,14 @@ Find below descriptions and links to Bondtech documents that will help you do th
 
 [Bondtech Extruders](#accordion-item-bondtech-extruders)
 
-[![](../../wp-content/uploads/2019/11/Bondtech-Firmware-Updates.jpg)](../firmware-updates-for-bondtech-extruders/index.html)
+[![](../../wp-content/uploads/2019/11/Bondtech-Firmware-Updates.jpg)](../firmware-updates-for-bondtech-extruders/README.md)
 
 We have a very good content where you can check all the required tweaks on firmware of 3D printers upgraded with Bondtech.
  **< Click this image to visit our Bondtech firmware page**.
 
 [Prusa 3D Printers](#accordion-item-prusa-3d-printers)
 
-[![](../../wp-content/uploads/2019/09/Prusa-Firmware-Updates.jpg)](../firmware-updates-for-prusa-i3/index.html)
+[![](../../wp-content/uploads/2019/09/Prusa-Firmware-Updates.jpg)](../firmware-updates-for-prusa-i3/README.md)
 
 We have a very good content where you can check all the latest Prusa firmware versions updated by Bondtech.
  **< Click this image to visit our Prusa firmware page**.
@@ -77,18 +77,18 @@ We have a very good content where you can check all the latest Prusa firmware ve
 After downloading the right firmware for your machine
 **click this image to visit our Prusa Firmware setup guide >**
 
-[![](../../wp-content/uploads/2019/11/Prusa-i3-MK3S-5815.jpg)](../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html)
+[![](../../wp-content/uploads/2019/11/Prusa-i3-MK3S-5815.jpg)](../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/README.md)
 
 [Creality 3D Printers](#accordion-item-creality-3d-%20printers)
 
-[![](../../wp-content/uploads/2019/11/Creality-Firmware-Updates-article.jpg)](../firmware-updates-for-creality3d/index.html)
+[![](../../wp-content/uploads/2019/11/Creality-Firmware-Updates-article.jpg)](../firmware-updates-for-creality3d/README.md)
 
 We have a very good content where you can check all the latest Creality firmware versions updated by Bondtech.
  **< Click this image to visit our Creality firmware page**.
 
 [Ultimaker 3D Printers](#accordion-item-ultimaker-3d-printers)
 
-[![](../../wp-content/uploads/2019/11/Ultimaker-Firmware-Updates-article-1.jpg)](../firmware-updates-for-ultimaker/index.html)
+[![](../../wp-content/uploads/2019/11/Ultimaker-Firmware-Updates-article-1.jpg)](../firmware-updates-for-ultimaker/README.md)
 
 We have a very good content where you can check all about Ultimaker firmware updates by Bondtech.
 
@@ -252,7 +252,7 @@ Below you can see what the manufacturers recommend you to use with the hotends w
 
 To proper install or change a nozzle in a Mosquito hotend, Slice Engineering recommends you use this 1.5Nm torque wrench.
 
-[Click here to visit product page](../../product/torque-wrench-15-nm/index.html)
+[Click here to visit product page](../../product/torque-wrench-15-nm/README.md)
 
 [E3D All Metal V6 Hotends](#accordion-item-e3d-all-metal-v6-hotends)
 
@@ -272,7 +272,7 @@ You will also need a bitholder and tool bit
 
 We created a Bondtech Customer Support platform where you can find many Step by Step Guides and other support content from which you can learn even more.
 
-[Click Here To Browse The Platform](../../support/index/index.html)
+[Click Here To Browse The Platform](../../support/index/README.md)
 
 ##### We are always open to comments, discussions, ideas and suggestions
 
@@ -284,13 +284,13 @@ We use Facebook to engage and interact with our community. Like our page and be 
 
 Subscribe to our newsletter or visit our news page regularly to know about all things Bondtech, tips and tricks, OEM integration partners, and much more.
 
-[Click Here To Check the News](../../bondtech-blog/index.html)
+[Click Here To Check the News](../../bondtech-blog/README.md)
 
 ##### Shortest Way To Get Help Is To Create A Support Ticket
 
 Although we have many available channels to interact with our customers and community, the fastest way to get support is to create a support ticket.
 
-[Click Here To Submit a Ticket](../../contact/index.html#tab_technical-support-requests)
+[Click Here To Submit a Ticket](../../contact/README.md#tab_technical-support-requests)
 
 #### More Knowledge Base Tips and Tricks.
 
@@ -300,7 +300,7 @@ Although we have many available channels to interact with our customers and comm
 
 Click the image to visit the page.
 
-[![](../../wp-content/uploads/2019/11/Ninjaflex-On-Prusa-I3-article-1.jpg)](../bondtech-how-to-ninjaflex-on-prusa-i3/index.html)
+[![](../../wp-content/uploads/2019/11/Ninjaflex-On-Prusa-I3-article-1.jpg)](../bondtech-how-to-ninjaflex-on-prusa-i3/README.md)
 
 ##### Tweaking Prusa i3 With Bondtech Mosquito Upgrade To Use Ninjaflex
 
@@ -308,7 +308,7 @@ Click the image to visit the page.
 
 [Troubleshooting](#accordion-item-troubleshooting)
 
-[![](../../wp-content/uploads/2019/11/trouble_shooting_top_layer.jpg)](../../customer-service/troubleshooting/index.html#tab_extrusion)
+[![](../../wp-content/uploads/2019/11/trouble_shooting_top_layer.jpg)](../../customer-service/troubleshooting/README.md#tab_extrusion)
 
 ##### Troubleshooting extrusion issues
 
@@ -316,7 +316,7 @@ Here you can find some solutions for extrusion and extruders related issues.
 
 Click the image to visit the page.
 
-[![](../../wp-content/uploads/2019/11/PreemptiveStrike-0331-1200px.jpg)](../../customer-service/troubleshooting/index.html#tab_stepper-motors)
+[![](../../wp-content/uploads/2019/11/PreemptiveStrike-0331-1200px.jpg)](../../customer-service/troubleshooting/README.md#tab_stepper-motors)
 
 ##### Troubleshooting stepper motor issues
 
@@ -324,7 +324,7 @@ Here you can find some solutions for stepper motors related issues.
 
 Click the image to visit the page.
 
-[![](../../wp-content/uploads/2019/11/images.jpg)](../../customer-service/troubleshooting/index.html#tab_bowden-tube)
+[![](../../wp-content/uploads/2019/11/images.jpg)](../../customer-service/troubleshooting/README.md#tab_bowden-tube)
 
 ##### Troubleshooting bowden tube issues
 
@@ -332,7 +332,7 @@ Here you can find some solutions for bowden tube related issues.
 
 Click the image to visit the page.
 
-[![](../../wp-content/uploads/2019/11/FSmGRhHXmZYENut5.png)](../../customer-service/troubleshooting/index.html#tab_hotends)
+[![](../../wp-content/uploads/2019/11/FSmGRhHXmZYENut5.png)](../../customer-service/troubleshooting/README.md#tab_hotends)
 
 ##### Troubleshooting hot end issues
 
@@ -340,7 +340,7 @@ Here you can find some solutions for hotend related issues.
 
 Click the image to visit the page.
 
-[![](../../wp-content/uploads/2020/06/grindingfilament.jpg)](../../customer-service/troubleshooting/index.html#tab_filament)
+[![](../../wp-content/uploads/2020/06/grindingfilament.jpg)](../../customer-service/troubleshooting/README.md#tab_filament)
 
 ##### Troubleshooting filament issues
 

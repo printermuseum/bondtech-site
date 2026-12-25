@@ -17,9 +17,9 @@
 
 EAN13: 7350011414277
 SKU: UPG01CRL41427
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX for Creality](../../product-category/upgrade-kits/lgx/lgx-for-creality/index.html), [LGX SK](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/index.html), [Ender-3 S1](../../product-category/upgrade-kits/creality3d/ender-3-s1/index.html), [Ender-3 S1 Pro](../../product-category/upgrade-kits/creality3d/ender-3-s1-pro/index.html), [CR-10 Smart Pro](../../product-category/upgrade-kits/creality3d/cr-10-smart-pro/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [Extruder](../../product-tag/extruder/index.html), [LGX SK](../../product-tag/lgx-sk/index.html), [short filament path hotend](../../product-tag/short-filament-path-hotend/index.html), [Sprite](../../product-tag/sprite/index.html), [Sprite Pro](../../product-tag/sprite-pro/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [LGX for Creality](../../product-category/upgrade-kits/lgx/lgx-for-creality/README.md), [LGX SK](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/README.md), [Ender-3 S1](../../product-category/upgrade-kits/creality3d/ender-3-s1/README.md), [Ender-3 S1 Pro](../../product-category/upgrade-kits/creality3d/ender-3-s1-pro/README.md), [CR-10 Smart Pro](../../product-category/upgrade-kits/creality3d/cr-10-smart-pro/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Creality](../../product-tag/creality/README.md), [Extruder](../../product-tag/extruder/README.md), [LGX SK](../../product-tag/lgx-sk/README.md), [short filament path hotend](../../product-tag/short-filament-path-hotend/README.md), [Sprite](../../product-tag/sprite/README.md), [Sprite Pro](../../product-tag/sprite-pro/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -46,12 +46,12 @@ LGX SK Copperhead Upgrade Kit quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Copperhead Silicone Boot](../../wp-content/uploads/2022/03/Copperhead-SiliconeBooth-7190-2500px-scaled.jpg) Copperhead Silicone Boot](../copperhead-silicone-boot/index.html "Copperhead Silicone Boot")
   $9.99
@@ -482,12 +482,12 @@ Click one image below to open/download a PDF file with the step by step guide th
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Copperhead Silicone Boot](../../wp-content/uploads/2022/03/Copperhead-SiliconeBooth-7190-2500px-scaled.jpg) Copperhead Silicone Boot](../copperhead-silicone-boot/index.html "Copperhead Silicone Boot")
   $9.99

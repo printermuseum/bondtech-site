@@ -23,9 +23,9 @@
 
 EAN13: 7350011410033
 SKU: EXT01LGX41003
-Categories: [LGX Lite for Creality](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/index.html), [Voron V0](../../product-category/upgrade-kits/voron/voron-v0/index.html), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/index.html), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/index.html), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/index.html), [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html)
-Tags: [compact](../../product-tag/compact/index.html), [Extruder](../../product-tag/extruder/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [light](../../product-tag/light/index.html), [V2](../../product-tag/v2/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX Lite for Creality](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/README.md), [Voron V0](../../product-category/upgrade-kits/voron/voron-v0/README.md), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/README.md), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/README.md), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/README.md), [Extruders](../../product-category/extruders/README.md), [LGX Series](../../product-category/extruders/lgx-series/README.md)
+Tags: [compact](../../product-tag/compact/README.md), [Extruder](../../product-tag/extruder/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [light](../../product-tag/light/README.md), [V2](../../product-tag/v2/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Extruders
 
@@ -61,7 +61,7 @@ LGX Lite V2 Large Gears eXtruder quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
@@ -429,7 +429,7 @@ Click the button below to download the STEP file
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

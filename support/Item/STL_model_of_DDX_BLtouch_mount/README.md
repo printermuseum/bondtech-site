@@ -9,10 +9,10 @@
 
 STL model to 3D print a BLtouch mount to use with the DDX Direct Drive eXtruder for Creality.
 
-[Click here to download the STL model from a list.](../../../en/customer-service/faq/index.html#tab_stl-models)
+[Click here to download the STL model from a list.](../../../en/customer-service/faq/README.md#tab_stl-models)
 
 ## Guide References(1)
 
 |  |
 | --- |
-| [01. Mechanical Installation of a BL Touch levelling sensor](../../Guide/01.%20Mechanical%20Installation%20of%20a%20BL%20Touch%20levelling%20sensor/71/index.html) |
+| [01. Mechanical Installation of a BL Touch levelling sensor](../../Guide/01.%20Mechanical%20Installation%20of%20a%20BL%20Touch%20levelling%20sensor/71/README.md) |

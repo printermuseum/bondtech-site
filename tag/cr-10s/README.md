@@ -3,9 +3,9 @@
 
 # CR-10S - Bondtech
 
-[![](../../wp-content/uploads/2020/04/DDX-for-Creality.jpg)](../../2020/04/28/bondtech-ddx-for-creality/index.html)
+[![](../../wp-content/uploads/2020/04/DDX-for-Creality.jpg)](../../2020/04/28/bondtech-ddx-for-creality/README.md)
 
-##### [Bondtech DDX for Creality](../../2020/04/28/bondtech-ddx-for-creality/index.html)
+##### [Bondtech DDX for Creality](../../2020/04/28/bondtech-ddx-for-creality/README.md)
 
 Bondtech has a new upgrade kit for Creality 3D printers. The DDX is a Direct [...]
 

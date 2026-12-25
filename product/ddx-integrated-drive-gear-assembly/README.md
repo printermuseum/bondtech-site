@@ -13,9 +13,9 @@
 
 EAN13: 7350011414048
 SKU: 15119
-Categories: [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [For DDX](../../product-category/spare-parts/bondtech-spare-parts/for-ddx/index.html), [Shaft Assembly](../../product-category/spare-parts/bondtech-spare-parts/shaft-assembly/index.html)
-Tags: [assembly](../../product-tag/assembly/index.html), [BMG-HT](../../product-tag/bmg-ht/index.html), [DDX](../../product-tag/ddx/index.html), [drive gear](../../product-tag/drive-gear/index.html), [integrated](../../product-tag/integrated/index.html), [replacement part](../../product-tag/replacement-part/index.html), [Spare Part](../../product-tag/spare-part/index.html), [upgrade](../../product-tag/upgrade/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/README.md), [For DDX](../../product-category/spare-parts/bondtech-spare-parts/for-ddx/README.md), [Shaft Assembly](../../product-category/spare-parts/bondtech-spare-parts/shaft-assembly/README.md)
+Tags: [assembly](../../product-tag/assembly/README.md), [BMG-HT](../../product-tag/bmg-ht/README.md), [DDX](../../product-tag/ddx/README.md), [drive gear](../../product-tag/drive-gear/README.md), [integrated](../../product-tag/integrated/README.md), [replacement part](../../product-tag/replacement-part/README.md), [Spare Part](../../product-tag/spare-part/README.md), [upgrade](../../product-tag/upgrade/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Spare Parts
 

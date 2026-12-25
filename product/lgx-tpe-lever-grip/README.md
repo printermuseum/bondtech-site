@@ -9,9 +9,9 @@
 
 EAN13: 7350011413768
 SKU: 15093
-Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [Lever Grip](../../product-tag/lever-grip/index.html), [LGX](../../product-tag/lgx/index.html), [Spare Part](../../product-tag/spare-part/index.html), [TPE](../../product-tag/tpe/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/README.md), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/README.md)
+Tags: [Lever Grip](../../product-tag/lever-grip/README.md), [LGX](../../product-tag/lgx/README.md), [Spare Part](../../product-tag/spare-part/README.md), [TPE](../../product-tag/tpe/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

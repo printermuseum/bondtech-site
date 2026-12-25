@@ -19,9 +19,9 @@
 
 EAN13: 7350011414079
 SKU: EXT-KIT-77-V3
-Categories: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Extruders](../../product-category/extruders/index.html), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [CR-10 S4](../../product-tag/cr-10-s4/index.html), [CR-10 S5](../../product-tag/cr-10-s5/index.html), [CR-10S](../../product-tag/cr-10s/index.html), [CR-10S Pro](../../product-tag/cr-10s-pro/index.html), [Creality](../../product-tag/creality/index.html), [DDX v3](../../product-tag/ddx-v3/index.html), [direct drive](../../product-tag/direct-drive/index.html), [Ender-3](../../product-tag/ender-3/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/README.md), [Extruders](../../product-category/extruders/README.md), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [CR-10 S4](../../product-tag/cr-10-s4/README.md), [CR-10 S5](../../product-tag/cr-10-s5/README.md), [CR-10S](../../product-tag/cr-10s/README.md), [CR-10S Pro](../../product-tag/cr-10s-pro/README.md), [Creality](../../product-tag/creality/README.md), [DDX v3](../../product-tag/ddx-v3/README.md), [direct drive](../../product-tag/direct-drive/README.md), [Ender-3](../../product-tag/ender-3/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Extruders
 
@@ -40,7 +40,7 @@ Extruders
 >
 > #### **Multiple Hotends Compatibility**
 >
-> This model was created to be compatible with the original hotend of each compatible Creality model, except with the hotend in CR-10 V2/V3. Users may upgrade the hotend to [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/index.html) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/index.html). It may be used with Micro Swiss hotends if using a hotend adapter, as to use the DDX with any hotend other then stock, a specific adapter set is required.
+> This model was created to be compatible with the original hotend of each compatible Creality model, except with the hotend in CR-10 V2/V3. Users may upgrade the hotend to [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/README.md) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/README.md). It may be used with Micro Swiss hotends if using a hotend adapter, as to use the DDX with any hotend other then stock, a specific adapter set is required.
 
 #### **A DDX v3 Adapter set is required to use this product.**
 
@@ -336,7 +336,7 @@ The DDX was designed to allow space for the bed probe to be attached to the x-ca
 
 #### **Bondtech DDX Direct Drive eXtruder**
 
-This Direct Drive eXtruder from Bondtech is a high performance, high reliability 1,75mm Dual Drive extruder for Creality 3D printers, based on our very popular BMG. Bondtech’s unique Dual-Drive technology combined with either the factory hotend or for even better performance the industry leading hotends [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/index.html) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/index.html) from Slice Engineering gives you a direct drive extruder with problems free material feeding and enables the use of a wider range of materials. The housing parts are printed with PA12 (polyamide) for maximum strength and precision using industrial grade SLS technology.
+This Direct Drive eXtruder from Bondtech is a high performance, high reliability 1,75mm Dual Drive extruder for Creality 3D printers, based on our very popular BMG. Bondtech’s unique Dual-Drive technology combined with either the factory hotend or for even better performance the industry leading hotends [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/README.md) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/README.md) from Slice Engineering gives you a direct drive extruder with problems free material feeding and enables the use of a wider range of materials. The housing parts are printed with PA12 (polyamide) for maximum strength and precision using industrial grade SLS technology.
 
 #### **Make your 3D printer even better**
 
@@ -460,7 +460,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 #### **\*1** Using **DDX v3** on Ender-5 Plus
 
-On the Ender-5 Plus, the DDX fan shroud will collide with the right hand rail if nothing is changed on the unit. To fix that problem we sell the [SLS DDX Bed Rod Holder Set for Ender-5 Plus](../../en/product/ddx-bed-rod-holder-set-ender-5-plus/index.html) and supply as alternative the STL file of the new Z-rod holder that can solve this issue. Download the file from [the list here](../../en/customer-service/faq/index.html#tab_stl-models "Z-rod holder").
+On the Ender-5 Plus, the DDX fan shroud will collide with the right hand rail if nothing is changed on the unit. To fix that problem we sell the [SLS DDX Bed Rod Holder Set for Ender-5 Plus](../../en/product/ddx-bed-rod-holder-set-ender-5-plus/README.md) and supply as alternative the STL file of the new Z-rod holder that can solve this issue. Download the file from [the list here](../../en/customer-service/faq/index.html#tab_stl-models "Z-rod holder").
 
 #### **\*2** Using **DDX v3** on CR-10 Max
 

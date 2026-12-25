@@ -11,8 +11,8 @@
 
 EAN13: 7350011411917
 SKU: 12018
-Categories: [Spare Parts](../../product-category/spare-parts/index.html), [Push-Fit Connectors](../../product-category/spare-parts/bondtech-spare-parts/push-fit-connectors/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/spare-parts/README.md), [Push-Fit Connectors](../../product-category/spare-parts/bondtech-spare-parts/push-fit-connectors/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Spare Parts
 

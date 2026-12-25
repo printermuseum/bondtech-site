@@ -15,8 +15,8 @@ ON SALE
 
 EAN13: 7350011410538
 SKU: EXT-MKB-5
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Flashforge](../../product-category/upgrade-kits/flashforge/index.html), [Creator Pro](../../product-category/upgrade-kits/flashforge/creator-pro/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Flashforge](../../product-category/upgrade-kits/flashforge/README.md), [Creator Pro](../../product-category/upgrade-kits/flashforge/creator-pro/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -333,7 +333,7 @@ This block has an 7.80 mm hole through the coldblock for the factory default hea
 
 ---
 
-## [– Installation guide –](../../support/c/Flashforge/index.html)
+## [– Installation guide –](../../support/c/Flashforge/README.md)
 
 ---
 

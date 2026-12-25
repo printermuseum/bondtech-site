@@ -15,9 +15,9 @@
 
 EAN13: 7350011415182
 SKU: 15133
-Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [CR-6](../../product-category/upgrade-kits/creality3d/cr-6/index.html), [CR-10 Smart](../../product-category/upgrade-kits/creality3d/cr-10-smart/index.html), [Accessories](../../product-category/accessories/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [CR-10 Smart](../../product-tag/cr-10-smart/index.html), [CR-6 Max](../../product-tag/cr-6-max/index.html), [CR-6 SE](../../product-tag/cr-6-se/index.html), [hotend mount](../../product-tag/hotend-mount/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [LGX Lite Arrow](../../product-tag/lgx-lite-arrow/index.html), [Mosquito](../../product-tag/mosquito/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/README.md), [CR-6](../../product-category/upgrade-kits/creality3d/cr-6/README.md), [CR-10 Smart](../../product-category/upgrade-kits/creality3d/cr-10-smart/README.md), [Accessories](../../product-category/accessories/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [CR-10 Smart](../../product-tag/cr-10-smart/README.md), [CR-6 Max](../../product-tag/cr-6-max/README.md), [CR-6 SE](../../product-tag/cr-6-se/README.md), [hotend mount](../../product-tag/hotend-mount/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [LGX Lite Arrow](../../product-tag/lgx-lite-arrow/README.md), [Mosquito](../../product-tag/mosquito/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

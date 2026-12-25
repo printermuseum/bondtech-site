@@ -3,23 +3,11 @@
 
 # About Bondtech, The Dual Drive Extruder Manufacturer
 
-[Bondtech](../../index.html)
+[Bondtech](../../HOME.md)
 
 /
 
-[Home](../../index.html)
-
-/
-
-**About Bondtech**
-
-# About Bondtech, The Dual Drive Extruder Manufacturer
-
-[Bondtech](../../index.html)
-
-/
-
-[Home](../../index.html)
+[Home](../../HOME.md)
 
 /
 
@@ -27,11 +15,23 @@
 
 # About Bondtech, The Dual Drive Extruder Manufacturer
 
-[Bondtech](../../index.html)
+[Bondtech](../../HOME.md)
 
 /
 
-[Home](../../index.html)
+[Home](../../HOME.md)
+
+/
+
+**About Bondtech**
+
+# About Bondtech, The Dual Drive Extruder Manufacturer
+
+[Bondtech](../../HOME.md)
+
+/
+
+[Home](../../HOME.md)
 
 /
 

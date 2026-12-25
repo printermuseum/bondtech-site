@@ -16,7 +16,7 @@ Use it with soft, semi-flexible, flexible, rigid and abrasive 1.75 or 2.85 mater
 
 [![](../../../wp-content/uploads/2023/08/LGX_PRO_0094.jpg)
 
-LGX PRO eXtruder close-up.](../../../product/lgx-pro-large-gears-extruder/index.html)
+LGX PRO eXtruder close-up.](../../../product/lgx-pro-large-gears-extruder/README.md)
 
 [Quick Start Guide LGX PRO/2.85](../../../downloads/QuickStartGuides/Bondtech-EXT-LGX-PRO-Quick-Start-Guide.pdf)
 
@@ -90,7 +90,7 @@ It ruggedizes the unit extending its application fields and lifetime.
 
 [![](../../../wp-content/uploads/2023/08/LGX_PRO_0079.jpg)
 
-The interior full steel drive train of the LGX PRO eXtruder.](../../../product/lgx-pro-large-gears-extruder/index.html)
+The interior full steel drive train of the LGX PRO eXtruder.](../../../product/lgx-pro-large-gears-extruder/README.md)
 
 ![](../../../wp-content/uploads/2023/08/LGX_PRO_Detail_0001.jpg)
 
@@ -122,25 +122,25 @@ Another component to upgrade the **LGX** eXtruder that comes as standard on both
 
 The metal interface plug supports higher torsion torque and allows longer industrial hotends like the Mosquito Magnum+ and Prime to be used.
 
-[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX PRO Large Gears eXtruder](../../../product/lgx-pro-large-gears-extruder/index.html)
+[LGX PRO Large Gears eXtruder](../../../product/lgx-pro-large-gears-extruder/README.md)
 
 $149.90
 
-[![LGX PRO 2.85 Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX-PRO.jpg)](../../../product/lgx-pro-285-large-gears-extruder/index.html)
+[![LGX PRO 2.85 Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX-PRO.jpg)](../../../product/lgx-pro-285-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX PRO 2.85 Large Gears eXtruder](../../../product/lgx-pro-285-large-gears-extruder/index.html)
+[LGX PRO 2.85 Large Gears eXtruder](../../../product/lgx-pro-285-large-gears-extruder/README.md)
 
 $149.90
 
 [![](../../../wp-content/uploads/2023/09/LGX_PRO_Detail_0002_PostProcessed.jpg)
 
-LGX PRO vs LGX : Side by side comparison](../../../product/lgx-pro-large-gears-extruder/index.html)
+LGX PRO vs LGX : Side by side comparison](../../../product/lgx-pro-large-gears-extruder/README.md)
 
 On the 22nd April 2022, 7 elements of the Bondtech Team participated on the Tough Viking Obstacle race at Gothenburg’s Slottsskogen park. Top row (left to right) : Jonathan, Joel, Elin (team captain), Frida (former colleague), and Hugo. Bottom row (left to right): Hugo and Andreas.
 
@@ -190,7 +190,7 @@ We were excited to follow MirageC printing experience with our newly created Mai
 
 MirageC, the enthusiastic and generous creator of the HextrudORT, collaborated with us to create this **BMG Reverse Set for HextrudORT** and **BMG Reverse Integrated Drive Gear Assembly** we launch today, to address the runouts of the primary drive gear held by a set screw on the main shaft assembly.
 
-[![](../../../wp-content/uploads/2023/02/Reverse_BMG_Set_for_HextrudORT_EXT-KIT-94_0412.jpg)](../../../product/bmg-reverse-set-for-hextrudort/index.html)
+[![](../../../wp-content/uploads/2023/02/Reverse_BMG_Set_for_HextrudORT_EXT-KIT-94_0412.jpg)](../../../product/bmg-reverse-set-for-hextrudort/README.md)
 
 PHOTO : BMG Reverse Set for HextrudORT, that includes the new BMG Reverse Integrated Drive Gear Asembly.
 
@@ -210,11 +210,11 @@ This assembly replaces the following previous drive train items:
 
 #### Find the related products below:
 
-[![BMG Reverse Set for HextrudORT](../../../wp-content/uploads/2023/02/Reverse_BMG_Set_for_HextrudORT_EXT-KIT-94_0407B-scaled.jpg)](../../../product/bmg-reverse-set-for-hextrudort/index.html)
+[![BMG Reverse Set for HextrudORT](../../../wp-content/uploads/2023/02/Reverse_BMG_Set_for_HextrudORT_EXT-KIT-94_0407B-scaled.jpg)](../../../product/bmg-reverse-set-for-hextrudort/README.md)
 
 [Quick View](#quick-view)
 
-[BMG Reverse Set for HextrudORT](../../../product/bmg-reverse-set-for-hextrudort/index.html)
+[BMG Reverse Set for HextrudORT](../../../product/bmg-reverse-set-for-hextrudort/README.md)
 
 $34.90
 
@@ -388,17 +388,17 @@ Awards ceremony will be held at the beginning of June.
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal MK8 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT BiMetal MK8 Coated Nozzle](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
   $39.90
 
-  [Select options](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+  [Select options](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal VOL Coated Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal VOL Coated Nozzle](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
   $44.90
 
-  [Select options](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+  [Select options](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ##### Want to know more?
@@ -419,11 +419,11 @@ Find this Torque Wrench on our shop here >>>>
 
 > To use a more affordable torque wrench, and even safer option, continue reading the article.
 
-[![Torque Wrench 1,5 Nm](../../../wp-content/uploads/2019/05/Torquewrench_1.jpg)](../../../product/torque-wrench-15-nm/index.html)
+[![Torque Wrench 1,5 Nm](../../../wp-content/uploads/2019/05/Torquewrench_1.jpg)](../../../product/torque-wrench-15-nm/README.md)
 
 [Quick View](#quick-view)
 
-[Torque Wrench 1,5 Nm](../../../product/torque-wrench-15-nm/index.html)
+[Torque Wrench 1,5 Nm](../../../product/torque-wrench-15-nm/README.md)
 
 $29.99
 
@@ -490,11 +490,11 @@ We encourage everyone to take advantage of this offer and create the best 3D pri
 
 **Happy tightening!**
 
-[![Torque Wrench Handle for Bondtech CHT BiMetal Nozzles](../../../wp-content/uploads/2023/02/Torque_Wrench_for_BiMetal_Nozzles_15161_9805-scaled.jpg)](../../../product/torque-wrench-handle-for-bimetal-cht-nozzles/index.html)
+[![Torque Wrench Handle for Bondtech CHT BiMetal Nozzles](../../../wp-content/uploads/2023/02/Torque_Wrench_for_BiMetal_Nozzles_15161_9805-scaled.jpg)](../../../product/torque-wrench-handle-for-bimetal-cht-nozzles/README.md)
 
 [Quick View](#quick-view)
 
-[Torque Wrench Handle for Bondtech CHT BiMetal Nozzles](../../../product/torque-wrench-handle-for-bimetal-cht-nozzles/index.html)
+[Torque Wrench Handle for Bondtech CHT BiMetal Nozzles](../../../product/torque-wrench-handle-for-bimetal-cht-nozzles/README.md)
 
 $14.90
 
@@ -712,51 +712,51 @@ Download this g-code file to 3D print the parts above with the LGX Lite on a dir
 
 You can add to cart and order below, multiple original components of the Bondtech LGX Lite Arrow for Creality system, including the Arrow for Creality elements with plastic parts made of PA12 with SLS 3D printing.
 
-[![LGX Lite Arrow for Creality](../../../wp-content/uploads/2022/05/LGX_Lite_Arrow_For_Creality_EXT-KIT-90_9822-scaled.jpg)](../../../product/lgx-lite-arrow-for-creality/index.html)
+[![LGX Lite Arrow for Creality](../../../wp-content/uploads/2022/05/LGX_Lite_Arrow_For_Creality_EXT-KIT-90_9822-scaled.jpg)](../../../product/lgx-lite-arrow-for-creality/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite Arrow for Creality](../../../product/lgx-lite-arrow-for-creality/index.html)
+[LGX Lite Arrow for Creality](../../../product/lgx-lite-arrow-for-creality/README.md)
 
 $59.90
 
-[![Arrow Hotend Upgrade Adapter Set](../../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1-scaled.jpg)](../../../product/arrow-hotend-upgrade-adapter-set/index.html)
+[![Arrow Hotend Upgrade Adapter Set](../../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1-scaled.jpg)](../../../product/arrow-hotend-upgrade-adapter-set/README.md)
 
 [Quick View](#quick-view)
 
-[Arrow Hotend Upgrade Adapter Set](../../../product/arrow-hotend-upgrade-adapter-set/index.html)
+[Arrow Hotend Upgrade Adapter Set](../../../product/arrow-hotend-upgrade-adapter-set/README.md)
 
 $29.90
 
-[![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg)](../../../product/copperhead-for-ddx-lgx/index.html)
+[![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg)](../../../product/copperhead-for-ddx-lgx/README.md)
 
 [Quick View](#quick-view)
 
-[Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../../product/copperhead-for-ddx-lgx/index.html)
+[Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../../product/copperhead-for-ddx-lgx/README.md)
 
 $99.97
 
-[![Mosquito hotend](../../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg)](../../../product/mosquito-hotend/index.html)
+[![Mosquito hotend](../../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg)](../../../product/mosquito-hotend/README.md)
 
 [Quick View](#quick-view)
 
-[Mosquito hotend](../../../product/mosquito-hotend/index.html)
+[Mosquito hotend](../../../product/mosquito-hotend/README.md)
 
 $149.99
 
-[![Mosquito Magnum Hotend](../../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg)](../../../product/mosquito-magnum-hotend/index.html)
+[![Mosquito Magnum Hotend](../../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg)](../../../product/mosquito-magnum-hotend/README.md)
 
 [Quick View](#quick-view)
 
-[Mosquito Magnum Hotend](../../../product/mosquito-magnum-hotend/index.html)
+[Mosquito Magnum Hotend](../../../product/mosquito-magnum-hotend/README.md)
 
 $174.99
 
-[![Mosquito Magnum+ Air-cooled 1.75mm](../../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0502-scaled.jpg)](../../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
+[![Mosquito Magnum+ Air-cooled 1.75mm](../../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0502-scaled.jpg)](../../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/README.md)
 
 [Quick View](#quick-view)
 
-[Mosquito Magnum+ Air-cooled 1.75mm](../../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
+[Mosquito Magnum+ Air-cooled 1.75mm](../../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/README.md)
 
 From: $289.99
 
@@ -1148,12 +1148,12 @@ The **MK10** standard features the following MA1A2×B×C D dimensions : **M7×1�
 Bondtech CHT ® RepRap
 Nickel Coated Brass
 
-[![](../../../wp-content/uploads/2021/09/Bondstech-CHT-RepRap-6713-2500px.jpg)](../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html)
+[![](../../../wp-content/uploads/2021/09/Bondstech-CHT-RepRap-6713-2500px.jpg)](../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/README.md)
 
 Bondtech CHT ® MK8
 Nickel Coated Brass
 
-[![](../../../wp-content/uploads/2021/10/Bondstech-CHT-MK8-6715-2500px.jpg)](../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html)
+[![](../../../wp-content/uploads/2021/10/Bondstech-CHT-MK8-6715-2500px.jpg)](../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/README.md)
 
 #### Consider using Bondtech CHT ®
 
@@ -1176,81 +1176,81 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ON SALE
 
-[![Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75](../../../wp-content/uploads/2023/10/bondtech_600-C-MK8-175-T_coated-brass-mk8-nozzles-4-pack_3750x2500-scaled.jpg)](../../../product/bondtech-coated-brass-mk8-nozzle-4-pack-1-75/index.html)
+[![Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75](../../../wp-content/uploads/2023/10/bondtech_600-C-MK8-175-T_coated-brass-mk8-nozzles-4-pack_3750x2500-scaled.jpg)](../../../product/bondtech-coated-brass-mk8-nozzle-4-pack-1-75/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75](../../../product/bondtech-coated-brass-mk8-nozzle-4-pack-1-75/index.html)
+[Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75](../../../product/bondtech-coated-brass-mk8-nozzle-4-pack-1-75/README.md)
 
 ~~$59.97~~ Original price was: $59.97.$50.97Current price is: $50.97.
 
-[![Bondtech CHT ® VOL Coated Brass Nozzle](../../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® VOL Coated Brass Nozzle](../../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-volcano-coated-brass-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-volcano-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT ® VOL Coated Brass Nozzle](../../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[Bondtech CHT ® VOL Coated Brass Nozzle](../../../product/bondtech-cht-volcano-coated-brass-nozzle/README.md)
 
 $24.90
 
-[![Bondtech CHT BiMetal MK8 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal MK8 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT BiMetal MK8 Coated Nozzle](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[Bondtech CHT BiMetal MK8 Coated Nozzle](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
 
 $39.90
 
 ON SALE
 
-[![Bondtech Brass MK8 Nozzle 4 Pack 1.75](../../../wp-content/uploads/2020/04/bondtech_600-B-MK8-175-T_brass-mk8-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-brass-mk8-nozzle-4-pack-1-75/index.html)
+[![Bondtech Brass MK8 Nozzle 4 Pack 1.75](../../../wp-content/uploads/2020/04/bondtech_600-B-MK8-175-T_brass-mk8-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-brass-mk8-nozzle-4-pack-1-75/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech Brass MK8 Nozzle 4 Pack 1.75](../../../product/bondtech-brass-mk8-nozzle-4-pack-1-75/index.html)
+[Bondtech Brass MK8 Nozzle 4 Pack 1.75](../../../product/bondtech-brass-mk8-nozzle-4-pack-1-75/README.md)
 
 ~~$35.96~~ Original price was: $35.96.$30.57Current price is: $30.57.
 
-[![Bondtech CHT BiMetal VOL Coated Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal VOL Coated Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT BiMetal VOL Coated Nozzle](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[Bondtech CHT BiMetal VOL Coated Nozzle](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/README.md)
 
 $44.90
 
 ON SALE
 
-[![Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/index.html)
+[![Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/index.html)
+[Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/README.md)
 
 ~~$179.60~~ Original price was: $179.60.$161.64Current price is: $161.64.
 
 ON SALE
 
-[![Bondtech Brass Nozzle PRO Nozzle 4 Pack 1.75](../../../wp-content/uploads/2023/10/bondtech_600-B-PRO-175-T_brass-pro-nozzles-4-pack_3750x2500-scaled.jpg)](../../../product/bondtech-brass-nozzle-pro-nozzle-4-pack-1-75/index.html)
+[![Bondtech Brass Nozzle PRO Nozzle 4 Pack 1.75](../../../wp-content/uploads/2023/10/bondtech_600-B-PRO-175-T_brass-pro-nozzles-4-pack_3750x2500-scaled.jpg)](../../../product/bondtech-brass-nozzle-pro-nozzle-4-pack-1-75/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech Brass Nozzle PRO Nozzle 4 Pack 1.75](../../../product/bondtech-brass-nozzle-pro-nozzle-4-pack-1-75/index.html)
+[Bondtech Brass Nozzle PRO Nozzle 4 Pack 1.75](../../../product/bondtech-brass-nozzle-pro-nozzle-4-pack-1-75/README.md)
 
 ~~$35.96~~ Original price was: $35.96.$30.57Current price is: $30.57.
 
-[![Bondtech Brass Nozzle M6×0.75×5×13 1.75](../../../wp-content/uploads/2020/04/bondtech_600-B-PRO-175-T_brass-pro-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
+[![Bondtech Brass Nozzle M6×0.75×5×13 1.75](../../../wp-content/uploads/2020/04/bondtech_600-B-PRO-175-T_brass-pro-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/README.md)
 
-[**+**](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
+[**+**](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech Brass Nozzle M6×0.75×5×13 1.75](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
+[Bondtech Brass Nozzle M6×0.75×5×13 1.75](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/README.md)
 
 $8.99
 

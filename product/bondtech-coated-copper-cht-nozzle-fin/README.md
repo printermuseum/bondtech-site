@@ -9,9 +9,9 @@
 
 EAN13: 2345678901234
 SKU: 600-C-CHT-FIN
-Categories: [Bambu Lab](../../product-category/upgrade-kits/bambu-lab/index.html), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/index.html), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/index.html), [X1](../../product-category/upgrade-kits/bambu-lab/x1/index.html), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/index.html), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/index.html), [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
-Tags: [Bambu Lab](../../product-tag/bambu-lab/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Bondtech CHT](../../product-tag/bondtech-cht/index.html), [coated](../../product-tag/coated/index.html), [Copper](../../product-tag/copper/index.html), [FIN](../../product-tag/fin/index.html), [Nickel](../../product-tag/nickel/index.html), [P1P](../../product-tag/p1p/index.html), [P1S](../../product-tag/p1s/index.html), [X1](../../product-tag/x1/index.html), [X1C](../../product-tag/x1c/index.html), [X1E](../../product-tag/x1e/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Bambu Lab](../../product-category/upgrade-kits/bambu-lab/README.md), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/README.md), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/README.md), [X1](../../product-category/upgrade-kits/bambu-lab/x1/README.md), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/README.md), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/README.md), [Nozzles](../../product-category/nozzles/README.md), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/README.md), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/README.md), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/README.md)
+Tags: [Bambu Lab](../../product-tag/bambu-lab/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Bondtech CHT](../../product-tag/bondtech-cht/README.md), [coated](../../product-tag/coated/README.md), [Copper](../../product-tag/copper/README.md), [FIN](../../product-tag/fin/README.md), [Nickel](../../product-tag/nickel/README.md), [P1P](../../product-tag/p1p/README.md), [P1S](../../product-tag/p1s/README.md), [X1](../../product-tag/x1/README.md), [X1C](../../product-tag/x1c/README.md), [X1E](../../product-tag/x1e/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Nozzles
 
@@ -47,12 +47,12 @@ Bondtech Coated Copper CHT Nozzle FIN quantity
 * [![Mako Hotend for Bambu Lab](../../wp-content/uploads/2024/07/Mako-Hotend-No-Fan-1-scaled.jpg) Mako Hotend for Bambu Lab](../mako-hotend-for-bambu-lab/index.html "Mako Hotend for Bambu Lab")
   From: $129.99
 
-  [Select options](../mako-hotend-for-bambu-lab/index.html)
+  [Select options](../mako-hotend-for-bambu-lab/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
@@ -385,7 +385,7 @@ These Bondtech CHT FIN nozzles fit the Mako hotend when used on the following Ba
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
@@ -394,7 +394,7 @@ These Bondtech CHT FIN nozzles fit the Mako hotend when used on the following Ba
 * [![Mako Hotend for Bambu Lab](../../wp-content/uploads/2024/07/Mako-Hotend-No-Fan-1-scaled.jpg) Mako Hotend for Bambu Lab](../mako-hotend-for-bambu-lab/index.html "Mako Hotend for Bambu Lab")
   From: $129.99
 
-  [Select options](../mako-hotend-for-bambu-lab/index.html)
+  [Select options](../mako-hotend-for-bambu-lab/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99

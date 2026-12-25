@@ -15,9 +15,9 @@
 
 EAN13: 7350011415922
 SKU: 15321
-Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [CR-10 Smart](../../product-category/upgrade-kits/creality3d/cr-10-smart/index.html), [Accessories](../../product-category/accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [CR-10 Smart](../../product-tag/cr-10-smart/index.html), [Creality](../../product-tag/creality/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Legacy Store](../../product-category/on-sale/legacy-store/README.md), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/README.md), [CR-10 Smart](../../product-category/upgrade-kits/creality3d/cr-10-smart/README.md), [Accessories](../../product-category/accessories/README.md), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [CR-10 Smart](../../product-tag/cr-10-smart/README.md), [Creality](../../product-tag/creality/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -49,12 +49,12 @@ LGX Lite Perch Set For Creality CR-10 Smart quantity
 * [![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -347,12 +347,12 @@ LGX Lite Perch Set For Creality CR-10 Smart quantity
 * [![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

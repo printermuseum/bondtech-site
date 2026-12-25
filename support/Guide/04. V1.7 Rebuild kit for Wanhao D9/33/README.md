@@ -27,7 +27,7 @@ Flags
 
 0
 
-* [Bondtech > Wanhao](../../../c/Wanhao/index.html)
+* [Bondtech > Wanhao](../../../c/Wanhao/README.md)
 
 ## Introduction
 
@@ -50,19 +50,19 @@ If you want to use a BLTouch you can download and print an STL file (under Parts
 
 ### Tools
 
-* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/index.html)
+* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/README.md)
 
-  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
-  [View](../../../Item/M2.5_Hex_Key/index.html)
+  [View](../../../Item/M2.5_Hex_Key/README.md)
 
 ### Parts
 
-* [![](../../../pictures/mvmiVKGWyU6Pnrep.jpg)](../../../Item/Wanhao_D9_BLTouch_Adapter/index.html)
+* [![](../../../pictures/mvmiVKGWyU6Pnrep.jpg)](../../../Item/Wanhao_D9_BLTouch_Adapter/README.md)
 
-  [Wanhao D9 BLTouch Adapter STL](../../../Item/Wanhao_D9_BLTouch_Adapter/index.html)
+  [Wanhao D9 BLTouch Adapter STL](../../../Item/Wanhao_D9_BLTouch_Adapter/README.md)
 
-  [View](../../../Item/Wanhao_D9_BLTouch_Adapter/index.html)
+  [View](../../../Item/Wanhao_D9_BLTouch_Adapter/README.md)
 
 ## Featured Document
 

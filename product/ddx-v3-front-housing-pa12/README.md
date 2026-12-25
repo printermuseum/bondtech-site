@@ -13,9 +13,9 @@
 
 EAN13: 7350011414161
 SKU: 10079-1-V3-T
-Categories: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html), [For DDX](../../product-category/spare-parts/bondtech-spare-parts/for-ddx/index.html)
-Tags: [compatible](../../product-tag/compatible/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [Direct Drive eXtruder](../../product-tag/direct-drive-extruder/index.html), [hotend](../../product-tag/hotend/index.html), [Micro Swiss](../../product-tag/micro-swiss/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/README.md), [For DDX](../../product-category/spare-parts/bondtech-spare-parts/for-ddx/README.md)
+Tags: [compatible](../../product-tag/compatible/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [Direct Drive eXtruder](../../product-tag/direct-drive-extruder/README.md), [hotend](../../product-tag/hotend/README.md), [Micro Swiss](../../product-tag/micro-swiss/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

@@ -19,9 +19,9 @@
 
 EAN13: 600-C-CHT-VOL-175
 SKU: 600-C-CHT-VOL-175
-Categories: [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
-Tags: [Anycubic](../../product-tag/anycubic/index.html), [Artillery](../../product-tag/artillery/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Bondtech CHT](../../product-tag/bondtech-cht/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [FLSUN](../../product-tag/flsun/index.html), [genius pro](../../product-tag/genius-pro/index.html), [kobra](../../product-tag/kobra/index.html), [kobra max](../../product-tag/kobra-max/index.html), [Nickel](../../product-tag/nickel/index.html), [nozzle](../../product-tag/nozzle/index.html), [Sidewinder X1](../../product-tag/sidewinder-x1/index.html), [sidewinder x2](../../product-tag/sidewinder-x2/index.html), [Super Racer](../../product-tag/super-racer/index.html), [Volcano](../../product-tag/volcano/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Nozzles](../../product-category/nozzles/README.md), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/README.md), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/README.md), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/README.md)
+Tags: [Anycubic](../../product-tag/anycubic/README.md), [Artillery](../../product-tag/artillery/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Bondtech CHT](../../product-tag/bondtech-cht/README.md), [brass](../../product-tag/brass/README.md), [coated](../../product-tag/coated/README.md), [FLSUN](../../product-tag/flsun/README.md), [genius pro](../../product-tag/genius-pro/README.md), [kobra](../../product-tag/kobra/README.md), [kobra max](../../product-tag/kobra-max/README.md), [Nickel](../../product-tag/nickel/README.md), [nozzle](../../product-tag/nozzle/README.md), [Sidewinder X1](../../product-tag/sidewinder-x1/README.md), [sidewinder x2](../../product-tag/sidewinder-x2/README.md), [Super Racer](../../product-tag/super-racer/README.md), [Volcano](../../product-tag/volcano/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Nozzles
 
@@ -64,7 +64,7 @@ Bondtech CHT ® VOL Coated Brass Nozzle quantity
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -356,7 +356,7 @@ Nozzles for 3D printers made of metal with at least **one or a multitude of hole
 
 "Increasing Melt Capacity With 3 Nozzle Features"
 
-#### [Click here](../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/index.html) to know more about the Bondtech CHT ® nozzles.
+#### [Click here](../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/README.md) to know more about the Bondtech CHT ® nozzles.
 
 #### Advantages of the Bondtech CHT ® technology:
 
@@ -536,7 +536,7 @@ add:north recommended temperature for HT-PLA: 200 - 230 °C
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

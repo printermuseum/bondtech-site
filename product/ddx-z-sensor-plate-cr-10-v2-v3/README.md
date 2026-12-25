@@ -11,9 +11,9 @@
 
 EAN13: 7350011414253
 SKU: 10079-80
-Category: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
-Tags: [CR-10 v2](../../product-tag/cr-10-v2/index.html), [CR-10 v3](../../product-tag/cr-10-v3/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [DDX v2](../../product-tag/ddx-v2/index.html), [DDX v3](../../product-tag/ddx-v3/index.html), [DirectDriveeXtruder](../../product-tag/directdriveextruder/index.html), [fan shroud](../../product-tag/fan-shroud/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/README.md)
+Tags: [CR-10 v2](../../product-tag/cr-10-v2/README.md), [CR-10 v3](../../product-tag/cr-10-v3/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [DDX v2](../../product-tag/ddx-v2/README.md), [DDX v3](../../product-tag/ddx-v3/README.md), [DirectDriveeXtruder](../../product-tag/directdriveextruder/README.md), [fan shroud](../../product-tag/fan-shroud/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

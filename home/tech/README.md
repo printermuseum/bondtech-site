@@ -9,7 +9,7 @@
 
 Experience the forefront of filament 3D printing innovation. Our leading-edge technologies solve challenges and optimize 3D printer usage. Elevate your capabilities and unleash your creativity with our widely adopted solutions.
 
-[![](../../wp-content/uploads/2024/03/imgi_43_INDX_Timeline_v06-1.webp)](induction-dynamic-extruder-automatic-tool-changer/index.html)
+[![](../../wp-content/uploads/2024/03/imgi_43_INDX_Timeline_v06-1.webp)](induction-dynamic-extruder-automatic-tool-changer/README.md)
 
 ![](../../wp-content/uploads/2025/05/timeline-bullet-200px.png)
 
@@ -18,34 +18,34 @@ March
 
 **INDX automatic tool-changer system brings simplicity, cost effectiveness and more flexibility than ever.**
 
-[Read more about it](induction-dynamic-extruder-automatic-tool-changer/index.html)
+[Read more about it](induction-dynamic-extruder-automatic-tool-changer/README.md)
 
 April
 **2022**
 
 **Full Steel Drive Train expands LGX & LGX Lite's application limits.**
 
-[Read more about it](full-steel-drive-train/index.html)
+[Read more about it](full-steel-drive-train/README.md)
 
 ![](../../wp-content/uploads/2025/05/timeline-bullet-200px-mirrored.png)
 
-[![](../../wp-content/uploads/2025/05/imgi_49_2022.08_Steel-Drive-Train_15147_03_Composite_v02.png)](full-steel-drive-train/index.html)
+[![](../../wp-content/uploads/2025/05/imgi_49_2022.08_Steel-Drive-Train_15147_03_Composite_v02.png)](full-steel-drive-train/README.md)
 
 April
 **2022**
 
 **Full Steel Drive Train expands LGX & LGX Lite's application limits.**
 
-[Read more about it](full-steel-drive-train/index.html)
+[Read more about it](full-steel-drive-train/README.md)
 
 April
 **2022**
 
 **Full Steel Drive Train expands LGX & LGX Lite's application limits.**
 
-[Read more about it](full-steel-drive-train/index.html)
+[Read more about it](full-steel-drive-train/README.md)
 
-[![](../../wp-content/uploads/2024/03/imgi_50_2021.09_CHT-Nozzle_600-A_01_Composite_8bit-1.png)](bondtech-cht-bimetal/index.html)
+[![](../../wp-content/uploads/2024/03/imgi_50_2021.09_CHT-Nozzle_600-A_01_Composite_8bit-1.png)](bondtech-cht-bimetal/README.md)
 
 ![](../../wp-content/uploads/2025/05/timeline-bullet-200px.png)
 
@@ -54,20 +54,20 @@ March
 
 **New nozzle design with Copper and Steel speeds up printing with abrasive materials.**
 
-[Read more about it](bondtech-cht-bimetal/index.html)
+[Read more about it](bondtech-cht-bimetal/README.md)
 
 December
 **2021**
 
 **Compressed LGX achieves record weight & size to filament grip ratio.**
 
-[Read more about it](lgx-lite/index.html)
+[Read more about it](lgx-lite/README.md)
 
 ![](../../wp-content/uploads/2025/05/timeline-bullet-200px-mirrored.png)
 
-[![](../../wp-content/uploads/2025/05/imgi_55_2021.12_EXT-LGX-LITE_02_Composite_8bit.png)](lgx-lite/index.html)
+[![](../../wp-content/uploads/2025/05/imgi_55_2021.12_EXT-LGX-LITE_02_Composite_8bit.png)](lgx-lite/README.md)
 
-[![](../../wp-content/uploads/2024/03/imgi_56_2022.03_CHT-Nozzle_600-C_01_Composite_8bit.png)](bondtech-cht/index.html)
+[![](../../wp-content/uploads/2024/03/imgi_56_2022.03_CHT-Nozzle_600-C_01_Composite_8bit.png)](bondtech-cht/README.md)
 
 ![](../../wp-content/uploads/2025/05/timeline-bullet-200px.png)
 
@@ -76,20 +76,20 @@ September
 
 **Bondtech reinvents high flow nozzles with novel CHT design to boost hotend's capacity.**
 
-[Read more about it](bondtech-cht/index.html)
+[Read more about it](bondtech-cht/README.md)
 
 February
 **2021**
 
 **LGX short filament path design speeds-up printing with flexibles.**
 
-[Read more about it](shortcut-toolheads/index.html)
+[Read more about it](shortcut-toolheads/README.md)
 
 ![](../../wp-content/uploads/2025/05/timeline-bullet-200px-mirrored.png)
 
-[![](../../wp-content/uploads/2024/03/imgi_61_2021.02_EXT-LGX-PH_04_Composite_8bit-310x400-1.png)](shortcut-toolheads/index.html)
+[![](../../wp-content/uploads/2024/03/imgi_61_2021.02_EXT-LGX-PH_04_Composite_8bit-310x400-1.png)](shortcut-toolheads/README.md)
 
-[![](../../wp-content/uploads/2025/05/imgi_65_2021.01_Dual_Drive_Gears_01_Composite_8bit.png)](dual-drive-technology-gen3/index.html)
+[![](../../wp-content/uploads/2025/05/imgi_65_2021.01_Dual_Drive_Gears_01_Composite_8bit.png)](dual-drive-technology-gen3/README.md)
 
 ![](../../wp-content/uploads/2025/05/timeline-bullet-200px.png)
 
@@ -98,20 +98,20 @@ January
 
 **Large Gears Dual Drive Technology achieves maximum filament grip.**
 
-[Read more about it](dual-drive-technology-gen3/index.html)
+[Read more about it](dual-drive-technology-gen3/README.md)
 
 May
 **2020**
 
 **DDX IDGA improves print surface quality on 17 different Creality models.**
 
-[Read more about it](integrated-drive-gear-assembly/index.html)
+[Read more about it](integrated-drive-gear-assembly/README.md)
 
 ![](../../wp-content/uploads/2025/05/timeline-bullet-200px-mirrored.png)
 
-[![](../../wp-content/uploads/2024/03/imgi_67_2020.05_DDX_IDGA_15119_02_Composite_8bit-400x323-1.png)](integrated-drive-gear-assembly/index.html)
+[![](../../wp-content/uploads/2024/03/imgi_67_2020.05_DDX_IDGA_15119_02_Composite_8bit-400x323-1.png)](integrated-drive-gear-assembly/README.md)
 
-[![](../../wp-content/uploads/2024/03/imgi_69_2019.09_EXT-LGX-PH_PreTensionLever_02_Composite_v02_8bit-400x667-1.png)](pre-tension-lever/index.html)
+[![](../../wp-content/uploads/2024/03/imgi_69_2019.09_EXT-LGX-PH_PreTensionLever_02_Composite_v02_8bit-400x667-1.png)](pre-tension-lever/README.md)
 
 ![](../../wp-content/uploads/2025/05/timeline-bullet-200px.png)
 
@@ -120,20 +120,20 @@ September
 
 **Pre-tension presets lever simplifies 3D printing repeatability.**
 
-[Read more about it](pre-tension-lever/index.html)
+[Read more about it](pre-tension-lever/README.md)
 
 March
 **2017**
 
 **Dual Drive Technology becomes miniaturized.**
 
-[Read more about it](dual-drive-technology-gen2/index.html)
+[Read more about it](dual-drive-technology-gen2/README.md)
 
 ![](../../wp-content/uploads/2025/05/timeline-bullet-200px-mirrored.png)
 
-[![](../../wp-content/uploads/2024/03/2017.03_Drivegear-1.75-5.0_02_Composite_8bit.webp)](dual-drive-technology-gen2/index.html)
+[![](../../wp-content/uploads/2024/03/2017.03_Drivegear-1.75-5.0_02_Composite_8bit.webp)](dual-drive-technology-gen2/README.md)
 
-[![](../../wp-content/uploads/2024/03/2016.04_QR-Hinge_Composite_v04_8bit.webp)](quick-release/index.html)
+[![](../../wp-content/uploads/2024/03/2016.04_QR-Hinge_Composite_v04_8bit.webp)](quick-release/README.md)
 
 ![](../../wp-content/uploads/2025/05/timeline-bullet-200px.png)
 
@@ -142,36 +142,36 @@ April
 
 **Filament pre-tension fine tunning becomes easy with Bondtech Quick Release design.**
 
-[Read more about it](quick-release/index.html)
+[Read more about it](quick-release/README.md)
 
 February
 **2015**
 
 **Dual Drive Technology solves filament feeding.**
 
-[Read more about it](dual-drive-technology/index.html)
+[Read more about it](dual-drive-technology/README.md)
 
 ![](../../wp-content/uploads/2025/05/timeline-bullet-200px-mirrored.png)
 
-[![](../../wp-content/uploads/2025/05/imgi_79_2015.02_DriveGear3.0-8_04_Composite_8bit.png)](dual-drive-technology/index.html)
+[![](../../wp-content/uploads/2025/05/imgi_79_2015.02_DriveGear3.0-8_04_Composite_8bit.png)](dual-drive-technology/README.md)
 
 **As problem solvers, the bug of innovation will always drive us and push us forward**
 
 Be the first to know. Follow our news. Our newsletter allows you to set your content preferences.
 **Take just enough time to be up to date on all things Bondtech.**
 
-[Subscribe to our newsletter](../bondtech-blog/sign-up-to-bondtech-newsletter/index.html)
+[Subscribe to our newsletter](../bondtech-blog/sign-up-to-bondtech-newsletter/README.md)
 
 **As problem solvers the bug of innovation will always drive us and push us forward**
 
 Be the first to know. Follow our news. Our newsletter allows you to set your content preferences.
 **Take just enough time to be up to date on all things Bondtech.**
 
-[Subscribe to our newsletter](../bondtech-blog/sign-up-to-bondtech-newsletter/index.html)
+[Subscribe to our newsletter](../bondtech-blog/sign-up-to-bondtech-newsletter/README.md)
 
 **As problem solvers the bug of innovation will always drive us and push us forward**
 
 Be the first to know. Follow our news. Our newsletter allows you to set your content preferences.
 **Take just enough time to be up to date on all things Bondtech.**
 
-[Subscribe to our newsletter](../bondtech-blog/sign-up-to-bondtech-newsletter/index.html)
+[Subscribe to our newsletter](../bondtech-blog/sign-up-to-bondtech-newsletter/README.md)

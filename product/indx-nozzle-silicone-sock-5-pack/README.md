@@ -13,8 +13,8 @@
 
 EAN13: 7350011418473
 SKU: SPR01PRT41847
-Categories: [INDX](../../product-category/indx/index.html), [Spare Parts](../../product-category/indx/spare-parts-indx/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [INDX](../../product-category/indx/README.md), [Spare Parts](../../product-category/indx/spare-parts-indx/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # INDX Nozzle Silicone Sock – 5 Pack
 

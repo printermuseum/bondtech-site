@@ -25,9 +25,9 @@
 
 EAN13: 7350011414123
 SKU: EXT-KIT-77-01-V3
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Creality3D](../../product-category/upgrade-kits/creality3d/index.html), [Direct Drive eXtruder](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/index.html), [DDX Phase 1](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/index.html), [Ender-3](../../product-category/upgrade-kits/creality3d/ender-3/index.html), [Ender-3 Pro](../../product-category/upgrade-kits/creality3d/ender-3-pro/index.html), [Ender-3 V2](../../product-category/upgrade-kits/creality3d/ender-3-v2/index.html), [Ender-5](../../product-category/upgrade-kits/creality3d/ender-5/index.html), [Ender-5 Pro](../../product-category/upgrade-kits/creality3d/ender-5-pro/index.html), [Ender-5 Plus](../../product-category/upgrade-kits/creality3d/ender-5-plus/index.html), [Ender-6](../../product-category/upgrade-kits/creality3d/ender-6/index.html), [CR-10](../../product-category/upgrade-kits/creality3d/cr-10/index.html), [CR-10S](../../product-category/upgrade-kits/creality3d/cr-10s/index.html), [CR-10 S4](../../product-category/upgrade-kits/creality3d/cr-10-s4/index.html), [CR-10 S5](../../product-category/upgrade-kits/creality3d/cr-10-s5/index.html), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [CR-10](../../product-tag/cr-10/index.html), [CR-10 S4](../../product-tag/cr-10-s4/index.html), [CR-10 S5](../../product-tag/cr-10-s5/index.html), [CR-10S](../../product-tag/cr-10s/index.html), [Creality](../../product-tag/creality/index.html), [DDX v3](../../product-tag/ddx-v3/index.html), [direct drive](../../product-tag/direct-drive/index.html), [Ender-3](../../product-tag/ender-3/index.html), [Ender-3 Pro](../../product-tag/ender-3-pro/index.html), [Ender-5](../../product-tag/ender-5/index.html), [Ender-5 Plus](../../product-tag/ender-5-plus/index.html), [Ender-5 Pro](../../product-tag/ender-5-pro/index.html), [Ender-6](../../product-tag/ender-6/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Creality3D](../../product-category/upgrade-kits/creality3d/README.md), [Direct Drive eXtruder](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/README.md), [DDX Phase 1](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/README.md), [Ender-3](../../product-category/upgrade-kits/creality3d/ender-3/README.md), [Ender-3 Pro](../../product-category/upgrade-kits/creality3d/ender-3-pro/README.md), [Ender-3 V2](../../product-category/upgrade-kits/creality3d/ender-3-v2/README.md), [Ender-5](../../product-category/upgrade-kits/creality3d/ender-5/README.md), [Ender-5 Pro](../../product-category/upgrade-kits/creality3d/ender-5-pro/README.md), [Ender-5 Plus](../../product-category/upgrade-kits/creality3d/ender-5-plus/README.md), [Ender-6](../../product-category/upgrade-kits/creality3d/ender-6/README.md), [CR-10](../../product-category/upgrade-kits/creality3d/cr-10/README.md), [CR-10S](../../product-category/upgrade-kits/creality3d/cr-10s/README.md), [CR-10 S4](../../product-category/upgrade-kits/creality3d/cr-10-s4/README.md), [CR-10 S5](../../product-category/upgrade-kits/creality3d/cr-10-s5/README.md), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [CR-10](../../product-tag/cr-10/README.md), [CR-10 S4](../../product-tag/cr-10-s4/README.md), [CR-10 S5](../../product-tag/cr-10-s5/README.md), [CR-10S](../../product-tag/cr-10s/README.md), [Creality](../../product-tag/creality/README.md), [DDX v3](../../product-tag/ddx-v3/README.md), [direct drive](../../product-tag/direct-drive/README.md), [Ender-3](../../product-tag/ender-3/README.md), [Ender-3 Pro](../../product-tag/ender-3-pro/README.md), [Ender-5](../../product-tag/ender-5/README.md), [Ender-5 Plus](../../product-tag/ender-5-plus/README.md), [Ender-5 Pro](../../product-tag/ender-5-pro/README.md), [Ender-6](../../product-tag/ender-6/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -335,8 +335,8 @@ Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA quantity
 
 ### Product Includes:
 
-> * [Bondtech DDX v3 For Creality](../bondtech-ddx-v3-for-creality/index.html)
-> * [DDX v3 Adapter Set For Creality Ender/CR-10](../ddx-v3-adapter-set-for-creality-ender-cr-10/index.html)
+> * [Bondtech DDX v3 For Creality](../bondtech-ddx-v3-for-creality/README.md)
+> * [DDX v3 Adapter Set For Creality Ender/CR-10](../ddx-v3-adapter-set-for-creality-ender-cr-10/README.md)
 
 ### The DDX v3 is much easier to install
 
@@ -352,7 +352,7 @@ The DDX was designed to allow space for the bed probe to be attached to the x-ca
 
 #### **Bondtech DDX Direct Drive eXtruder**
 
-This Direct Drive eXtruder from Bondtech is a high performance, high reliability 1,75mm Dual Drive extruder for Creality 3D printers, based on our very popular BMG. Bondtech’s unique Dual-Drive technology combined with either the factory hotend or for even better performance the industry leading hotends [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/index.html) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/index.html) from Slice Engineering, gives you a direct drive extruder with trouble free material feeding and enables the use of a wider range of materials. The housing parts are printed with PA12 (polyamide) for maximum strength and precision using industrial grade SLS technology.
+This Direct Drive eXtruder from Bondtech is a high performance, high reliability 1,75mm Dual Drive extruder for Creality 3D printers, based on our very popular BMG. Bondtech’s unique Dual-Drive technology combined with either the factory hotend or for even better performance the industry leading hotends [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/README.md) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/README.md) from Slice Engineering, gives you a direct drive extruder with trouble free material feeding and enables the use of a wider range of materials. The housing parts are printed with PA12 (polyamide) for maximum strength and precision using industrial grade SLS technology.
 
 #### **Make your 3D printer even better**
 
@@ -485,7 +485,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### **\*1** Using DDX on Ender-5 Plus
 
-On the Ender-5 Plus, the DDX fan shroud will collide with the right hand rail – especially when using a longer hotend like the Mosquito or Copperhead – if nothing is changed on the unit. To fix that problem we sell the [SLS DDX Bed Rod Holder Set for Ender-5 Plus](../../en/product/ddx-bed-rod-holder-set-ender-5-plus/index.html) and supply as alternative the STL file of the new Z-rod holder that can solve this issue. Download the file from [the list here](../../en/customer-service/faq/index.html#tab_stl-models "Z-rod holder").
+On the Ender-5 Plus, the DDX fan shroud will collide with the right hand rail – especially when using a longer hotend like the Mosquito or Copperhead – if nothing is changed on the unit. To fix that problem we sell the [SLS DDX Bed Rod Holder Set for Ender-5 Plus](../../en/product/ddx-bed-rod-holder-set-ender-5-plus/README.md) and supply as alternative the STL file of the new Z-rod holder that can solve this issue. Download the file from [the list here](../../en/customer-service/faq/index.html#tab_stl-models "Z-rod holder").
 
 [DDX v3 on Ender-6](#accordion-item-ddx-v3-on-ender-6)
 
@@ -504,7 +504,7 @@ To install the DDX v3 with a Copperhead or Mosquito hotend, it is required to lo
 
 You will find it here:
 
-> [DDX Bed Rod Holder Set for Ender-5 Plus](../ddx-bed-rod-holder-set-ender-5-plus/index.html)
+> [DDX Bed Rod Holder Set for Ender-5 Plus](../ddx-bed-rod-holder-set-ender-5-plus/README.md)
 
 [DDX Stepper Motor](#accordion-item-ddx-stepper-motor)
 
@@ -512,7 +512,7 @@ You will find it here:
 
 Find the stepper motor Technical Data Sheet here:
 
-> [Nema17 Pancake stepper 25mm](../nema17-pancake-stepper-25mm/index.html)
+> [Nema17 Pancake stepper 25mm](../nema17-pancake-stepper-25mm/README.md)
 
 [The 4 PHases of DDX](#accordion-item-the-4-phases-of-ddx)
 

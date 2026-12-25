@@ -9,7 +9,7 @@
 
 This is the NinjaFlex on Prusa challenge.
 
-[![](../../wp-content/uploads/2019/10/AppliedProduct-6609-600x800.jpg)](../../product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html)
+[![](../../wp-content/uploads/2019/10/AppliedProduct-6609-600x800.jpg)](../../product/prusa-i3-mk3s-mosquito-extruder-upgrade/README.md)
 
 Printing with flexible materials is not always a straight path. Variables and settings will change depending on complexity of the part, speed, material, etc. Be aware that changes in a single parameter can affect multiple features. Here we’ll show you some guidelines on how to 3D print with Ninjaflex (85A).
 

@@ -13,9 +13,9 @@
 
 EAN13: 7350011415632
 SKU: EXT-LGX-LITE
-Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/index.html), [Spare Parts](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/index.html), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/index.html), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/index.html), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/index.html), [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/README.md), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/README.md), [Spare Parts](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/README.md), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/README.md), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/README.md), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/README.md), [Extruders](../../product-category/extruders/README.md), [LGX Series](../../product-category/extruders/lgx-series/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Extruders
 
@@ -40,7 +40,7 @@ Out of stock
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Lite Front Plate Cubes](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px-scaled.jpg) LGX Lite Front Plate Cubes](../lgx-lite-front-plate-cubes/index.html "LGX Lite Front Plate Cubes")
   ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.
@@ -526,7 +526,7 @@ Different 3D printer mainboards use different stepper motor drivers. Each type o
 
 You can learn how to adjust the Vref by watching the video or by following this guide as example:
 
-* [Current adjustment on Creality units](../../support/Guide/06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/index.html)
+* [Current adjustment on Creality units](../../support/Guide/06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/README.md)
 
 ![](../../wp-content/uploads/2021/07/SettingCurrentStepperDriverWithMultimeter.jpg)
 
@@ -577,7 +577,7 @@ Marlin also uses a similar command. M906 E*nnn* sets the current on TMC drivers.
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

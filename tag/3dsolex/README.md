@@ -3,9 +3,9 @@
 
 # 3Dsolex - Bondtech
 
-[![](../../wp-content/uploads/2020/01/Bondtech-and-3Dsolex-Alliance.jpg)](../../2020/01/23/bondtech-and-3dsolex-strategic-cooperation-and-integration/index.html)
+[![](../../wp-content/uploads/2020/01/Bondtech-and-3Dsolex-Alliance.jpg)](../../2020/01/23/bondtech-and-3dsolex-strategic-cooperation-and-integration/README.md)
 
-##### [Bondtech and 3D Solex strategic cooperation and integration](../../2020/01/23/bondtech-and-3dsolex-strategic-cooperation-and-integration/index.html)
+##### [Bondtech and 3D Solex strategic cooperation and integration](../../2020/01/23/bondtech-and-3dsolex-strategic-cooperation-and-integration/README.md)
 
 Bondtech (Sweden) and 3DSolex (Norway) signed agreement for strategic co-operation and future integration that enables [...]
 

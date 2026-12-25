@@ -21,9 +21,9 @@
 
 EAN13: 7350011416707
 SKU: 15171
-Categories: [Accessory Kits](../../product-category/upgrade-kits/voron/voron-v24/accessory-kits-voron-v24/index.html), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-switchwire/accessory-kits-voron-switchwire/index.html), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-trident/accessory-kits-voron-trident/index.html)
-Tags: [LGX Lite](../../product-tag/lgx-lite/index.html), [StealthBurner](../../product-tag/stealthburner/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [Voron 2.4](../../product-tag/voron-2-4/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessory Kits](../../product-category/upgrade-kits/voron/voron-v24/accessory-kits-voron-v24/README.md), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-switchwire/accessory-kits-voron-switchwire/README.md), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-trident/accessory-kits-voron-trident/README.md)
+Tags: [LGX Lite](../../product-tag/lgx-lite/README.md), [StealthBurner](../../product-tag/stealthburner/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md), [Voron 2.4](../../product-tag/voron-2-4/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -61,22 +61,22 @@ StealthBurner EBB36 Kit quantity
 * [![Bondtech Housing Set StealthBurner 5015](../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_EXT-KIT-97-01_2460-scaled.jpg) Bondtech Housing Set StealthBurner 5015](../lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner 5015")
   $169.90
 
-  [Select options](../lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
+  [Select options](../lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Housing Set StealthBurner CPAP](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_EXT-KIT-97-03_2469-scaled.jpg) Bondtech Housing Set StealthBurner CPAP](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner CPAP")
   $169.90
 
-  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html)
+  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Housing Set StealthBurner 5015 PLUS](../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_PLUS_EXT-KIT-97-02_2475-scaled.jpg) Bondtech Housing Set StealthBurner 5015 PLUS](../lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html "Bondtech Housing Set StealthBurner 5015 PLUS")
   $169.90
 
-  [Select options](../lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)
+  [Select options](../lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Housing Set StealthBurner CPAP PLUS](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_PLUS_EXT-KIT-97-04_2478-scaled.jpg) Bondtech Housing Set StealthBurner CPAP PLUS](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html "Bondtech Housing Set StealthBurner CPAP PLUS")
   $169.90
 
-  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html)
+  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -389,22 +389,22 @@ Click each image below to open/download a PDF file with the step by step guide.
 * [![Bondtech Housing Set StealthBurner 5015 PLUS](../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_PLUS_EXT-KIT-97-02_2475-scaled.jpg) Bondtech Housing Set StealthBurner 5015 PLUS](../lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html "Bondtech Housing Set StealthBurner 5015 PLUS")
   $169.90
 
-  [Select options](../lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)
+  [Select options](../lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Housing Set StealthBurner CPAP PLUS](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_PLUS_EXT-KIT-97-04_2478-scaled.jpg) Bondtech Housing Set StealthBurner CPAP PLUS](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html "Bondtech Housing Set StealthBurner CPAP PLUS")
   $169.90
 
-  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html)
+  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Housing Set StealthBurner CPAP](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_EXT-KIT-97-03_2469-scaled.jpg) Bondtech Housing Set StealthBurner CPAP](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner CPAP")
   $169.90
 
-  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html)
+  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Housing Set StealthBurner 5015](../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_EXT-KIT-97-01_2460-scaled.jpg) Bondtech Housing Set StealthBurner 5015](../lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner 5015")
   $169.90
 
-  [Select options](../lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
+  [Select options](../lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

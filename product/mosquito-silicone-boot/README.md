@@ -17,8 +17,8 @@
 
 EAN13: 0850005423409
 SKU: 14296
-Categories: [Mosquito Elements](../../product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Mosquito Elements](../../product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 

@@ -3,9 +3,9 @@
 
 # webshop - Bondtech
 
-[![Top of Home Page view](../../wp-content/uploads/2019/09/BondtechNewWebsite-1.jpg)](../../2019/09/10/surfing-is-much-faster-here-now/index.html)
+[![Top of Home Page view](../../wp-content/uploads/2019/09/BondtechNewWebsite-1.jpg)](../../2019/09/10/surfing-is-much-faster-here-now/README.md)
 
-##### [Surfing is much faster here now!](../../2019/09/10/surfing-is-much-faster-here-now/index.html)
+##### [Surfing is much faster here now!](../../2019/09/10/surfing-is-much-faster-here-now/README.md)
 
 Bondtech presents our 3rd Generation website: fresh style; better coding; faster page loading; more reliability; [...]
 

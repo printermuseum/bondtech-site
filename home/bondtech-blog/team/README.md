@@ -3,7 +3,7 @@
 
 # Bondtech Technology Blog - Team
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
@@ -11,7 +11,7 @@
 
 # Bondtech Technology Blog - Team
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
@@ -19,7 +19,7 @@
 
 # Bondtech Technology Blog - Team
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
@@ -27,29 +27,29 @@
 
 # Bondtech Technology Blog - Team
 
-[All](../index.html)
+[All](../README.md)
 
-[Events](../events/index.html)
+[Events](../events/README.md)
 
-[Learn](../learn/index.html)
+[Learn](../learn/README.md)
 
-[News](../news/index.html)
+[News](../news/README.md)
 
-[Team](index.html)
+[Team](README.md)
 
-[Products](../products/index.html)
+[Products](../products/README.md)
 
-[Sharing](../sharing/index.html)
+[Sharing](../sharing/README.md)
 
-[Stories](../stories/index.html)
+[Stories](../stories/README.md)
 
 Search for:
 
-[![](../../../wp-content/uploads/2023/04/342480046_1383840642417410_319849662870951901_n.png)](../../../2023/04/24/bondtech-team-does-tough-viking-gothenburg/index.html)
+[![](../../../wp-content/uploads/2023/04/342480046_1383840642417410_319849662870951901_n.png)](../../../2023/04/24/bondtech-team-does-tough-viking-gothenburg/README.md)
 
 OUR TEAM
 
-##### [Bondtech Team Does Tough Viking Gothenburg](../../../2023/04/24/bondtech-team-does-tough-viking-gothenburg/index.html)
+##### [Bondtech Team Does Tough Viking Gothenburg](../../../2023/04/24/bondtech-team-does-tough-viking-gothenburg/README.md)
 
 April 24, 2023
 

@@ -15,9 +15,9 @@ ON SALE
 
 EAN13: 7350011416455
 SKU: 14081
-Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Accessories](../../product-category/accessories/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html)
-Tag: [85444993](../../product-tag/85444993/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/README.md), [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md), [Accessories](../../product-category/accessories/README.md), [Cables](../../product-category/accessories/bondtech-accessories/cables/README.md)
+Tag: [85444993](../../product-tag/85444993/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -28,7 +28,7 @@ Accessories
 
 700 mm, JST XHP-6 6-pin connector to PC2510 4-pin connector.
 
-This cable is by default wired for our [40 mm Geared Nema17](../nema17-geared-stepper/index.html) motor, please make sure that it follows the schematics for your application.
+This cable is by default wired for our [40 mm Geared Nema17](../nema17-geared-stepper/README.md) motor, please make sure that it follows the schematics for your application.
 
 Specified wiring of this cable can be found down below.
 

@@ -30,25 +30,25 @@ Flags
 
 0
 
-* [Ender-5](../../../c/Ender-5/index.html)
+* [Ender-5](../../../c/Ender-5/README.md)
 
 ## Introduction
 
 This Guide relates to the following Bondtech Direct Drive upgrade kit and Adapter Set:
 
-[DDX Direct Drive eXtruder for Creality](../../../../en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/index.html)
+[DDX Direct Drive eXtruder for Creality](../../../../en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/README.md)
 
 [DDX Adapter Set For Creality Ender-3 / CR-10](https://www.bondtech.se/en/product/sls-ddx-adapter-set-for-creality-ender-3-cr-10/)
 
 Know more about the DDX here:
 
-[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/index.html)
+[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/README.md)
 
 This guide can also be used to install a DDX on a Ender-5 Pro and Ender-5 Plus.
 
 The actions in this guide should be performed only after the ones from the following guide:
 
-[01. Stripping Down Your Creality Ender-5](../../01.%20Stripping%20Down%20Your%20Creality%20Ender-5/74/index.html)
+[01. Stripping Down Your Creality Ender-5](../../01.%20Stripping%20Down%20Your%20Creality%20Ender-5/74/README.md)
 
 **The Capricorn Cutting Fixture you must print before stripping down your 3D printer.**
 
@@ -56,12 +56,12 @@ And the following:
 
 ### Tools
 
-* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
-* [3.0mm Hex Key](../../../Item/M3.0_Hex_Key/index.html)
-* [Cutting Pliers](../../../Item/Cutting_Pliers/index.html)
-* [Hobby Knife](../../../Item/Hobby_Knife/index.html)
+* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
+* [3.0mm Hex Key](../../../Item/M3.0_Hex_Key/README.md)
+* [Cutting Pliers](../../../Item/Cutting_Pliers/README.md)
+* [Hobby Knife](../../../Item/Hobby_Knife/README.md)
 
 ### Parts
 
@@ -92,7 +92,7 @@ No parts specified.
   * SLS Fan Holder
   * SLS Fan Shroud
   * **Do not continue if you haven't 3D printed the:**
-  * [Fixture to cut the Capricorn tube](../../../../en/customer-service/faq/index.html#tab_stl-models)
+  * [Fixture to cut the Capricorn tube](../../../../en/customer-service/faq/README.md#tab_stl-models)
   * You will also need the washers and the M2 screws holding the part cooling fan from the Ender-5 strip.
   * Remaining elements come with the DDX: mounting screws, Capricorn tube.
 - ## [**Step 4** Install Hotend Adapter](#s969)
@@ -654,7 +654,7 @@ No parts specified.
 
   * **Due to the fact that the DDX uses a 3:1 gearing ratio and includes a stepper motor that is rated to run at 0.7A, nearly half of the current stock Creality stepper motors run at, we recommend to lower the Vref of the driver serving the extruder motor.**
   * The following guide will help you with the task:
-  * [06. Stepper Current Adjustment On CR-10S](../../06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/index.html)
+  * [06. Stepper Current Adjustment On CR-10S](../../06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/README.md)
 - ## [**Step 48** 2 Steps Before You Are Ready To Print](#s965)
 
   ![2 STEPS UNTIL YOU ARE READY 2 PRINT](../../../pictures/KmLOVuMGkho3oTS5.jpg)
@@ -662,14 +662,14 @@ No parts specified.
   * 2 STEPS UNTIL YOU ARE READY 2 PRINT
   * **Perform a bed leveling.**
   * **After completing this guide you should move on to the following guide:**
-  * [00. Changing Machine Settings](../../00.%20Changing%20Machine%20Settings/70/index.html)
+  * [00. Changing Machine Settings](../../00.%20Changing%20Machine%20Settings/70/README.md)
 
 Almost done!
 
 1. Perform a bed levelling.
-2. [Change The Machine Settings](../../00.%20Changing%20Machine%20Settings/70/index.html) using Cura.
+2. [Change The Machine Settings](../../00.%20Changing%20Machine%20Settings/70/README.md) using Cura.
 
 Conclusion
 
 1. Perform a bed levelling.
-2. [Change The Machine Settings](../../00.%20Changing%20Machine%20Settings/70/index.html) using Cura.
+2. [Change The Machine Settings](../../00.%20Changing%20Machine%20Settings/70/README.md) using Cura.

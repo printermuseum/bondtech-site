@@ -19,9 +19,9 @@
 
 EAN13: 7350011417865
 SKU: ACC01PC41786
-Categories: [INDX](../../product-category/indx/index.html), [Accessories](../../product-category/indx/accessories-indx/index.html)
-Tags: [accessory](../../product-tag/accessory/index.html), [CPAP](../../product-tag/cpap/index.html), [INDX](../../product-tag/indx/index.html), [part cooling](../../product-tag/part-cooling/index.html), [set](../../product-tag/set/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [INDX](../../product-category/indx/README.md), [Accessories](../../product-category/indx/accessories-indx/README.md)
+Tags: [accessory](../../product-tag/accessory/README.md), [CPAP](../../product-tag/cpap/README.md), [INDX](../../product-tag/indx/README.md), [part cooling](../../product-tag/part-cooling/README.md), [set](../../product-tag/set/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 INDX
 
@@ -60,14 +60,14 @@ Bondtech INDX CPAP Part Cooling quantity
 * [![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
   From: $20.90
 
-  [Select options](../indx-cable-harness-short/index.html)
+  [Select options](../indx-cable-harness-short/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
   $14.90
 * [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
   $45.00
 
-  [Select options](../bondtech-indx-cht-tool/index.html)
+  [Select options](../bondtech-indx-cht-tool/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -379,7 +379,7 @@ This kit includes the two high-performance SLS printed ducts, engineered to moun
 * [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
   $45.00
 
-  [Select options](../bondtech-indx-cht-tool/index.html)
+  [Select options](../bondtech-indx-cht-tool/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![INDX MGN-12 X-Carriage](../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
   $9.90
@@ -392,7 +392,7 @@ This kit includes the two high-performance SLS printed ducts, engineered to moun
 * [![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
   From: $20.90
 
-  [Select options](../indx-cable-harness-short/index.html)
+  [Select options](../indx-cable-harness-short/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

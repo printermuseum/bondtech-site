@@ -15,9 +15,9 @@
 
 EAN13: 7350011411399
 SKU: 10079-51-T
-Categories: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [DDX Adapter](../../product-tag/ddx-adapter/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [SLS](../../product-tag/sls/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/README.md), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [DDX Adapter](../../product-tag/ddx-adapter/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Mosquito Magnum](../../product-tag/mosquito-magnum/README.md), [SLS](../../product-tag/sls/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -315,9 +315,9 @@ DDX Adapter Set For Mosquito quantity
 
 ### Product Includes:
 
-> * [DDX Adapter for Mosquito](../ddx-adapter-for-mosquito/index.html)
-> * [DDX Thermistor Adapter](../thermistor-adapter-3-0-mm/_/index.html)
-> * [Thermal Paste Satchet 0.5g](../thermal-paste-satchet/_/index.html)
+> * [DDX Adapter for Mosquito](../ddx-adapter-for-mosquito/README.md)
+> * [DDX Thermistor Adapter](../thermistor-adapter-3-0-mm/_/README.md)
+> * [Thermal Paste Satchet 0.5g](../thermal-paste-satchet/_/README.md)
 
 #### Upgrading the stock hotend to Mosquito on a Creality with DDX
 

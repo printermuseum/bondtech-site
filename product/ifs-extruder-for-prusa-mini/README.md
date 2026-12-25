@@ -19,9 +19,9 @@
 
 EAN13: 7350011413942
 SKU: EXT-KIT-82
-Categories: [BMG Series](../../product-category/extruders/bmg-series/index.html), [Extruders](../../product-category/extruders/index.html), [Mini](../../product-category/upgrade-kits/prusa/mini/index.html), [Prusa](../../product-category/upgrade-kits/prusa/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html)
-Tags: [1.75mm](../../product-tag/1-75mm/index.html), [BMG series](../../product-tag/bmg-series/index.html), [Bowden extruder](../../product-tag/bowden-extruder/index.html), [IFS](../../product-tag/ifs/index.html), [Internal Filament Sensor](../../product-tag/internal-filament-sensor/index.html), [Prusa Mini](../../product-tag/prusa-mini/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [BMG Series](../../product-category/extruders/bmg-series/README.md), [Extruders](../../product-category/extruders/README.md), [Mini](../../product-category/upgrade-kits/prusa/mini/README.md), [Prusa](../../product-category/upgrade-kits/prusa/README.md), [Upgrade Kits](../../product-category/upgrade-kits/README.md)
+Tags: [1.75mm](../../product-tag/1-75mm/README.md), [BMG series](../../product-tag/bmg-series/README.md), [Bowden extruder](../../product-tag/bowden-extruder/README.md), [IFS](../../product-tag/ifs/README.md), [Internal Filament Sensor](../../product-tag/internal-filament-sensor/README.md), [Prusa Mini](../../product-tag/prusa-mini/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Extruders
 
@@ -58,7 +58,7 @@ IFS Extruder for Prusa Mini(+) IDGA quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Copperhead Heat-break for Prusa Mini](../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C-scaled.jpg) Copperhead Heat-break for Prusa Mini](../copperhead-heat-break-for-prusa-mini/index.html "Copperhead Heat-break for Prusa Mini")
   $34.90
@@ -457,7 +457,7 @@ If you are upgrading from stock extruder to IFS, you must update the e-steps val
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Copperhead Heat-break for Prusa Mini](../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C-scaled.jpg) Copperhead Heat-break for Prusa Mini](../copperhead-heat-break-for-prusa-mini/index.html "Copperhead Heat-break for Prusa Mini")
   $34.90

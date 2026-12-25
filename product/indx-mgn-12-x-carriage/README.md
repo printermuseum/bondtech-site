@@ -11,9 +11,9 @@
 
 EAN13: 7350011418145
 SKU: ACC01MT41813
-Categories: [INDX](../../product-category/indx/index.html), [Accessories](../../product-category/indx/accessories-indx/index.html)
-Tags: [accessories](../../product-tag/accessories/index.html), [INDX](../../product-tag/indx/index.html), [linear rail](../../product-tag/linear-rail/index.html), [MGN-12](../../product-tag/mgn-12/index.html), [Voron](../../product-tag/voron/index.html), [X-Carriage](../../product-tag/x-carriage/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [INDX](../../product-category/indx/README.md), [Accessories](../../product-category/indx/accessories-indx/README.md)
+Tags: [accessories](../../product-tag/accessories/README.md), [INDX](../../product-tag/indx/README.md), [linear rail](../../product-tag/linear-rail/README.md), [MGN-12](../../product-tag/mgn-12/README.md), [Voron](../../product-tag/voron/README.md), [X-Carriage](../../product-tag/x-carriage/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # INDX X-Carriage MGN12H for Voron and CoreXY Toolchanging
 

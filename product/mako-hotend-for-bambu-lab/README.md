@@ -19,9 +19,9 @@
 
 EAN13: 4567890123456
 SKU: HOT02MAK
-Categories: [Bambu Lab](../../product-category/upgrade-kits/bambu-lab/index.html), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/index.html), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/index.html), [X1](../../product-category/upgrade-kits/bambu-lab/x1/index.html), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/index.html), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/index.html), [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Mako](../../product-category/hotends/slice-engineering-hotends/mako/index.html)
-Tags: [Bambu Lab](../../product-tag/bambu-lab/index.html), [hotend](../../product-tag/hotend/index.html), [Mako](../../product-tag/mako/index.html), [P1](../../product-tag/p1/index.html), [P1P](../../product-tag/p1p/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html), [upgrade](../../product-tag/upgrade/index.html), [X1](../../product-tag/x1/index.html), [X1C](../../product-tag/x1c/index.html), [X1E](../../product-tag/x1e/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Bambu Lab](../../product-category/upgrade-kits/bambu-lab/README.md), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/README.md), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/README.md), [X1](../../product-category/upgrade-kits/bambu-lab/x1/README.md), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/README.md), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/README.md), [Hotends](../../product-category/hotends/README.md), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/README.md), [Mako](../../product-category/hotends/slice-engineering-hotends/mako/README.md)
+Tags: [Bambu Lab](../../product-tag/bambu-lab/README.md), [hotend](../../product-tag/hotend/README.md), [Mako](../../product-tag/mako/README.md), [P1](../../product-tag/p1/README.md), [P1P](../../product-tag/p1p/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md), [upgrade](../../product-tag/upgrade/README.md), [X1](../../product-tag/x1/README.md), [X1C](../../product-tag/x1c/README.md), [X1E](../../product-tag/x1e/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 
@@ -58,14 +58,14 @@ Mako Hotend for Bambu Lab quantity
 * [![Bondtech Coated Copper CHT Nozzle FIN](../../wp-content/uploads/2024/10/bondtech_NOZ01CHT41462_CHT-Nozzle-FIN-Coated-Copper-04mm_4215_3750x2500-scaled.jpg) Bondtech Coated Copper CHT Nozzle FIN](../bondtech-coated-copper-cht-nozzle-fin/index.html "Bondtech Coated Copper CHT Nozzle FIN")
   $24.90
 
-  [Select options](../bondtech-coated-copper-cht-nozzle-fin/index.html)
+  [Select options](../bondtech-coated-copper-cht-nozzle-fin/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
 * [![GammaMaster® Nozzle](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](../gammamaster-nozzle/index.html "GammaMaster® Nozzle")
   $24.99
 
-  [Select options](../gammamaster-nozzle/index.html)
+  [Select options](../gammamaster-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -518,12 +518,12 @@ Included with the Mako Hotend you will find the following items:
 * [![GammaMaster® Nozzle](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](../gammamaster-nozzle/index.html "GammaMaster® Nozzle")
   $24.99
 
-  [Select options](../gammamaster-nozzle/index.html)
+  [Select options](../gammamaster-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Coated Copper CHT Nozzle FIN](../../wp-content/uploads/2024/10/bondtech_NOZ01CHT41462_CHT-Nozzle-FIN-Coated-Copper-04mm_4215_3750x2500-scaled.jpg) Bondtech Coated Copper CHT Nozzle FIN](../bondtech-coated-copper-cht-nozzle-fin/index.html "Bondtech Coated Copper CHT Nozzle FIN")
   $24.90
 
-  [Select options](../bondtech-coated-copper-cht-nozzle-fin/index.html)
+  [Select options](../bondtech-coated-copper-cht-nozzle-fin/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

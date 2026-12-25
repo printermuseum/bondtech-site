@@ -13,9 +13,9 @@
 
 EAN13: 7350011412969
 SKU: 15161
-Categories: [For Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
-Tags: [BiMetal](../../product-tag/bimetal/index.html), [Bondtech](../../product-tag/bondtech/index.html), [CHT](../../product-tag/cht/index.html), [CHT BiMetal Nozzles](../../product-tag/cht-bimetal-nozzles/index.html), [Nozzles](../../product-tag/nozzles/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [For Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/README.md), [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md)
+Tags: [BiMetal](../../product-tag/bimetal/README.md), [Bondtech](../../product-tag/bondtech/README.md), [CHT](../../product-tag/cht/README.md), [CHT BiMetal Nozzles](../../product-tag/cht-bimetal-nozzles/README.md), [Nozzles](../../product-tag/nozzles/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -42,17 +42,17 @@ Torque Wrench Handle for Bondtech CHT BiMetal Nozzles quantity
 * [![Bondtech CHT BiMetal MK8 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal VOL Coated Nozzle](../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal VOL Coated Nozzle](../bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
   $44.90
 
-  [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -339,17 +339,17 @@ Contains the following parts:
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal MK8 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal VOL Coated Nozzle](../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal VOL Coated Nozzle](../bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
   $44.90
 
-  [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

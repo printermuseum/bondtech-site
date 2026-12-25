@@ -19,9 +19,9 @@ ON SALE
 
 EAN13: 7350011415687
 SKU: ACC02CSM41568
-Category: [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [desiccant](../../product-tag/desiccant/index.html), [double pack](../../product-tag/double-pack/index.html), [filament](../../product-tag/filament/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Category: [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md)
+Tags: [desiccant](../../product-tag/desiccant/README.md), [double pack](../../product-tag/double-pack/README.md), [filament](../../product-tag/filament/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 
@@ -78,7 +78,7 @@ Filament Drying Desiccant 2-pack quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -373,7 +373,7 @@ Want to see testing to verify our Filament Drying Desiccant is as amazing as Sli
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

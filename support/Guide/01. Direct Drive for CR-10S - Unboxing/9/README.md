@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/index.html)
+* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/README.md)
 
 ## Introduction
 

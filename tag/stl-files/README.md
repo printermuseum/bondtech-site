@@ -3,9 +3,9 @@
 
 # STL files - Bondtech
 
-[![](../../wp-content/uploads/2021/02/LGX-FF-Accesssories-STL-STEP-FB.jpg)](../../2021/04/08/stl-step-models-bondtech-lgx-ff-for-prusa-accessories-set/index.html)
+[![](../../wp-content/uploads/2021/02/LGX-FF-Accesssories-STL-STEP-FB.jpg)](../../2021/04/08/stl-step-models-bondtech-lgx-ff-for-prusa-accessories-set/README.md)
 
-##### [STL & STEP Models For Download : LGX FF on Prusa](../../2021/04/08/stl-step-models-bondtech-lgx-ff-for-prusa-accessories-set/index.html)
+##### [STL & STEP Models For Download : LGX FF on Prusa](../../2021/04/08/stl-step-models-bondtech-lgx-ff-for-prusa-accessories-set/README.md)
 
 Download the STEP and STLs of the LGX FF For Prusa Accessories. Use the files [...]
 

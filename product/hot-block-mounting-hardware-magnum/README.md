@@ -13,9 +13,9 @@
 
 EAN13: 0850005423850
 SKU: 14304
-Category: [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Tags: [Hot Block](../../product-tag/hot-block/index.html), [Magnum+](../../product-tag/magnum/index.html), [mounting hardware](../../product-tag/mounting-hardware/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Category: [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/README.md)
+Tags: [Hot Block](../../product-tag/hot-block/README.md), [Magnum+](../../product-tag/magnum/README.md), [mounting hardware](../../product-tag/mounting-hardware/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Spare Parts
 

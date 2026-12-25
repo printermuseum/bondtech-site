@@ -9,8 +9,8 @@
 
 EAN13: 7350011417742
 SKU: PTFE-L
-Category: [PTFE Tube](../../product-category/accessories/bondtech-accessories/ptfe-tube/index.html)
-Tags: [bowden](../../product-tag/bowden/index.html), [bowden tube](../../product-tag/bowden-tube/index.html), [Extruder](../../product-tag/extruder/index.html), [PTFE](../../product-tag/ptfe/index.html)
+Category: [PTFE Tube](../../product-category/accessories/bondtech-accessories/ptfe-tube/README.md)
+Tags: [bowden](../../product-tag/bowden/README.md), [bowden tube](../../product-tag/bowden-tube/README.md), [Extruder](../../product-tag/extruder/README.md), [PTFE](../../product-tag/ptfe/README.md)
 
 Accessories
 
@@ -43,12 +43,12 @@ PTFE Tube (custom, 10, 40, 60, 100cm) quantity
 * [![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
@@ -367,12 +367,12 @@ PTFE Tube (custom, 10, 40, 60, 100cm) quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

@@ -9,9 +9,9 @@
 
 EAN13: 7350011412037
 SKU: DGK01BMG41203
-Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [Drivegears](../../product-category/accessories/bondtech-accessories/drivegears/index.html)
-Tags: [all-metal](../../product-tag/all-metal/index.html), [Annex Engineering](../../product-tag/annex-engineering/index.html), [BMG](../../product-tag/bmg/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Hardened Steel Drive Gears](../../product-tag/hardened-steel-drive-gears/index.html), [internals set](../../product-tag/internals-set/index.html), [RIDGA](../../product-tag/ridga/index.html), [Sherpa Mini](../../product-tag/sherpa-mini/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/README.md), [Drivegears](../../product-category/accessories/bondtech-accessories/drivegears/README.md)
+Tags: [all-metal](../../product-tag/all-metal/README.md), [Annex Engineering](../../product-tag/annex-engineering/README.md), [BMG](../../product-tag/bmg/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Hardened Steel Drive Gears](../../product-tag/hardened-steel-drive-gears/README.md), [internals set](../../product-tag/internals-set/README.md), [RIDGA](../../product-tag/ridga/README.md), [Sherpa Mini](../../product-tag/sherpa-mini/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -44,24 +44,24 @@ OEM All Metal Set for Sherpa RIDGA V2 quantity
 * [![Bondtech CHT BiMetal VOL Coated Nozzle](../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal VOL Coated Nozzle](../bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
   $44.90
 
-  [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® VOL Coated Brass Nozzle](../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® VOL Coated Brass Nozzle](../bondtech-cht-volcano-coated-brass-nozzle/index.html "Bondtech CHT ® VOL Coated Brass Nozzle")
   $24.90
 
-  [Select options](../bondtech-cht-volcano-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-volcano-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Nema14 20mm Round Stepper Motor 10T Gear](../../wp-content/uploads/2024/06/bondtech_ACC04STM41213_Nema14-20mm-Round-Stepper-Motor-10T-Gear_9618_3750x2500-scaled.jpg) Nema14 20mm Round Stepper Motor 10T Gear](../nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html "Nema14 20mm Round Stepper Motor 10T Gear")
   $24.00
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -367,24 +367,24 @@ Sherpa Mini extruder
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® VOL Coated Brass Nozzle](../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® VOL Coated Brass Nozzle](../bondtech-cht-volcano-coated-brass-nozzle/index.html "Bondtech CHT ® VOL Coated Brass Nozzle")
   $24.90
 
-  [Select options](../bondtech-cht-volcano-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-volcano-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal VOL Coated Nozzle](../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal VOL Coated Nozzle](../bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
   $44.90
 
-  [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Nema14 20mm Round Stepper Motor 10T Gear](../../wp-content/uploads/2024/06/bondtech_ACC04STM41213_Nema14-20mm-Round-Stepper-Motor-10T-Gear_9618_3750x2500-scaled.jpg) Nema14 20mm Round Stepper Motor 10T Gear](../nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html "Nema14 20mm Round Stepper Motor 10T Gear")
   $24.00
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

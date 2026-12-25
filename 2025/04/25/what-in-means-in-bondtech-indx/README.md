@@ -7,7 +7,7 @@
 
 Multi-color, multi-material, and multi-nozzle applications found the smartest solution available, and we believe it will influence the whole filament 3D printing market from now on.
 
-[Visit the INDX info page](../../../../indx-by-bondtech/index.html)
+[Visit the INDX info page](../../../../indx-by-bondtech/README.md)
 
 Two weeks ago we revealed what [**DX**](../../04/what-dx-means-in-bondtech-indx/index.html "INDX by Bondtech") in **INDX** means. The Dynamic eXtruder is reactive, it self-adjusts to filament type, volumetric flow and other printing conditions. It sets the proper filament pre-tension on its own.
 
@@ -60,7 +60,7 @@ Basicaly the wheel re-invented. Not totaly new, but never used this way either. 
 It took us that much to get here, and the path is far from ending. The **INDX** is still in a state of flux. The geometries are not frozen. Much feedback is being received from our community of makers and creators.
 
 As a proof of concept, we believe the **INDX** earned its stripes already, but work continues.
-We also need your creativity and ingenuity to implement the **INDX** the best we can. Drop on us some (good : ) ideas [here](../../../../contact/index.html#tab_other-messages-or-requests).
+We also need your creativity and ingenuity to implement the **INDX** the best we can. Drop on us some (good : ) ideas [here](../../../../contact/README.md#tab_other-messages-or-requests).
 
 Also visit our [**INDX**](../../../../indx-by-bondtech/index.html "All about the Bondtech INDX") page and talk to us about multi-material printing.
 Join our [**Discord**](https://discord.gg/YX78J235JD "Join the Bondtech Discord server") or our [**Facebook group**](https://www.facebook.com/groups/bondtech "Join the Bondtech Facebook group").
@@ -73,75 +73,75 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ## Latest Bondtech Blog Posts
 
-[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-600x400.jpg)](../../../../2026/07/29/indx-hardened-nozzles-update/index.html)
+[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-600x400.jpg)](../../../../2026/07/29/indx-hardened-nozzles-update/README.md)
 
 Bondtech INDX NEWS
 
-##### [INDX – Hardened Nozzles Update](../../../../2026/07/29/indx-hardened-nozzles-update/index.html)
+##### [INDX – Hardened Nozzles Update](../../../../2026/07/29/indx-hardened-nozzles-update/README.md)
 
 July 29, 2026
 
 Dear customers, You backed the INDX before anyone had one in their hands, and we deeply appreciate you putting your faith in our new product. [...]
 
-[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-600x300.jpg)](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
+[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-600x300.jpg)](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/README.md)
 
 NEWS
 
-##### [All Duties Included at Checkout for US Customers](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
+##### [All Duties Included at Checkout for US Customers](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/README.md)
 
 January 23, 2026
 
 A smoother shopping experience for our customers in the US We’re happy to share an update that makes shopping with us even easier. To improve [...]
 
-[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-600x335.jpg)](../../../10/08/new-currency-exchange-policy/index.html)
+[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-600x335.jpg)](../../../10/08/new-currency-exchange-policy/README.md)
 
 NEWS
 
-##### [New Currency Exchange Policy](../../../10/08/new-currency-exchange-policy/index.html)
+##### [New Currency Exchange Policy](../../../10/08/new-currency-exchange-policy/README.md)
 
 October 8, 2025
 
-[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-600x342.jpg)](../../../09/26/good-things-take-time/index.html)
+[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-600x342.jpg)](../../../09/26/good-things-take-time/README.md)
 
 Bondtech INDX
 
-##### [Good Things Take Time](../../../09/26/good-things-take-time/index.html)
+##### [Good Things Take Time](../../../09/26/good-things-take-time/README.md)
 
 September 26, 2025
 
-[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04-600x300.jpg)](../../../09/02/why-extra-costs-may-apply-to-your-order/index.html)
+[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04-600x300.jpg)](../../../09/02/why-extra-costs-may-apply-to-your-order/README.md)
 
 LEARN
 
-##### [Why Extra Costs May Apply to Your Order](../../../09/02/why-extra-costs-may-apply-to-your-order/index.html)
+##### [Why Extra Costs May Apply to Your Order](../../../09/02/why-extra-costs-may-apply-to-your-order/README.md)
 
 September 2, 2025
 
-[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-600x338.jpg)](index.html)
+[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-600x338.jpg)](README.md)
 
 Bondtech INDX LEARN NEWS
 
-##### [What IN means, in Bondtech INDX](index.html)
+##### [What IN means, in Bondtech INDX](README.md)
 
 April 25, 2025
 
 We unveil more about the Bondtech INDX. What IN means? It relates to a couple of technologies at the core of the INDX's multi-tool capacity.
 
-[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../04/what-dx-means-in-bondtech-indx/index.html)
+[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../04/what-dx-means-in-bondtech-indx/README.md)
 
 Bondtech INDX LEARN NEWS
 
-##### [What DX means, in Bondtech INDX](../../04/what-dx-means-in-bondtech-indx/index.html)
+##### [What DX means, in Bondtech INDX](../../04/what-dx-means-in-bondtech-indx/README.md)
 
 April 4, 2025
 
 Today we unveil a bit more about the Bondtech INDX. We explain what the DX means, and what is it all about.
 
-[![](../../../../wp-content/uploads/2024/03/spinningtop2-600x338.jpg)](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
+[![](../../../../wp-content/uploads/2024/03/spinningtop2-600x338.jpg)](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/README.md)
 
 LEARN
 
-##### [Beat our Design and Engineering skills – The Bondtech Ultimate 3D Printed Spinning Top Challenge!](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
+##### [Beat our Design and Engineering skills – The Bondtech Ultimate 3D Printed Spinning Top Challenge!](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/README.md)
 
 October 1, 2024
 

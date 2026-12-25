@@ -13,9 +13,9 @@
 
 EAN13: 7350011413959
 SKU: EXT-KIT-83
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Prusa](../../product-category/upgrade-kits/prusa/index.html), [Mini](../../product-category/upgrade-kits/prusa/mini/index.html)
-Tags: [1.75mm](../../product-tag/1-75mm/index.html), [BMG series](../../product-tag/bmg-series/index.html), [extruder upgrade](../../product-tag/extruder-upgrade/index.html), [IFS](../../product-tag/ifs/index.html), [Internal Filament Sensor](../../product-tag/internal-filament-sensor/index.html), [Prusa Mini](../../product-tag/prusa-mini/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Prusa](../../product-category/upgrade-kits/prusa/README.md), [Mini](../../product-category/upgrade-kits/prusa/mini/README.md)
+Tags: [1.75mm](../../product-tag/1-75mm/README.md), [BMG series](../../product-tag/bmg-series/README.md), [extruder upgrade](../../product-tag/extruder-upgrade/README.md), [IFS](../../product-tag/ifs/README.md), [Internal Filament Sensor](../../product-tag/internal-filament-sensor/README.md), [Prusa Mini](../../product-tag/prusa-mini/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -51,7 +51,7 @@ Prusa Mini Extruder Upgrade To IFS™ quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -388,7 +388,7 @@ If you are upgrading the Bondtech Extruder for Prusa Mini to IFS, you must keep 
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

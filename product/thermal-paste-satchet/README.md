@@ -9,8 +9,8 @@
 
 EAN13: 7350011411139
 SKU: 14117
-Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
-Tags: [paste](../../product-tag/paste/index.html), [thermal](../../product-tag/thermal/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md)
+Tags: [paste](../../product-tag/paste/README.md), [thermal](../../product-tag/thermal/README.md)
 
 Accessories
 

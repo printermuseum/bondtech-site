@@ -3,9 +3,9 @@
 
 # BMG-M - Bondtech
 
-[![](../../wp-content/uploads/2023/01/Lemons-and-Lemonade-white-main-gear.jpg)](../../2023/01/26/how-we-improved-our-plastic-main-gear/index.html)
+[![](../../wp-content/uploads/2023/01/Lemons-and-Lemonade-white-main-gear.jpg)](../../2023/01/26/how-we-improved-our-plastic-main-gear/README.md)
 
-##### [Turning Lemons into Lemonade](../../2023/01/26/how-we-improved-our-plastic-main-gear/index.html)
+##### [Turning Lemons into Lemonade](../../2023/01/26/how-we-improved-our-plastic-main-gear/README.md)
 
 we are thrilled to announce that we are launching an improved white Main Gear, now [...]
 
@@ -14,9 +14,9 @@ we are thrilled to announce that we are launching an improved white Main Gear, n
 26
 Jan
 
-[![](../../wp-content/uploads/2020/06/HowToChooseYourBMG-TW.jpg)](../../2020/06/12/x-ray-anatomy-of-a-bondtech-mini-geared-bmg/index.html)
+[![](../../wp-content/uploads/2020/06/HowToChooseYourBMG-TW.jpg)](../../2020/06/12/x-ray-anatomy-of-a-bondtech-mini-geared-bmg/README.md)
 
-##### [BMG, Mirrored or Standard? That is the question.](../../2020/06/12/x-ray-anatomy-of-a-bondtech-mini-geared-bmg/index.html)
+##### [BMG, Mirrored or Standard? That is the question.](../../2020/06/12/x-ray-anatomy-of-a-bondtech-mini-geared-bmg/README.md)
 
 Have you ever had doubts on what BMG to choose from? You will understand why [...]
 

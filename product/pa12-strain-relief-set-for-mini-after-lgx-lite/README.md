@@ -11,9 +11,9 @@
 
 EAN13: 7350011415878
 SKU: 15308
-Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/index.html), [Spare Parts](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/index.html), [Accessories](../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Mini After LGX Lite](../../product-tag/mini-after-lgx-lite/index.html), [Strain Relief](../../product-tag/strain-relief/index.html), [Voron](../../product-tag/voron/index.html), [Voron V0](../../product-tag/voron-v0/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Legacy Store](../../product-category/on-sale/legacy-store/README.md), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/README.md), [Spare Parts](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/README.md), [Accessories](../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [Mini After LGX Lite](../../product-tag/mini-after-lgx-lite/README.md), [Strain Relief](../../product-tag/strain-relief/README.md), [Voron](../../product-tag/voron/README.md), [Voron V0](../../product-tag/voron-v0/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

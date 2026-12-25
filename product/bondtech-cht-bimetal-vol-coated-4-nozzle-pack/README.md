@@ -19,9 +19,9 @@ ON SALE
 
 EAN13: 7350011416295
 SKU: 600-A-CHT-VOL-175-T
-Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/index.html), [Nozzles](../../product-category/nozzles/index.html), [For Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/index.html)
-Tags: [abrasive materials](../../product-tag/abrasive-materials/index.html), [Anycubic](../../product-tag/anycubic/index.html), [Artillery](../../product-tag/artillery/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Bondtech CHT](../../product-tag/bondtech-cht/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [Copper](../../product-tag/copper/index.html), [FLSUN](../../product-tag/flsun/index.html), [genius pro](../../product-tag/genius-pro/index.html), [kobra](../../product-tag/kobra/index.html), [kobra max](../../product-tag/kobra-max/index.html), [Nickel](../../product-tag/nickel/index.html), [nozzle](../../product-tag/nozzle/index.html), [Sidewinder X1](../../product-tag/sidewinder-x1/index.html), [sidewinder x2](../../product-tag/sidewinder-x2/index.html), [Super Racer](../../product-tag/super-racer/index.html), [vanadium steel](../../product-tag/vanadium-steel/index.html), [Volcano](../../product-tag/volcano/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/README.md), [Nozzles](../../product-category/nozzles/README.md), [For Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/README.md)
+Tags: [abrasive materials](../../product-tag/abrasive-materials/README.md), [Anycubic](../../product-tag/anycubic/README.md), [Artillery](../../product-tag/artillery/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Bondtech CHT](../../product-tag/bondtech-cht/README.md), [brass](../../product-tag/brass/README.md), [coated](../../product-tag/coated/README.md), [Copper](../../product-tag/copper/README.md), [FLSUN](../../product-tag/flsun/README.md), [genius pro](../../product-tag/genius-pro/README.md), [kobra](../../product-tag/kobra/README.md), [kobra max](../../product-tag/kobra-max/README.md), [Nickel](../../product-tag/nickel/README.md), [nozzle](../../product-tag/nozzle/README.md), [Sidewinder X1](../../product-tag/sidewinder-x1/README.md), [sidewinder x2](../../product-tag/sidewinder-x2/README.md), [Super Racer](../../product-tag/super-racer/README.md), [vanadium steel](../../product-tag/vanadium-steel/README.md), [Volcano](../../product-tag/volcano/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Nozzles
 
@@ -61,7 +61,7 @@ Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack quantity
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
@@ -488,7 +488,7 @@ add:north recommended temperature for HT-PLA: 200 - 230 °C
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

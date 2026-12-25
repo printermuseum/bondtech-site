@@ -9,9 +9,9 @@
 
 EAN13: 7350011412976
 SKU: 14056-T
-Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Genius](../../product-category/upgrade-kits/artillery/genius/index.html), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/index.html), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/index.html), [Upgrade to 2.85](../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/index.html), [Spare Parts](../../product-category/spare-parts/index.html)
-Tags: [24v](../../product-tag/24v/index.html), [50W](../../product-tag/50w/index.html), [Artillery](../../product-tag/artillery/index.html), [Genius](../../product-tag/genius/index.html), [heater](../../product-tag/heater/index.html), [LGX](../../product-tag/lgx/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [Sidewinder X1](../../product-tag/sidewinder-x1/index.html), [sidewinder x2](../../product-tag/sidewinder-x2/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/README.md), [Genius](../../product-category/upgrade-kits/artillery/genius/README.md), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/README.md), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/README.md), [Upgrade to 2.85](../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/README.md), [Spare Parts](../../product-category/spare-parts/README.md)
+Tags: [24v](../../product-tag/24v/README.md), [50W](../../product-tag/50w/README.md), [Artillery](../../product-tag/artillery/README.md), [Genius](../../product-tag/genius/README.md), [heater](../../product-tag/heater/README.md), [LGX](../../product-tag/lgx/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Mosquito Magnum](../../product-tag/mosquito-magnum/README.md), [Sidewinder X1](../../product-tag/sidewinder-x1/README.md), [sidewinder x2](../../product-tag/sidewinder-x2/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Spare Parts
 

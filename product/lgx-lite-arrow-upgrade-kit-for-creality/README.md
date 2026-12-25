@@ -19,9 +19,9 @@
 
 EAN13: 7350011416332
 SKU: EXT-KIT-95
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX Lite for Creality](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/index.html), [CR-6](../../product-category/upgrade-kits/creality3d/cr-6/index.html), [CR-10 Smart](../../product-category/upgrade-kits/creality3d/cr-10-smart/index.html)
-Tags: [CR-10 Smart](../../product-tag/cr-10-smart/index.html), [CR-6 Max](../../product-tag/cr-6-max/index.html), [CR-6 SE](../../product-tag/cr-6-se/index.html), [Creality](../../product-tag/creality/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [LGX Lite Arrow](../../product-tag/lgx-lite-arrow/index.html), [LGX Lite eXtruder](../../product-tag/lgx-lite-extruder/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [LGX Lite for Creality](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/README.md), [CR-6](../../product-category/upgrade-kits/creality3d/cr-6/README.md), [CR-10 Smart](../../product-category/upgrade-kits/creality3d/cr-10-smart/README.md)
+Tags: [CR-10 Smart](../../product-tag/cr-10-smart/README.md), [CR-6 Max](../../product-tag/cr-6-max/README.md), [CR-6 SE](../../product-tag/cr-6-se/README.md), [Creality](../../product-tag/creality/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [LGX Lite Arrow](../../product-tag/lgx-lite-arrow/README.md), [LGX Lite eXtruder](../../product-tag/lgx-lite-extruder/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -57,12 +57,12 @@ LGX Lite Arrow Upgrade Kit for Creality quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
@@ -439,12 +439,12 @@ The profile above can also be used on the CR-6 Max and CR-10 Smart, just by addi
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99

@@ -11,5 +11,5 @@
 
 |  |
 | --- |
-| [22. Creality 3D CR-10S Pro - Stepper Current Adjustment](../../Guide/22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/index.html) |
-| [05. Creality 3D CR-10S Pro - Stepper Current Adjustment](../../Guide/05.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/77/index.html) |
+| [22. Creality 3D CR-10S Pro - Stepper Current Adjustment](../../Guide/22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/README.md) |
+| [05. Creality 3D CR-10S Pro - Stepper Current Adjustment](../../Guide/05.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/77/README.md) |

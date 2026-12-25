@@ -57,43 +57,43 @@ Rotate your phone to landscape mode or, if landscape resolution is not enough, a
 
 Compare below our 5 Upgrade Kits based on BMG or LGX extruders for Prusa MK3S or MK3S+ 3D printers.
 
-[![Product image of a Bondtech BMG extruder upgrade for Prusa i3 MK3S](../wp-content/uploads/2019/06/Prusa-i3-MK3S-1200x800-7.jpg)](../product/prusa-i3-mk3s-extruder-upgrade/index.html)
+[![Product image of a Bondtech BMG extruder upgrade for Prusa i3 MK3S](../wp-content/uploads/2019/06/Prusa-i3-MK3S-1200x800-7.jpg)](../product/prusa-i3-mk3s-extruder-upgrade/README.md)
 
 [Quick View](#quick-view)
 
-[Prusa I3 MK2.5S / MK3S / MK3S+ Extruder upgrade IDGA](../product/prusa-i3-mk3s-extruder-upgrade/index.html)
+[Prusa I3 MK2.5S / MK3S / MK3S+ Extruder upgrade IDGA](../product/prusa-i3-mk3s-extruder-upgrade/README.md)
 
 $110.00
 
-[![Product picture](../wp-content/uploads/2019/08/ProductPic-6579-1200x1200.jpg)](../product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html)
+[![Product picture](../wp-content/uploads/2019/08/ProductPic-6579-1200x1200.jpg)](../product/prusa-i3-mk3s-mosquito-extruder-upgrade/README.md)
 
 [Quick View](#quick-view)
 
-[Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA](../product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html)
+[Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA](../product/prusa-i3-mk3s-mosquito-extruder-upgrade/README.md)
 
 $113.00
 
-[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech LGX Shortcut Copperhead for Prusa MK3S](../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
+[Bondtech LGX Shortcut Copperhead for Prusa MK3S](../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/README.md)
 
 From: $229.00
 
-[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech LGX Shortcut Mosquito For Prusa MK3S](../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
+[Bondtech LGX Shortcut Mosquito For Prusa MK3S](../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/README.md)
 
 From: $290.00
 
-[![right view](../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../product/bondtech-lgx-for-mk3s-mosquito/index.html)
+[![right view](../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../product/bondtech-lgx-for-mk3s-mosquito/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech LGX for MK3S & Mosquito](../product/bondtech-lgx-for-mk3s-mosquito/index.html)
+[Bondtech LGX for MK3S & Mosquito](../product/bondtech-lgx-for-mk3s-mosquito/README.md)
 
 From: $178.00
 
@@ -247,33 +247,33 @@ Compare below our 4 Upgrade Kits based on the LGX eXtruder for Artillery Genous 
 
 ON SALE
 
-[![Fully assembled set](../wp-content/uploads/2023/01/LGX_Sidewinder_ACE_Magnum_Plus_EXT-KIT-93-ACE-MMP_9070-Rectangle-scaled.jpg)](../product/upgrade-kit-lgx-ace-magnum-plus-for-artillery-sw-x1-x2-genius/index.html)
+[![Fully assembled set](../wp-content/uploads/2023/01/LGX_Sidewinder_ACE_Magnum_Plus_EXT-KIT-93-ACE-MMP_9070-Rectangle-scaled.jpg)](../product/upgrade-kit-lgx-ace-magnum-plus-for-artillery-sw-x1-x2-genius/README.md)
 
-[LGX ACE Magnum+ for SideWinder & Genius](../product/upgrade-kit-lgx-ace-magnum-plus-for-artillery-sw-x1-x2-genius/index.html)
+[LGX ACE Magnum+ for SideWinder & Genius](../product/upgrade-kit-lgx-ace-magnum-plus-for-artillery-sw-x1-x2-genius/README.md)
 
 ~~$439.00~~ Original price was: $439.00.$384.00Current price is: $384.00.
 
 ON SALE
 
-[![Fully assembled set](../wp-content/uploads/2023/01/LGX-Sidewinder_Mosquito_Magnum_EXT-KIT-93-MM_9067-Rectangle-scaled.jpg)](../product/upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/index.html)
+[![Fully assembled set](../wp-content/uploads/2023/01/LGX-Sidewinder_Mosquito_Magnum_EXT-KIT-93-MM_9067-Rectangle-scaled.jpg)](../product/upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/README.md)
 
-[LGX Mosquito Magnum for SideWinder & Genius](../product/upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/index.html)
+[LGX Mosquito Magnum for SideWinder & Genius](../product/upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/README.md)
 
 ~~$329.00~~ Original price was: $329.00.$274.00Current price is: $274.00.
 
 ON SALE
 
-[![Fully assembled set](../wp-content/uploads/2023/01/LGX-Sidewinder-Mosquito-EXT-KIT-93-M_9065-Rectangle-scaled.jpg)](../product/upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/index.html)
+[![Fully assembled set](../wp-content/uploads/2023/01/LGX-Sidewinder-Mosquito-EXT-KIT-93-M_9065-Rectangle-scaled.jpg)](../product/upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/README.md)
 
-[LGX Mosquito for SideWinder & Genius](../product/upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/index.html)
+[LGX Mosquito for SideWinder & Genius](../product/upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/README.md)
 
 ~~$299.00~~ Original price was: $299.00.$244.00Current price is: $244.00.
 
 ON SALE
 
-[![Fully assembled set](../wp-content/uploads/2023/01/LGX_Sidewinder_CopperHead_EXT-KIT-93-C_9058-Rectangle-scaled.jpg)](../product/upgrade-kit-lgx-copperhead-for-artillery-sw-x1-x2-genius/index.html)
+[![Fully assembled set](../wp-content/uploads/2023/01/LGX_Sidewinder_CopperHead_EXT-KIT-93-C_9058-Rectangle-scaled.jpg)](../product/upgrade-kit-lgx-copperhead-for-artillery-sw-x1-x2-genius/README.md)
 
-[LGX Copperhead for SideWinder & Genius](../product/upgrade-kit-lgx-copperhead-for-artillery-sw-x1-x2-genius/index.html)
+[LGX Copperhead for SideWinder & Genius](../product/upgrade-kit-lgx-copperhead-for-artillery-sw-x1-x2-genius/README.md)
 
 ~~$249.00~~ Original price was: $249.00.$194.00Current price is: $194.00.
 
@@ -391,43 +391,43 @@ Home
 
 Compare below our 4 Upgrade Kits based on the StealthBurner for Voron 2.4, SwithWire and Trident 3D printers.
 
-[![Bondtech Housing Set StealthBurner 5015](../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_EXT-KIT-97-01_2460-scaled.jpg)](../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
+[![Bondtech Housing Set StealthBurner 5015](../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_EXT-KIT-97-01_2460-scaled.jpg)](../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/README.md)
 
-[**+**](../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
+[**+**](../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech Housing Set StealthBurner 5015](../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
+[Bondtech Housing Set StealthBurner 5015](../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/README.md)
 
 $169.90
 
-[![Bondtech Housing Set StealthBurner CPAP](../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_EXT-KIT-97-03_2469-scaled.jpg)](../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html)
+[![Bondtech Housing Set StealthBurner CPAP](../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_EXT-KIT-97-03_2469-scaled.jpg)](../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/README.md)
 
-[**+**](../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html)
+[**+**](../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech Housing Set StealthBurner CPAP](../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html)
+[Bondtech Housing Set StealthBurner CPAP](../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/README.md)
 
 $169.90
 
-[![Bondtech Housing Set StealthBurner 5015 PLUS](../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_PLUS_EXT-KIT-97-02_2475-scaled.jpg)](../product/lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)
+[![Bondtech Housing Set StealthBurner 5015 PLUS](../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_PLUS_EXT-KIT-97-02_2475-scaled.jpg)](../product/lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/README.md)
 
-[**+**](../product/lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)
+[**+**](../product/lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech Housing Set StealthBurner 5015 PLUS](../product/lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)
+[Bondtech Housing Set StealthBurner 5015 PLUS](../product/lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/README.md)
 
 $169.90
 
-[![Bondtech Housing Set StealthBurner CPAP PLUS](../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_PLUS_EXT-KIT-97-04_2478-scaled.jpg)](../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html)
+[![Bondtech Housing Set StealthBurner CPAP PLUS](../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_PLUS_EXT-KIT-97-04_2478-scaled.jpg)](../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/README.md)
 
-[**+**](../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html)
+[**+**](../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech Housing Set StealthBurner CPAP PLUS](../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html)
+[Bondtech Housing Set StealthBurner CPAP PLUS](../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/README.md)
 
 $169.90
 
@@ -549,33 +549,33 @@ Nozzle Cam Compatible?
 
 [General Dual Drive Gen1 Extruders Comparison Chart](#accordion-item-general-dual-drive-gen1-extruders-comparison-chart)
 
-[![V2™ Extruder](../wp-content/uploads/2018/08/BondtechV2-0901.jpg)](../product/v2-extruder/index.html)
+[![V2™ Extruder](../wp-content/uploads/2018/08/BondtechV2-0901.jpg)](../product/v2-extruder/README.md)
 
-[**+**](../product/v2-extruder/index.html)
+[**+**](../product/v2-extruder/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[V2™ Extruder](../product/v2-extruder/index.html)
+[V2™ Extruder](../product/v2-extruder/README.md)
 
 $145.00
 
-[![QR™ Extruder](../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg)](../product/qr-extruder/index.html)
+[![QR™ Extruder](../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg)](../product/qr-extruder/README.md)
 
-[**+**](../product/qr-extruder/index.html)
+[**+**](../product/qr-extruder/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[QR™ Extruder](../product/qr-extruder/index.html)
+[QR™ Extruder](../product/qr-extruder/README.md)
 
 $155.00
 
-[![QR-M™ Extruder](../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg)](../product/qr-m-extruder/index.html)
+[![QR-M™ Extruder](../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg)](../product/qr-m-extruder/README.md)
 
-[**+**](../product/qr-m-extruder/index.html)
+[**+**](../product/qr-m-extruder/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[QR-M™ Extruder](../product/qr-m-extruder/index.html)
+[QR-M™ Extruder](../product/qr-m-extruder/README.md)
 
 $155.00
 
@@ -1073,39 +1073,39 @@ Visit Product PageAdd to cart
 
 [General Dual Drive Gen2 Extruders Comparison Chart](#accordion-item-general-dual-drive-gen2-extruders-comparison-chart)
 
-[![BMG Extruder IDGA](../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)](../product/bmg-extruder/index.html)
+[![BMG Extruder IDGA](../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)](../product/bmg-extruder/README.md)
 
-[**+**](../product/bmg-extruder/index.html)
+[**+**](../product/bmg-extruder/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[BMG Extruder IDGA](../product/bmg-extruder/index.html)
+[BMG Extruder IDGA](../product/bmg-extruder/README.md)
 
 $80.00
 
-[![BMG-M Extruder IDGA](../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg)](../product/bmg-m-extruder/index.html)
+[![BMG-M Extruder IDGA](../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg)](../product/bmg-m-extruder/README.md)
 
-[**+**](../product/bmg-m-extruder/index.html)
+[**+**](../product/bmg-m-extruder/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[BMG-M Extruder IDGA](../product/bmg-m-extruder/index.html)
+[BMG-M Extruder IDGA](../product/bmg-m-extruder/README.md)
 
 $80.00
 
-[![SKU : EXT-KIT-77](../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg)](../product/bondtech-ddx-v3-for-creality/index.html)
+[![SKU : EXT-KIT-77](../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg)](../product/bondtech-ddx-v3-for-creality/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech DDX v3 For Creality IDGA](../product/bondtech-ddx-v3-for-creality/index.html)
+[Bondtech DDX v3 For Creality IDGA](../product/bondtech-ddx-v3-for-creality/README.md)
 
 $99.00
 
-[![IFS Extruder for Prusa Mini(+) IDGA](../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1-scaled.jpg)](../product/ifs-extruder-for-prusa-mini/index.html)
+[![IFS Extruder for Prusa Mini(+) IDGA](../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1-scaled.jpg)](../product/ifs-extruder-for-prusa-mini/README.md)
 
 [Quick View](#quick-view)
 
-[IFS Extruder for Prusa Mini(+) IDGA](../product/ifs-extruder-for-prusa-mini/index.html)
+[IFS Extruder for Prusa Mini(+) IDGA](../product/ifs-extruder-for-prusa-mini/README.md)
 
 $75.00
 
@@ -1472,11 +1472,11 @@ Visit Product Page
 
 ![Vertical View Right 3 quarters](../wp-content/uploads/2020/05/DDX-Vertical-View-Right-3-quarters-1200x800-1.jpg)
 
-[![SKU : EXT-KIT-77](../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg)](../product/bondtech-ddx-v3-for-creality/index.html)
+[![SKU : EXT-KIT-77](../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg)](../product/bondtech-ddx-v3-for-creality/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech DDX v3 For Creality IDGA](../product/bondtech-ddx-v3-for-creality/index.html)
+[Bondtech DDX v3 For Creality IDGA](../product/bondtech-ddx-v3-for-creality/README.md)
 
 $99.00
 
@@ -1703,43 +1703,43 @@ Visit Product Page
 
 [General Dual Drive Gen3 Extruders Comparison Chart](#accordion-item-general-dual-drive-gen3-extruders-comparison-chart)
 
-[![LGX Lite V2 Large Gears eXtruder](../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite V2 Large Gears eXtruder](../product/lgx-lite-v2-large-gears-extruder/index.html)
+[LGX Lite V2 Large Gears eXtruder](../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 $69.90
 
-[![LGX Lite PRO eXtruder](../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../product/lgx-lite-pro-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PRO eXtruder](../product/lgx-lite-pro-extruder/index.html)
+[LGX Lite PRO eXtruder](../product/lgx-lite-pro-extruder/README.md)
 
 $119.90
 
-[![LGX Large Gears eXtruder](../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../product/lgx-large-gears-extruder/index.html)
+[![LGX Large Gears eXtruder](../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../product/lgx-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Large Gears eXtruder](../product/lgx-large-gears-extruder/index.html)
+[LGX Large Gears eXtruder](../product/lgx-large-gears-extruder/README.md)
 
 $99.00
 
-[![LGX PRO Large Gears eXtruder](../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../product/lgx-pro-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX PRO Large Gears eXtruder](../product/lgx-pro-large-gears-extruder/index.html)
+[LGX PRO Large Gears eXtruder](../product/lgx-pro-large-gears-extruder/README.md)
 
 $149.90
 
-[![LGX Pro Metal 1.75 eXtruder](../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../product/lgx-pro-metal-1-75-extruder/index.html)
+[![LGX Pro Metal 1.75 eXtruder](../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../product/lgx-pro-metal-1-75-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Pro Metal 1.75 eXtruder](../product/lgx-pro-metal-1-75-extruder/index.html)
+[LGX Pro Metal 1.75 eXtruder](../product/lgx-pro-metal-1-75-extruder/README.md)
 
 $249.90
 
@@ -1946,27 +1946,27 @@ up to 180° C
 
 [LGX Lite eXtruders Comparison Chart](#accordion-item-lgx-lite-extruders-comparison-chart)
 
-[![LGX Lite V2 Large Gears eXtruder](../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite V2 Large Gears eXtruder](../product/lgx-lite-v2-large-gears-extruder/index.html)
+[LGX Lite V2 Large Gears eXtruder](../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 $69.90
 
-[![LGX Lite V2 Mirrored Large Gears eXtruder](../wp-content/uploads/2024/01/bondtech_EXT01LGX41005_LGX-Lite-V2-Mirrored-Large-Gears-eXtruder_9073_3750x3750-scaled.jpg)](../product/lgx-lite-v2-mirrored-with-motor/index.html)
+[![LGX Lite V2 Mirrored Large Gears eXtruder](../wp-content/uploads/2024/01/bondtech_EXT01LGX41005_LGX-Lite-V2-Mirrored-Large-Gears-eXtruder_9073_3750x3750-scaled.jpg)](../product/lgx-lite-v2-mirrored-with-motor/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite V2 Mirrored Large Gears eXtruder](../product/lgx-lite-v2-mirrored-with-motor/index.html)
+[LGX Lite V2 Mirrored Large Gears eXtruder](../product/lgx-lite-v2-mirrored-with-motor/README.md)
 
 $69.90
 
-[![LGX Lite PRO eXtruder](../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../product/lgx-lite-pro-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PRO eXtruder](../product/lgx-lite-pro-extruder/index.html)
+[LGX Lite PRO eXtruder](../product/lgx-lite-pro-extruder/README.md)
 
 $119.90
 
@@ -2103,43 +2103,43 @@ up to 180° C
 
 [LGX eXtruders Comparison Chart](#accordion-item-lgx-extruders-comparison-chart)
 
-[![LGX Lite V2 Large Gears eXtruder](../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite V2 Large Gears eXtruder](../product/lgx-lite-v2-large-gears-extruder/index.html)
+[LGX Lite V2 Large Gears eXtruder](../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 $69.90
 
-[![LGX Large Gears eXtruder](../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../product/lgx-large-gears-extruder/index.html)
+[![LGX Large Gears eXtruder](../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../product/lgx-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Large Gears eXtruder](../product/lgx-large-gears-extruder/index.html)
+[LGX Large Gears eXtruder](../product/lgx-large-gears-extruder/README.md)
 
 $99.00
 
-[![LGX Lite PRO eXtruder](../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../product/lgx-lite-pro-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PRO eXtruder](../product/lgx-lite-pro-extruder/index.html)
+[LGX Lite PRO eXtruder](../product/lgx-lite-pro-extruder/README.md)
 
 $119.90
 
-[![LGX PRO Large Gears eXtruder](../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../product/lgx-pro-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX PRO Large Gears eXtruder](../product/lgx-pro-large-gears-extruder/index.html)
+[LGX PRO Large Gears eXtruder](../product/lgx-pro-large-gears-extruder/README.md)
 
 $149.90
 
-[![LGX Pro Metal 1.75 eXtruder](../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../product/lgx-pro-metal-1-75-extruder/index.html)
+[![LGX Pro Metal 1.75 eXtruder](../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../product/lgx-pro-metal-1-75-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Pro Metal 1.75 eXtruder](../product/lgx-pro-metal-1-75-extruder/index.html)
+[LGX Pro Metal 1.75 eXtruder](../product/lgx-pro-metal-1-75-extruder/README.md)
 
 $249.90
 
@@ -2374,43 +2374,43 @@ up to 180° C
 
 [LGX Pro Metal eXtruders Comparison Chart](#accordion-item-lgx-pro-metal-extruders-comparison-chart)
 
-[![LGX Lite V2 Large Gears eXtruder](../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite V2 Large Gears eXtruder](../product/lgx-lite-v2-large-gears-extruder/index.html)
+[LGX Lite V2 Large Gears eXtruder](../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 $69.90
 
-[![LGX Large Gears eXtruder](../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../product/lgx-large-gears-extruder/index.html)
+[![LGX Large Gears eXtruder](../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../product/lgx-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Large Gears eXtruder](../product/lgx-large-gears-extruder/index.html)
+[LGX Large Gears eXtruder](../product/lgx-large-gears-extruder/README.md)
 
 $99.00
 
-[![LGX Lite PRO eXtruder](../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../product/lgx-lite-pro-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PRO eXtruder](../product/lgx-lite-pro-extruder/index.html)
+[LGX Lite PRO eXtruder](../product/lgx-lite-pro-extruder/README.md)
 
 $119.90
 
-[![LGX PRO Large Gears eXtruder](../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../product/lgx-pro-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX PRO Large Gears eXtruder](../product/lgx-pro-large-gears-extruder/index.html)
+[LGX PRO Large Gears eXtruder](../product/lgx-pro-large-gears-extruder/README.md)
 
 $149.90
 
-[![LGX Pro Metal 1.75 eXtruder](../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../product/lgx-pro-metal-1-75-extruder/index.html)
+[![LGX Pro Metal 1.75 eXtruder](../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../product/lgx-pro-metal-1-75-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Pro Metal 1.75 eXtruder](../product/lgx-pro-metal-1-75-extruder/index.html)
+[LGX Pro Metal 1.75 eXtruder](../product/lgx-pro-metal-1-75-extruder/README.md)
 
 $249.90
 
@@ -2724,35 +2724,35 @@ Preferred setup
 
 **Sideways**
 
-[Visit Category Page](../product-category/printheads/index.html)
+[Visit Category Page](../product-category/printheads/README.md)
 
-[Visit Cagtegory Page](../product-category/printheads/index.html)
+[Visit Cagtegory Page](../product-category/printheads/README.md)
 
 ### LGX ACE Printheads
 
 Compare below our 3 LGX ACE printheads based on the LGX eXtruder.
 
-[![LGX ACE Copperhead Printhead](../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg)](../product/lgx-ace-copperhead-printhead/index.html)
+[![LGX ACE Copperhead Printhead](../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg)](../product/lgx-ace-copperhead-printhead/README.md)
 
 [Quick View](#quick-view)
 
-[LGX ACE Copperhead Printhead](../product/lgx-ace-copperhead-printhead/index.html)
+[LGX ACE Copperhead Printhead](../product/lgx-ace-copperhead-printhead/README.md)
 
 $178.00
 
-[![LGX ACE Mosquito Printhead](../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px-scaled.jpg)](../product/lgx-ace-mosquito-printhead/index.html)
+[![LGX ACE Mosquito Printhead](../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px-scaled.jpg)](../product/lgx-ace-mosquito-printhead/README.md)
 
 [Quick View](#quick-view)
 
-[LGX ACE Mosquito Printhead](../product/lgx-ace-mosquito-printhead/index.html)
+[LGX ACE Mosquito Printhead](../product/lgx-ace-mosquito-printhead/README.md)
 
 $248.00
 
-[![LGX ACE Magnum+ Printhead](../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px-scaled.jpg)](../product/lgx-ace-magnum-plus-printhead/index.html)
+[![LGX ACE Magnum+ Printhead](../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px-scaled.jpg)](../product/lgx-ace-magnum-plus-printhead/README.md)
 
 [Quick View](#quick-view)
 
-[LGX ACE Magnum+ Printhead](../product/lgx-ace-magnum-plus-printhead/index.html)
+[LGX ACE Magnum+ Printhead](../product/lgx-ace-magnum-plus-printhead/README.md)
 
 $388.00
 
@@ -2881,19 +2881,19 @@ Best For
 
 Compare below our 2 LGX Shortcut printheads based on the LGX eXtruder.
 
-[![LGX Shortcut Copperhead Printhead](../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg)](../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
+[![LGX Shortcut Copperhead Printhead](../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg)](../product/bondtech-lgx-shortcut-copperhead-printhead/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Shortcut Copperhead Printhead](../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
+[LGX Shortcut Copperhead Printhead](../product/bondtech-lgx-shortcut-copperhead-printhead/README.md)
 
 $178.00
 
-[![LGX Shortcut Mosquito Printhead](../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg)](../product/lgx-shortcut-mosquito-printhead/index.html)
+[![LGX Shortcut Mosquito Printhead](../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg)](../product/lgx-shortcut-mosquito-printhead/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Shortcut Mosquito Printhead](../product/lgx-shortcut-mosquito-printhead/index.html)
+[LGX Shortcut Mosquito Printhead](../product/lgx-shortcut-mosquito-printhead/README.md)
 
 $248.00
 
@@ -2992,53 +2992,53 @@ Best For
 * [Between Bondtech CHT Coated Brass Nozzles](#tab_between-bondtech-cht-coated-brass-nozzles)
 * [Between Bondtech CHT BiMetal Coated Copper/Steel Nozzles](#tab_between-bondtech-cht-bimetal-coated-copper/steel-nozzles)
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../product/bondtech-cht-coated-brass-nozzle/README.md)
 
-[**+**](../product/bondtech-cht-coated-brass-nozzle/index.html)
+[**+**](../product/bondtech-cht-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT ® M6 Coated Brass Nozzle](../product/bondtech-cht-coated-brass-nozzle/index.html)
+[Bondtech CHT ® M6 Coated Brass Nozzle](../product/bondtech-cht-coated-brass-nozzle/README.md)
 
 $19.90
 
-[![Bondtech CHT ® MK8 Coated Brass Nozzle](../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled-380x285.jpg)](../product/bondtech-cht-mk8-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® MK8 Coated Brass Nozzle](../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled-380x285.jpg)](../product/bondtech-cht-mk8-coated-brass-nozzle/README.md)
 
-[**+**](../product/bondtech-cht-mk8-coated-brass-nozzle/index.html)
+[**+**](../product/bondtech-cht-mk8-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT ® MK8 Coated Brass Nozzle](../product/bondtech-cht-mk8-coated-brass-nozzle/index.html)
+[Bondtech CHT ® MK8 Coated Brass Nozzle](../product/bondtech-cht-mk8-coated-brass-nozzle/README.md)
 
 $19.90
 
-[![Bondtech CHT® Spider Coated Brass Nozzle](../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg)](../product/bondtech-cht-spider-coated-brass-nozzle/index.html)
+[![Bondtech CHT® Spider Coated Brass Nozzle](../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg)](../product/bondtech-cht-spider-coated-brass-nozzle/README.md)
 
-[**+**](../product/bondtech-cht-spider-coated-brass-nozzle/index.html)
+[**+**](../product/bondtech-cht-spider-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT® Spider Coated Brass Nozzle](../product/bondtech-cht-spider-coated-brass-nozzle/index.html)
+[Bondtech CHT® Spider Coated Brass Nozzle](../product/bondtech-cht-spider-coated-brass-nozzle/README.md)
 
 $22.90
 
-[![Bondtech CHT ® VOL Coated Brass Nozzle](../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled-380x285.jpg)](../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® VOL Coated Brass Nozzle](../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled-380x285.jpg)](../product/bondtech-cht-volcano-coated-brass-nozzle/README.md)
 
-[**+**](../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[**+**](../product/bondtech-cht-volcano-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT ® VOL Coated Brass Nozzle](../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[Bondtech CHT ® VOL Coated Brass Nozzle](../product/bondtech-cht-volcano-coated-brass-nozzle/README.md)
 
 $24.90
 
-[![Bondtech Coated Brass CHT Nozzle Elegoo](../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg)](../product/bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+[![Bondtech Coated Brass CHT Nozzle Elegoo](../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg)](../product/bondtech-coated-brass-cht-nozzle-elegoo/README.md)
 
-[**+**](../product/bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+[**+**](../product/bondtech-coated-brass-cht-nozzle-elegoo/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech Coated Brass CHT Nozzle Elegoo](../product/bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+[Bondtech Coated Brass CHT Nozzle Elegoo](../product/bondtech-coated-brass-cht-nozzle-elegoo/README.md)
 
 $24.90
 
@@ -3196,33 +3196,33 @@ Neck & head block
 Neck & head block
  + inlet insert
 
-[![Bondtech CHT BiMetal M6 Coated Nozzle](../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal M6 Coated Nozzle](../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../product/bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
 
-[**+**](../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+[**+**](../product/bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT BiMetal M6 Coated Nozzle](../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+[Bondtech CHT BiMetal M6 Coated Nozzle](../product/bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
 
 $39.90
 
-[![Bondtech CHT BiMetal MK8 Coated Nozzle](../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal MK8 Coated Nozzle](../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../product/bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
 
-[**+**](../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[**+**](../product/bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT BiMetal MK8 Coated Nozzle](../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[Bondtech CHT BiMetal MK8 Coated Nozzle](../product/bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
 
 $39.90
 
-[![Bondtech CHT BiMetal VOL Coated Nozzle](../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal VOL Coated Nozzle](../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../product/bondtech-cht-bimetal-vol-coated-nozzle/README.md)
 
-[**+**](../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[**+**](../product/bondtech-cht-bimetal-vol-coated-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT BiMetal VOL Coated Nozzle](../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[Bondtech CHT BiMetal VOL Coated Nozzle](../product/bondtech-cht-bimetal-vol-coated-nozzle/README.md)
 
 $44.90
 

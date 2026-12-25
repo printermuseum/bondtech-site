@@ -9,9 +9,9 @@
 
 EAN13: 7350011413775
 SKU: 11036
-Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [Drive Wheel](../../product-tag/drive-wheel/index.html), [hardened steel](../../product-tag/hardened-steel/index.html), [LGX](../../product-tag/lgx/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/README.md), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/README.md)
+Tags: [Drive Wheel](../../product-tag/drive-wheel/README.md), [hardened steel](../../product-tag/hardened-steel/README.md), [LGX](../../product-tag/lgx/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

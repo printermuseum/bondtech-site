@@ -11,9 +11,9 @@
 
 EAN13:
 SKU: NZ-3DS-HRDC-EVRL-285
-Categories: [Nozzles](../../product-category/nozzles/index.html), [3D Solex Nozzles](../../product-category/nozzles/3d-solex-nozzles/index.html), [For Hardcore](../../product-category/nozzles/3d-solex-nozzles/for-hardcore/index.html), [For UltiMaker S3](../../product-category/nozzles/3d-solex-nozzles/for-ultimaker-s3/index.html), [For UltiMaker S5](../../product-category/nozzles/3d-solex-nozzles/for-um-s5/index.html), [For UltiMaker 3](../../product-category/nozzles/3d-solex-nozzles/for-um3/index.html), [For UltiMaker 3 Extended](../../product-category/nozzles/3d-solex-nozzles/for-um3-extended/index.html)
-Tags: [2.85mm](../../product-tag/2-85mm/index.html), [3Dsolex](../../product-tag/3dsolex/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [CoreHeating](../../product-tag/coreheating/index.html), [Everlast](../../product-tag/everlast/index.html), [Hardcore](../../product-tag/hardcore/index.html), [nozzle](../../product-tag/nozzle/index.html), [UltimakerS3](../../product-tag/ultimakers3/index.html), [UltimakerS5](../../product-tag/ultimakers5/index.html), [UM3](../../product-tag/um3/index.html), [UM3Extended](../../product-tag/um3extended/index.html)
-Brand: [3Dsolex](../../brand/3dsolex/index.html)
+Categories: [Nozzles](../../product-category/nozzles/README.md), [3D Solex Nozzles](../../product-category/nozzles/3d-solex-nozzles/README.md), [For Hardcore](../../product-category/nozzles/3d-solex-nozzles/for-hardcore/README.md), [For UltiMaker S3](../../product-category/nozzles/3d-solex-nozzles/for-ultimaker-s3/README.md), [For UltiMaker S5](../../product-category/nozzles/3d-solex-nozzles/for-um-s5/README.md), [For UltiMaker 3](../../product-category/nozzles/3d-solex-nozzles/for-um3/README.md), [For UltiMaker 3 Extended](../../product-category/nozzles/3d-solex-nozzles/for-um3-extended/README.md)
+Tags: [2.85mm](../../product-tag/2-85mm/README.md), [3Dsolex](../../product-tag/3dsolex/README.md), [brass](../../product-tag/brass/README.md), [coated](../../product-tag/coated/README.md), [CoreHeating](../../product-tag/coreheating/README.md), [Everlast](../../product-tag/everlast/README.md), [Hardcore](../../product-tag/hardcore/README.md), [nozzle](../../product-tag/nozzle/README.md), [UltimakerS3](../../product-tag/ultimakers3/README.md), [UltimakerS5](../../product-tag/ultimakers5/README.md), [UM3](../../product-tag/um3/README.md), [UM3Extended](../../product-tag/um3extended/README.md)
+Brand: [3Dsolex](../../brand/3dsolex/README.md)
 
 Nozzles
 

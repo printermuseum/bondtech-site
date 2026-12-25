@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Creality CR-10S Pro](../../../c/Creality_CR-10S_Pro/index.html)
+* [Creality CR-10S Pro](../../../c/Creality_CR-10S_Pro/README.md)
 
 ## Introduction
 
@@ -56,13 +56,13 @@ The upgrade is compatible with the following machine:
 | --- |
 | **Creality3D CR-10S PRO** |
 
-To get the best performance of this Creality CR-10 Upgrade Kit, it is recommended to follow all the steps in this guide, but also the [Stepper Current Adjustment](../../22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/index.html) and [Firmware](../../23.%20Creality%203D%20CR-10S%20Pro%20-%20Firmware/48/index.html) guides.
+To get the best performance of this Creality CR-10 Upgrade Kit, it is recommended to follow all the steps in this guide, but also the [Stepper Current Adjustment](../../22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/README.md) and [Firmware](../../23.%20Creality%203D%20CR-10S%20Pro%20-%20Firmware/48/README.md) guides.
 
 ### Tools
 
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
 
 ### Parts
 
@@ -319,7 +319,7 @@ No parts specified.
   ![Congratulations! Now you are finished with the Bondtech extruder installation.](../../../pictures/1Y5mQKcHs3iOKkEU.jpg)
 
   * Congratulations! Now you are finished with the Bondtech extruder installation.
-  * Before installing the new firmware we recommend you to adjust the stepper current. Follow this link to the guide: [Creality 3D CR-10S Pro - Stepper Current Adjustment](../../22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/index.html).
+  * Before installing the new firmware we recommend you to adjust the stepper current. Follow this link to the guide: [Creality 3D CR-10S Pro - Stepper Current Adjustment](../../22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/README.md).
 
 Almost done!
 

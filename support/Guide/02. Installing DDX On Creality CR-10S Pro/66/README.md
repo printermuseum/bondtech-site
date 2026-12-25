@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [CR-10S Pro](../../../c/CR-10S_Pro/index.html)
+* [CR-10S Pro](../../../c/CR-10S_Pro/README.md)
 
 ## Introduction
 
@@ -44,37 +44,37 @@ And the CR-10S Pro Adapter Set:
 
 Know more about the DDX here:
 
-[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/index.html)
+[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/README.md)
 
 This guide can be used to install a DDX on a CR-10s Pro, CR-10s Pro V2 and CR-10 Max.
 
 The actions in this guide should be performed only after the ones from the following guide:
 
-['''01. Stripping Down Your Creality CR-10S Pro'''](../../01.%20Stripping%20Down%20Your%20Creality%20CR-10S%20Pro/65/index.html)
+['''01. Stripping Down Your Creality CR-10S Pro'''](../../01.%20Stripping%20Down%20Your%20Creality%20CR-10S%20Pro/65/README.md)
 
-3D print the [DDX Mount for BL Touch](../../../../en/customer-service/faq/index.html#tab_stl-models) model supplied in the [stripping the CR-10S Pro guide](../../01.%20Stripping%20Down%20Your%20Creality%20CR-10S%20Pro/65/index.html).
+3D print the [DDX Mount for BL Touch](../../../../en/customer-service/faq/README.md#tab_stl-models) model supplied in the [stripping the CR-10S Pro guide](../../01.%20Stripping%20Down%20Your%20Creality%20CR-10S%20Pro/65/README.md).
 
 And you will also need the following:
 
 ### Tools
 
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
-* [Cutting Pliers](../../../Item/Cutting_Pliers/index.html)
-* [Hobby Knife](../../../Item/Hobby_Knife/index.html)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
+* [Cutting Pliers](../../../Item/Cutting_Pliers/README.md)
+* [Hobby Knife](../../../Item/Hobby_Knife/README.md)
 
 ### Parts
 
-* [![](../../../pictures/UXTFDDFgeoc6tnqw.jpg)](../../../Item/STL_model_of_PTFE_cuting_fixture/index.html)
+* [![](../../../pictures/UXTFDDFgeoc6tnqw.jpg)](../../../Item/STL_model_of_PTFE_cuting_fixture/README.md)
 
-  [STL model of PTFE cutting fixture](../../../Item/STL_model_of_PTFE_cuting_fixture/index.html)
+  [STL model of PTFE cutting fixture](../../../Item/STL_model_of_PTFE_cuting_fixture/README.md)
 
-  [View](../../../Item/STL_model_of_PTFE_cuting_fixture/index.html)
-* [![](../../../pictures/sAJUqAVTYbIDMPgc.jpg)](../../../Item/STL_model_of_Pro_Max_Hotend_Spacer/index.html)
+  [View](../../../Item/STL_model_of_PTFE_cuting_fixture/README.md)
+* [![](../../../pictures/sAJUqAVTYbIDMPgc.jpg)](../../../Item/STL_model_of_Pro_Max_Hotend_Spacer/README.md)
 
-  [STL model of Pro/Max Hotend Spacer](../../../Item/STL_model_of_Pro_Max_Hotend_Spacer/index.html)
+  [STL model of Pro/Max Hotend Spacer](../../../Item/STL_model_of_Pro_Max_Hotend_Spacer/README.md)
 
-  [View](../../../Item/STL_model_of_Pro_Max_Hotend_Spacer/index.html)
+  [View](../../../Item/STL_model_of_Pro_Max_Hotend_Spacer/README.md)
 
 - ## [**Step 1** Is The 3D Printer Switched Off?](#s1024)
 
@@ -98,8 +98,8 @@ And you will also need the following:
 
   * Before you continue, make sure you done the printed parts before you started with the tear-down guide.
   * Did you downloaded and 3D printed the following STL models?
-  * [Fixture to cut the Capricorn tube.](../../../../en/customer-service/faq/index.html#tab_stl-models)
-  * [Hotend Spacer for Capricorn tube](../../../../en/customer-service/faq/index.html#tab_stl-models).
+  * [Fixture to cut the Capricorn tube.](../../../../en/customer-service/faq/README.md#tab_stl-models)
+  * [Hotend Spacer for Capricorn tube](../../../../en/customer-service/faq/README.md#tab_stl-models).
   * After 3D printing these models you can continue and install the DDX on the CR-10S Pro
 - ## [**Step 4** Cut The Capricorn Tube To Spec 1/3](#s798)
 
@@ -608,7 +608,7 @@ And you will also need the following:
 
   * **Due to the fact that the DDX uses a 3:1 gearing ratio and includes a stepper motor that is rated to run at 0.7A, nearly half of the current stock Creality stepper motors run at, we recommend to lower the Vref of the driver serving the extruder motor.**
   * The following guide will help you with the task:
-  * [05. Creality 3D CR-10S Pro - Stepper Current Adjustment](../../05.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/77/index.html)
+  * [05. Creality 3D CR-10S Pro - Stepper Current Adjustment](../../05.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/77/README.md)
 - ## [**Step 42** Move To "Change Machine Settings" Guide](#s841)
 
   ![After completing this guide you should adjust the e-steps value.](../../../pictures/OwGPeuGRfxWx3Zhx.jpg)

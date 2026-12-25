@@ -15,9 +15,9 @@
 
 EAN13: 0850005423706
 SKU: 14261
-Categories: [Accessories](../../product-category/accessories/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [Coat](../../product-tag/coat/index.html), [Hot Block](../../product-tag/hot-block/index.html), [Nozzles](../../product-tag/nozzles/index.html), [Paint](../../product-tag/paint/index.html), [Plastic](../../product-tag/plastic/index.html), [Repellent](../../product-tag/repellent/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md)
+Tags: [Coat](../../product-tag/coat/README.md), [Hot Block](../../product-tag/hot-block/README.md), [Nozzles](../../product-tag/nozzles/README.md), [Paint](../../product-tag/paint/README.md), [Plastic](../../product-tag/plastic/README.md), [Repellent](../../product-tag/repellent/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 

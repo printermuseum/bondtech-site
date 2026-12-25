@@ -11,9 +11,9 @@
 
 EAN13: 7350011416028
 SKU: 15122
-Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
-Tags: [LGX Shortcut Copperhead](../../product-tag/lgx-shortcut-copperhead/index.html), [LGX Shortcut Mosquito](../../product-tag/lgx-shortcut-mosquito/index.html), [MK3S](../../product-tag/mk3s/index.html), [MK3S plus](../../product-tag/mk3s-plus/index.html), [Prusa](../../product-tag/prusa/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [X-Carriage](../../product-tag/x-carriage/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/README.md), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/README.md), [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md)
+Tags: [LGX Shortcut Copperhead](../../product-tag/lgx-shortcut-copperhead/README.md), [LGX Shortcut Mosquito](../../product-tag/lgx-shortcut-mosquito/README.md), [MK3S](../../product-tag/mk3s/README.md), [MK3S plus](../../product-tag/mk3s-plus/README.md), [Prusa](../../product-tag/prusa/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md), [X-Carriage](../../product-tag/x-carriage/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [DDX for Creality](../../../c/DDX_for_Creality/index.html)
+* [DDX for Creality](../../../c/DDX_for_Creality/README.md)
 
 ## Introduction
 
@@ -40,23 +40,23 @@ This Guide relates to the Bondtech DDX Direct Drive eXtruder for Creality:
 
 Know more about the DDX here:
 
-[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/index.html)
+[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/README.md)
 
 **Installing a BL Touch on a CR-10S Pro is not an easy deed.** This guide focus only on the mechanical part, from removing the EZABL levelling sensor to mounting the BL Touch in its place. If you want to know more about setting up the wiring, electronics and software, check this YouTube guide “[How to install a BLTouch on a CR-10s Pro \*UPDATED\*](https://www.youtube.com/watch?v=de4b6HZIpNA)” from our Sales Partner 3D Printing Canada.
 
 ### Tools
 
-* [Wrench](../../../Item/Wrench/index.html)
-* [3.0mm Hex Key](../../../Item/M3.0_Hex_Key/index.html)
-* [Cutting Pliers](../../../Item/Cutting_Pliers/index.html)
+* [Wrench](../../../Item/Wrench/README.md)
+* [3.0mm Hex Key](../../../Item/M3.0_Hex_Key/README.md)
+* [Cutting Pliers](../../../Item/Cutting_Pliers/README.md)
 
 ### Parts
 
-* [![](../../../pictures/dDOARQ41bLve1jpc.jpg)](../../../Item/STL_model_of_DDX_BLtouch_mount/index.html)
+* [![](../../../pictures/dDOARQ41bLve1jpc.jpg)](../../../Item/STL_model_of_DDX_BLtouch_mount/README.md)
 
-  [STL model of DDX BLtouch mount](../../../Item/STL_model_of_DDX_BLtouch_mount/index.html)
+  [STL model of DDX BLtouch mount](../../../Item/STL_model_of_DDX_BLtouch_mount/README.md)
 
-  [View](../../../Item/STL_model_of_DDX_BLtouch_mount/index.html)
+  [View](../../../Item/STL_model_of_DDX_BLtouch_mount/README.md)
 
 - ## [**Step 1** >>>> This whole Guide Will Be Reviewed <<<<](#s1019)
 
@@ -79,7 +79,7 @@ Know more about the DDX here:
   ![If you didn't 3D printed it, download the STL model from here:](../../../pictures/bgHdhExCIDuQx1xE.jpg)
 
   * If you didn't 3D printed it, download the STL model from here:
-  * [DDX Mount For BL Touch](../../../../en/customer-service/faq/index.html#tab_stl-models)
+  * [DDX Mount For BL Touch](../../../../en/customer-service/faq/README.md#tab_stl-models)
   * Print it before you proceed.
 - ## [**Step 3** Release Belt Tension](#s843)
 
@@ -402,9 +402,9 @@ Know more about the DDX here:
   * At this point the breakout board enclosure is removed and the levelling sensor cables are not connected.
   * To sety up the wiring, electronics and software, check the YouTube guide “[How to install a BLTouch on a CR-10s Pro \*UPDATED\*](https://www.youtube.com/watch?v=de4b6HZIpNA)” from our Sales Partner 3D Printing Canada
   * After finishing all connections use the following steps to finish the installation:
-  * **Step33.** [Manage the Stepper Motor Cable 1/2](../../02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66/index.html#s829)
-  * **Step 34.** [Manage the Stepper Motor Cable 2/2](../../02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66/index.html#s830)
-  * **Step 35.** [Cut Zip-tie Ends](../../02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66/index.html#s831)
+  * **Step33.** [Manage the Stepper Motor Cable 1/2](../../02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66/README.md#s829)
+  * **Step 34.** [Manage the Stepper Motor Cable 2/2](../../02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66/README.md#s830)
+  * **Step 35.** [Cut Zip-tie Ends](../../02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66/README.md#s831)
 
 Almost done!
 

@@ -17,9 +17,9 @@ ON SALE
 
 EAN13: 0850005423676
 SKU: 14236
-Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [Legacy Store](../../product-category/on-sale/legacy-store/index.html)
-Tags: [Copperhead](../../product-tag/copperhead/index.html), [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [MK10](../../product-tag/mk10/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/README.md), [Legacy Store](../../product-category/on-sale/legacy-store/README.md)
+Tags: [Copperhead](../../product-tag/copperhead/README.md), [heat brake](../../product-tag/heat-brake/README.md), [heat-break](../../product-tag/heat-break/README.md), [heatbreak](../../product-tag/heatbreak/README.md), [MK10](../../product-tag/mk10/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 

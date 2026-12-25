@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/index.html)
+* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/README.md)
 
 ## Introduction
 
@@ -49,13 +49,13 @@ Another reason why we highly recommend you to change to Marlin 1.1.9 is because 
 
 ### Tools
 
-* [![](../../../pictures/JSelYcuLmmJSGSEC.jpg)](../../../Item/Mini_USB/index.html)
+* [![](../../../pictures/JSelYcuLmmJSGSEC.jpg)](../../../Item/Mini_USB/README.md)
 
-  [Mini USB](../../../Item/Mini_USB/index.html)
+  [Mini USB](../../../Item/Mini_USB/README.md)
 
   Cable
 
-  [View](../../../Item/Mini_USB/index.html)
+  [View](../../../Item/Mini_USB/README.md)
 
 ### Parts
 

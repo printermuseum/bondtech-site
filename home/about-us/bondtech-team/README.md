@@ -3,31 +3,15 @@
 
 # Want to know how can we be small and lead?
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Home](../../../index.html)
+[Home](../../../HOME.md)
 
 /
 
-[About Bondtech](../index.html)
-
-/
-
-**Bondtech Team**
-
-# Want to know how can we be small and lead?
-
-[Bondtech](../../../index.html)
-
-/
-
-[Home](../../../index.html)
-
-/
-
-[About Bondtech](../index.html)
+[About Bondtech](../README.md)
 
 /
 
@@ -35,15 +19,31 @@
 
 # Want to know how can we be small and lead?
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Home](../../../index.html)
+[Home](../../../HOME.md)
 
 /
 
-[About Bondtech](../index.html)
+[About Bondtech](../README.md)
+
+/
+
+**Bondtech Team**
+
+# Want to know how can we be small and lead?
+
+[Bondtech](../../../HOME.md)
+
+/
+
+[Home](../../../HOME.md)
+
+/
+
+[About Bondtech](../README.md)
 
 /
 

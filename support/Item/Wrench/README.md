@@ -11,6 +11,6 @@
 
 |  |
 | --- |
-| [01. Stripping Down Your Creality CR-10S Pro](../../Guide/01.%20Stripping%20Down%20Your%20Creality%20CR-10S%20Pro/65/index.html) |
-| [01. Mechanical Installation of a BL Touch levelling sensor](../../Guide/01.%20Mechanical%20Installation%20of%20a%20BL%20Touch%20levelling%20sensor/71/index.html) |
-| [01. Feeder Upgrade Kit](../../Guide/01.%20Feeder%20Upgrade%20Kit/59/index.html) |
+| [01. Stripping Down Your Creality CR-10S Pro](../../Guide/01.%20Stripping%20Down%20Your%20Creality%20CR-10S%20Pro/65/README.md) |
+| [01. Mechanical Installation of a BL Touch levelling sensor](../../Guide/01.%20Mechanical%20Installation%20of%20a%20BL%20Touch%20levelling%20sensor/71/README.md) |
+| [01. Feeder Upgrade Kit](../../Guide/01.%20Feeder%20Upgrade%20Kit/59/README.md) |

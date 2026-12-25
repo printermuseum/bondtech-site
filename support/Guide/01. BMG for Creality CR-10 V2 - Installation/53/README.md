@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Creality3D CR-10 V2](../../../c/Creality3D_CR-10_V2/index.html)
+* [Creality3D CR-10 V2](../../../c/Creality3D_CR-10_V2/README.md)
 
 ## Introduction
 
@@ -56,13 +56,13 @@ The upgrade is compatible with the following machine:
 | --- |
 | **Creality3D CR-10 V2** |
 
-To get the best performance of this Creality CR-10 V2 Upgrade Kit, it is recommended to follow all the steps in this guide, but also the [Stepper Current Adjustment on CR-10S](../../00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/index.html) guide.
+To get the best performance of this Creality CR-10 V2 Upgrade Kit, it is recommended to follow all the steps in this guide, but also the [Stepper Current Adjustment on CR-10S](../../00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/README.md) guide.
 
 ### Tools
 
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
 
 ### Parts
 
@@ -372,7 +372,7 @@ No parts specified.
   ![Congratulations, you finished the Hardware and Software setup.](../../../pictures/tZmCQPryAYjlwjA1.jpg)
 
   * Congratulations, you finished the Hardware and Software setup.
-  * **Before updating the firmware we recommend you to adjust the stepper current. Follow this link to visit the guide: [Stepper Current Adjustment on Creality 3D CR-10S](../../00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/index.html).**
+  * **Before updating the firmware we recommend you to adjust the stepper current. Follow this link to visit the guide: [Stepper Current Adjustment on Creality 3D CR-10S](../../00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/README.md).**
   * Although it refers to a different model, the procedure is virtually the same.
 
 Almost done!

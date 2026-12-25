@@ -13,9 +13,9 @@
 
 EAN13: 7350011415885
 SKU: 15138
-Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For LGX Shortcut](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-shortcut/index.html), [For Prusa Upgrade Kits](../../product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/index.html)
-Tags: [Copperhead](../../product-tag/copperhead/index.html), [Filament Sensor](../../product-tag/filament-sensor/index.html), [Housing](../../product-tag/housing/index.html), [LGX](../../product-tag/lgx/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/README.md), [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/README.md), [For LGX Shortcut](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-shortcut/README.md), [For Prusa Upgrade Kits](../../product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/README.md)
+Tags: [Copperhead](../../product-tag/copperhead/README.md), [Filament Sensor](../../product-tag/filament-sensor/README.md), [Housing](../../product-tag/housing/README.md), [LGX](../../product-tag/lgx/README.md), [LGX Shortcut](../../product-tag/lgx-shortcut/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

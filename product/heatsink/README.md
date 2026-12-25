@@ -9,8 +9,8 @@
 
 EAN13: 7350011413256
 SKU: 13100
-Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Heatsink](../../product-category/accessories/bondtech-accessories/heatsink/index.html)
-Tags: [heat sink](../../product-tag/heat-sink/index.html), [heatsink](../../product-tag/heatsink/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [Heatsink](../../product-category/accessories/bondtech-accessories/heatsink/README.md)
+Tags: [heat sink](../../product-tag/heat-sink/README.md), [heatsink](../../product-tag/heatsink/README.md)
 
 Accessories
 
@@ -38,7 +38,7 @@ Heatsink quantity
 * [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](../qr-extruder/index.html "QR™ Extruder")
   $155.00
 
-  [Select options](../qr-extruder/index.html)
+  [Select options](../qr-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -321,7 +321,7 @@ Product Dimensions : 40x40x11 mm
 * [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](../qr-extruder/index.html "QR™ Extruder")
   $155.00
 
-  [Select options](../qr-extruder/index.html)
+  [Select options](../qr-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

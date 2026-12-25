@@ -3,18 +3,18 @@
 
 # Creality3D CR-10S - Step By Step Guides
 
-* [Back To Bondtech Shop](../../../shop/index.html)
+* [Back To Bondtech Shop](../../../shop/README.md)
 * **|**
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
-* [Become a Partner](../../../home/become-a-reseller-or-oem/index.html)
-* [Firmware & More](../../../resources/software-and-other-resources/index.html)
+* [Become a Partner](../../../home/become-a-reseller-or-oem/README.md)
+* [Firmware & More](../../../resources/software-and-other-resources/README.md)
 
 [Creality3D CR-10S](#main)
 
-* [Bondtech Main](../../index/index.html)
-* [Creality3D](../Creality3D/index.html)
+* [Bondtech Main](../../index/README.md)
+* [Creality3D](../Creality3D/README.md)
 
 ![](../../pictures/wwF4cnJ5UASa1Cy2.jpg)
 
@@ -28,59 +28,59 @@ Sub Category of Bondtech's Upgrade Kits for Creality3D limited to kits that are 
 
 [![00. Stepper Current Adjustment On CR-10S](../../pictures/o61U6LxIlIAZf6MA.jpg)
 
-00. Stepper Current Adjustment On CR-10S](../../Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/index.html)
+00. Stepper Current Adjustment On CR-10S](../../Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/README.md)
 
 [![01. Direct Drive for CR-10S - Unboxing](../../pictures/LyvBB3O6CvFDXScN.jpg)
 
-01. Direct Drive for CR-10S - Unboxing](../../Guide/01.%20Direct%20Drive%20for%20CR-10S%20-%20Unboxing/9/index.html)
+01. Direct Drive for CR-10S - Unboxing](../../Guide/01.%20Direct%20Drive%20for%20CR-10S%20-%20Unboxing/9/README.md)
 
 [![02. Stripping Down Your Creality CR-10S](../../pictures/bLPRo3EHMPfsQZgQ.jpg)
 
-02. Stripping Down Your Creality CR-10S](../../Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/index.html)
+02. Stripping Down Your Creality CR-10S](../../Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/README.md)
 
 [![02b. Direct Drive for CR-10S Gen I - Installation](../../pictures/CTeqFagYIFDvpxXo.jpg)
 
-02b. Direct Drive for CR-10S Gen I - Installation](../../Guide/02b.%20Direct%20Drive%20for%20CR-10S%20Gen%20I%20-%20Installation/51/index.html)
+02b. Direct Drive for CR-10S Gen I - Installation](../../Guide/02b.%20Direct%20Drive%20for%20CR-10S%20Gen%20I%20-%20Installation/51/README.md)
 
 [![02c. Direct Drive for CR-10S Gen II - Installation](../../pictures/CTeqFagYIFDvpxXo.jpg)
 
-02c. Direct Drive for CR-10S Gen II - Installation](../../Guide/02c.%20Direct%20Drive%20for%20CR-10S%20Gen%20II%20-%20Installation/52/index.html)
+02c. Direct Drive for CR-10S Gen II - Installation](../../Guide/02c.%20Direct%20Drive%20for%20CR-10S%20Gen%20II%20-%20Installation/52/README.md)
 
 [![03. Direct Drive for CR-10S - Firmware Update](../../pictures/sZrymcjVOqnD53Tr.jpg)
 
-03. Direct Drive for CR-10S - Firmware Update](../../Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/index.html)
+03. Direct Drive for CR-10S - Firmware Update](../../Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/README.md)
 
 [![04. Direct Drive for CR-10S - BL Touch](../../pictures/XEL4DeQhaOJ4wN45.jpg)
 
-04. Direct Drive for CR-10S - BL Touch](../../Guide/04.%20Direct%20Drive%20for%20CR-10S%20-%20BL%20Touch/31/index.html)
+04. Direct Drive for CR-10S - BL Touch](../../Guide/04.%20Direct%20Drive%20for%20CR-10S%20-%20BL%20Touch/31/README.md)
 
 [![05. How To Replace The Heater Cartridge On DDS for CR-10S](../../pictures/1YwyZeN13S5EkRAc.jpg)
 
-05. How To Replace The Heater Cartridge On DDS for CR-10S](../../Guide/05.%20How%20To%20Replace%20The%20Heater%20Cartridge%20On%20DDS%20for%20CR-10S/50/index.html)
+05. How To Replace The Heater Cartridge On DDS for CR-10S](../../Guide/05.%20How%20To%20Replace%20The%20Heater%20Cartridge%20On%20DDS%20for%20CR-10S/50/README.md)
 
 [![12. Creality CR-10S Kit.](../../pictures/oGOKCaUbJNp1JEMT.jpg)
 
-12. Creality CR-10S Kit.](../../Guide/12.%20Creality%20CR-10S%20Kit/18/index.html)
+12. Creality CR-10S Kit.](../../Guide/12.%20Creality%20CR-10S%20Kit/18/README.md)
 
 ###### Products
 
 * [Products](https://www.bondtech.se/en/products/)
 * [Upgrade Kits](https://www.bondtech.se/en/product-category/upgrade-kits/)
-* [Extruders](../../../en/product-category/extruders/index.html)
+* [Extruders](../../../en/product-category/extruders/README.md)
 * [Accessories](https://www.bondtech.se/en/product-category/accessories/)
 * [Spare parts](https://www.bondtech.se/en/product-category/spare-parts/)
 
 ###### Bondtech
 
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
 * [Become a Reseller or OEM Partner](https://www.bondtech.se/en/become-a-reseller-or-oem/)
-* [Customer Service](../../../en/customer-service/index.html)
+* [Customer Service](../../../en/customer-service/README.md)
 
 ###### Customer Service
 
-* [FAQ](../../../customer-service/faq/index.html)
+* [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
 * [Support](https://www.bondtech.se/en/customer-service/support/)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)

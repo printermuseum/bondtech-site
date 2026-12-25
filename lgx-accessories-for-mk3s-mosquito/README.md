@@ -27,9 +27,9 @@ ON SALE
 
 EAN13: 7350011414772
 SKU: 15115
-Categories: [Accessories](../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [LGX Accessories](../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Accessories](../product-category/accessories/index.html), [Bondtech Accessories](../product-category/accessories/bondtech-accessories/index.html)
-Tags: [accessories](../product-tag/accessories/index.html), [LGX upgrade kit](../product-tag/lgx-upgrade-kit/index.html), [MK3S](../product-tag/mk3s/index.html), [MK3S plus](../product-tag/mk3s-plus/index.html), [Prusa](../product-tag/prusa/index.html), [Upgrade Kit](../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../brand/bondtech/index.html)
+Categories: [Accessories](../product-category/on-sale/legacy-store/accessories-legacy-store/README.md), [LGX Accessories](../product-category/upgrade-kits/lgx/lgx-accessories/README.md), [Accessories](../product-category/accessories/README.md), [Bondtech Accessories](../product-category/accessories/bondtech-accessories/README.md)
+Tags: [accessories](../product-tag/accessories/README.md), [LGX upgrade kit](../product-tag/lgx-upgrade-kit/README.md), [MK3S](../product-tag/mk3s/README.md), [MK3S plus](../product-tag/mk3s-plus/README.md), [Prusa](../product-tag/prusa/README.md), [Upgrade Kit](../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../brand/bondtech/README.md)
 
 Upgrade Kits
 

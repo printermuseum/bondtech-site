@@ -19,8 +19,8 @@
 
 EAN13: 7350011410675
 SKU: EXT-KIT-69
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Prusa](../../product-category/upgrade-kits/prusa/index.html), [i3 MK2.5S](../../product-category/upgrade-kits/prusa/i3-mk25s/index.html), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [i3 MK3S Plus](../../product-category/upgrade-kits/prusa/i3-mk3s-plus/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Prusa](../../product-category/upgrade-kits/prusa/README.md), [i3 MK2.5S](../../product-category/upgrade-kits/prusa/i3-mk25s/README.md), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/README.md), [i3 MK3S Plus](../../product-category/upgrade-kits/prusa/i3-mk3s-plus/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -66,12 +66,12 @@ Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA quantity
 * [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
-  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
-  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![SLS Filament Sensor Parts for Prusa MK3S](../../wp-content/uploads/2020/03/SLS-extra-parts-set-0975.jpg) SLS Filament Sensor Parts for Prusa MK3S](../sls-filament-sensor-parts-for-prusa-mk3s/index.html "SLS Filament Sensor Parts for Prusa MK3S")
   $19.90
@@ -410,7 +410,7 @@ We recommend the more efficient 50W heater for your Mosquito to reach a stable o
 * If you have a Prusa i3 MK3S, you should buy the 24v Mosquito heater.
 
 We highly recommend using a thermal compound paste to provide good thermal conductivity between the heater and the hotend.
-Slice Engineering recommend the use of [Boron Nitride Paste](../../en/product/mosquito-boron-nitride-paste/index.html).
+Slice Engineering recommend the use of [Boron Nitride Paste](../../en/product/mosquito-boron-nitride-paste/README.md).
 
 ---
 
@@ -629,7 +629,7 @@ For older versions **[Click here](../../knowledge-base/firmware-updates-for-prus
 * [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
-  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
@@ -638,7 +638,7 @@ For older versions **[Click here](../../knowledge-base/firmware-updates-for-prus
 * [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
-  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99

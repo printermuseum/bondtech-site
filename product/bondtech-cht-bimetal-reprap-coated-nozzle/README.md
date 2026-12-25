@@ -19,9 +19,9 @@
 
 EAN13: 7350011416820
 SKU: 600-A-CHT-MOS-175
-Categories: [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html), [For Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/index.html)
-Tags: [abrasive materials](../../product-tag/abrasive-materials/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Bondtech CHT](../../product-tag/bondtech-cht/index.html), [coated](../../product-tag/coated/index.html), [Copper](../../product-tag/copper/index.html), [E3D V4](../../product-tag/e3d-v4/index.html), [E3D V5](../../product-tag/e3d-v5/index.html), [E3D-V6](../../product-tag/e3d-v6/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Nickel](../../product-tag/nickel/index.html), [nozzle](../../product-tag/nozzle/index.html), [Prusa Mini](../../product-tag/prusa-mini/index.html), [Prusa MK3S](../../product-tag/prusa-mk3s/index.html), [vanadium steel](../../product-tag/vanadium-steel/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Nozzles](../../product-category/nozzles/README.md), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/README.md), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/README.md), [For Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/README.md)
+Tags: [abrasive materials](../../product-tag/abrasive-materials/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Bondtech CHT](../../product-tag/bondtech-cht/README.md), [coated](../../product-tag/coated/README.md), [Copper](../../product-tag/copper/README.md), [E3D V4](../../product-tag/e3d-v4/README.md), [E3D V5](../../product-tag/e3d-v5/README.md), [E3D-V6](../../product-tag/e3d-v6/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Nickel](../../product-tag/nickel/README.md), [nozzle](../../product-tag/nozzle/README.md), [Prusa Mini](../../product-tag/prusa-mini/README.md), [Prusa MK3S](../../product-tag/prusa-mk3s/README.md), [vanadium steel](../../product-tag/vanadium-steel/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Nozzles
 
@@ -59,7 +59,7 @@ Bondtech CHT BiMetal M6 Coated Nozzle quantity
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
@@ -425,7 +425,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99

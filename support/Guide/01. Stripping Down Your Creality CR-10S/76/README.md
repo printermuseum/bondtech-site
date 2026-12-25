@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [CR-10S](../../../c/CR-10S/index.html)
+* [CR-10S](../../../c/CR-10S/README.md)
 
 ## Introduction
 
@@ -40,24 +40,24 @@ This Guide relates to this Direct Drive eXtruder for Creality:
 
 After completing the actions in this guide you should perform the ones from the following guide:
 
-[02. Installing DDX On Creality CR-10S](../../05.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/77/index.html)
+[02. Installing DDX On Creality CR-10S](../../05.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/77/README.md)
 
 (not available yet)
 
 ### Tools
 
-* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
+* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
 * [Wrench Size 10](https://support.bondtech.se/Item/Wrench_Size_10)
-* [Cutting Pliers](../../../Item/Cutting_Pliers/index.html)
+* [Cutting Pliers](../../../Item/Cutting_Pliers/README.md)
 
 ### Parts
 
-* [![](../../../pictures/UXTFDDFgeoc6tnqw.jpg)](../../../Item/STL_model_of_PTFE_cuting_fixture/index.html)
+* [![](../../../pictures/UXTFDDFgeoc6tnqw.jpg)](../../../Item/STL_model_of_PTFE_cuting_fixture/README.md)
 
-  [STL model of PTFE cutting fixture](../../../Item/STL_model_of_PTFE_cuting_fixture/index.html)
+  [STL model of PTFE cutting fixture](../../../Item/STL_model_of_PTFE_cuting_fixture/README.md)
 
-  [View](../../../Item/STL_model_of_PTFE_cuting_fixture/index.html)
+  [View](../../../Item/STL_model_of_PTFE_cuting_fixture/README.md)
 
 - ## [**Step 1** Print PTFE Cutting Fixture](#s1001)
 

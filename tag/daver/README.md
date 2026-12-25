@@ -3,9 +3,9 @@
 
 # DaveR - Bondtech
 
-[![](../../wp-content/uploads/2021/12/mini-after-lgx-lite_header.jpg)](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/index.html)
+[![](../../wp-content/uploads/2021/12/mini-after-lgx-lite_header.jpg)](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/README.md)
 
-##### [LGX Lite Toolhead Setup For Voron V0.1](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/index.html)
+##### [LGX Lite Toolhead Setup For Voron V0.1](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/README.md)
 
 Olof Ogland took the Bondtech LGX Lite extruder and developed a fork of the official [...]
 

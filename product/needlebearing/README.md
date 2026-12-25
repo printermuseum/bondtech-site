@@ -9,7 +9,7 @@
 
 EAN13: 7350011413133
 SKU: K3x5x7
-Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html), [Bearings](../../product-category/spare-parts/bondtech-spare-parts/bearing/index.html)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/README.md), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/README.md), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/README.md), [Bearings](../../product-category/spare-parts/bondtech-spare-parts/bearing/README.md)
 
 Upgrade Kits
 

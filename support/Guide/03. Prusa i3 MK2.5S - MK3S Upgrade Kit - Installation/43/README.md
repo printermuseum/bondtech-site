@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [MK2.5S and MK3S](../../../c/MK2.5S_and_MK3S/index.html)
+* [MK2.5S and MK3S](../../../c/MK2.5S_and_MK3S/README.md)
 
 ## Introduction
 
@@ -53,30 +53,30 @@ The pictures in this guide is captured using a MK3s printer but can be applied t
 
 Before installing your MK2.5S/MK3S Upgrade Kit, make sure you first performed the Strip Reusable Parts procedure which Guide you can find here:
 
-[02. Prusa i3 MK2.5S / MK3S Upgrade Kit - Strip Reusable Parts](../../02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/index.html)
+[02. Prusa i3 MK2.5S / MK3S Upgrade Kit - Strip Reusable Parts](../../02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/README.md)
 
 Download and print out Bondtech’s PTFE cutting fixture for precise measurement of the tube length. STL file can be downloaded using the link in the **Parts**  section below.
 
 ### Tools
 
-* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/index.html)
+* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/README.md)
 
-  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
-  [View](../../../Item/M2.5_Hex_Key/index.html)
-* [![](../../../pictures/Mud1JULuMCrmceC4.jpg)](../../../Item/Hobby_Knife/index.html)
+  [View](../../../Item/M2.5_Hex_Key/README.md)
+* [![](../../../pictures/Mud1JULuMCrmceC4.jpg)](../../../Item/Hobby_Knife/README.md)
 
-  [Hobby Knife](../../../Item/Hobby_Knife/index.html)
+  [Hobby Knife](../../../Item/Hobby_Knife/README.md)
 
-  [View](../../../Item/Hobby_Knife/index.html)
+  [View](../../../Item/Hobby_Knife/README.md)
 
 ### Parts
 
-* [![](../../../pictures/U5LBOwqBd6sGnPhp.jpg)](../../../Item/PTFE_fixture_STL/index.html)
+* [![](../../../pictures/U5LBOwqBd6sGnPhp.jpg)](../../../Item/PTFE_fixture_STL/README.md)
 
-  [PTFE cutting fixture STL](../../../Item/PTFE_fixture_STL/index.html)
+  [PTFE cutting fixture STL](../../../Item/PTFE_fixture_STL/README.md)
 
-  [View](../../../Item/PTFE_fixture_STL/index.html)
+  [View](../../../Item/PTFE_fixture_STL/README.md)
 
 - ## [**Step 1** Disconnect Heater and Thermistor Cables](#s248)
 
@@ -777,12 +777,12 @@ Download and print out Bondtech’s PTFE cutting fixture for precise measurement
 
   * Part supplied in the Bondtech upgrade kit: Powered By Bondtech Sticker
   * If you like, place the sticker on your MK2.5S / MK3S at a place of your choosing.
-  * To complete the installation you need to flash our new firmware. Follow this link [Bondtech Prusa i3 - Firmware Update](../../00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html)
+  * To complete the installation you need to flash our new firmware. Follow this link [Bondtech Prusa i3 - Firmware Update](../../00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/README.md)
 - ## [**Step 51** Firmware Update](#s440)
 
   ![To complete the installation you need to flash our updated firmware onto your printer. Follow this link Bondtech Prusa i3 - Firmware Update Guide](../../../pictures/mJQOEVg1TGh4SUMO.jpg)
 
-  * To complete the installation you need to flash our updated firmware onto your printer. Follow this link [Bondtech Prusa i3 - Firmware Update Guide](../../00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html)
+  * To complete the installation you need to flash our updated firmware onto your printer. Follow this link [Bondtech Prusa i3 - Firmware Update Guide](../../00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/README.md)
 
 Almost done!
 

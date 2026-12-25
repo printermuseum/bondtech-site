@@ -15,9 +15,9 @@
 
 EAN13: 7350011415915
 SKU: 15320
-Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [CR-6](../../product-category/upgrade-kits/creality3d/cr-6/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [CR-6 Max](../../product-tag/cr-6-max/index.html), [CR-6 SE](../../product-tag/cr-6-se/index.html), [Creality](../../product-tag/creality/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/README.md), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/README.md), [CR-6](../../product-category/upgrade-kits/creality3d/cr-6/README.md), [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [CR-6 Max](../../product-tag/cr-6-max/README.md), [CR-6 SE](../../product-tag/cr-6-se/README.md), [Creality](../../product-tag/creality/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -45,12 +45,12 @@ LGX Lite Perch Set For Creality CR-6 quantity
 * [![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -343,12 +343,12 @@ LGX Lite Perch Set For Creality CR-6 quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

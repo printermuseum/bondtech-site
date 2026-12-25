@@ -3,9 +3,9 @@
 
 # US - Bondtech
 
-[![](../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04-600x300.jpg)](../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
+[![](../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04-600x300.jpg)](../../2025/09/02/why-extra-costs-may-apply-to-your-order/README.md)
 
-##### [Why Extra Costs May Apply to Your Order](../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
+##### [Why Extra Costs May Apply to Your Order](../../2025/09/02/why-extra-costs-may-apply-to-your-order/README.md)
 
 02
 Sep

@@ -25,8 +25,8 @@
 
 EAN13: 7350011410941
 SKU: EXT-KIT-63
-Categories: [Upgrade Kits](../../../product-category/upgrade-kits/index.html), [Prusa](../../../product-category/upgrade-kits/prusa/index.html), [i3 MK2.5](../../../product-category/upgrade-kits/prusa/i3-mk25/index.html), [i3 MK3](../../../product-category/upgrade-kits/prusa/i3-mk3/index.html)
-Brand: [Bondtech](../../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../../product-category/upgrade-kits/README.md), [Prusa](../../../product-category/upgrade-kits/prusa/README.md), [i3 MK2.5](../../../product-category/upgrade-kits/prusa/i3-mk25/README.md), [i3 MK3](../../../product-category/upgrade-kits/prusa/i3-mk3/README.md)
+Brand: [Bondtech](../../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -326,7 +326,7 @@ This is a co-development work with awsome guys in the Prusa Community like Chris
 
 The extruder parts are not optimized for FDM printing but for SLS printing that we use to produce the housing parts in polyamide 12 for maximum precision and strength.
 
-This kit comes with [this](../../../product/nema17-pancake-stepper-25mm/index.html) 25 mm pancake stepper that have 18 Ncm in torque for a lightweight but powerful extrusion and a new stepper cable for connecting the motor.
+This kit comes with [this](../../../product/nema17-pancake-stepper-25mm/README.md) 25 mm pancake stepper that have 18 Ncm in torque for a lightweight but powerful extrusion and a new stepper cable for connecting the motor.
 
 The original part-cooling fan 50×15 radial fan is used in this setup and is **not** included.
 
@@ -364,7 +364,7 @@ All credits to Leon Van Roosmalen for his amazing design. Find more information 
 
 ---
 
-**[– Click here to access the Installation Guides –](../../../support/c/MK2.5_and_MK3/index.html)**
+**[– Click here to access the Installation Guides –](../../../support/c/MK2.5_and_MK3/README.md)**
 
 ---
 

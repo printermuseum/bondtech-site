@@ -15,9 +15,9 @@
 
 EAN13: 7350011411405
 SKU: 10079-52-T
-Categories: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Copperhead](../../product-tag/copperhead/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [DDX Adapter](../../product-tag/ddx-adapter/index.html), [screw mount](../../product-tag/screw-mount/index.html), [SLS](../../product-tag/sls/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/README.md), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Copperhead](../../product-tag/copperhead/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [DDX Adapter](../../product-tag/ddx-adapter/README.md), [screw mount](../../product-tag/screw-mount/README.md), [SLS](../../product-tag/sls/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -308,9 +308,9 @@ DDX Adapter Set For Copperhead quantity
 
 ### Product Includes:
 
-> * [DDX Adapter for Copperhead Screw Mount](../ddx-adapter-for-copperhead-screw-mount/index.html)
-> * [DDX Thermistor Adapter](../thermistor-adapter-3-0-mm/_/index.html)
-> * [Thermal Paste Satchet 0.5g](../thermal-paste-satchet/_/index.html)
+> * [DDX Adapter for Copperhead Screw Mount](../ddx-adapter-for-copperhead-screw-mount/README.md)
+> * [DDX Thermistor Adapter](../thermistor-adapter-3-0-mm/_/README.md)
+> * [Thermal Paste Satchet 0.5g](../thermal-paste-satchet/_/README.md)
 >
 > #### Upgrading the stock hotend to Copperhead on a Creality with DDX
 >

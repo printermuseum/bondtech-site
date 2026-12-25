@@ -3,31 +3,15 @@
 
 # OEM Partner Application - Bondtech
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Home](../../../index.html)
+[Home](../../../HOME.md)
 
 /
 
-[Partnerships](../index.html)
-
-/
-
-**OEM Partner Application**
-
-# OEM Partner Application
-
-[Bondtech](../../../index.html)
-
-/
-
-[Home](../../../index.html)
-
-/
-
-[Partnerships](../index.html)
+[Partnerships](../README.md)
 
 /
 
@@ -35,15 +19,31 @@
 
 # OEM Partner Application
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Home](../../../index.html)
+[Home](../../../HOME.md)
 
 /
 
-[Partnerships](../index.html)
+[Partnerships](../README.md)
+
+/
+
+**OEM Partner Application**
+
+# OEM Partner Application
+
+[Bondtech](../../../HOME.md)
+
+/
+
+[Home](../../../HOME.md)
+
+/
+
+[Partnerships](../README.md)
 
 /
 

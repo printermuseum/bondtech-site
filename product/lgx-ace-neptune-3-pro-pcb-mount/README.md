@@ -13,9 +13,9 @@ ON SALE
 
 EAN13: 7350011411900
 SKU: SPR01MT41190
-Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Spare Parts](../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/index.html)
-Tags: [Elegoo](../../product-tag/elegoo/index.html), [LGX ACE](../../product-tag/lgx-ace/index.html), [Mount Plate](../../product-tag/mount-plate/index.html), [Neptune 3 PRO](../../product-tag/neptune-3-pro/index.html), [Spare Part](../../product-tag/spare-part/index.html), [upfgrade kit](../../product-tag/upfgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md), [Spare Parts](../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/README.md), [Spare Parts](../../product-category/spare-parts/README.md), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/README.md)
+Tags: [Elegoo](../../product-tag/elegoo/README.md), [LGX ACE](../../product-tag/lgx-ace/README.md), [Mount Plate](../../product-tag/mount-plate/README.md), [Neptune 3 PRO](../../product-tag/neptune-3-pro/README.md), [Spare Part](../../product-tag/spare-part/README.md), [upfgrade kit](../../product-tag/upfgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

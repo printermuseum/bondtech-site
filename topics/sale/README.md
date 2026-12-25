@@ -3,18 +3,18 @@
 
 # SALE - Bondtech
 
-[![](../../wp-content/uploads/2021/11/Black-Weekend-2021.jpg)](../../2021/11/24/bondtech-black-weekend-is-back/index.html)
+[![](../../wp-content/uploads/2021/11/Black-Weekend-2021.jpg)](../../2021/11/24/bondtech-black-weekend-is-back/README.md)
 
-##### [Bondtech Black Weekend Is Back](../../2021/11/24/bondtech-black-weekend-is-back/index.html)
+##### [Bondtech Black Weekend Is Back](../../2021/11/24/bondtech-black-weekend-is-back/README.md)
 
 Bondtech Black Weekend is back. This year discounting 10% on Bondtech extruders and upgrade kits; [...]
 
 24
 Nov
 
-[![](../../wp-content/uploads/2019/11/BlackFriday-post-ad.png)](../../2019/11/25/bondtech-black-friday/index.html)
+[![](../../wp-content/uploads/2019/11/BlackFriday-post-ad.png)](../../2019/11/25/bondtech-black-friday/README.md)
 
-##### [Bondtech Black Friday](../../2019/11/25/bondtech-black-friday/index.html)
+##### [Bondtech Black Friday](../../2019/11/25/bondtech-black-friday/README.md)
 
 Black Friday is back at Bondtech. Come to bondtech.se between 00:00 @NewZeland and 24:00 @SanFrancisco [...]
 

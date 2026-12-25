@@ -17,9 +17,9 @@
 
 EAN13: 7350011414444
 SKU: 14321
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Pro2](../../product-category/upgrade-kits/raise3d/pro2/index.html), [Pro2+](../../product-category/upgrade-kits/raise3d/pro2-plus/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Copperhead](../../product-tag/copperhead/index.html), [Hot Block](../../product-tag/hot-block/index.html), [Hot End](../../product-tag/hot-end/index.html), [Hotend Upgrade Bundle](../../product-tag/hotend-upgrade-bundle/index.html), [Pro2](../../product-tag/pro2/index.html), [Raise3D](../../product-tag/raise3d/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Pro2](../../product-category/upgrade-kits/raise3d/pro2/README.md), [Pro2+](../../product-category/upgrade-kits/raise3d/pro2-plus/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Copperhead](../../product-tag/copperhead/README.md), [Hot Block](../../product-tag/hot-block/README.md), [Hot End](../../product-tag/hot-end/README.md), [Hotend Upgrade Bundle](../../product-tag/hotend-upgrade-bundle/README.md), [Pro2](../../product-tag/pro2/README.md), [Raise3D](../../product-tag/raise3d/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Upgrade Kits
 
@@ -47,7 +47,7 @@ Raise3D Pro2 Upgrade Bundle quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -354,7 +354,7 @@ Below is a picture showing how an user would hold the wrenches for this procedur
 
 ![How to change nozzle on Copperhead hotend upgrade bundle for Raise3D Pro2](../../wp-content/uploads/2022/05/Pro2NozzleChange-scaled.jpg)
 
-In the picture the left hand Copperhead block is using a [Copperhead Silicone Boot](../copperhead-silicone-boot/index.html).
+In the picture the left hand Copperhead block is using a [Copperhead Silicone Boot](../copperhead-silicone-boot/README.md).
 
 [Reviews (0)](#accordion-item-reviews)
 
@@ -363,7 +363,7 @@ In the picture the left hand Copperhead block is using a [Copperhead Silicone Bo
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99

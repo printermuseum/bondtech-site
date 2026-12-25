@@ -11,9 +11,9 @@
 
 EAN13:
 SKU: NZ-3DS-PRO2
-Categories: [Nozzles](../../product-category/nozzles/index.html), [3D Solex Nozzles](../../product-category/nozzles/3d-solex-nozzles/index.html), [For Raise3D Pro2](../../product-category/nozzles/3d-solex-nozzles/for-raise3d-pro2/index.html)
-Tags: [3Dsolex](../../product-tag/3dsolex/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [nozzle](../../product-tag/nozzle/index.html), [Pro2](../../product-tag/pro2/index.html), [Raise3D](../../product-tag/raise3d/index.html)
-Brand: [3Dsolex](../../brand/3dsolex/index.html)
+Categories: [Nozzles](../../product-category/nozzles/README.md), [3D Solex Nozzles](../../product-category/nozzles/3d-solex-nozzles/README.md), [For Raise3D Pro2](../../product-category/nozzles/3d-solex-nozzles/for-raise3d-pro2/README.md)
+Tags: [3Dsolex](../../product-tag/3dsolex/README.md), [brass](../../product-tag/brass/README.md), [coated](../../product-tag/coated/README.md), [nozzle](../../product-tag/nozzle/README.md), [Pro2](../../product-tag/pro2/README.md), [Raise3D](../../product-tag/raise3d/README.md)
+Brand: [3Dsolex](../../brand/3dsolex/README.md)
 
 Nozzles
 

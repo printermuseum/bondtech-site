@@ -23,9 +23,9 @@
 
 EAN13: 7350011414642
 SKU: 15148
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Raise3D](../../product-category/upgrade-kits/raise3d/index.html), [Pro2](../../product-category/upgrade-kits/raise3d/pro2/index.html), [Pro2+](../../product-category/upgrade-kits/raise3d/pro2-plus/index.html)
-Tags: [CHT](../../product-tag/cht/index.html), [Copperhead](../../product-tag/copperhead/index.html), [Heat Creep](../../product-tag/heat-creep/index.html), [hotend fix](../../product-tag/hotend-fix/index.html), [PLA](../../product-tag/pla/index.html), [Pro2](../../product-tag/pro2/index.html), [Pro2 Plus](../../product-tag/pro2-plus/index.html), [Raise3D](../../product-tag/raise3d/index.html), [TPU](../../product-tag/tpu/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Raise3D](../../product-category/upgrade-kits/raise3d/README.md), [Pro2](../../product-category/upgrade-kits/raise3d/pro2/README.md), [Pro2+](../../product-category/upgrade-kits/raise3d/pro2-plus/README.md)
+Tags: [CHT](../../product-tag/cht/README.md), [Copperhead](../../product-tag/copperhead/README.md), [Heat Creep](../../product-tag/heat-creep/README.md), [hotend fix](../../product-tag/hotend-fix/README.md), [PLA](../../product-tag/pla/README.md), [Pro2](../../product-tag/pro2/README.md), [Pro2 Plus](../../product-tag/pro2-plus/README.md), [Raise3D](../../product-tag/raise3d/README.md), [TPU](../../product-tag/tpu/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -52,17 +52,17 @@ Bondtech Hotend Fix for Raise3D Pro2 quantity
 * [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../vanadium-nozzle/index.html)
+  [Select options](../vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -361,7 +361,7 @@ Click the image or the button below to open the product page.
 
 If you are a professional or industrial user that mostly manufactures with Engineering grade and abrasive thermoplastics, consider the **Pro2 Upgrade Bundle**, an enhanced solution for demanding materials and applications.
 
-[Open Product Page](../raise3d-pro2-upgrade-bundle/index.html)
+[Open Product Page](../raise3d-pro2-upgrade-bundle/README.md)
 
 ![](../../wp-content/uploads/2022/05/Raise3D-Pro2-Slice-Copperhead-Hotend-Upgrade-Poster.jpg)
 
@@ -736,25 +736,25 @@ If you fix your Raise3D Pro2 with our Set, here are some additional options you 
 
 The Coated Brass nozzles with CHT technology from Bondtech enhance the performance of your heat blocks by at least 30%.
 
-[Open product page](../bondtech-cht-coated-brass-nozzle/index.html)
+[Open product page](../bondtech-cht-coated-brass-nozzle/README.md)
 
-[![](../../wp-content/uploads/2021/09/Bondstech-CHT-RepRap-6713-2500px.jpg)](../vanadium-nozzle/index.html)
+[![](../../wp-content/uploads/2021/09/Bondstech-CHT-RepRap-6713-2500px.jpg)](../vanadium-nozzle/README.md)
 
 ### Printing with abrasive materials?
 
 These everlasting Vanadium nozzles from Slice Engineering will give you access to all Carbon or Glass filled materials you will ever need.
 
-[Open product page](../vanadium-nozzle/index.html)
+[Open product page](../vanadium-nozzle/README.md)
 
-[![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px.jpg)](../vanadium-nozzle/index.html)
+[![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px.jpg)](../vanadium-nozzle/README.md)
 
 ### Printing with materials above 300C?
 
 These abrasive resistant and BridgeMaster copper nozzles from Slice Engineering will give you access to materials you need to process above 300°C, like PEI, PPSU, PEEK, Thermax PSU, hi temp Iglidur and many others..
 
-[Open product page](../bridgemaster-nozzle/index.html)
+[Open product page](../bridgemaster-nozzle/README.md)
 
-[![](../../wp-content/uploads/2021/08/BridgeMaster-Nozzle-6251-2500px.jpg)](../bridgemaster-nozzle/index.html)
+[![](../../wp-content/uploads/2021/08/BridgeMaster-Nozzle-6251-2500px.jpg)](../bridgemaster-nozzle/README.md)
 
 [Reviews (0)](#accordion-item-reviews)
 
@@ -763,17 +763,17 @@ These abrasive resistant and BridgeMaster copper nozzles from Slice Engineering 
 * [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../vanadium-nozzle/index.html)
+  [Select options](../vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

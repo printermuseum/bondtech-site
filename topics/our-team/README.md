@@ -3,9 +3,9 @@
 
 # OUR TEAM - Bondtech
 
-[![](../../wp-content/uploads/2023/04/342480046_1383840642417410_319849662870951901_n.png)](../../2023/04/24/bondtech-team-does-tough-viking-gothenburg/index.html)
+[![](../../wp-content/uploads/2023/04/342480046_1383840642417410_319849662870951901_n.png)](../../2023/04/24/bondtech-team-does-tough-viking-gothenburg/README.md)
 
-##### [Bondtech Team Does Tough Viking Gothenburg](../../2023/04/24/bondtech-team-does-tough-viking-gothenburg/index.html)
+##### [Bondtech Team Does Tough Viking Gothenburg](../../2023/04/24/bondtech-team-does-tough-viking-gothenburg/README.md)
 
 7 Bondtech Team elements participated in the Tough Viking military style obstacle race till finish [...]
 

@@ -21,8 +21,8 @@
 
 EAN13: 7350011416875
 SKU: GNOZZLE-2
-Categories: [Bambu Lab](../../product-category/upgrade-kits/bambu-lab/index.html), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/index.html), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/index.html), [X1](../../product-category/upgrade-kits/bambu-lab/x1/index.html), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/index.html), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/index.html), [Copper Nozzles](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/copper-nozzles/index.html), [Nozzles](../../product-category/nozzles/index.html), [Slice Engineering Nozzles](../../product-category/nozzles/slice-engineering-nozzles/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Bambu Lab](../../product-category/upgrade-kits/bambu-lab/README.md), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/README.md), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/README.md), [X1](../../product-category/upgrade-kits/bambu-lab/x1/README.md), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/README.md), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/README.md), [Copper Nozzles](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/copper-nozzles/README.md), [Nozzles](../../product-category/nozzles/README.md), [Slice Engineering Nozzles](../../product-category/nozzles/slice-engineering-nozzles/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Nozzles
 
@@ -53,7 +53,7 @@ GammaMaster® Nozzle quantity
 * [![Mako Hotend for Bambu Lab](../../wp-content/uploads/2024/07/Mako-Hotend-No-Fan-1-scaled.jpg) Mako Hotend for Bambu Lab](../mako-hotend-for-bambu-lab/index.html "Mako Hotend for Bambu Lab")
   From: $129.99
 
-  [Select options](../mako-hotend-for-bambu-lab/index.html)
+  [Select options](../mako-hotend-for-bambu-lab/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -383,7 +383,7 @@ We take pride in offering this exceptional warranty; however, please note that c
 * [![Mako Hotend for Bambu Lab](../../wp-content/uploads/2024/07/Mako-Hotend-No-Fan-1-scaled.jpg) Mako Hotend for Bambu Lab](../mako-hotend-for-bambu-lab/index.html "Mako Hotend for Bambu Lab")
   From: $129.99
 
-  [Select options](../mako-hotend-for-bambu-lab/index.html)
+  [Select options](../mako-hotend-for-bambu-lab/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

@@ -23,7 +23,7 @@ Browse answers to the most common questions about using, upgrading, and troubles
 
 We have a Contact Form where you can submit your general comments, suggestions, feedback or any other message to us.
 
-[Take me to Contact Form](../en/contact/index.html#tab_send-bondtech-a-message)
+[Take me to Contact Form](../en/contact/README.md#tab_send-bondtech-a-message)
 
 [How to send Bondtech feedback or questions about your website?](#accordion-item-how-to-send-bondtech-feedback-or-questions-about-your-website?)
 
@@ -39,7 +39,7 @@ You can also use the Pre-Sales Form to submit to us your questions or feedback a
 * cart and payents;
 * and more.
 
-[Take me to Pre-Sales Form](../en/contact/index.html#tab_pre-sales-related-questions)
+[Take me to Pre-Sales Form](../en/contact/README.md#tab_pre-sales-related-questions)
 
 [How to ask Bondtech about one or more products I may want to buy?](#accordion-item-how-to-ask-bondtech-about-one-or-more-products-i-may-want-to-buy?)
 
@@ -57,7 +57,7 @@ You can also use the Pre-Sales Form to submit to us your questions about our pro
 
 Click the button to go there.
 
-[Take me to Pre-Sales Form](../en/contact/index.html#tab_pre-sales-related-questions)
+[Take me to Pre-Sales Form](../en/contact/README.md#tab_pre-sales-related-questions)
 
 [How to contact Bondtech because of my order?](#accordion-item-how-to-contact-bondtech-because-of-my-order?)
 
@@ -69,7 +69,7 @@ You can also use the Order Related Form to submit to us your questions and reque
 **This form is for bondtech.se customers only** and exclusively takes care of orders placed at our own webshop.
 Click the button to go there.
 
-[Take me to Order Related Form](../en/contact/index.html#tab_order-related-requests)
+[Take me to Order Related Form](../en/contact/README.md#tab_order-related-requests)
 
 [How to contact Bondtech to get technical assistance?](#accordion-item-how-to-contact-bondtech-to-get-technical-assistance?)
 
@@ -83,7 +83,7 @@ You can also use the Technical Support Form to submit to us your questions or re
 * product not working;
 * other **technical** issues.
 
-[Take me to Technical Support Form](../en/contact/index.html#tab_technical-support-requests)
+[Take me to Technical Support Form](../en/contact/README.md#tab_technical-support-requests)
 
 [Where can I find my Tracking Number?](#accordion-item-where-can-i-find-my-tracking-number?)
 
@@ -113,7 +113,7 @@ Click on the chat icon at the right hand bottom of the page to initiate chat. If
 
 You can also use the Order Related Form to submit to us a description of what is missing in your order.
 
-[Take me to Order Related Form](../en/contact/index.html#tab_order-related-requests)
+[Take me to Order Related Form](../en/contact/README.md#tab_order-related-requests)
 
 [Where does my order ships from?](#accordion-item-where-does-my-order-ships-from?)
 
@@ -126,7 +126,7 @@ The high resolution and push force of our BMG and BMG based extruders is achieve
 In many of the Bondtech upgrade kits we don’t supply the wiring and stepper motors. The originals are used. Because our extruders are connected where the original extruders were, there is a need to swap wires in the connection pins.
 
 You can find information on how to reverse the direction of the stepper motors here:
-[https://www.bondtech.se/en/customer-service/troubleshooting/#tab\_extrusion](../en/customer-service/troubleshooting/index.html#tab_extrusion)
+[https://www.bondtech.se/en/customer-service/troubleshooting/#tab\_extrusion](../en/customer-service/troubleshooting/README.md#tab_extrusion)
 
 If you are using an Upgrade Kit supplied by Bondtech, that includes the stepper motor and wiring, this reversing will not be necessary.
 
@@ -170,18 +170,18 @@ To install a Bondtech upgrade kit for the Prusa MK2.5S or MK3S you need to:
 
 1. **Strip reusable parts** from your Prusa
    Step by step guide :
-    [https://support.bondtech.se/Guide/12.+Prusa+i3+MK2.5S+-+MK3S+Upgrade+Kit+-+Strip+Reusable+Parts/40](../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/index.html)
+    [https://support.bondtech.se/Guide/12.+Prusa+i3+MK2.5S+-+MK3S+Upgrade+Kit+-+Strip+Reusable+Parts/40](../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/README.md)
 2. **Install the upgrade kit.**
    Step by step guide (standard):
-    [https://support.bondtech.se/Guide/13.+Prusa+i3+MK2.5S+-+MK3S+Upgrade+Kit+-+Installation/43](../support/Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43/index.html)
+    [https://support.bondtech.se/Guide/13.+Prusa+i3+MK2.5S+-+MK3S+Upgrade+Kit+-+Installation/43](../support/Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43/README.md)
 
    OR
 
    Step by step guide (Mosquito):
-    [https://support.bondtech.se/Guide/23.+Prusa+i3+MK2.5S+-+MK3S+-+Mosquito+Upgrade+Kit+-+Installation/49](../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20-%20Mosquito%20Upgrade%20Kit%20-%20Installation/49/index.html)
+    [https://support.bondtech.se/Guide/23.+Prusa+i3+MK2.5S+-+MK3S+-+Mosquito+Upgrade+Kit+-+Installation/49](../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20-%20Mosquito%20Upgrade%20Kit%20-%20Installation/49/README.md)
 3. **Update the firmware.**
    Step by step guide :
-    [https://support.bondtech.se/Guide/00.+Bondtech+Prusa+i3+-+Firmware+Update/44](../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html)
+    [https://support.bondtech.se/Guide/00.+Bondtech+Prusa+i3+-+Firmware+Update/44](../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/README.md)
 
 [How to install a Bondtech DDS upgrade kit for Creality CR-10S?](#accordion-item-how-to-install-a-bondtech-dds-upgrade-kit-for-creality-cr-10s?)
 
@@ -189,21 +189,21 @@ To install a Bondtech upgrade kit for the Prusa MK2.5S or MK3S you need to:
 
 1. **Strip down** your CR-10S
    Step by step guide :
-    [https://support.bondtech.se/Guide/02.+Stripping+Down+Your+Creality+CR-10S/8](../support/Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/index.html)
+    [https://support.bondtech.se/Guide/02.+Stripping+Down+Your+Creality+CR-10S/8](../support/Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/README.md)
 2. **Install the DDS upgrade kit.**
    Step by step guide (Gen I):
-    [https://support.bondtech.se/Guide/02b.+Direct+Drive+for+CR-10S+Gen+I+-+Installation/51](../support/Guide/02b.%20Direct%20Drive%20for%20CR-10S%20Gen%20I%20-%20Installation/51/index.html)
+    [https://support.bondtech.se/Guide/02b.+Direct+Drive+for+CR-10S+Gen+I+-+Installation/51](../support/Guide/02b.%20Direct%20Drive%20for%20CR-10S%20Gen%20I%20-%20Installation/51/README.md)
 
    OR
 
    Step by step guide (Gen II):
-    [https://support.bondtech.se/Guide/02c.+Direct+Drive+for+CR-10S+Gen+II+-+Installation/52](../support/Guide/02c.%20Direct%20Drive%20for%20CR-10S%20Gen%20II%20-%20Installation/52/index.html)
+    [https://support.bondtech.se/Guide/02c.+Direct+Drive+for+CR-10S+Gen+II+-+Installation/52](../support/Guide/02c.%20Direct%20Drive%20for%20CR-10S%20Gen%20II%20-%20Installation/52/README.md)
 3. **Update the firmware.**
    Step by step guide :
-    [https://support.bondtech.se/Guide/03.+Direct+Drive+for+CR-10S+-+Firmware+Update/10](../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/index.html)
+    [https://support.bondtech.se/Guide/03.+Direct+Drive+for+CR-10S+-+Firmware+Update/10](../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/README.md)
 4. If you want to **add a BL Touch**
    Step by step guide :
-    [https://support.bondtech.se/Guide/04.+Direct+Drive+for+CR-10S+-+BL+Touch/31](../support/Guide/04.%20Direct%20Drive%20for%20CR-10S%20-%20BL%20Touch/31/index.html)
+    [https://support.bondtech.se/Guide/04.+Direct+Drive+for+CR-10S+-+BL+Touch/31](../support/Guide/04.%20Direct%20Drive%20for%20CR-10S%20-%20BL%20Touch/31/README.md)
 
 [How to check Bondtech extruders compatibility?](#accordion-item-how-to-check-bondtech-extruders-compatibility?)
 
@@ -325,11 +325,11 @@ To adjust the e-steps presented above to your printer, that into consideration t
 
 > To update the firmware of your specific system, select below by clicking the link that best fits your setup:
 
-* [I have a Bondtech Upgrade Kit installed on a Creality 3D printer;](../en/knowledge-base/firmware-updates-for-creality3d/index.html)
-* [I have a Bondtech Upgrade Kit installed on a Prusa 3D printer;](../en/knowledge-base/firmware-updates-for-prusa-i3/index.html)
-* [I have a Bondtech Upgrade Kit installed on a Ultimaker 3D printer;](../en/knowledge-base/firmware-updates-for-ultimaker/index.html)
-* [I have a Bondtech Upgrade Kit installed on a Wanhao 3D printer;](../en/knowledge-base/firmware-updates-for-wanhao/index.html)
-* [I have a Bondtech Extruder installed on a printer not listed above.](../en/knowledge-base/firmware-updates-for-bondtech-extruders/index.html)
+* [I have a Bondtech Upgrade Kit installed on a Creality 3D printer;](../en/knowledge-base/firmware-updates-for-creality3d/README.md)
+* [I have a Bondtech Upgrade Kit installed on a Prusa 3D printer;](../en/knowledge-base/firmware-updates-for-prusa-i3/README.md)
+* [I have a Bondtech Upgrade Kit installed on a Ultimaker 3D printer;](../en/knowledge-base/firmware-updates-for-ultimaker/README.md)
+* [I have a Bondtech Upgrade Kit installed on a Wanhao 3D printer;](../en/knowledge-base/firmware-updates-for-wanhao/README.md)
+* [I have a Bondtech Extruder installed on a printer not listed above.](../en/knowledge-base/firmware-updates-for-bondtech-extruders/README.md)
 
 [How much should I tighten the hinge's thumbscrew?](#accordion-item-how-much-should-i-tighten-the-hinge's-thumbscrew?)
 

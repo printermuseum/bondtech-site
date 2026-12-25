@@ -9,9 +9,9 @@
 
 EAN13: 7350011417193
 SKU: 15178
-Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html)
-Tags: [BMG](../../product-tag/bmg/index.html), [BMG for Prusa i3](../../product-tag/bmg-for-prusa-i3/index.html), [BMG for Prusa Mini](../../product-tag/bmg-for-prusa-mini/index.html), [BMG-HT](../../product-tag/bmg-ht/index.html), [Bondtech Dual Drive](../../product-tag/bondtech-dual-drive/index.html), [CLockWork](../../product-tag/clockwork/index.html), [ClockWork2](../../product-tag/clockwork2/index.html), [CW1](../../product-tag/cw1/index.html), [CW2](../../product-tag/cw2/index.html), [DDX](../../product-tag/ddx/index.html), [for IDGA](../../product-tag/for-idga/index.html), [for RIDGA](../../product-tag/for-ridga/index.html), [Galileo](../../product-tag/galileo/index.html), [HextrudORT](../../product-tag/hextrudort/index.html), [M4 Mobius](../../product-tag/m4-mobius/index.html), [Mini AfterBurner](../../product-tag/mini-afterburner/index.html), [Mini StealthBurner](../../product-tag/mini-stealthburner/index.html), [MiniAB](../../product-tag/miniab/index.html), [MiniSB](../../product-tag/minisb/index.html), [Pocket Watch](../../product-tag/pocket-watch/index.html), [secondary drive gear](../../product-tag/secondary-drive-gear/index.html), [SherpaMini](../../product-tag/sherpamini/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/README.md)
+Tags: [BMG](../../product-tag/bmg/README.md), [BMG for Prusa i3](../../product-tag/bmg-for-prusa-i3/README.md), [BMG for Prusa Mini](../../product-tag/bmg-for-prusa-mini/README.md), [BMG-HT](../../product-tag/bmg-ht/README.md), [Bondtech Dual Drive](../../product-tag/bondtech-dual-drive/README.md), [CLockWork](../../product-tag/clockwork/README.md), [ClockWork2](../../product-tag/clockwork2/README.md), [CW1](../../product-tag/cw1/README.md), [CW2](../../product-tag/cw2/README.md), [DDX](../../product-tag/ddx/README.md), [for IDGA](../../product-tag/for-idga/README.md), [for RIDGA](../../product-tag/for-ridga/README.md), [Galileo](../../product-tag/galileo/README.md), [HextrudORT](../../product-tag/hextrudort/README.md), [M4 Mobius](../../product-tag/m4-mobius/README.md), [Mini AfterBurner](../../product-tag/mini-afterburner/README.md), [Mini StealthBurner](../../product-tag/mini-stealthburner/README.md), [MiniAB](../../product-tag/miniab/README.md), [MiniSB](../../product-tag/minisb/README.md), [Pocket Watch](../../product-tag/pocket-watch/README.md), [secondary drive gear](../../product-tag/secondary-drive-gear/README.md), [SherpaMini](../../product-tag/sherpamini/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -51,7 +51,7 @@ Secondary Drive Gear 1.75/5mm set quantity
 * [![Shafts](../../wp-content/uploads/2018/08/Stift_4x25_web.jpg) Shafts](../shafts/index.html "Shafts")
   From: $1.20
 
-  [Select options](../shafts/index.html)
+  [Select options](../shafts/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -507,7 +507,7 @@ Rotate the phone 90 degrees to update the chart.
 * [![Shafts](../../wp-content/uploads/2018/08/Stift_4x25_web.jpg) Shafts](../shafts/index.html "Shafts")
   From: $1.20
 
-  [Select options](../shafts/index.html)
+  [Select options](../shafts/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![BMG IDGA Retro-fit Set](../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_ballbearings_15165_0602-scaled.jpg) BMG IDGA Retro-fit Set](../bmg-integrated-drive-gear-assembly-set/index.html "BMG IDGA Retro-fit Set")
   $18.00

@@ -51,7 +51,7 @@ a collection of expressions and names to be used in the description of situation
 
 All of our extruders include a pair of these hardened steel **drive gears** for each stepper motor. They are responsible to push the filament to the hotend. One is fixed (Primary) with a **set screw** to the **main shaft assembly** that engages the motor gear. The other (Secondary) is part of the **hinge assembly** and floats to allow the fine tuning of the pressure on the filament.
 
-[Check Product In Shop](../../../product/drivegear-kits/index.html)
+[Check Product In Shop](../../../product/drivegear-kits/README.md)
 
 ![](../../../wp-content/uploads/2019/11/MotorGEarStepperMotor.jpg)
 
@@ -61,7 +61,7 @@ All of our extruders include a pair of these hardened steel **drive gears** for 
 
 We are now shipping all our extruders with one of these **brass motor gears** for each **stepper motor**. They are firmly attached to the **stepper motor**‘s shaft by a **set screw** and are responsible to drive the main gear attached to the main shaft. The relationship between them, motor gear and main gear, is responsible for our gearing ratio that increases extrusion’s push force and resolution.
 
-[Check Product In Shop](../../../product/motor-gear/index.html)
+[Check Product In Shop](../../../product/motor-gear/README.md)
 
 ![](../../../wp-content/uploads/2019/11/MainGear.jpg)
 
@@ -73,7 +73,7 @@ We are now shipping all our extruders with one of these **brass motor gears** fo
 
 For each stepper motor in our extruders we ship one of these previously white, now black, POM **main gear**s. They are responsible for receiving the torque from the motor gear, attached to the stepper motor‘s shaft, and to multiply it and transmit it to the **Primary drive gear**. The **main gear** is attached to the **main shaft** and the whole assembly is held in position by the **front housing** and **back housing**, like seen in this BMG example.
 
-[Check Product In Shop](../../../product/shaft-assembly/index.html)
+[Check Product In Shop](../../../product/shaft-assembly/README.md)
 
 ![](../../../wp-content/uploads/2019/11/Main-Shaft.jpg)
 
@@ -82,7 +82,7 @@ For each stepper motor in our extruders we ship one of these previously white, n
 
 The **main shaft** is the axis of the whole main shaft assembly and holds the **main gear** that engages with the motor gear. Check more details in the following tab.
 
-[Check Product In Shop](../../../product/motor-gear/index.html)
+[Check Product In Shop](../../../product/motor-gear/README.md)
 
 ![](../../../wp-content/uploads/2019/11/Main-shaft-assembly-2.jpg)
 
@@ -95,7 +95,7 @@ The **main shaft** is the axis of the whole main shaft assembly and holds the **
 
 All our extruders include one **main shaft assembly** for each stepper motor. It is responsible to gear down from the motor gear attached to the stepper motor shaft increasing the torque and resolution of that rotational movement. The **main shaft** also acts as axis pin and holds the **Primary drive gear** (using the **set screw**) and **ball bearings** in place to ensure a smooth movement.
 
-[Check Product In Shop](../../../product/motor-gear/index.html)
+[Check Product In Shop](../../../product/motor-gear/README.md)
 
 ![](../../../wp-content/uploads/2019/11/Front-Housing-1.jpg)
 
@@ -105,7 +105,7 @@ All our extruders include one **main shaft assembly** for each stepper motor. It
 
 All our extruders use black dyed Laser Sintered external shells made with polyamide 12. This shell is called the **housing**, in this case from a Bondtech **DDG**, and is divided in two halves. The **fronthousing** is the one that holds the Bondtech logo. In this case, the **front housing** holds the **ball bearing** used to hold the main shaft in place
 
-[Check Product In Shop](../../../product/motor-gear/index.html)
+[Check Product In Shop](../../../product/motor-gear/README.md)
 
 ![](../../../wp-content/uploads/2019/11/Back-Housing.jpg)
 
@@ -116,7 +116,7 @@ All our extruders use black dyed Laser Sintered external shells made with polyam
 
 As described in the front housing, in this Bondtech DDG case, the shell is divided in two halves. The **back housing** (B) does not have the Bondtech logo. The **back housing** also holds one **ball bearing** that is used to hold the main shaft in place, and the **brass threaded inserts** that are used to hold both halves together.
 
-[Check Product In Shop](../../../product/motor-gear/index.html)
+[Check Product In Shop](../../../product/motor-gear/README.md)
 
 ![](../../../wp-content/uploads/2019/11/Thumbscrew.jpg)
 
@@ -126,7 +126,7 @@ Most of our extruders include a hinge that rotates around an axis pin held by bo
 
 A good practice is to fully tighten the **thumb-screw** and then release it about 2 full turns if you are using rigid filament, or about 4 full turns if you are using flexible.
 
-[Check Product In Shop](../../../product/motor-gear/index.html)
+[Check Product In Shop](../../../product/motor-gear/README.md)
 
 ![](../../../wp-content/uploads/2019/11/Push-fit.jpg)
 
@@ -144,7 +144,7 @@ Our **threaded push-fit** is supplied with the **Bondtech BMG** to be used in Di
 
 For Bowden Extruder setups, we supply the **bowden adapter assembly** that allows to adapt a push-fit to the bottom of the extruder. The assembly includes the **bowden adapter** itself, a **push-fit colar**, a **brass half cartridge**, and a **bowden clip**.
 
-[Check Threaded Push-fit In Shop](../../../product/metal-push-fit-connector/index.html)
+[Check Threaded Push-fit In Shop](../../../product/metal-push-fit-connector/README.md)
 
 ![](../../../wp-content/uploads/2019/11/FIlament-Guide.jpg)
 
@@ -155,7 +155,7 @@ The **filament guide** is used to adapt the **Bondtech BMG** (also the Bondtech 
 
 Our **filament guide** allows for a smoother entry of filament through the bottom of the extruder, that will be pushed into a bowden tube that is held by the threaded push-fit.In this type of setup, there is no use of the Reverse Bowden. The filament flows free from the spool into the **filament guide**.
 
-[Check Product In Shop](../../../product/motor-gear/index.html)
+[Check Product In Shop](../../../product/motor-gear/README.md)
 
 ![](../../../wp-content/uploads/2019/11/Needle-Nearings.jpg)
 
@@ -165,7 +165,7 @@ Our **filament guide** allows for a smoother entry of filament through the botto
 
 The **needle bearing**s are formed by the needles and the plastic casing, and are responsible for the smooth rotation of our **Secondary drive gear**s around the **axis pin**s we use in each hinge assembly.
 
-[Check Product In Shop](../../../product/motor-gear/index.html)
+[Check Product In Shop](../../../product/motor-gear/README.md)
 
 ![](../../../wp-content/uploads/2019/11/Ball-Bearing.jpg)
 
@@ -178,7 +178,7 @@ The **ball bearing**s are responsible for the smooth rotation of the main shaft 
 
 Extra care should be used when removing the main shaft assembly from the housing.The **ball bearing**s may stay attached to the main shaft; stay in the housing holes; or even detach and fall down.
 
-[Check Product In Shop](../../../product/motor-gear/index.html)
+[Check Product In Shop](../../../product/motor-gear/README.md)
 
 ![](../../../wp-content/uploads/2019/11/Axis-Pin.jpg)
 
@@ -190,7 +190,7 @@ We use  **axis pions** in multiple ways, usually to allow for the smooth and sta
 
 For instance, in the **hinge** we use two **axis pin**s. One to set the position and rotation axis of the Secondary drive gear. Another to set the position and rotation axis of the **hinge** in relation with the housing.
 
-[Check Product In Shop](../../../product/motor-gear/index.html)
+[Check Product In Shop](../../../product/motor-gear/README.md)
 
 ![](../../../wp-content/uploads/2019/11/Threaded-Metal-Inserts.jpg)
 
@@ -203,7 +203,7 @@ Most of our **housing** parts are made of plastic, like the ones shown in the pi
 
 To ensure more strength and higher tolerances, we heat set the **brass threaded inserts** into place. Using heat we press down the **brass threaded inserts** into pre-formed slots. The Polyamide melts around the insert and allows for it to sink into the plastic. After cooling down, the plastic will be perfectly fitted to the insert.
 
-[Check Product In Shop](../../../product/motor-gear/index.html)
+[Check Product In Shop](../../../product/motor-gear/README.md)
 
 [Naming Tools](#accordion-item-naming-tools)
 

@@ -17,8 +17,8 @@
 
 EAN13: 0850035484234
 SKU: 14299
-Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 

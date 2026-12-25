@@ -3,31 +3,15 @@
 
 # Extended list of firmware update options for Creality 3D printers using DDX
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Knowledge Base](../../index.html)
+[Knowledge Base](../../README.md)
 
 /
 
-[Firmware Updates For Creality](../index.html)
-
-/
-
-**Firmware Updates for Creality Using DDX**
-
-# Extended list of firmware update options for Creality 3D printers using DDX
-
-[Bondtech](../../../index.html)
-
-/
-
-[Knowledge Base](../../index.html)
-
-/
-
-[Firmware Updates For Creality](../index.html)
+[Firmware Updates For Creality](../README.md)
 
 /
 
@@ -35,15 +19,31 @@
 
 # Extended list of firmware update options for Creality 3D printers using DDX
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Knowledge Base](../../index.html)
+[Knowledge Base](../../README.md)
 
 /
 
-[Firmware Updates For Creality](../index.html)
+[Firmware Updates For Creality](../README.md)
+
+/
+
+**Firmware Updates for Creality Using DDX**
+
+# Extended list of firmware update options for Creality 3D printers using DDX
+
+[Bondtech](../../../HOME.md)
+
+/
+
+[Knowledge Base](../../README.md)
+
+/
+
+[Firmware Updates For Creality](../README.md)
 
 /
 

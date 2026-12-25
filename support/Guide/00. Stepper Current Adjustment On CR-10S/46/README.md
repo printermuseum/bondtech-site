@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/index.html)
+* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/README.md)
 
 ## Introduction
 
@@ -54,9 +54,9 @@ M907 E700
 
 ### Tools
 
-* [Multimeter](../../../Item/Multimeter/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+* [Multimeter](../../../Item/Multimeter/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
 ### Parts
 

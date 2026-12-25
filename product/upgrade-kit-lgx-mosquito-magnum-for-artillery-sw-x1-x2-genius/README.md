@@ -29,9 +29,9 @@ ON SALE
 
 EAN13: 7350011416394
 SKU: EXT-KIT-93-MM
-Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX](../../product-category/upgrade-kits/lgx/index.html), [LGX for Artillery](../../product-category/upgrade-kits/lgx/lgx-for-artillery/index.html), [Artillery](../../product-category/upgrade-kits/artillery/index.html), [Genius](../../product-category/upgrade-kits/artillery/genius/index.html), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/index.html), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/index.html)
-Tags: [Artillery](../../product-tag/artillery/index.html), [Bondtech](../../product-tag/bondtech/index.html), [direct drive](../../product-tag/direct-drive/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [Sidewinder X1](../../product-tag/sidewinder-x1/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/README.md), [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Based on LGX](../../product-category/upgrade-kits/lgx/README.md), [LGX for Artillery](../../product-category/upgrade-kits/lgx/lgx-for-artillery/README.md), [Artillery](../../product-category/upgrade-kits/artillery/README.md), [Genius](../../product-category/upgrade-kits/artillery/genius/README.md), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/README.md), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/README.md)
+Tags: [Artillery](../../product-tag/artillery/README.md), [Bondtech](../../product-tag/bondtech/README.md), [direct drive](../../product-tag/direct-drive/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX](../../product-tag/lgx/README.md), [Mosquito Magnum](../../product-tag/mosquito-magnum/README.md), [Sidewinder X1](../../product-tag/sidewinder-x1/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -73,17 +73,17 @@ LGX Mosquito Magnum for SideWinder & Genius quantity
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../vanadium-nozzle/index.html)
+  [Select options](../vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -350,12 +350,12 @@ LGX Mosquito Magnum for SideWinder & Genius quantity
 
 ### Product Includes:
 
-> * 1x [**LGX** Large Gears eXtruder](../lgx-large-gears-extruder/index.html)
-> * 1x [**LGX** Accessories For Sidewinder X1, X2, and Genius](../lgx-accessories-for-artillery-sidewinder-x1-x2-and-genius/index.html)
-> * 1x [Slice Engineering Mosquito Magnum hotend](../mosquito-magnum-hotend/index.html)
+> * 1x [**LGX** Large Gears eXtruder](../lgx-large-gears-extruder/README.md)
+> * 1x [**LGX** Accessories For Sidewinder X1, X2, and Genius](../lgx-accessories-for-artillery-sidewinder-x1-x2-and-genius/README.md)
+> * 1x [Slice Engineering Mosquito Magnum hotend](../mosquito-magnum-hotend/README.md)
 > * 1x Bondtech 24v 50W heater
-> * 1x [Mosquito 24v fan](../mosquito-24v-fan/index.html)
-> * 1x [Bondtech CHT 0.6mm Coated brass nozzle](../bondtech-cht-coated-brass-nozzle/index.html)
+> * 1x [Mosquito 24v fan](../mosquito-24v-fan/README.md)
+> * 1x [Bondtech CHT 0.6mm Coated brass nozzle](../bondtech-cht-coated-brass-nozzle/README.md)
 
 ### Direct Drive Upgrade
 
@@ -379,7 +379,7 @@ Start using our premium extruder with our new Dual Drive Technology based on lar
 * Multiple mounting hole patterns, for easy and flexible setup;
 * A small step for a greener Future, craft boxes without bleaching & no coating.
 
-You can read more about the new features by clicking [here](../../en/LGX/index.html).
+You can read more about the new features by clicking [here](../../en/LGX/README.md).
 
 ##### 3D Printed Housing using PA12
 
@@ -1395,19 +1395,19 @@ Continue with all 4 corners, repeat at least 1 time
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
 * [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../vanadium-nozzle/index.html)
+  [Select options](../vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

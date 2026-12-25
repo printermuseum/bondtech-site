@@ -15,9 +15,9 @@
 
 EAN13: 7350011412358
 SKU: 15102
-Category: [DDX Accessories](../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
-Tags: [Bed Rod Holder](../../../product-tag/bed-rod-holder/index.html), [Creality](../../../product-tag/creality/index.html), [DDX](../../../product-tag/ddx/index.html), [Direct Drive eXtruder](../../../product-tag/direct-drive-extruder/index.html), [Ender-5 Plus](../../../product-tag/ender-5-plus/index.html)
-Brand: [Bondtech](../../../brand/bondtech/index.html)
+Category: [DDX Accessories](../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/README.md)
+Tags: [Bed Rod Holder](../../../product-tag/bed-rod-holder/README.md), [Creality](../../../product-tag/creality/README.md), [DDX](../../../product-tag/ddx/README.md), [Direct Drive eXtruder](../../../product-tag/direct-drive-extruder/README.md), [Ender-5 Plus](../../../product-tag/ender-5-plus/README.md)
+Brand: [Bondtech](../../../brand/bondtech/README.md)
 
 Upgrade Kits
 

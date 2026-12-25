@@ -11,9 +11,9 @@ ON SALE
 
 EAN13: 7350011411085
 SKU: 15042
-Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html), [For DDS (Direct Drive System)](../../product-category/spare-parts/bondtech-spare-parts/for-dds/index.html)
-Tags: [DDS Gen II](../../product-tag/dds-gen-ii/index.html), [Main Cable](../../product-tag/main-cable/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md), [Spare Parts](../../product-category/spare-parts/README.md), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/README.md), [For DDS (Direct Drive System)](../../product-category/spare-parts/bondtech-spare-parts/for-dds/README.md)
+Tags: [DDS Gen II](../../product-tag/dds-gen-ii/README.md), [Main Cable](../../product-tag/main-cable/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Spare Parts
 

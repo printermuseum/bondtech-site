@@ -13,9 +13,9 @@
 
 EAN13: ACC01CBL41043
 SKU: ACC01CBL41043
-Categories: [2+](../../product-category/upgrade-kits/ultimaker/2-plus/index.html), [2 Extended +](../../product-category/upgrade-kits/ultimaker/2-extended-plus/index.html), [3](../../product-category/upgrade-kits/ultimaker/3/index.html), [3 Extended](../../product-category/upgrade-kits/ultimaker/3-extended/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html)
-Tags: [mainboard cable](../../product-tag/mainboard-cable/index.html), [UltiMaker](../../product-tag/ultimaker/index.html), [UM2](../../product-tag/um2/index.html), [UM3](../../product-tag/um3/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [2+](../../product-category/upgrade-kits/ultimaker/2-plus/README.md), [2 Extended +](../../product-category/upgrade-kits/ultimaker/2-extended-plus/README.md), [3](../../product-category/upgrade-kits/ultimaker/3/README.md), [3 Extended](../../product-category/upgrade-kits/ultimaker/3-extended/README.md), [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [Cables](../../product-category/accessories/bondtech-accessories/cables/README.md)
+Tags: [mainboard cable](../../product-tag/mainboard-cable/README.md), [UltiMaker](../../product-tag/ultimaker/README.md), [UM2](../../product-tag/um2/README.md), [UM3](../../product-tag/um3/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

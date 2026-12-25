@@ -9,8 +9,8 @@
 
 EAN13: 7350011416806
 SKU: EXT-DGK
-Categories: [Accessories](../../../product-category/accessories/index.html), [Bondtech Accessories](../../../product-category/accessories/bondtech-accessories/index.html), [For OEM & Open Source](../../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [Drivegears](../../../product-category/accessories/bondtech-accessories/drivegears/index.html)
-Brand: [Bondtech](../../../brand/bondtech/index.html)
+Categories: [Accessories](../../../product-category/accessories/README.md), [Bondtech Accessories](../../../product-category/accessories/bondtech-accessories/README.md), [For OEM & Open Source](../../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/README.md), [Drivegears](../../../product-category/accessories/bondtech-accessories/drivegears/README.md)
+Brand: [Bondtech](../../../brand/bondtech/README.md)
 
 Accessories
 

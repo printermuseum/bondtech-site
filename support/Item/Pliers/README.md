@@ -11,5 +11,5 @@
 
 |  |
 | --- |
-| [01. Raise3D SingleDirect](../../Guide/01.%20Raise3D%20SingleDirect/27/index.html) |
-| [02. Raise3D DualDirect](../../Guide/02.%20Raise3D%20DualDirect/28/index.html) |
+| [01. Raise3D SingleDirect](../../Guide/01.%20Raise3D%20SingleDirect/27/README.md) |
+| [02. Raise3D DualDirect](../../Guide/02.%20Raise3D%20DualDirect/28/README.md) |

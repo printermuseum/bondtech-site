@@ -13,9 +13,9 @@
 
 EAN13: 0850005423720
 SKU: 14262
-Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html)
-Tags: [Copperhead](../../product-tag/copperhead/index.html), [CR-10 Max](../../product-tag/cr-10-max/index.html), [CR-10S Pro v2](../../product-tag/cr-10s-pro-v2/index.html), [Creality](../../product-tag/creality/index.html), [Creality CR-10S Pro V2](../../product-tag/creality-cr-10s-pro-v2/index.html), [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/README.md), [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/README.md)
+Tags: [Copperhead](../../product-tag/copperhead/README.md), [CR-10 Max](../../product-tag/cr-10-max/README.md), [CR-10S Pro v2](../../product-tag/cr-10s-pro-v2/README.md), [Creality](../../product-tag/creality/README.md), [Creality CR-10S Pro V2](../../product-tag/creality-cr-10s-pro-v2/README.md), [heat brake](../../product-tag/heat-brake/README.md), [heat-break](../../product-tag/heat-break/README.md), [heatbreak](../../product-tag/heatbreak/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 

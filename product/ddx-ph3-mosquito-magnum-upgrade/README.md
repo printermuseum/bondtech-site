@@ -23,9 +23,9 @@
 
 EAN13: 7350011411672
 SKU: 14270
-Category: [DDX Phase 3](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Copperhead](../../product-tag/copperhead/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [Hot End](../../product-tag/hot-end/index.html), [PH3](../../product-tag/ph3/index.html), [Phase 3](../../product-tag/phase-3/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [DDX Phase 3](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Copperhead](../../product-tag/copperhead/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [Hot End](../../product-tag/hot-end/README.md), [PH3](../../product-tag/ph3/README.md), [Phase 3](../../product-tag/phase-3/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -64,7 +64,7 @@ DDX PH3 Mosquito Magnum Upgrade quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
   $137.00
@@ -333,9 +333,9 @@ DDX PH3 Mosquito Magnum Upgrade quantity
 
 ### Product Includes:
 
-> * [DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html)
-> * [Mosquito **Magnum** Hotend](../mosquito-magnum/index.html)
-> * [DDX Adapter For Mosquito](../ddx-adapter-for-mosquito/index.html)
+> * [DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/README.md)
+> * [Mosquito **Magnum** Hotend](../mosquito-magnum/README.md)
+> * [DDX Adapter For Mosquito](../ddx-adapter-for-mosquito/README.md)
 
 **Nozzle not included 🙂**
 
@@ -417,7 +417,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

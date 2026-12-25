@@ -19,9 +19,9 @@
 
 EAN13: 7350011415663
 SKU: EXT-LGX-LITE-T
-Category: [Uncategorized](../../product-category/uncategorized/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [Uncategorized](../../product-category/uncategorized/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # Bondtech LGX Lite - Large Gears eXtruder Without Stepper Motor
 
@@ -45,7 +45,7 @@ Out of stock
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
   ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
@@ -430,7 +430,7 @@ To lower our ecological impact we are reducing our use of chemical dyes. This pa
 * Class: H, rated peak temp 180℃
 * Max operating Temperature / Current :
    120℃ / 750 mA
-* **Check for more info [here](../ldo-nema14-round-20mm-pancake-motor/index.html).**
+* **Check for more info [here](../ldo-nema14-round-20mm-pancake-motor/README.md).**
 
 #### How to change the Current using Vref
 
@@ -550,7 +550,7 @@ Different 3D printer mainboards use different stepper motor drivers. Each type o
 
 You can learn how to adjust the Vref by watching the video or by following this guide as example:
 
-* [Current adjustment on Creality units](../../support/Guide/06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/index.html)
+* [Current adjustment on Creality units](../../support/Guide/06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/README.md)
 
 ![](../../wp-content/uploads/2021/07/SettingCurrentStepperDriverWithMultimeter.jpg)
 
@@ -617,7 +617,7 @@ Click the button below to download the STEP file
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Arrow Hotend Upgrade Adapter Set](../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1-scaled.jpg) Arrow Hotend Upgrade Adapter Set](../arrow-hotend-upgrade-adapter-set/index.html "Arrow Hotend Upgrade Adapter Set")
   $29.90

@@ -3,9 +3,9 @@
 
 # Comparison - Bondtech
 
-[![](../../wp-content/uploads/2020/01/Original-BMG-vs-Clone.jpg)](../../2020/01/31/original-bmg-vs-clone/index.html)
+[![](../../wp-content/uploads/2020/01/Original-BMG-vs-Clone.jpg)](../../2020/01/31/original-bmg-vs-clone/README.md)
 
-##### [Original BMG vs clone](../../2020/01/31/original-bmg-vs-clone/index.html)
+##### [Original BMG vs clone](../../2020/01/31/original-bmg-vs-clone/README.md)
 
 We got this cloned BMG from a friend and took the opportunity to do a [...]
 

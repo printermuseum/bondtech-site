@@ -9,8 +9,8 @@
 
 EAN13: 7350011411252
 SKU: 14208
-Category: [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Category: [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 

@@ -3,9 +3,9 @@
 
 # BMG Reverse Set for HextrudORT - Bondtech
 
-[![](../../wp-content/uploads/2023/03/Lemons_v04.jpg)](../../2023/03/09/turning-lemons-into-lemonade-chapter-two/index.html)
+[![](../../wp-content/uploads/2023/03/Lemons_v04.jpg)](../../2023/03/09/turning-lemons-into-lemonade-chapter-two/README.md)
 
-##### [Turning Lemons into Lemonade Chapter two](../../2023/03/09/turning-lemons-into-lemonade-chapter-two/index.html)
+##### [Turning Lemons into Lemonade Chapter two](../../2023/03/09/turning-lemons-into-lemonade-chapter-two/README.md)
 
 After improving our Main Shaft Assembly, we now have the new BMG Reverse Integrated Drive [...]
 

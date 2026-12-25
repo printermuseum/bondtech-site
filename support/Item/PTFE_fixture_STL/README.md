@@ -17,6 +17,6 @@ Download and print this STL file
 
 |  |
 | --- |
-| [02. Prusa i3 MK2 / MK2S Upgrade Kit - Installation](../../Guide/02.%20Prusa%20i3%20MK2%20-%20MK2S%20Upgrade%20Kit%20-%20Installation/7/index.html) |
-| [01. Prusa i3 MK2.5 / MK3 Upgrade Kit - Installation](../../Guide/01.%20Prusa%20i3%20MK2.5%20-%20MK3%20Upgrade%20Kit%20-%20Installation/29/index.html) |
-| [03. Prusa i3 MK2.5S / MK3S Upgrade Kit - Installation](../../Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43/index.html) |
+| [02. Prusa i3 MK2 / MK2S Upgrade Kit - Installation](../../Guide/02.%20Prusa%20i3%20MK2%20-%20MK2S%20Upgrade%20Kit%20-%20Installation/7/README.md) |
+| [01. Prusa i3 MK2.5 / MK3 Upgrade Kit - Installation](../../Guide/01.%20Prusa%20i3%20MK2.5%20-%20MK3%20Upgrade%20Kit%20-%20Installation/29/README.md) |
+| [03. Prusa i3 MK2.5S / MK3S Upgrade Kit - Installation](../../Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43/README.md) |

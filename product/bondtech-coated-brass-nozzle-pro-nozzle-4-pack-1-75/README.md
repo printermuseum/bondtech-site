@@ -21,9 +21,9 @@ ON SALE
 
 EAN13: 7350011417513
 SKU: 600-C-PRO-175-T
-Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/index.html), [Coated Brass Nozzles](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/coated-brass-nozzles/index.html), [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Coated Nozzles](../../product-category/nozzles/bondtech-nozzles/coated-nozzles/index.html), [Creality Max/Pro](../../product-category/nozzles/bondtech-nozzles/coated-nozzles/creality-max-pro-2/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [Creality CR-10 Max](../../product-tag/creality-cr-10-max/index.html), [Creality CR-10S Pro](../../product-tag/creality-cr-10s-pro/index.html), [Creality CR-10S Pro V2](../../product-tag/creality-cr-10s-pro-v2/index.html), [Nickel](../../product-tag/nickel/index.html), [nozzle](../../product-tag/nozzle/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/README.md), [Coated Brass Nozzles](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/coated-brass-nozzles/README.md), [Nozzles](../../product-category/nozzles/README.md), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/README.md), [Coated Nozzles](../../product-category/nozzles/bondtech-nozzles/coated-nozzles/README.md), [Creality Max/Pro](../../product-category/nozzles/bondtech-nozzles/coated-nozzles/creality-max-pro-2/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [brass](../../product-tag/brass/README.md), [coated](../../product-tag/coated/README.md), [Creality CR-10 Max](../../product-tag/creality-cr-10-max/README.md), [Creality CR-10S Pro](../../product-tag/creality-cr-10s-pro/README.md), [Creality CR-10S Pro V2](../../product-tag/creality-cr-10s-pro-v2/README.md), [Nickel](../../product-tag/nickel/README.md), [nozzle](../../product-tag/nozzle/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -66,7 +66,7 @@ Bondtech Coated Brass Nozzle PRO Nozzle 4 Pack 1.75 quantity
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -401,7 +401,7 @@ We recommend changing nozzles when changing materials.
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [M6×1×7.5×12.5 1.75](../../en/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html) | [M6×1×5×13 1.75](../../en/product/bondtech-brass-nozzle-m6x1x5x13-175/index.html) | [M6×0.75×5×13 1.75](../../en/product/bondtech-brass-nozzle-m6x075x5x13-175/index.html) | [M6×1×5.5×14 1.75](https://www.bondtech.se/en/product/bondtech-brass-nozzle-m6x1x55x14-175-raise3d-pro2) |
+| [M6×1×7.5×12.5 1.75](../../en/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/README.md) | [M6×1×5×13 1.75](../../en/product/bondtech-brass-nozzle-m6x1x5x13-175/README.md) | [M6×0.75×5×13 1.75](../../en/product/bondtech-brass-nozzle-m6x075x5x13-175/README.md) | [M6×1×5.5×14 1.75](https://www.bondtech.se/en/product/bondtech-brass-nozzle-m6x1x55x14-175-raise3d-pro2) |
 | **List of Hotends** | | | |
 | Mosquito  Mosquito Magnum  Copperhead  E3D V4, V5 and V6 blocks  E3D Chimera  E3D Kraken  RepRap M6 |  |  |  |
 | **List of 3D Printers** | | | |
@@ -416,7 +416,7 @@ We recommend changing nozzles when changing materials.
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99

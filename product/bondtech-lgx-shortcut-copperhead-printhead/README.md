@@ -21,9 +21,9 @@
 
 EAN13: 7350011413621
 SKU: EXT-LGX-PH
-Categories: [LGX Shortcut](../../product-category/printheads/lgx-shortcut-printheads/index.html), [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html), [Printheads](../../product-category/printheads/index.html)
-Tags: [1.75mm](../../product-tag/1-75mm/index.html), [Air Cooled](../../product-tag/air-cooled/index.html), [Cold Block](../../product-tag/cold-block/index.html), [Copperhead](../../product-tag/copperhead/index.html), [For Flexibles](../../product-tag/for-flexibles/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX Shortcut](../../product-category/printheads/lgx-shortcut-printheads/README.md), [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/README.md), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/README.md), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/README.md), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/README.md), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/README.md), [Printheads](../../product-category/printheads/README.md)
+Tags: [1.75mm](../../product-tag/1-75mm/README.md), [Air Cooled](../../product-tag/air-cooled/README.md), [Cold Block](../../product-tag/cold-block/README.md), [Copperhead](../../product-tag/copperhead/README.md), [For Flexibles](../../product-tag/for-flexibles/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX](../../product-tag/lgx/README.md), [LGX Shortcut](../../product-tag/lgx-shortcut/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Printheads
 
@@ -55,19 +55,19 @@ LGX Shortcut Copperhead Printhead quantity
 * [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../vanadium-nozzle/index.html)
+  [Select options](../vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Motor Cable JST XHP-6 - B6B-XH-A](../../wp-content/uploads/2021/03/Cables-Stepper-Motor-5390-3750x2500-1-scaled.jpg) Motor Cable JST XHP-6 - B6B-XH-A](../70cm-stepper-motor-cables/index.html "Motor Cable JST XHP-6 - B6B-XH-A")
   $4.50
 * [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
-  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
-  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -334,8 +334,8 @@ LGX Shortcut Copperhead Printhead quantity
 
 #### Product Includes:
 
-> * [**LGX** Large Gears eXtruder](../lgx-large-gears-extruder/index.html)
-> * [**LGX** Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html)
+> * [**LGX** Large Gears eXtruder](../lgx-large-gears-extruder/README.md)
+> * [**LGX** Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/README.md)
 
 We renamed the Bondtech **LGX** FF.
 New name is **LGX™ Shortcut**. Current available version is the **LGX** Shortcut Copperhead.
@@ -497,7 +497,7 @@ Different 3D printer mainboards use different stepper motor drivers. Each type o
 
 You can learn how to adjust the Vref by watching the video or by following this guide as example:
 
-* [Current adjustment on Creality units](../../support/Guide/06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/index.html)
+* [Current adjustment on Creality units](../../support/Guide/06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/README.md)
 
 ![](../../wp-content/uploads/2021/07/SettingCurrentStepperDriverWithMultimeter.jpg)
 
@@ -585,19 +585,19 @@ Click the links below to download STEP files with simplified geometries of each 
 * [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
-  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Motor Cable JST XHP-6 - B6B-XH-A](../../wp-content/uploads/2021/03/Cables-Stepper-Motor-5390-3750x2500-1-scaled.jpg) Motor Cable JST XHP-6 - B6B-XH-A](../70cm-stepper-motor-cables/index.html "Motor Cable JST XHP-6 - B6B-XH-A")
   $4.50
 * [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../vanadium-nozzle/index.html)
+  [Select options](../vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
-  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

@@ -15,9 +15,9 @@
 
 EAN13: 0850005423935
 SKU: 14298
-Categories: [Copperhead Elements](../../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [Accessories](../../../product-category/accessories/index.html), [Slice Engineering Accessories](../../../product-category/accessories/se-accessories/index.html)
-Tags: [Copperhead](../../../product-tag/copperhead/index.html), [heat brake](../../../product-tag/heat-brake/index.html), [heat-break](../../../product-tag/heat-break/index.html), [heatbreak](../../../product-tag/heatbreak/index.html), [Raise3D E2](../../../product-tag/raise3d-e2/index.html), [Raise3D Pro2](../../../product-tag/raise3d-pro2/index.html), [Slice Engineering](../../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../../brand/slice-engineering/index.html)
+Categories: [Copperhead Elements](../../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/README.md), [Accessories](../../../product-category/accessories/README.md), [Slice Engineering Accessories](../../../product-category/accessories/se-accessories/README.md)
+Tags: [Copperhead](../../../product-tag/copperhead/README.md), [heat brake](../../../product-tag/heat-brake/README.md), [heat-break](../../../product-tag/heat-break/README.md), [heatbreak](../../../product-tag/heatbreak/README.md), [Raise3D E2](../../../product-tag/raise3d-e2/README.md), [Raise3D Pro2](../../../product-tag/raise3d-pro2/README.md), [Slice Engineering](../../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../../brand/slice-engineering/README.md)
 
 Accessories
 

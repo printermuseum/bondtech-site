@@ -3,9 +3,9 @@
 
 # Extruder Upgrade - Bondtech
 
-[![](../../wp-content/uploads/2021/01/GANTRI-uses-BMG-FB.jpg)](../../2021/01/28/gantri-adopts-bondtech-bmg-extruder-upgrades-at-their-3d-print-farm/index.html)
+[![](../../wp-content/uploads/2021/01/GANTRI-uses-BMG-FB.jpg)](../../2021/01/28/gantri-adopts-bondtech-bmg-extruder-upgrades-at-their-3d-print-farm/README.md)
 
-##### [Gantri Adopts Bondtech BMG™ Extruder Upgrades at their 3D print-farm](../../2021/01/28/gantri-adopts-bondtech-bmg-extruder-upgrades-at-their-3d-print-farm/index.html)
+##### [Gantri Adopts Bondtech BMG™ Extruder Upgrades at their 3D print-farm](../../2021/01/28/gantri-adopts-bondtech-bmg-extruder-upgrades-at-their-3d-print-farm/README.md)
 
 Gantri, manufacturer of luxury quality designer lighting luminaires, adopts Bondtech BMG to upgrade hundreds of [...]
 

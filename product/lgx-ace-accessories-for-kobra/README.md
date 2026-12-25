@@ -9,9 +9,9 @@
 
 EAN13: 7350011410323
 SKU: ACC01NYC41032
-Categories: [Kobra](../../product-category/upgrade-kits/anycubic/kobra/index.html), [Accessories](../../product-category/accessories/index.html), [For LGX](../../product-category/accessories/bondtech-accessories/for-lgx-pro/index.html)
-Tags: [Anycubic](../../product-tag/anycubic/index.html), [Copperhead](../../product-tag/copperhead/index.html), [kobra](../../product-tag/kobra/index.html), [LGX ACE](../../product-tag/lgx-ace/index.html), [Mosquito](../../product-tag/mosquito/index.html), [mounting set](../../product-tag/mounting-set/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Kobra](../../product-category/upgrade-kits/anycubic/kobra/README.md), [Accessories](../../product-category/accessories/README.md), [For LGX](../../product-category/accessories/bondtech-accessories/for-lgx-pro/README.md)
+Tags: [Anycubic](../../product-tag/anycubic/README.md), [Copperhead](../../product-tag/copperhead/README.md), [kobra](../../product-tag/kobra/README.md), [LGX ACE](../../product-tag/lgx-ace/README.md), [Mosquito](../../product-tag/mosquito/README.md), [mounting set](../../product-tag/mounting-set/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -43,7 +43,7 @@ LGX ACE Accessories for Kobra quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX ACE Copperhead Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg) LGX ACE Copperhead Printhead](../lgx-ace-copperhead-printhead/index.html "LGX ACE Copperhead Printhead")
   $178.00
@@ -355,7 +355,7 @@ Click one image below to open/download a PDF file with the step by step guide th
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX ACE Copperhead Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg) LGX ACE Copperhead Printhead](../lgx-ace-copperhead-printhead/index.html "LGX ACE Copperhead Printhead")
   $178.00

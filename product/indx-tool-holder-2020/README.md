@@ -11,9 +11,9 @@
 
 EAN13: 7350011418169
 SKU: ACC01STS41816
-Categories: [INDX](../../product-category/indx/index.html), [Accessories](../../product-category/indx/accessories-indx/index.html)
-Tags: [84859090](../../product-tag/84859090/index.html), [dock](../../product-tag/dock/index.html), [holder](../../product-tag/holder/index.html), [INDX](../../product-tag/indx/index.html), [Rat Rig](../../product-tag/rat-rig/index.html), [RatRig](../../product-tag/ratrig/index.html), [Tool](../../product-tag/tool/index.html), [tool dock](../../product-tag/tool-dock/index.html), [toolholder](../../product-tag/toolholder/index.html), [Voron](../../product-tag/voron/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [INDX](../../product-category/indx/README.md), [Accessories](../../product-category/indx/accessories-indx/README.md)
+Tags: [84859090](../../product-tag/84859090/README.md), [dock](../../product-tag/dock/README.md), [holder](../../product-tag/holder/README.md), [INDX](../../product-tag/indx/README.md), [Rat Rig](../../product-tag/rat-rig/README.md), [RatRig](../../product-tag/ratrig/README.md), [Tool](../../product-tag/tool/README.md), [tool dock](../../product-tag/tool-dock/README.md), [toolholder](../../product-tag/toolholder/README.md), [Voron](../../product-tag/voron/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 INDX
 
@@ -44,7 +44,7 @@ INDX Tool Dock 1515 quantity
 * [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
   $45.00
 
-  [Select options](../bondtech-indx-cht-tool/index.html)
+  [Select options](../bondtech-indx-cht-tool/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -344,7 +344,7 @@ Engineered for the DIY community, the holder clamps securely to any standard 151
 * [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
   $45.00
 
-  [Select options](../bondtech-indx-cht-tool/index.html)
+  [Select options](../bondtech-indx-cht-tool/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

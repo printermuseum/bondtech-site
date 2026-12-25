@@ -91,11 +91,11 @@ It always has a push-fit on the top.
 The **BMG™** is equipped with a groove mount:
 **BMG™** standard and **BMG™** Mirrored
 
-[![](../../../../wp-content/uploads/2020/06/BMG-Mirrored-2019-7021-1200x800-1.jpg)](../../../../en/product/bmg-extruder/index.html)
+[![](../../../../wp-content/uploads/2020/06/BMG-Mirrored-2019-7021-1200x800-1.jpg)](../../../../en/product/bmg-extruder/README.md)
 
 **BMG™** Mirrored
 
-[![](../../../../wp-content/uploads/2020/06/BMG-Standard-2019-7019-1200x800-1.jpg)](../../../../en/product/bmg-extruder/index.html)
+[![](../../../../wp-content/uploads/2020/06/BMG-Standard-2019-7019-1200x800-1.jpg)](../../../../en/product/bmg-extruder/README.md)
 
 **BMG™** Standard
 
@@ -104,13 +104,13 @@ The **BMG™** is one of our most versatile extruders. It is possible to use it 
 * on direct drive setups users can mount a V6 style hotend using the groove mount on the bottom.
 * For bowden setups the **BMG™**can be used in two ways:
 
-[![](../../../../wp-content/uploads/2018/08/Filamentguide_web.jpg)](../../../../en/product/filament-guides/index.html)
+[![](../../../../wp-content/uploads/2018/08/Filamentguide_web.jpg)](../../../../en/product/filament-guides/README.md)
 
 **With filament guide**
 
 * Filament entering through the bottom, using a filament guide installed on the mount groove, and exiting through the top push-fit.
 
-[![](../../../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg)](../../../../en/product/bowden-adapter-1-75/index.html)
+[![](../../../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg)](../../../../en/product/bowden-adapter-1-75/README.md)
 
 **With bowden adapter**
 
@@ -119,11 +119,11 @@ The **BMG™** is one of our most versatile extruders. It is possible to use it 
 The BMG-M is equipped with the Mosquito mount:
 **BMG-M Standard and BMG-M Mirrored.**
 
-[![](../../../../wp-content/uploads/2020/06/New-BMG-M-2687.jpg)](../../../../en/product/bmg-m-extruder/index.html)
+[![](../../../../wp-content/uploads/2020/06/New-BMG-M-2687.jpg)](../../../../en/product/bmg-m-extruder/README.md)
 
 BMG-M Mirrored
 
-[![](../../../../wp-content/uploads/2020/06/New-BMG-M-2678.jpg)](../../../../en/product/bmg-m-extruder/index.html)
+[![](../../../../wp-content/uploads/2020/06/New-BMG-M-2678.jpg)](../../../../en/product/bmg-m-extruder/README.md)
 
 BMG-M Standard
 
@@ -135,13 +135,13 @@ BMG-M Standard always reverts the feed direction.
 
 BMG-M Mirrored always keeps the feed direction.
 
-[![](../../../../wp-content/uploads/2019/01/SlicE-Mosquito-1365-1200x800-1.jpg)](../../../../en/product/mosquito-hotend/index.html)
+[![](../../../../wp-content/uploads/2019/01/SlicE-Mosquito-1365-1200x800-1.jpg)](../../../../en/product/mosquito-hotend/README.md)
 
 **Mosquito**
 
 Can be used with both Standard or Mirrored BMG-M.
 
-[![](../../../../wp-content/uploads/2019/01/SlicE-MosquitoMagnum-1375-1200x800-1.jpg)](../../../../en/product/mosquito-magnum/index.html)
+[![](../../../../wp-content/uploads/2019/01/SlicE-MosquitoMagnum-1375-1200x800-1.jpg)](../../../../en/product/mosquito-magnum/README.md)
 
 **Mosquito Magnum**
 
@@ -157,75 +157,75 @@ If you didn't already, you can also **[subscribe to our newsletter](../../../../
 
 ## Latest Bondtech Blog Posts
 
-[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-600x400.jpg)](../../../../2026/07/29/indx-hardened-nozzles-update/index.html)
+[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-600x400.jpg)](../../../../2026/07/29/indx-hardened-nozzles-update/README.md)
 
 Bondtech INDX NEWS
 
-##### [INDX – Hardened Nozzles Update](../../../../2026/07/29/indx-hardened-nozzles-update/index.html)
+##### [INDX – Hardened Nozzles Update](../../../../2026/07/29/indx-hardened-nozzles-update/README.md)
 
 July 29, 2026
 
 Dear customers, You backed the INDX before anyone had one in their hands, and we deeply appreciate you putting your faith in our new product. [...]
 
-[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-600x300.jpg)](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
+[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-600x300.jpg)](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/README.md)
 
 NEWS
 
-##### [All Duties Included at Checkout for US Customers](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
+##### [All Duties Included at Checkout for US Customers](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/README.md)
 
 January 23, 2026
 
 A smoother shopping experience for our customers in the US We’re happy to share an update that makes shopping with us even easier. To improve [...]
 
-[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-600x335.jpg)](../../../../2025/10/08/new-currency-exchange-policy/index.html)
+[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-600x335.jpg)](../../../../2025/10/08/new-currency-exchange-policy/README.md)
 
 NEWS
 
-##### [New Currency Exchange Policy](../../../../2025/10/08/new-currency-exchange-policy/index.html)
+##### [New Currency Exchange Policy](../../../../2025/10/08/new-currency-exchange-policy/README.md)
 
 October 8, 2025
 
-[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-600x342.jpg)](../../../../2025/09/26/good-things-take-time/index.html)
+[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-600x342.jpg)](../../../../2025/09/26/good-things-take-time/README.md)
 
 Bondtech INDX
 
-##### [Good Things Take Time](../../../../2025/09/26/good-things-take-time/index.html)
+##### [Good Things Take Time](../../../../2025/09/26/good-things-take-time/README.md)
 
 September 26, 2025
 
-[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04-600x300.jpg)](../../../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
+[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04-600x300.jpg)](../../../../2025/09/02/why-extra-costs-may-apply-to-your-order/README.md)
 
 LEARN
 
-##### [Why Extra Costs May Apply to Your Order](../../../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
+##### [Why Extra Costs May Apply to Your Order](../../../../2025/09/02/why-extra-costs-may-apply-to-your-order/README.md)
 
 September 2, 2025
 
-[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-600x338.jpg)](../../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
+[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-600x338.jpg)](../../../../2025/04/25/what-in-means-in-bondtech-indx/README.md)
 
 Bondtech INDX LEARN NEWS
 
-##### [What IN means, in Bondtech INDX](../../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
+##### [What IN means, in Bondtech INDX](../../../../2025/04/25/what-in-means-in-bondtech-indx/README.md)
 
 April 25, 2025
 
 We unveil more about the Bondtech INDX. What IN means? It relates to a couple of technologies at the core of the INDX's multi-tool capacity.
 
-[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
+[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../../../2025/04/04/what-dx-means-in-bondtech-indx/README.md)
 
 Bondtech INDX LEARN NEWS
 
-##### [What DX means, in Bondtech INDX](../../../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
+##### [What DX means, in Bondtech INDX](../../../../2025/04/04/what-dx-means-in-bondtech-indx/README.md)
 
 April 4, 2025
 
 Today we unveil a bit more about the Bondtech INDX. We explain what the DX means, and what is it all about.
 
-[![](../../../../wp-content/uploads/2024/03/spinningtop2-600x338.jpg)](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
+[![](../../../../wp-content/uploads/2024/03/spinningtop2-600x338.jpg)](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/README.md)
 
 LEARN
 
-##### [Beat our Design and Engineering skills – The Bondtech Ultimate 3D Printed Spinning Top Challenge!](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
+##### [Beat our Design and Engineering skills – The Bondtech Ultimate 3D Printed Spinning Top Challenge!](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/README.md)
 
 October 1, 2024
 

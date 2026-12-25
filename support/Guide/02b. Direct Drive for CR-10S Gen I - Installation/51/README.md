@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/index.html)
+* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/README.md)
 
 ## Introduction
 
@@ -38,9 +38,9 @@ This Guide relates to this Direct Drive System for Creality CR-10S Upgrade Kit:
 
 [https://www.bondtech.se/en/product/bondt...](https://www.bondtech.se/en/product/bondtech-creality3d-directdrive/ "https://www.bondtech.se/en/product/bondtech-creality3d-directdrive/")
 
-Before installing this DDS for CR-10S Gen I upgrade, check the "[02. Stripping Down Your Creality CR-10S](../../02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/index.html)" step by step guide.
+Before installing this DDS for CR-10S Gen I upgrade, check the "[02. Stripping Down Your Creality CR-10S](../../02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/README.md)" step by step guide.
 
-After completing this installation don't forget to update the firmware. You can download it by visiting the ['''Creality Firmware Page'''](../../../../en/knowledge-base/firmware-updates-for-creality3d/index.html).
+After completing this installation don't forget to update the firmware. You can download it by visiting the ['''Creality Firmware Page'''](../../../../en/knowledge-base/firmware-updates-for-creality3d/README.md).
 
 IMPORTANT NOTE
 
@@ -52,16 +52,16 @@ Using excessive torque when screwing screws into threaded metal inserts can caus
 
 ### Tools
 
-* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/index.html)
+* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/README.md)
 
-  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
-  [View](../../../Item/M2.5_Hex_Key/index.html)
-* [![](../../../pictures/EMNCdiNX2VKHMtCH.jpg)](../../../Item/M2.0_Hex_Key/index.html)
+  [View](../../../Item/M2.5_Hex_Key/README.md)
+* [![](../../../pictures/EMNCdiNX2VKHMtCH.jpg)](../../../Item/M2.0_Hex_Key/README.md)
 
-  [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
+  [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
 
-  [View](../../../Item/M2.0_Hex_Key/index.html)
+  [View](../../../Item/M2.0_Hex_Key/README.md)
 
 ### Parts
 

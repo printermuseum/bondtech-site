@@ -19,9 +19,9 @@
 
 EAN13: 7350011418046
 SKU: BDL01IDX41841
-Categories: [INDX](../../product-category/indx/index.html), [Development Kit](../../product-category/indx/development-kit/index.html)
-Tags: [Development](../../product-tag/development/index.html), [INDX](../../product-tag/indx/index.html), [Kit](../../product-tag/kit/index.html), [multi-tool](../../product-tag/multi-tool/index.html), [Open](../../product-tag/open/index.html), [Smart Tool Head](../../product-tag/smart-tool-head/index.html), [tools](../../product-tag/tools/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [INDX](../../product-category/indx/README.md), [Development Kit](../../product-category/indx/development-kit/README.md)
+Tags: [Development](../../product-tag/development/README.md), [INDX](../../product-tag/indx/README.md), [Kit](../../product-tag/kit/README.md), [multi-tool](../../product-tag/multi-tool/README.md), [Open](../../product-tag/open/README.md), [Smart Tool Head](../../product-tag/smart-tool-head/README.md), [tools](../../product-tag/tools/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 INDX
 
@@ -212,7 +212,7 @@ INDX Development kit quantity
 * [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
   $45.00
 
-  [Select options](../bondtech-indx-cht-tool/index.html)
+  [Select options](../bondtech-indx-cht-tool/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![INDX MGN-12 X-Carriage](../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
   $9.90
@@ -647,7 +647,7 @@ Want to be featured? Share your build in our [Discord community](https://discord
 * [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
   $45.00
 
-  [Select options](../bondtech-indx-cht-tool/index.html)
+  [Select options](../bondtech-indx-cht-tool/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![INDX Tool Dock Hardware Accessories](../../wp-content/uploads/2025/12/bondtech_ACC01STS41817_INDX-Tool-Holder-Hardware-Accessories_0002_3750x3750.jpg) INDX Tool Dock Hardware Accessories](../indx-tool-dock-hardware-accessories/index.html "INDX Tool Dock Hardware Accessories")
   $4.90

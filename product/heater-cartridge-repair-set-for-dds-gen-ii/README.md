@@ -9,9 +9,9 @@
 
 EAN13: 7350011411511
 SKU: 14115
-Categories: [Spare Parts](../../product-category/spare-parts/index.html), [For DDS (Direct Drive System)](../../product-category/spare-parts/bondtech-spare-parts/for-dds/index.html)
-Tags: [12v 50w](../../product-tag/12v-50w/index.html), [DDS for CR-10S](../../product-tag/dds-for-cr-10s/index.html), [DDS Gen II](../../product-tag/dds-gen-ii/index.html), [Heater Cartridge](../../product-tag/heater-cartridge/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/spare-parts/README.md), [For DDS (Direct Drive System)](../../product-category/spare-parts/bondtech-spare-parts/for-dds/README.md)
+Tags: [12v 50w](../../product-tag/12v-50w/README.md), [DDS for CR-10S](../../product-tag/dds-for-cr-10s/README.md), [DDS Gen II](../../product-tag/dds-gen-ii/README.md), [Heater Cartridge](../../product-tag/heater-cartridge/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Spare Parts
 

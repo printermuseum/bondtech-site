@@ -11,4 +11,4 @@
 
 |  |
 | --- |
-| [02. BCN3D Sigma Upgrade Kit - Installation](../../Guide/02.%20BCN3D%20Sigma%20Upgrade%20Kit%20-%20Installation/12/index.html) |
+| [02. BCN3D Sigma Upgrade Kit - Installation](../../Guide/02.%20BCN3D%20Sigma%20Upgrade%20Kit%20-%20Installation/12/README.md) |

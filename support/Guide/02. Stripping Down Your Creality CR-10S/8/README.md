@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/index.html)
+* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/README.md)
 
 ## Introduction
 
@@ -38,22 +38,22 @@ This Guide relates to this Direct Drive System for Creality CR-10S Upgrade Kit:
 
 [https://www.bondtech.se/en/product/bondt...](https://www.bondtech.se/en/product/bondtech-creality3d-directdrive/ "https://www.bondtech.se/en/product/bondtech-creality3d-directdrive/")
 
-Don't forget to check the [Unboxing Guide](../../01.%20Direct%20Drive%20for%20CR-10S%20-%20Unboxing/9/index.html) to confirm you have everything necessary to complete this installation.
+Don't forget to check the [Unboxing Guide](../../01.%20Direct%20Drive%20for%20CR-10S%20-%20Unboxing/9/README.md) to confirm you have everything necessary to complete this installation.
 
 Due to changes in the CR-10S posterior to our DDS for CR-10S product launch, Bondtech received feedback from customers informing us the original Filament Sensor Housing would not fit the new printer. For that reason, **check the Filament Sensor Housing fitting first, before uninstalling the original extruder**. If you have a new CR-10S model and bought a first release DDS for CR-10S, you will have to print a new mount bracket to fit your printer. [You can download that new bracket here](../../../../downloads/15041_DDS_Sensor_Bracket_Dual_Fitting_V1.1.stl).
 
 ### Tools
 
-* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/index.html)
+* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/README.md)
 
-  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
-  [View](../../../Item/M2.5_Hex_Key/index.html)
-* [![](../../../pictures/EMNCdiNX2VKHMtCH.jpg)](../../../Item/M2.0_Hex_Key/index.html)
+  [View](../../../Item/M2.5_Hex_Key/README.md)
+* [![](../../../pictures/EMNCdiNX2VKHMtCH.jpg)](../../../Item/M2.0_Hex_Key/README.md)
 
-  [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
+  [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
 
-  [View](../../../Item/M2.0_Hex_Key/index.html)
+  [View](../../../Item/M2.0_Hex_Key/README.md)
 
 ### Parts
 
@@ -155,10 +155,10 @@ Almost done!
 
 You may now proceed to install the DDS on your CR-10S.
 
-**Don't forget to check what version of DDS you have. There is the original version, and an updated one. Check the differences here: [DDS for CR-10S Design Upgrade](../../../../en/2019/11/20/design-upgrade-on-dds-for-cr-10s/index.html)**
+**Don't forget to check what version of DDS you have. There is the original version, and an updated one. Check the differences here: [DDS for CR-10S Design Upgrade](../../../../en/2019/11/20/design-upgrade-on-dds-for-cr-10s/README.md)**
 
 Conclusion
 
 You may now proceed to install the DDS on your CR-10S.
 
-**Don't forget to check what version of DDS you have. There is the original version, and an updated one. Check the differences here: [DDS for CR-10S Design Upgrade](../../../../en/2019/11/20/design-upgrade-on-dds-for-cr-10s/index.html)**
+**Don't forget to check what version of DDS you have. There is the original version, and an updated one. Check the differences here: [DDS for CR-10S Design Upgrade](../../../../en/2019/11/20/design-upgrade-on-dds-for-cr-10s/README.md)**

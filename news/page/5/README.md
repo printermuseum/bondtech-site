@@ -35,15 +35,15 @@ Metallurgy as a technology has more than 6000 years and keeps evolving. FDM was 
 
 ### So what is the real difference?
 
-[![](../../../wp-content/uploads/2019/12/QRextruder.jpg)](../../../en/product/qr/index.html)
+[![](../../../wp-content/uploads/2019/12/QRextruder.jpg)](../../../en/product/qr/README.md)
 
-[![](../../../wp-content/uploads/2018/08/BMG-Standard-and-Mirrored-2019-7014-1200x800.jpg)](../../../en/product/bmg-extruder/index.html)
+[![](../../../wp-content/uploads/2018/08/BMG-Standard-and-Mirrored-2019-7014-1200x800.jpg)](../../../en/product/bmg-extruder/README.md)
 
-[![](../../../wp-content/uploads/2018/08/DDG_UM3_web.jpg)](../../../en/product/ddg-extruder/index.html)
+[![](../../../wp-content/uploads/2018/08/DDG_UM3_web.jpg)](../../../en/product/ddg-extruder/README.md)
 
 [![](../../../wp-content/uploads/2018/09/BondtechBMGx2-6260-1200x800-1.jpg)
 
-Bondtech BMGx2 Dual Extruder CC 20.00](../../../en/product/bmg-x2-extruder/index.html)
+Bondtech BMGx2 Dual Extruder CC 20.00](../../../en/product/bmg-x2-extruder/README.md)
 
 Our products are not for everyone only because there is a price to pay as effect of the way we manufacture. Not everyone can pay for it, and we understand that. We cannot fault anyone for buying a copy when our price exceeds their budget.
 
@@ -115,7 +115,7 @@ If you didn't already, you can also **[subscribe to our newsletter](../../../con
 
 ### Prusa i3 MK3S users can now print inside enclosed chamber at higher temperatures
 
-[Click Me To Check Out Our New Product](../../../en/product/sls-x-carriage-kit-for-prusa-i3-mk3s/index.html)
+[Click Me To Check Out Our New Product](../../../en/product/sls-x-carriage-kit-for-prusa-i3-mk3s/README.md)
 
 Bondtech just launched a new version of the X-Carriage Kit to be used with the Upgrade Kit for Prusa i3 MK3S. This new version is made the same way as our extruder housing parts.
 
@@ -183,31 +183,31 @@ The option “Firmware & More” was added to the top menu to allow access to th
 
 [Guiding Content](#accordion-item-guiding-content)
 
-[![](../../../wp-content/uploads/2019/11/Simple-Measures-To-Prevent-Errors-article-Grey.jpg)](../../../en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/index.html)
+[![](../../../wp-content/uploads/2019/11/Simple-Measures-To-Prevent-Errors-article-Grey.jpg)](../../../en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/README.md)
 
 The article “Simple Measures To Prevent 3D Printing Issues From Happening” was added as first content of the new Knowledge Base.
 
 Click the image to know more.
 
-[![](../../../wp-content/uploads/2019/11/Prusa-Firmware-Updates-article-1.jpg)](../../../en/knowledge-base/firmware-updates-for-prusa-i3/index.html)
+[![](../../../wp-content/uploads/2019/11/Prusa-Firmware-Updates-article-1.jpg)](../../../en/knowledge-base/firmware-updates-for-prusa-i3/README.md)
 
 The article “Bondtech Firmware Variation Updates For Prusa 3D Printers”, previously written as a blog post, was added to the new Knowledge Base.
 
 Click the image to know more.
 
-[![](../../../wp-content/uploads/2019/11/Creality-Firmware-Updates-article.jpg)](../../../en/knowledge-base/firmware-updates-for-creality3d/index.html)
+[![](../../../wp-content/uploads/2019/11/Creality-Firmware-Updates-article.jpg)](../../../en/knowledge-base/firmware-updates-for-creality3d/README.md)
 
 The article “Bondtech Firmware Updates For Creality 3D Printers”, was added to the new Knowledge Base.
 
 Click the image to know more.
 
-[![](../../../wp-content/uploads/2019/11/Ultimaker-Firmware-Updates-article-1.jpg)](../../../en/knowledge-base/firmware-updates-for-ultimaker/index.html)
+[![](../../../wp-content/uploads/2019/11/Ultimaker-Firmware-Updates-article-1.jpg)](../../../en/knowledge-base/firmware-updates-for-ultimaker/README.md)
 
 The article “Bondtech Firmware Updates For Ultimaker 3D Printers”, was added to the new Knowledge Base.
 
 Click the image to know more.
 
-[![](../../../wp-content/uploads/2019/11/Bondtech-Firmware-Updates.jpg)](../../../en/knowledge-base/firmware-updates-for-bondtech-extruders/index.html)
+[![](../../../wp-content/uploads/2019/11/Bondtech-Firmware-Updates.jpg)](../../../en/knowledge-base/firmware-updates-for-bondtech-extruders/README.md)
 
 The article “Bondtech Firmware Updates For Bondtech Extruders”, was added to the new Knowledge Base.
 
@@ -227,7 +227,7 @@ Click the image to zoom in and check the latest stage of design.
 
 [Focus on BCX](#accordion-item-focus-on-bcx)
 
-[![](../../../wp-content/uploads/2019/11/BCXonDDSforCR-10S-lowprofile.jpg)](../../../en/2019/11/20/design-upgrade-on-dds-for-cr-10s/index.html)
+[![](../../../wp-content/uploads/2019/11/BCXonDDSforCR-10S-lowprofile.jpg)](../../../en/2019/11/20/design-upgrade-on-dds-for-cr-10s/README.md)
 
 The post”Better Customer eXperience With Design Upgrade On DDS For CR-10S” presents the changes made on the DDS for CR-10S design to improve BCX.
 
@@ -235,7 +235,7 @@ Click the image to know more.
 
 [Support Communication](#accordion-item-support-communication)
 
-[![](../../../wp-content/uploads/2019/11/Extra-Info-On-Prevention-Article.jpg)](../../../en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/index.html)
+[![](../../../wp-content/uploads/2019/11/Extra-Info-On-Prevention-Article.jpg)](../../../en/knowledge-base/simple-measures-to-prevent-3d-printing-issues/README.md)
 
 The article “Simple Measures To Prevent 3D Printing Issues From Happening”, has been extended and is now being recommended as first reading to every new Customer at the bottom of each “Order Completed” email we send.
 
@@ -245,13 +245,13 @@ Click the image to know more.
 
 Every time a Bondtech Order is shipped, our system sends our Customers the “Order Completed” email. This email has been updated and extended with a link to the article mentioned above.
 
-[![](../../../wp-content/uploads/2019/12/BondtechLexikon.jpg)](../../../en/knowledge-base/bondtech-terms-and-names/index.html)
+[![](../../../wp-content/uploads/2019/12/BondtechLexikon.jpg)](../../../en/knowledge-base/bondtech-terms-and-names/README.md)
 
 The article “Bondtech Lexikon of Terms And Names” was published in its first draft. Terms andexpressions related with 3D printing will be added to be used as a language standard between our team and our community.
 
 Click the image to know more.
 
-[![](../../../wp-content/uploads/2019/12/KnowledgeBase.jpg)](../../../en/knowledge-base/index.html)
+[![](../../../wp-content/uploads/2019/12/KnowledgeBase.jpg)](../../../en/knowledge-base/README.md)
 
 As last action of November, Bondtech Customer eXperience month, we updated the Bondtech Knowledge Base page to include links to all articles associated with Knowledge aimed to improve Customer eXperience.
 
@@ -582,10 +582,10 @@ If you didn't already, you can also **[subscribe to our newsletter](../../../con
 
 **Thank you : )**
 
-* [1](../1/index.html)
-* [2](../2/index.html)
-* [3](../3/index.html)
-* [4](../4/index.html)
+* [1](../1/README.md)
+* [2](../2/README.md)
+* [3](../3/README.md)
+* [4](../4/README.md)
 * 5
-* [6](../6/index.html)
-* [7](../7/index.html)
+* [6](../6/README.md)
+* [7](../7/README.md)

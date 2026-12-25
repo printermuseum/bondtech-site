@@ -16,9 +16,9 @@
 [![Bondtech Heat-break Kit for Prusa Mini - Image 5](../../wp-content/uploads/2020/03/HeatBreak-PrusaMini-ThermalPaste-20210423_100603-3750x2500-1.jpg)](../../wp-content/uploads/2020/03/HeatBreak-PrusaMini-ThermalPaste-20210423_100603-3750x2500-1-scaled.jpg)
 
 SKU: 15067
-Categories: [Mini](../../product-category/upgrade-kits/prusa/mini/index.html), [Prusa](../../product-category/upgrade-kits/prusa/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html)
-Tags: [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [Mini](../../product-tag/mini/index.html), [Prusa](../../product-tag/prusa/index.html), [Prusa Mini](../../product-tag/prusa-mini/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Mini](../../product-category/upgrade-kits/prusa/mini/README.md), [Prusa](../../product-category/upgrade-kits/prusa/README.md), [Upgrade Kits](../../product-category/upgrade-kits/README.md)
+Tags: [heat brake](../../product-tag/heat-brake/README.md), [heat-break](../../product-tag/heat-break/README.md), [heatbreak](../../product-tag/heatbreak/README.md), [Mini](../../product-tag/mini/README.md), [Prusa](../../product-tag/prusa/README.md), [Prusa Mini](../../product-tag/prusa-mini/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -48,12 +48,12 @@ Bondtech Heat-break Kit for Prusa Mini quantity
 * [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
-  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
-  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -404,12 +404,12 @@ by clicking each of the corresponding links.
 * [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
-  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
-  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

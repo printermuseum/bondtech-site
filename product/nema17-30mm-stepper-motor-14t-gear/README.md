@@ -15,9 +15,9 @@
 
 EAN13: 7350011415984
 SKU: 13014A
-Category: [Motors](../../product-category/accessories/bondtech-accessories/motors/index.html)
-Tags: [30mm](../../product-tag/30mm/index.html), [LGX PRO](../../product-tag/lgx-pro/index.html), [Nema17](../../product-tag/nema17/index.html), [pancake](../../product-tag/pancake/index.html), [Spare Part](../../product-tag/spare-part/index.html), [stepper motor](../../product-tag/stepper-motor/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [Motors](../../product-category/accessories/bondtech-accessories/motors/README.md)
+Tags: [30mm](../../product-tag/30mm/README.md), [LGX PRO](../../product-tag/lgx-pro/README.md), [Nema17](../../product-tag/nema17/README.md), [pancake](../../product-tag/pancake/README.md), [Spare Part](../../product-tag/spare-part/README.md), [stepper motor](../../product-tag/stepper-motor/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -307,7 +307,7 @@ Nema17 30mm Stepper Motor 14T Gear quantity
 
 This motor is only compatible with the LGX eXtruder when using the LGX Steel Drive Train.
 
-[![](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7725-2500px.jpg)](../lgx-steel-drive-train-upgrade-set/index.html)
+[![](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7725-2500px.jpg)](../lgx-steel-drive-train-upgrade-set/README.md)
 
 [Additional information](#accordion-item-additional_information)
 

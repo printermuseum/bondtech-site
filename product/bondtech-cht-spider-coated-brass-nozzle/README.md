@@ -17,9 +17,9 @@
 
 EAN13: 600-C-CHT-CSP-175
 SKU: 600-C-CHT-CSP-175
-Categories: [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Bondtech CHT](../../product-tag/bondtech-cht/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [Creality](../../product-tag/creality/index.html), [Ender-3](../../product-tag/ender-3/index.html), [Ender-3 Pro](../../product-tag/ender-3-pro/index.html), [Ender-3 v2](../../product-tag/ender-3-v2/index.html), [Ender-3max](../../product-tag/ender-3max/index.html), [nozzle](../../product-tag/nozzle/index.html), [Spider](../../product-tag/spider/index.html), [Spider hotend](../../product-tag/spider-hotend/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Nozzles](../../product-category/nozzles/README.md), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/README.md), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/README.md), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Bondtech CHT](../../product-tag/bondtech-cht/README.md), [brass](../../product-tag/brass/README.md), [coated](../../product-tag/coated/README.md), [Creality](../../product-tag/creality/README.md), [Ender-3](../../product-tag/ender-3/README.md), [Ender-3 Pro](../../product-tag/ender-3-pro/README.md), [Ender-3 v2](../../product-tag/ender-3-v2/README.md), [Ender-3max](../../product-tag/ender-3max/README.md), [nozzle](../../product-tag/nozzle/README.md), [Spider](../../product-tag/spider/README.md), [Spider hotend](../../product-tag/spider-hotend/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Nozzles
 
@@ -58,7 +58,7 @@ Bondtech CHT® Spider Coated Brass Nozzle quantity
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
@@ -351,7 +351,7 @@ Flow Rate gains may vary. Results depend on the hardware, materials and print se
 
 “Increasing Melt Capacity With 3 Nozzle Features”
 
-#### [Click here](../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/index.html) to know more about the Bondtech CHT® nozzles.
+#### [Click here](../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/README.md) to know more about the Bondtech CHT® nozzles.
 
 #### Advantages of the Bondtech CHT® technology:
 
@@ -445,7 +445,7 @@ The Creality Spider hotend may be used on the following Creality 3D printer mode
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

@@ -13,9 +13,9 @@
 
 EAN13: 0850005423737
 SKU: 14264
-Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/index.html), [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [Air Cooled](../../product-tag/air-cooled/index.html), [Cold Block](../../product-tag/cold-block/index.html), [Copperhead](../../product-tag/copperhead/index.html), [FF](../../product-tag/ff/index.html), [For Flexibles](../../product-tag/for-flexibles/index.html), [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [LGX](../../product-tag/lgx/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/README.md), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/README.md), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/README.md), [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/README.md), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/README.md)
+Tags: [Air Cooled](../../product-tag/air-cooled/README.md), [Cold Block](../../product-tag/cold-block/README.md), [Copperhead](../../product-tag/copperhead/README.md), [FF](../../product-tag/ff/README.md), [For Flexibles](../../product-tag/for-flexibles/README.md), [heat brake](../../product-tag/heat-brake/README.md), [heat-break](../../product-tag/heat-break/README.md), [heatbreak](../../product-tag/heatbreak/README.md), [LGX](../../product-tag/lgx/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Upgrade Kits
 

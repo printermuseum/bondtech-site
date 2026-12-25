@@ -15,9 +15,9 @@ ON SALE
 
 EAN13: 7350011411849
 SKU: 10079-64A
-Categories: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html), [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html)
-Tags: [18mm](../../product-tag/18mm/index.html), [bed levelling sensor](../../product-tag/bed-levelling-sensor/index.html), [CR-10S Pro](../../product-tag/cr-10s-pro/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [EZABL](../../product-tag/ezabl/index.html), [mount](../../product-tag/mount/index.html), [SLS](../../product-tag/sls/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/README.md), [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md)
+Tags: [18mm](../../product-tag/18mm/README.md), [bed levelling sensor](../../product-tag/bed-levelling-sensor/README.md), [CR-10S Pro](../../product-tag/cr-10s-pro/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [EZABL](../../product-tag/ezabl/README.md), [mount](../../product-tag/mount/README.md), [SLS](../../product-tag/sls/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -31,7 +31,7 @@ Upgrade Kits
 * Better surface finishing and higher working temperature resistance.
 * With square nut pockets for increased (re)threading support.
 
-**Not compatible with Ender-6**.Look for a compatible bed probe mount [here](../../en/customer-service/faq/index.html#tab_stl-models)
+**Not compatible with Ender-6**.Look for a compatible bed probe mount [here](../../en/customer-service/faq/README.md#tab_stl-models)
 
 **Price:**
 

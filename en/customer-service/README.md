@@ -3,7 +3,7 @@
 
 # Customer Service - Support Center for Bondtech Customers and Users
 
-[Bondtech](../../index.html)
+[Bondtech](../../HOME.md)
 
 /
 
@@ -11,7 +11,7 @@
 
 # Customer Service - Support Center for Bondtech Customers and Users
 
-[Bondtech](../../index.html)
+[Bondtech](../../HOME.md)
 
 /
 
@@ -19,7 +19,7 @@
 
 # Customer Service - Support Center for Bondtech Customers and Users
 
-[Bondtech](../../index.html)
+[Bondtech](../../HOME.md)
 
 /
 
@@ -51,59 +51,59 @@ Choose below the reason why you are searching for help and we’ll try our best 
 
 [xml version="1.0" encoding="iso-8859-1"?
 
-##### 1 Should I upgrade my 3D printer?](../../customer-service/index.html#tab_1-upgrade-3d-printer)
+##### 1 Should I upgrade my 3D printer?](../../customer-service/README.md#tab_1-upgrade-3d-printer)
 
 [![](../../wp-content/uploads/2020/02/vectorstock_21139272_7.png)
 
-##### 2 What upgrade choices do I have?](../../customer-service/index.html#tab_2-upgrade-choices)
+##### 2 What upgrade choices do I have?](../../customer-service/README.md#tab_2-upgrade-choices)
 
 [![](../../wp-content/uploads/2020/01/vectorstock_24179300_03.png)
 
-##### 3 Any upgrades compatible with my 3D printer?](../../customer-service/index.html#tab_3-compatible-upgrades)
+##### 3 Any upgrades compatible with my 3D printer?](../../customer-service/README.md#tab_3-compatible-upgrades)
 
 [![](../../wp-content/uploads/2020/02/vectorstock_21138301_3.png)
 
-##### 4 Where to ask about a Bondtech product?](../../customer-service/index.html#tab_4-ask-for-info-on-products)
+##### 4 Where to ask about a Bondtech product?](../../customer-service/README.md#tab_4-ask-for-info-on-products)
 
 [![](../../wp-content/uploads/2020/02/vectorstock_24179300_4.png)
 
-##### 5 Can you supply me a STEP or STL file?](../../customer-service/index.html#tab_5-get-stl-or-step-file)
+##### 5 Can you supply me a STEP or STL file?](../../customer-service/README.md#tab_5-get-stl-or-step-file)
 
 [![](../../wp-content/uploads/2020/02/vectorstock_21139272_7.png)
 
-##### 6 Questions, instructions or issues with your order?](../../customer-service/index.html#tab_6-ask-about-orders)
+##### 6 Questions, instructions or issues with your order?](../../customer-service/README.md#tab_6-ask-about-orders)
 
 [![](../../wp-content/uploads/2020/02/vectorstock_21139272_06.png)
 
-##### 7 How do I install my Bondtech upgrade?](../../customer-service/index.html#tab_7-install-upgrade)
+##### 7 How do I install my Bondtech upgrade?](../../customer-service/README.md#tab_7-install-upgrade)
 
 [![](../../wp-content/uploads/2020/01/vectorstock_24179300_02.png)
 
-##### 8 How can I share stuff I made with Bondtech hardware?](../../customer-service/index.html#tab_8-share-results)
+##### 8 How can I share stuff I made with Bondtech hardware?](../../customer-service/README.md#tab_8-share-results)
 
 [![](../../wp-content/uploads/2020/02/Select-Bondtech-512.png)
 
-##### 9 How can I recommend Bondtech?](../../customer-service/index.html#tab_9-recommend-bondtech)
+##### 9 How can I recommend Bondtech?](../../customer-service/README.md#tab_9-recommend-bondtech)
 
 [![](../../wp-content/uploads/2020/01/vectorstock_24179300_01.png)
 
-##### 10 Why is my Bondtech not working properly?](../../customer-service/index.html#tab_10-upgrade-not-working)
+##### 10 Why is my Bondtech not working properly?](../../customer-service/README.md#tab_10-upgrade-not-working)
 
 [![](../../wp-content/uploads/2020/02/vectorstock_16479835_1.png)
 
-##### 11 How can I repair my Bondtech?](../../customer-service/index.html#tab_11-repair-upgrade)
+##### 11 How can I repair my Bondtech?](../../customer-service/README.md#tab_11-repair-upgrade)
 
 [![](../../wp-content/uploads/2020/02/vectorstock_21138301_1.png)
 
-##### 12 Where can I ask for technical support?](../../customer-service/index.html#tab_12-ask-for-technical-support)
+##### 12 Where can I ask for technical support?](../../customer-service/README.md#tab_12-ask-for-technical-support)
 
 #### You can also explore the following resources:
 
-[How To Prevent Issues](../knowledge-base/simple-measures-to-prevent-3d-printing-issues/index.html)
+[How To Prevent Issues](../knowledge-base/simple-measures-to-prevent-3d-printing-issues/README.md)
 
-[Knowledge Base](../knowledge-base/index.html)
+[Knowledge Base](../knowledge-base/README.md)
 
-[^ Back to 0 Start](../../customer-service/index.html#tab_0-start)
+[^ Back to 0 Start](../../customer-service/README.md#tab_0-start)
 
 xml version="1.0" encoding="iso-8859-1"?
 
@@ -176,7 +176,7 @@ Installing our hardware brings many advantages, but also comes with some costs. 
   + to make the necessary firmware adjustments.
 * Adding or replacing hardware requires firmware adjustments.
 
-[^ Back to 0 Start](../../customer-service/index.html#tab_0-start)
+[^ Back to 0 Start](../../customer-service/README.md#tab_0-start)
 
 ![](../../wp-content/uploads/2020/02/vectorstock_21139272_7.png)
 
@@ -230,7 +230,7 @@ Our company is specialized on providing extrusion upgrade technology. We supply 
 
 > **Upgrade Kits** are sets of components aimed to upgrade a specific 3D printer model or 3d printer type. The upgrade kits include extruders and mounting parts, and may include additional components like hotends, cables, or others.
 
-[^ Back to 0 Start](../../customer-service/index.html#tab_0-start)
+[^ Back to 0 Start](../../customer-service/README.md#tab_0-start)
 
 ![](../../wp-content/uploads/2020/01/vectorstock_24179300_03.png)
 
@@ -322,7 +322,7 @@ Bondtech supplies standard extruders that can be adapted to many printer models,
 
 We cannot guarantee that our Bondtech Upgrade Kits can be used on models not included in this list.
 
-[^ Back to 0 Start](../../customer-service/index.html#tab_0-start)
+[^ Back to 0 Start](../../customer-service/README.md#tab_0-start)
 
 ![](../../wp-content/uploads/2020/02/vectorstock_21138301_3.png)
 
@@ -342,7 +342,7 @@ To ask us for information about a Bondtech product, or other Bondtech related qu
 
 Δ
 
-[^ Back to 0 Start](../../customer-service/index.html#tab_0-start)
+[^ Back to 0 Start](../../customer-service/README.md#tab_0-start)
 
 ![](../../wp-content/uploads/2020/02/vectorstock_24179300_4.png)
 
@@ -356,7 +356,7 @@ All our products are designed in CAD, and all plastic parts have digital version
 > **STEP Files**
 > [Click here to navigate to our STEP files list](../../customer-service/faq/index.html#tab_step-models "Download STL files")
 
-[^ Back to 0 Start](../../customer-service/index.html#tab_0-start)
+[^ Back to 0 Start](../../customer-service/README.md#tab_0-start)
 
 ![](../../wp-content/uploads/2020/02/vectorstock_21139272_7.png)
 
@@ -380,7 +380,7 @@ To ask us for information or send us instructions about an Order you placed with
 
 Δ
 
-[^ Back to 0 Start](../../customer-service/index.html#tab_0-start)
+[^ Back to 0 Start](../../customer-service/README.md#tab_0-start)
 
 ![](../../wp-content/uploads/2020/02/vectorstock_21139272_06.png)
 
@@ -455,7 +455,7 @@ From standard extruders to full integrated upgrade kits, Bondtech supplies many 
 |  | Wanhao Duplicator 6   Monoprice Duplicator 6 | [EXT-KIT-39](../../product/wanhao-d6-kit/index.html "Wanhao D6 Kit") | Yes -> | [Yes](../../support/Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21/index.html "Visit 02. Wanhao D6 Step By Step Guide") | [Yes](../../index.html "Visit Firmware Updates for Wanhao") | No |
 |  | Wanhao D9 / bob V1.5   Wanhao D9 / bob V1.7 | [EXT-KIT-59](../../product/wanhao-d9-kit/index.html "Wanhao D9 Kit") | Yes -> | [Yes](../../support/Guide/03.%20Wanhao%20D9/22/index.html "Visit 03. Wanhao D9 PDF Guide") | <- Yes | No |
 
-[^ Back to 0 Start](../../customer-service/index.html#tab_0-start)
+[^ Back to 0 Start](../../customer-service/README.md#tab_0-start)
 
 ![](../../wp-content/uploads/2020/01/vectorstock_24179300_02.png)
 
@@ -472,7 +472,7 @@ Users get excited after installing a Bondtech upgrade and who could blame you gu
 
 Δ
 
-[^ Back to 0 Start](../../customer-service/index.html#tab_0-start)
+[^ Back to 0 Start](../../customer-service/README.md#tab_0-start)
 
 ![](../../wp-content/uploads/2020/02/Select-Bondtech-512.png)
 
@@ -489,7 +489,7 @@ We are glad to know you enjoy our products and our After Sales services. To reco
 
 Δ
 
-[^ Back to 0 Start](../../customer-service/index.html#tab_0-start)
+[^ Back to 0 Start](../../customer-service/README.md#tab_0-start)
 
 ![](../../wp-content/uploads/2020/01/vectorstock_24179300_01.png)
 
@@ -560,10 +560,10 @@ These are the main causes for this to happen:
 
 * **E-steps is not properly set.**
   Was the firmware updated?
-   E-steps can be set using the recommended firmware upgrade, G-Code commands; or using machine settings. >>[Check this guide](faq/index.html#tab_e-steps-&-firmware)
+   E-steps can be set using the recommended firmware upgrade, G-Code commands; or using machine settings. >>[Check this guide](faq/README.md#tab_e-steps-&-firmware)
 * **Secondary drive gear is loose**
   Was the thumbscrew tightened according to recommendations?
-  The hinge holding the secondary drive gear may be loose, causing the filament to slip. Try tighten it using the thumbscrew. >> [Check this guide](faq/index.html#tab_hinge-&-thumbscrew)
+  The hinge holding the secondary drive gear may be loose, causing the filament to slip. Try tighten it using the thumbscrew. >> [Check this guide](faq/README.md#tab_hinge-&-thumbscrew)
 * **Filament is not well calibrated (less frequent)**
   The filament thinner than advertised or is not calibrated and its thickness varies while being extruded. This causes unexpected changes in the volume of extruded plastic.
   > Do a calibration procedure and adjust your flow or extrusion multiplier to improve your prints.
@@ -619,7 +619,7 @@ This issue can be identified on sight or by evident signs of under extrusion. Th
 2. **Missing ball bearing** (less frequent)
    A [ball bearing](../../knowledge-base/bondtech-terms-and-names/index.html#tab_ball-bearings "Visit Ball Bearing @ Bondtech Lexikon") may be missing on either side of the [main shaft assembly](../../knowledge-base/bondtech-terms-and-names/index.html#tab_main-shaft-assembly "Visit Main Shaft Assembly @ Bondtech Lexikon"). This will cause the main shaft to wobble and the primary gear will not make enough pressure on the filament to push it.
    This may happen when a user opens the extruder housing and without notice the bearing may fall and get lost.
-   > You will need to buy a [ball bearing replacement](../../product/ballbearing-5x8x2-5/index.html)
+   > You will need to buy a [ball bearing replacement](../../product/ballbearing-5x8x2-5/README.md)
 
 [My PRUSA is under-extruding or extruding slowly after upgrade](#accordion-item-my-prusa-is-under-extruding-or-extruding-slowly-after-upgrade)
 
@@ -636,7 +636,7 @@ This issue will occur if the firmware was not updated.
 
 1. **Firmware update**
    Because our Upgrade Kits for Prusa change the z position of the tip of the nozzle, there is a need to correct that setting.
-   > [Verify here](../knowledge-base/firmware-updates-for-prusa-i3/index.html "Visit Firmware Updates For Prusa") what is the version you should use on your setup, download the file and find [here](../../support/c/Prusa/index.html) a guide for your printer to perform the firmware update.
+   > [Verify here](../knowledge-base/firmware-updates-for-prusa-i3/index.html "Visit Firmware Updates For Prusa") what is the version you should use on your setup, download the file and find [here](../../support/c/Prusa/README.md) a guide for your printer to perform the firmware update.
 
 [My DDS is grinding the filament and the motor is getting too hot](#accordion-item-my-dds-is-grinding-the-filament-and-the-motor-is-getting-too-hot)
 
@@ -668,7 +668,7 @@ The most probable cause of a leaking hotend is the nozzle is not properly tighte
 
 1. **Nozzle not properly tighten**
    Under pressure the molten material will follow the path of less resistance. Sometimes happens that path is between the heat break and the nozzle because they are not well tighten together.
-   > Properly tighten your nozzle by following [these instructions](../knowledge-base/simple-measures-to-prevent-3d-printing-issues/index.html#tab_properly-tight-your-nozzle).
+   > Properly tighten your nozzle by following [these instructions](../knowledge-base/simple-measures-to-prevent-3d-printing-issues/README.md#tab_properly-tight-your-nozzle).
 
 [My POM main gear is worn out](#accordion-item-my-pom-main-gear-is-worn-out)
 
@@ -721,7 +721,7 @@ You can find the firmware below.
 * **CR-10 S4** : [bondtech\_fw\_CR10s4\_1.1.6.hex.zip](https://test.bondtech.se/downloads/bondtech_fw_CR10s4_1.1.6.hex.zip "Download bondtech_fw_CR10s4_1.1.6.hex.zip")
 * **CR-10 S5** : [bondtech\_fw\_CR10s5\_1.1.6.hex.zip](https://test.bondtech.se/downloads/bondtech_fw_CR10s5_1.1.6.hex.zip "Download bondtech_fw_CR10s5_1.1.6.hex.zip")
 
-[^ Back to 0 Start](../../customer-service/index.html#tab_0-start)
+[^ Back to 0 Start](../../customer-service/README.md#tab_0-start)
 
 ![](../../wp-content/uploads/2020/02/vectorstock_16479835_1.png)
 
@@ -729,13 +729,13 @@ You can find the firmware below.
 
 A missed step during installation or a mistake in the print job preparation can cause errors to happen, prints to fail, and sometimes damage to occur. If you had such issue that damaged your Bondtech unit, use the resources below, available 24/7, to diagnose and perform the repair.
 
-[Bondtech FAQ](faq/index.html)
+[Bondtech FAQ](faq/README.md)
 
-[How To Prevent Issues](../knowledge-base/simple-measures-to-prevent-3d-printing-issues/index.html)
+[How To Prevent Issues](../knowledge-base/simple-measures-to-prevent-3d-printing-issues/README.md)
 
-[Bondtech Troubleshooting](troubleshooting/index.html)
+[Bondtech Troubleshooting](troubleshooting/README.md)
 
-[Knowledge Base](../knowledge-base/index.html)
+[Knowledge Base](../knowledge-base/README.md)
 
 ### What Best Describes Your Problem?
 
@@ -827,7 +827,7 @@ We have 3 solutions available for you to choose from:
 > To avoid damage your push-fit again, lower the stepper motor Current on your 3D printer.
 > The stepper motor will lose steps before the back-pressure from the hotend gets too high.
 
-[^ Back to 0 Start](../../customer-service/index.html#tab_0-start)
+[^ Back to 0 Start](../../customer-service/README.md#tab_0-start)
 
 ![](../../wp-content/uploads/2020/02/vectorstock_21138301_1.png)
 
@@ -896,7 +896,7 @@ Click on the chat icon at the right hand bottom of the page to initiate chat. If
 
 You can also use the Order Related Form to submit to us a description of what is missing in your order.
 
-[Take me to Order Related Form](../../contact/index.html#tab_questions-about-an-order)
+[Take me to Order Related Form](../../contact/README.md#tab_questions-about-an-order)
 
 [Where does my order ships from?](#accordion-item-where-does-my-order-ships-from?)
 
@@ -909,7 +909,7 @@ The high resolution and push force of our BMG and BMG based extruders is achieve
 In many of the Bondtech upgrade kits we don't supply the wiring and stepper motors. The originals are used. Because our extruders are connected where the original extruders were, there is a need to swap wires in the connection pins.
 
 You can find information on how to reverse the direction of the stepper motors here:
-[https://www.bondtech.se/customer-service/troubleshooting/#tab\_extrusion](../../customer-service/troubleshooting/index.html#tab_extrusion)
+[https://www.bondtech.se/customer-service/troubleshooting/#tab\_extrusion](../../customer-service/troubleshooting/README.md#tab_extrusion)
 
 If you are using an Upgrade Kit supplied by Bondtech, that includes the stepper motor and wiring, this reversing will not be necessary.
 
@@ -945,18 +945,18 @@ To install a Bondtech upgrade kit for the Prusa MK2.5S or MK3S you need to:
 
 1. **Strip reusable parts** from your Prusa
    Step by step guide :
-    [02. Prusa i3 MK2.5S - MK3S Upgrade Kit - Strip Reusable Parts/40.html](../../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/index.html)
+    [02. Prusa i3 MK2.5S - MK3S Upgrade Kit - Strip Reusable Parts/40.html](../../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/README.md)
 2. **Install the upgrade kit.**
    Step by step guide (standard):
-    [03. Prusa i3 MK2.5S - MK3S Upgrade Kit - Installation/43.html](../../support/Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43/index.html)
+    [03. Prusa i3 MK2.5S - MK3S Upgrade Kit - Installation/43.html](../../support/Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43/README.md)
 
    OR
 
    Step by step guide (Mosquito):
-    [02. Prusa i3 MK2.5S - MK3S - Mosquito Upgrade Kit - Installation/49.html](../../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20-%20Mosquito%20Upgrade%20Kit%20-%20Installation/49/index.html)
+    [02. Prusa i3 MK2.5S - MK3S - Mosquito Upgrade Kit - Installation/49.html](../../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20-%20Mosquito%20Upgrade%20Kit%20-%20Installation/49/README.md)
 3. **Update the firmware.**
    Step by step guide :
-    [00. Bondtech Prusa i3 - Firmware Update/44.html](../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html)
+    [00. Bondtech Prusa i3 - Firmware Update/44.html](../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/README.md)
 
 [How to install a Bondtech DDS upgrade kit for Creality CR-10S?](#accordion-item-how-to-install-a-bondtech-dds-upgrade-kit-for-creality-cr-10s?)
 
@@ -964,21 +964,21 @@ To install a Bondtech upgrade kit for the Prusa MK2.5S or MK3S you need to:
 
 1. **Strip down** your CR-10S
    Step by step guide :
-    [02. Stripping Down Your Creality CR-10S/8.html](../../support/Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/index.html)
+    [02. Stripping Down Your Creality CR-10S/8.html](../../support/Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/README.md)
 2. **Install the DDS upgrade kit.**
    Step by step guide (Gen I):
-    [02b. Direct Drive for CR-10S Gen I - Installation/51.html](../../support/Guide/02b.%20Direct%20Drive%20for%20CR-10S%20Gen%20I%20-%20Installation/51/index.html)
+    [02b. Direct Drive for CR-10S Gen I - Installation/51.html](../../support/Guide/02b.%20Direct%20Drive%20for%20CR-10S%20Gen%20I%20-%20Installation/51/README.md)
 
    OR
 
    Step by step guide (Gen II):
-    [02c. Direct Drive for CR-10S Gen II - Installation/52.html](../../support/Guide/02c.%20Direct%20Drive%20for%20CR-10S%20Gen%20II%20-%20Installation/52/index.html)
+    [02c. Direct Drive for CR-10S Gen II - Installation/52.html](../../support/Guide/02c.%20Direct%20Drive%20for%20CR-10S%20Gen%20II%20-%20Installation/52/README.md)
 3. **Update the firmware.**
    Step by step guide :
-    [03. Direct Drive for CR-10S - Firmware Update/10.html](../../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/index.html)
+    [03. Direct Drive for CR-10S - Firmware Update/10.html](../../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/README.md)
 4. If you want to **add a BL Touch**
    Step by step guide :
-    [04. Direct Drive for CR-10S - BL Touch/31.html](../../support/Guide/04.%20Direct%20Drive%20for%20CR-10S%20-%20BL%20Touch/31/index.html)
+    [04. Direct Drive for CR-10S - BL Touch/31.html](../../support/Guide/04.%20Direct%20Drive%20for%20CR-10S%20-%20BL%20Touch/31/README.md)
 
 [How to check Bondtech extruders compatibility?](#accordion-item-how-to-check-bondtech-extruders-compatibility?)
 
@@ -1104,11 +1104,11 @@ To adjust the e-steps presented above to your printer, that into consideration t
 
 > To update the firmware of your specific system, select below by clicking the link that best fits your setup:
 
-* [I have a Bondtech Upgrade Kit installed on a Creality 3D printer;](../../knowledge-base/firmware-updates-for-creality3d/index.html)
-* [I have a Bondtech Upgrade Kit installed on a Prusa 3D printer;](../../knowledge-base/firmware-updates-for-prusa-i3/index.html)
-* [I have a Bondtech Upgrade Kit installed on a Ultimaker 3D printer;](../../knowledge-base/firmware-updates-for-ultimaker/index.html)
-* [I have a Bondtech Upgrade Kit installed on a Wanhao 3D printer;](../../knowledge-base/firmware-updates-for-wanhao/index.html)
-* [I have a Bondtech Extruder installed on a printer not listed above.](../../knowledge-base/firmware-updates-for-bondtech-extruders/index.html)
+* [I have a Bondtech Upgrade Kit installed on a Creality 3D printer;](../../knowledge-base/firmware-updates-for-creality3d/README.md)
+* [I have a Bondtech Upgrade Kit installed on a Prusa 3D printer;](../../knowledge-base/firmware-updates-for-prusa-i3/README.md)
+* [I have a Bondtech Upgrade Kit installed on a Ultimaker 3D printer;](../../knowledge-base/firmware-updates-for-ultimaker/README.md)
+* [I have a Bondtech Upgrade Kit installed on a Wanhao 3D printer;](../../knowledge-base/firmware-updates-for-wanhao/README.md)
+* [I have a Bondtech Extruder installed on a printer not listed above.](../../knowledge-base/firmware-updates-for-bondtech-extruders/README.md)
 
 [How much should I tighten the hinge's thumbscrew?](#accordion-item-how-much-should-i-tighten-the-hinge's-thumbscrew?)
 
@@ -1163,7 +1163,7 @@ It is recommended to perform this procedure with the filament loaded into the ex
 |  | | | | | |
 |  | Cabel Clip | **Bondtech DDX for Creality** |  | [Download](../../downloads/STL/Creality/15039CabelClip.stl "Download Cable Clip for Creality with DDX") |  |
 |  | DDX Universal BL Touch Mount | **Bondtech DDX for Creality** |  | [Download](../../downloads/STL/Creality/10079-60_DDX_BL_Touch_Mount_Universal.STL "Download DDX Universal BL Touch Mount STL file") |  |
-| [![](../../wp-content/uploads/2021/10/Add2Cart.jpg "Buy SLS PA12 DDX Universal BL Touch Mount For Ender-6")](../../product/sls-universal-bl-touch-mount-for-ddx-v3/index.html) | DDX Universal BL Touch Mount For Ender-6 | **Bondtech DDX v3 for Creality** |  | [Download](../../downloads/STL/Creality/10079-60%20DDX-BL-Touch-Mount-for-Ender-6.STL "Download DDX Universal BL Touch Mount For Ender-6 STL file") |  |
+| [![](../../wp-content/uploads/2021/10/Add2Cart.jpg "Buy SLS PA12 DDX Universal BL Touch Mount For Ender-6")](../../product/sls-universal-bl-touch-mount-for-ddx-v3/README.md) | DDX Universal BL Touch Mount For Ender-6 | **Bondtech DDX v3 for Creality** |  | [Download](../../downloads/STL/Creality/10079-60%20DDX-BL-Touch-Mount-for-Ender-6.STL "Download DDX Universal BL Touch Mount For Ender-6 STL file") |  |
 |  | DDX EZABL 18mm Mount For Ender-6 | **Bondtech DDX v3 for Creality** |  | [Download](../../downloads/STL/Creality/10079-64-DDX-EZABL-18mm-Mount-Ender-6.STL "Download DDX EZABL 18mm Mount For Ender-6 STL file") |  |
 |  | DDX BLTouch Mount CR-10S Pro/V2/Max & Mosquito | **Bondtech DDX for Creality** |  | [Download](../../downloads/STL/Creality/10079-61_DDX_BLTouch_Mount_for_ProMosquito.STL "Download DDX BLTouch Mount CR-10S Pro/V2/Max & Mosquito STL file") |  |
 |  | DDX BLTouch Mount Copperhead | **Bondtech DDX for Creality** |  | [Download](../../downloads/STL/Creality/10079-62_DDX_BLTouch_Mount_for_Copperhead.STL "Download DDX BLTouch Mount Copperhead STL file") |  |
@@ -1432,7 +1432,7 @@ If the bowden tube is not fully inserted into the housing it can move that can l
 
 [Bowden clip is not used](#accordion-item-bowden-clip-is-not-used)
 
-If the bowden clip is not used the bowden tube will move during retractions, this can give the bowden enough momentum to break out of the bowden connector. It is also bad for your retractions since a part of the retraction distance gets eaten up of the movement of the bowden tube. If you do not have any bowden clips you can download the STL models from [this page](../../customer-service/faq/index.html#tab_stl-models).
+If the bowden clip is not used the bowden tube will move during retractions, this can give the bowden enough momentum to break out of the bowden connector. It is also bad for your retractions since a part of the retraction distance gets eaten up of the movement of the bowden tube. If you do not have any bowden clips you can download the STL models from [this page](../../customer-service/faq/README.md#tab_stl-models).
 
 ![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/Bowdenclip-300x192.jpg?lossy=0&strip=1&webp=1)
 

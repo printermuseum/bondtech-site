@@ -17,9 +17,9 @@
 
 EAN13: 0850035484364
 SKU: 14324
-Categories: [Accessories](../../product-category/accessories/index.html), [Magnum+ Elements](../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [convection shield](../../product-tag/convection-shield/index.html), [Magnum Plus](../../product-tag/magnum-plus/index.html), [nozzle insulator](../../product-tag/nozzle-insulator/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Magnum+ Elements](../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md)
+Tags: [convection shield](../../product-tag/convection-shield/README.md), [Magnum Plus](../../product-tag/magnum-plus/README.md), [nozzle insulator](../../product-tag/nozzle-insulator/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 

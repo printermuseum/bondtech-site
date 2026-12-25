@@ -3,9 +3,9 @@
 
 # Mirrored - Bondtech
 
-[![](../../wp-content/uploads/2020/06/HowToChooseYourBMG-TW.jpg)](../../2020/06/12/x-ray-anatomy-of-a-bondtech-mini-geared-bmg/index.html)
+[![](../../wp-content/uploads/2020/06/HowToChooseYourBMG-TW.jpg)](../../2020/06/12/x-ray-anatomy-of-a-bondtech-mini-geared-bmg/README.md)
 
-##### [BMG, Mirrored or Standard? That is the question.](../../2020/06/12/x-ray-anatomy-of-a-bondtech-mini-geared-bmg/index.html)
+##### [BMG, Mirrored or Standard? That is the question.](../../2020/06/12/x-ray-anatomy-of-a-bondtech-mini-geared-bmg/README.md)
 
 Have you ever had doubts on what BMG to choose from? You will understand why [...]
 

@@ -3,31 +3,15 @@
 
 # Bondtech Technology Blog - Products
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Home](../../../index.html)
+[Home](../../../HOME.md)
 
 /
 
-[Bondtech Blog](../index.html)
-
-/
-
-**Products**
-
-# Bondtech Technology Blog - Products
-
-[Bondtech](../../../index.html)
-
-/
-
-[Home](../../../index.html)
-
-/
-
-[Bondtech Blog](../index.html)
+[Bondtech Blog](../README.md)
 
 /
 
@@ -35,15 +19,15 @@
 
 # Bondtech Technology Blog - Products
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Home](../../../index.html)
+[Home](../../../HOME.md)
 
 /
 
-[Bondtech Blog](../index.html)
+[Bondtech Blog](../README.md)
 
 /
 
@@ -51,69 +35,85 @@
 
 # Bondtech Technology Blog - Products
 
-[All](../index.html)
+[Bondtech](../../../HOME.md)
 
-[Events](../events/index.html)
+/
 
-[Learn](../learn/index.html)
+[Home](../../../HOME.md)
 
-[News](../news/index.html)
+/
 
-[Team](../team/index.html)
+[Bondtech Blog](../README.md)
 
-[Products](index.html)
+/
 
-[Sharing](../sharing/index.html)
+**Products**
 
-[Stories](../stories/index.html)
+# Bondtech Technology Blog - Products
+
+[All](../README.md)
+
+[Events](../events/README.md)
+
+[Learn](../learn/README.md)
+
+[News](../news/README.md)
+
+[Team](../team/README.md)
+
+[Products](README.md)
+
+[Sharing](../sharing/README.md)
+
+[Stories](../stories/README.md)
 
 Search for:
 
-[![](../../../wp-content/uploads/2023/09/LGX-PRO-Teaser-A1.jpg)](../../../2023/09/29/industrial-dual-drive-technology/index.html)
+[![](../../../wp-content/uploads/2023/09/LGX-PRO-Teaser-A1.jpg)](../../../2023/09/29/industrial-dual-drive-technology/README.md)
 
 PRODUCT NEWS
 
-##### [Industrial Dual Drive Technology](../../../2023/09/29/industrial-dual-drive-technology/index.html)
+##### [Industrial Dual Drive Technology](../../../2023/09/29/industrial-dual-drive-technology/README.md)
 
 September 29, 2023
 
 After thousands of LGX eXtruders in the market, Bondtech had the feedback to create and now release the LGX PRO : the new Industrial Dual Drive Technology
 
-[![](../../../wp-content/uploads/2021/10/LGX-Lite-WithOrWithoutMotor.jpg)](../../../2021/10/27/ultra-compact-bondtech-large-gears-extruder/index.html)
+[![](../../../wp-content/uploads/2021/10/LGX-Lite-WithOrWithoutMotor.jpg)](../../../2021/10/27/ultra-compact-bondtech-large-gears-extruder/README.md)
 
 PRODUCT NEWS
 
-##### [About The New Ultra Compact Bondtech Extruder](../../../2021/10/27/ultra-compact-bondtech-large-gears-extruder/index.html)
+##### [About The New Ultra Compact Bondtech Extruder](../../../2021/10/27/ultra-compact-bondtech-large-gears-extruder/README.md)
 
 October 27, 2021
 
 Know more about the new ultra compact form factor large drive gears Bondtech extruder. An alternative to Orbiter, Sharpa Mini and HextrudORT.
 
-[![](../../../wp-content/uploads/2021/10/1200x628_post_images_2021.jpg)](../../../2021/10/15/where-can-you-buy-bondtech-cht/index.html)
+[![](../../../wp-content/uploads/2021/10/1200x628_post_images_2021.jpg)](../../../2021/10/15/where-can-you-buy-bondtech-cht/README.md)
 
 PRODUCT NEWS
 
-##### [Where Can You Buy Bondtech CHT ®](../../../2021/10/15/where-can-you-buy-bondtech-cht/index.html)
+##### [Where Can You Buy Bondtech CHT ®](../../../2021/10/15/where-can-you-buy-bondtech-cht/README.md)
 
 October 15, 2021
 
 Find in this post where may you find a Bondtech Sales Partner near you to save on shipping costs when buying Bondtech CHT ® nozzles.
 
-[![](../../../wp-content/uploads/2021/09/CHT-30-percent-more-flow-FB.jpg)](../../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/index.html)
+[![](../../../wp-content/uploads/2021/09/CHT-30-percent-more-flow-FB.jpg)](../../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/README.md)
 
 PRODUCT NEWS
 
-##### [More info about the Bondtech CHT ® nozzles](../../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/index.html)
+##### [More info about the Bondtech CHT ® nozzles](../../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/README.md)
 
 September 30, 2021
 
 After a long year of researching 3DSolex's Core Heating Technology we have the Bondtech CHT ® high flow nozzles out, Coated Brass for now.
 
-[![](../../../wp-content/uploads/2020/03/UpgradeKitForPrusa-0935-1200x800-1.jpg)](../../../2021/09/10/no-more-difficulty-with-bondtech-on-prusa-mini/index.html)
+[![](../../../wp-content/uploads/2020/03/UpgradeKitForPrusa-0935-1200x800-1.jpg)](../../../2021/09/10/no-more-difficulty-with-bondtech-on-prusa-mini/README.md)
 
 PRODUCT NEWS
 
-##### [No more difficulty with Bondtech on Prusa Mini](../../../2021/09/10/no-more-difficulty-with-bondtech-on-prusa-mini/index.html)
+##### [No more difficulty with Bondtech on Prusa Mini](../../../2021/09/10/no-more-difficulty-with-bondtech-on-prusa-mini/README.md)
 
 September 10, 2021
 

@@ -13,9 +13,9 @@ ON SALE
 
 EAN13: 7350011414352
 SKU: 10083-51
-Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For Prusa Upgrade Kits](../../product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/index.html)
-Tags: [fan shroud](../../product-tag/fan-shroud/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html), [Prusa MK3S](../../product-tag/prusa-mk3s/index.html), [Shortcut accessory](../../product-tag/shortcut-accessory/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md), [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/README.md), [For Prusa Upgrade Kits](../../product-category/spare-parts/bondtech-spare-parts/for-prusa-upgrade-kits/README.md)
+Tags: [fan shroud](../../product-tag/fan-shroud/README.md), [LGX Shortcut](../../product-tag/lgx-shortcut/README.md), [Prusa MK3S](../../product-tag/prusa-mk3s/README.md), [Shortcut accessory](../../product-tag/shortcut-accessory/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

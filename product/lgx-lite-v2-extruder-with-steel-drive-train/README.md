@@ -11,9 +11,9 @@
 
 EAN13: 7350011410095
 SKU: EXT01LGX41009
-Categories: [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html)
-Tags: [Extruder](../../product-tag/extruder/index.html), [LGX Lite V2](../../product-tag/lgx-lite-v2/index.html), [steel drive train](../../product-tag/steel-drive-train/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Extruders](../../product-category/extruders/README.md), [LGX Series](../../product-category/extruders/lgx-series/README.md)
+Tags: [Extruder](../../product-tag/extruder/README.md), [LGX Lite V2](../../product-tag/lgx-lite-v2/README.md), [steel drive train](../../product-tag/steel-drive-train/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Extruders
 

@@ -9,7 +9,7 @@
 
 EAN13: 7350011413102
 SKU: 14001
-Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [Cables](../../product-category/accessories/bondtech-accessories/cables/README.md)
 
 Accessories
 
@@ -20,7 +20,7 @@ Accessories
 
 700 mm, PC2510 4-pin connector to JST-XH6 6-pin connector.
 
-This cable is by default wired for our [40 mm Geared Nema17](../../en/product/nema17-geared-stepper/index.html) motor, please make sure that it follows the schematics for your application.
+This cable is by default wired for our [40 mm Geared Nema17](../../en/product/nema17-geared-stepper/README.md) motor, please make sure that it follows the schematics for your application.
 
 Specified wiring of this cable can be found down below.
 
@@ -39,7 +39,7 @@ PC2510 quantity
 * [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](../qr-extruder/index.html "QR™ Extruder")
   $155.00
 
-  [Select options](../qr-extruder/index.html)
+  [Select options](../qr-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft](../../wp-content/uploads/2018/08/Nema17_Geared_web.jpg) Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft](../nema17-4028mm-geared-stepper-motor-20mm-d-shaft/index.html "Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft")
   $34.70
@@ -328,7 +328,7 @@ PIN 4 —————– PIN 6
 * [![QR™ Extruder](../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg) QR™ Extruder](../qr-extruder/index.html "QR™ Extruder")
   $155.00
 
-  [Select options](../qr-extruder/index.html)
+  [Select options](../qr-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft](../../wp-content/uploads/2018/08/Nema17_Geared_web.jpg) Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft](../nema17-4028mm-geared-stepper-motor-20mm-d-shaft/index.html "Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft")
   $34.70

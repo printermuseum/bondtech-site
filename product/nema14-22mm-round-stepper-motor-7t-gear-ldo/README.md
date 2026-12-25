@@ -13,9 +13,9 @@
 
 EAN13: 7350011412808
 SKU: ACC01STM41280
-Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Motors](../../product-category/accessories/bondtech-accessories/motors/index.html)
-Tags: [7 teeth motor gear](../../product-tag/7-teeth-motor-gear/index.html), [Bondtech](../../product-tag/bondtech/index.html), [LGX Lite PRO](../../product-tag/lgx-lite-pro/index.html), [stepper motor](../../product-tag/stepper-motor/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [Motors](../../product-category/accessories/bondtech-accessories/motors/README.md)
+Tags: [7 teeth motor gear](../../product-tag/7-teeth-motor-gear/README.md), [Bondtech](../../product-tag/bondtech/README.md), [LGX Lite PRO](../../product-tag/lgx-lite-pro/README.md), [stepper motor](../../product-tag/stepper-motor/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

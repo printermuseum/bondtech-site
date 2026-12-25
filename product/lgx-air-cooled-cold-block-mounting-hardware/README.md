@@ -9,9 +9,9 @@
 
 EAN13: 7350011413836
 SKU: 15107
-Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [Air Cooled](../../product-tag/air-cooled/index.html), [Cold Block](../../product-tag/cold-block/index.html), [FF](../../product-tag/ff/index.html), [For Flexibles](../../product-tag/for-flexibles/index.html), [LGX](../../product-tag/lgx/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html), [mounting hardware](../../product-tag/mounting-hardware/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/README.md), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/README.md), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/README.md)
+Tags: [Air Cooled](../../product-tag/air-cooled/README.md), [Cold Block](../../product-tag/cold-block/README.md), [FF](../../product-tag/ff/README.md), [For Flexibles](../../product-tag/for-flexibles/README.md), [LGX](../../product-tag/lgx/README.md), [LGX Shortcut](../../product-tag/lgx-shortcut/README.md), [mounting hardware](../../product-tag/mounting-hardware/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

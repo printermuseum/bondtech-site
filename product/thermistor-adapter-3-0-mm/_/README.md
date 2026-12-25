@@ -13,9 +13,9 @@
 
 EAN13: 7350011410811
 SKU: 11035A
-Categories: [DDX Elements](../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Bondtech Accessories](../../../product-category/accessories/bondtech-accessories/index.html), [Bondtech Spare Parts](../../../product-category/spare-parts/bondtech-spare-parts/index.html)
-Tags: [Bondtech](../../../product-tag/bondtech/index.html), [Copperhead](../../../product-tag/copperhead/index.html), [Creality](../../../product-tag/creality/index.html), [DDX](../../../product-tag/ddx/index.html), [DDX Adapter](../../../product-tag/ddx-adapter/index.html), [Mosquito](../../../product-tag/mosquito/index.html), [Mosquito Magnum](../../../product-tag/mosquito-magnum/index.html)
-Brand: [Bondtech](../../../brand/bondtech/index.html)
+Categories: [DDX Elements](../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/README.md), [Bondtech Accessories](../../../product-category/accessories/bondtech-accessories/README.md), [Bondtech Spare Parts](../../../product-category/spare-parts/bondtech-spare-parts/README.md)
+Tags: [Bondtech](../../../product-tag/bondtech/README.md), [Copperhead](../../../product-tag/copperhead/README.md), [Creality](../../../product-tag/creality/README.md), [DDX](../../../product-tag/ddx/README.md), [DDX Adapter](../../../product-tag/ddx-adapter/README.md), [Mosquito](../../../product-tag/mosquito/README.md), [Mosquito Magnum](../../../product-tag/mosquito-magnum/README.md)
+Brand: [Bondtech](../../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -48,7 +48,7 @@ DDX Thermistor Adapter 3.0 mm quantity
 * [![Copperhead MK8 Heat Break](../../../wp-content/uploads/2020/05/Copperhead-MK8-1200x800-2.jpg) Copperhead MK8 Heat Break](../../copperhead-mk8-heat-break/index.html "Copperhead MK8 Heat Break")
   $27.99
 
-  [Read more](../../copperhead-mk8-heat-break/index.html)
+  [Read more](../../copperhead-mk8-heat-break/README.md)
 * [![Copperhead Hot Block](../../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg) Copperhead Hot Block](../../copperhead-hot-block/index.html "Copperhead Hot Block")
   $24.99
 
@@ -343,7 +343,7 @@ DDX Thermistor Adapter 3.0 mm quantity
 * [![Copperhead MK8 Heat Break](../../../wp-content/uploads/2020/05/Copperhead-MK8-1200x800-2.jpg) Copperhead MK8 Heat Break](../../copperhead-mk8-heat-break/index.html "Copperhead MK8 Heat Break")
   $27.99
 
-  [Read more](../../copperhead-mk8-heat-break/index.html)
+  [Read more](../../copperhead-mk8-heat-break/README.md)
 * [![Copperhead Hot Block](../../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg) Copperhead Hot Block](../../copperhead-hot-block/index.html "Copperhead Hot Block")
   $24.99
 

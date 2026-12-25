@@ -15,8 +15,8 @@
 
 EAN13: 7350011414376
 SKU: 14214
-Categories: [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Mosquito](../../product-category/hotends/slice-engineering-hotends/mosquito/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Hotends](../../product-category/hotends/README.md), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/README.md), [Mosquito](../../product-category/hotends/slice-engineering-hotends/mosquito/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 
@@ -130,12 +130,12 @@ Add for $24.99 each
 * [![BMG-M Extruder IDGA](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg) BMG-M Extruder IDGA](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-m-extruder/index.html)
+  [Select options](../bmg-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg) QR-M™ Extruder](../qr-m-extruder/index.html "QR-M™ Extruder")
   $155.00
 
-  [Select options](../qr-m-extruder/index.html)
+  [Select options](../qr-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
@@ -479,12 +479,12 @@ We can’t quite talk about the specifics yet, but Mosquito Liquid will be featu
 * [![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg) QR-M™ Extruder](../qr-m-extruder/index.html "QR-M™ Extruder")
   $155.00
 
-  [Select options](../qr-m-extruder/index.html)
+  [Select options](../qr-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![BMG-M Extruder IDGA](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg) BMG-M Extruder IDGA](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-m-extruder/index.html)
+  [Select options](../bmg-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

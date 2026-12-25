@@ -13,9 +13,9 @@
 
 EAN13: 7350011410484
 SKU: ACC01STM41048
-Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Motors](../../product-category/accessories/bondtech-accessories/motors/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [25mm](../../product-tag/25mm/index.html), [LGX](../../product-tag/lgx/index.html), [pancake](../../product-tag/pancake/index.html), [Spare Part](../../product-tag/spare-part/index.html), [stepper motor](../../product-tag/stepper-motor/index.html)
-Brand: [LDO](../../brand/ldo/index.html)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/README.md), [Motors](../../product-category/accessories/bondtech-accessories/motors/README.md), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/README.md)
+Tags: [25mm](../../product-tag/25mm/README.md), [LGX](../../product-tag/lgx/README.md), [pancake](../../product-tag/pancake/README.md), [Spare Part](../../product-tag/spare-part/README.md), [stepper motor](../../product-tag/stepper-motor/README.md)
+Brand: [LDO](../../brand/ldo/README.md)
 
 Upgrade Kits
 

@@ -27,7 +27,7 @@ Flags
 
 0
 
-* [Creality3D CR-10](../../../c/Creality3D_CR-10/index.html)
+* [Creality3D CR-10](../../../c/Creality3D_CR-10/README.md)
 
 ## Introduction
 
@@ -45,10 +45,10 @@ CR-10 and CR-10s share the same guide.
 
 ### Tools
 
-* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
-* [Hobby Knife](../../../Item/Hobby_Knife/index.html)
+* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
+* [Hobby Knife](../../../Item/Hobby_Knife/README.md)
 
 ### Parts
 

@@ -9,8 +9,8 @@
 
 EAN13:
 SKU: 10200
-Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Filament Guides](../../product-category/accessories/bondtech-accessories/filament-guides/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [Filament Guides](../../product-category/accessories/bondtech-accessories/filament-guides/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240707010432/https://www.bondtech.se/wp-content/uploads/2019/01/Assembly-manual-Bondtech_Prusa_i3_V1.01.pdf from 2024-07-07. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

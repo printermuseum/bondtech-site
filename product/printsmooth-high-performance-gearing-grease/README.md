@@ -11,9 +11,9 @@
 
 EAN13: 7350011417162
 SKU: 15189
-Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html), [For LGX](../../product-category/accessories/bondtech-accessories/for-lgx-pro/index.html), [Drivegears](../../product-category/accessories/bondtech-accessories/drivegears/index.html)
-Tags: [gearing](../../product-tag/gearing/index.html), [grease](../../product-tag/grease/index.html), [LGX](../../product-tag/lgx/index.html), [LGX Lite PRO](../../product-tag/lgx-lite-pro/index.html), [LGX PRO](../../product-tag/lgx-pro/index.html), [LGX PRO 2.85](../../product-tag/lgx-pro-2-85/index.html), [steel drive train](../../product-tag/steel-drive-train/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/README.md), [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md), [For LGX](../../product-category/accessories/bondtech-accessories/for-lgx-pro/README.md), [Drivegears](../../product-category/accessories/bondtech-accessories/drivegears/README.md)
+Tags: [gearing](../../product-tag/gearing/README.md), [grease](../../product-tag/grease/README.md), [LGX](../../product-tag/lgx/README.md), [LGX Lite PRO](../../product-tag/lgx-lite-pro/README.md), [LGX PRO](../../product-tag/lgx-pro/README.md), [LGX PRO 2.85](../../product-tag/lgx-pro-2-85/README.md), [steel drive train](../../product-tag/steel-drive-train/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

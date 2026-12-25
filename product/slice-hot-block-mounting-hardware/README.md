@@ -8,8 +8,8 @@
 [![Hot Block Mounting Hardware](../../wp-content/uploads/2019/10/HotBlockMountingHardware1200x800px.jpg)](../../wp-content/uploads/2019/10/HotBlockMountingHardware1200x800px.jpg)
 
 SKU: 14223
-Categories: [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/README.md), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 

@@ -3,9 +3,9 @@
 
 # Ian Pegg - Bondtech
 
-[![](../../wp-content/uploads/2019/10/CoreXYUVAV-from-Deckingman.jpg)](../../2019/10/06/the-corexyuvab-3d-printer/index.html)
+[![](../../wp-content/uploads/2019/10/CoreXYUVAV-from-Deckingman.jpg)](../../2019/10/06/the-corexyuvab-3d-printer/README.md)
 
-##### [The CoreXYUVAB 3D Printer](../../2019/10/06/the-corexyuvab-3d-printer/index.html)
+##### [The CoreXYUVAB 3D Printer](../../2019/10/06/the-corexyuvab-3d-printer/README.md)
 
 The first time we saw the CoreXYUVAB 3D printer was at the TCT Show in [...]
 

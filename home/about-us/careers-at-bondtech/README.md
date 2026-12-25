@@ -5,15 +5,15 @@
 
 # Looking for more smart, devoted & hard working people to join Bondtech
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Home](../../../index.html)
+[Home](../../../HOME.md)
 
 /
 
-[About Bondtech](../index.html)
+[About Bondtech](../README.md)
 
 /
 

@@ -11,9 +11,9 @@
 
 EAN13: 7350011411368
 SKU: 10079-51
-Categories: [DDX Elements](../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Bondtech Spare Parts](../../../product-category/spare-parts/bondtech-spare-parts/index.html)
-Tags: [Bondtech](../../../product-tag/bondtech/index.html), [Creality](../../../product-tag/creality/index.html), [DDX](../../../product-tag/ddx/index.html), [DDX Adapter](../../../product-tag/ddx-adapter/index.html), [Mosquito](../../../product-tag/mosquito/index.html), [Mosquito Magnum](../../../product-tag/mosquito-magnum/index.html), [SLS](../../../product-tag/sls/index.html)
-Brand: [Bondtech](../../../brand/bondtech/index.html)
+Categories: [DDX Elements](../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/README.md), [Bondtech Spare Parts](../../../product-category/spare-parts/bondtech-spare-parts/README.md)
+Tags: [Bondtech](../../../product-tag/bondtech/README.md), [Creality](../../../product-tag/creality/README.md), [DDX](../../../product-tag/ddx/README.md), [DDX Adapter](../../../product-tag/ddx-adapter/README.md), [Mosquito](../../../product-tag/mosquito/README.md), [Mosquito Magnum](../../../product-tag/mosquito-magnum/README.md), [SLS](../../../product-tag/sls/README.md)
+Brand: [Bondtech](../../../brand/bondtech/README.md)
 
 Upgrade Kits
 

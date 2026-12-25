@@ -10,7 +10,7 @@ INDX Expands Your Boundaries.
 
 The automatic tool-changing system that lets you keep your printer, your firmware, and your freedom.
 
-[BUY THE INDX DEV KIT](../../product/indx-development-kit/index.html)[SEE FULL SPECS](#indx-specs)
+[BUY THE INDX DEV KIT](../../product/indx-development-kit/README.md)[SEE FULL SPECS](#indx-specs)
 
 Blazing fast tool swaps
 
@@ -297,7 +297,7 @@ Includes
 ✓Generic printer documentation
 ✓Open reference geometry
 
-[BUY THE INDX DEV KIT →](../../product/indx-development-kit/index.html)
+[BUY THE INDX DEV KIT →](../../product/indx-development-kit/README.md)
 
 Sold and supported by Bondtech.
 
@@ -426,7 +426,7 @@ Yes. INDX is protected by patents on the specific, novel technologies at its cor
 
 [What does DX mean in Bondtech INDX?](#accordion-item-what-does-dx-mean-in-bondtech-indx?)
 
-DX stands for Dynamic eXtruder. INDX uses Dynamic Dual Drive technology that self-adjusts to the optimal pre-tension required to print any material, at any requested volumetric flow, and under any 3D printing conditions — from soft TPU to rigid composites, with no manual tuning. [Click here to know more](../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
+DX stands for Dynamic eXtruder. INDX uses Dynamic Dual Drive technology that self-adjusts to the optimal pre-tension required to print any material, at any requested volumetric flow, and under any 3D printing conditions — from soft TPU to rigid composites, with no manual tuning. [Click here to know more](../../2025/04/04/what-dx-means-in-bondtech-indx/README.md)
 
 Stay Connected
 
@@ -440,7 +440,7 @@ Newsletter
 
 Be the first to know and get detailed updates, technical deep-dives, directly in your inbox.
 
-[Subscribe to Our Newsletter →](../../home/bondtech-blog/sign-up-to-bondtech-newsletter/index.html)
+[Subscribe to Our Newsletter →](../../home/bondtech-blog/sign-up-to-bondtech-newsletter/README.md)
 
 ![](../../wp-content/uploads/2026/05/LOGO_Discord_v02_OffWhite.svg)
 
@@ -500,4 +500,4 @@ What's Included
 
 |  |  |
 | --- | --- |
-|  | [BUY THE INDX DEV KIT →](../../product/indx-development-kit/index.html) |
+|  | [BUY THE INDX DEV KIT →](../../product/indx-development-kit/README.md) |

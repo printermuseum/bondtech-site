@@ -19,9 +19,9 @@
 
 EAN13: 7350011415816
 SKU: 15302
-Category: [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [Mount Plate](../../product-tag/mount-plate/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Mosquito Magnum](../../product-tag/mosquito-magnum/README.md), [Mount Plate](../../product-tag/mount-plate/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -51,7 +51,7 @@ LGX Lite PA12 Mount Set for Copperhead (groove mount) quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Copperhead Standard Heat Break G2](../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px-scaled.jpg) Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/index.html "Copperhead Standard Heat Break G2")
   $29.99
@@ -348,7 +348,7 @@ Product includes:
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

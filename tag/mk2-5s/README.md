@@ -3,9 +3,9 @@
 
 # MK2.5S - Bondtech
 
-[![Detailed View](../../wp-content/uploads/2019/08/MK3S-Mosquito.jpg)](../../2019/08/29/mosquito-lands-on-prusa-i3-mk3s/index.html)
+[![Detailed View](../../wp-content/uploads/2019/08/MK3S-Mosquito.jpg)](../../2019/08/29/mosquito-lands-on-prusa-i3-mk3s/README.md)
 
-##### [Mosquito Lands On Prusa i3 MK3S](../../2019/08/29/mosquito-lands-on-prusa-i3-mk3s/index.html)
+##### [Mosquito Lands On Prusa i3 MK3S](../../2019/08/29/mosquito-lands-on-prusa-i3-mk3s/README.md)
 
 After much effort and many request Mosquito hotends finally land on Prusa i3 MK3S and [...]
 

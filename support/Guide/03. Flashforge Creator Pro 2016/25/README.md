@@ -27,7 +27,7 @@ Flags
 
 0
 
-* [Bondtech > Flashforge](../../../c/Flashforge/index.html)
+* [Bondtech > Flashforge](../../../c/Flashforge/README.md)
 
 ## Introduction
 
@@ -43,11 +43,11 @@ This guide shows the installation on a Makerbot Replicator 2X, this guide can al
 
 ### Tools
 
-* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/index.html)
+* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/README.md)
 
-  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
-  [View](../../../Item/M2.5_Hex_Key/index.html)
+  [View](../../../Item/M2.5_Hex_Key/README.md)
 
 ### Parts
 

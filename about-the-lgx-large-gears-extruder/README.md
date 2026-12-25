@@ -3,7 +3,7 @@
 
 # The LGX Extruder Features Bondtech's New Dual Drive Technology
 
-[Bondtech](../index.html)
+[Bondtech](../HOME.md)
 
 /
 
@@ -11,7 +11,7 @@
 
 # The LGX Extruder Features Bondtech's New Dual Drive Technology
 
-[Bondtech](../index.html)
+[Bondtech](../HOME.md)
 
 /
 
@@ -19,7 +19,7 @@
 
 # The LGX Extruder Features Bondtech's New Dual Drive Technology
 
-[Bondtech](../index.html)
+[Bondtech](../HOME.md)
 
 /
 
@@ -27,7 +27,7 @@
 
 # The LGX Extruder Features Bondtech's New Dual Drive Technology
 
-[![](../wp-content/uploads/2021/01/LGX-eXtruder-FB.jpg)](../product/lgx-large-gears-extruder/index.html)
+[![](../wp-content/uploads/2021/01/LGX-eXtruder-FB.jpg)](../product/lgx-large-gears-extruder/README.md)
 
 ## What is new on Bondtech’s Dual Drive Technology and **LGX™**?
 
@@ -138,7 +138,7 @@ This Interface Plug is compatible with the Slice Engineering mounting pattern of
 
 ![](../wp-content/uploads/2021/01/LGX-direct-drive-plug-4743B-2250x1500-1.jpg)
 
-[![](../wp-content/uploads/2021/01/LGX-Extruder-WhiteBG-4402B-2250x1500-1.jpg)](../product/lgx-large-gears-extruder/index.html)
+[![](../wp-content/uploads/2021/01/LGX-Extruder-WhiteBG-4402B-2250x1500-1.jpg)](../product/lgx-large-gears-extruder/README.md)
 
 ### These Upgrade Kits are available for Direct Drive Setups
 
@@ -186,7 +186,7 @@ The set is completed with a Copperhead™ Hot Block, a Copperhead™ **LGX™** 
 
 ![](../wp-content/uploads/2021/01/LGX-AirCooledColdBlock-4540-2250x1500-1.jpg)
 
-[![](../wp-content/uploads/2021/01/LGX-AirCooledColdBlock-4563-2250x1500-1.jpg)](../product-category/printheads/index.html)
+[![](../wp-content/uploads/2021/01/LGX-AirCooledColdBlock-4563-2250x1500-1.jpg)](../product-category/printheads/README.md)
 
 The goal for creating this first special setup was to supply a compact and short filament path solution to better handle flexible filaments.
 
@@ -196,41 +196,41 @@ The **LGX™** For Flexibles handles any kind of material, but especially well t
 
 Find below the **LGX** based printheads currently available.
 
-[![LGX Shortcut Copperhead Printhead](../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1.jpg)](../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
+[![LGX Shortcut Copperhead Printhead](../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1.jpg)](../product/bondtech-lgx-shortcut-copperhead-printhead/README.md)
 
-[LGX Shortcut Copperhead Printhead](../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
-
-$178.00
-
-[Quick View](#quick-view)
-
-[![LGX Shortcut Mosquito Printhead](../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px.jpg)](../product/lgx-shortcut-mosquito-printhead/index.html)
-
-[LGX Shortcut Mosquito Printhead](../product/lgx-shortcut-mosquito-printhead/index.html)
-
-$248.00
-
-[Quick View](#quick-view)
-
-[![LGX ACE Copperhead Printhead](../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px.jpg)](../product/lgx-ace-copperhead-printhead/index.html)
-
-[LGX ACE Copperhead Printhead](../product/lgx-ace-copperhead-printhead/index.html)
+[LGX Shortcut Copperhead Printhead](../product/bondtech-lgx-shortcut-copperhead-printhead/README.md)
 
 $178.00
 
 [Quick View](#quick-view)
 
-[![LGX ACE Mosquito Printhead](../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px.jpg)](../product/lgx-ace-mosquito-printhead/index.html)
+[![LGX Shortcut Mosquito Printhead](../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px.jpg)](../product/lgx-shortcut-mosquito-printhead/README.md)
 
-[LGX ACE Mosquito Printhead](../product/lgx-ace-mosquito-printhead/index.html)
+[LGX Shortcut Mosquito Printhead](../product/lgx-shortcut-mosquito-printhead/README.md)
 
 $248.00
 
 [Quick View](#quick-view)
 
-[![LGX ACE Magnum+ Printhead](../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px.jpg)](../product/lgx-ace-magnum-plus-printhead/index.html)
+[![LGX ACE Copperhead Printhead](../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px.jpg)](../product/lgx-ace-copperhead-printhead/README.md)
 
-[LGX ACE Magnum+ Printhead](../product/lgx-ace-magnum-plus-printhead/index.html)
+[LGX ACE Copperhead Printhead](../product/lgx-ace-copperhead-printhead/README.md)
+
+$178.00
+
+[Quick View](#quick-view)
+
+[![LGX ACE Mosquito Printhead](../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px.jpg)](../product/lgx-ace-mosquito-printhead/README.md)
+
+[LGX ACE Mosquito Printhead](../product/lgx-ace-mosquito-printhead/README.md)
+
+$248.00
+
+[Quick View](#quick-view)
+
+[![LGX ACE Magnum+ Printhead](../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px.jpg)](../product/lgx-ace-magnum-plus-printhead/README.md)
+
+[LGX ACE Magnum+ Printhead](../product/lgx-ace-magnum-plus-printhead/README.md)
 
 $388.00
 

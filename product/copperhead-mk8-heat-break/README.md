@@ -14,9 +14,9 @@
 [![Copperhead MK8 Heat Break - Image 4](../../wp-content/uploads/2020/05/Copperhead-MK8-1200x800-1.jpg)](../../wp-content/uploads/2020/05/Copperhead-MK8-1200x800-1.jpg)
 
 SKU: 14237
-Category: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html)
-Tags: [Copperhead](../../product-tag/copperhead/index.html), [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [MK8](../../product-tag/mk8/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Category: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/README.md)
+Tags: [Copperhead](../../product-tag/copperhead/README.md), [heat brake](../../product-tag/heat-brake/README.md), [heat-break](../../product-tag/heat-break/README.md), [heatbreak](../../product-tag/heatbreak/README.md), [MK8](../../product-tag/mk8/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 

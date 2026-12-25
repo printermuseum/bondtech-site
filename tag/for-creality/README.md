@@ -3,9 +3,9 @@
 
 # for Creality - Bondtech
 
-[![](../../wp-content/uploads/2022/09/LGX-Lite-Arrow-FDM-Set.jpg)](../../2022/09/27/make-your-own-lgx-lite-arrow-set/index.html)
+[![](../../wp-content/uploads/2022/09/LGX-Lite-Arrow-FDM-Set.jpg)](../../2022/09/27/make-your-own-lgx-lite-arrow-set/README.md)
 
-##### [Make Your Own LGX Lite Arrow Set](../../2022/09/27/make-your-own-lgx-lite-arrow-set/index.html)
+##### [Make Your Own LGX Lite Arrow Set](../../2022/09/27/make-your-own-lgx-lite-arrow-set/README.md)
 
 Bondtech shares the geometry and mesh models of the LGX Lite Arrow for Creality mounting [...]
 

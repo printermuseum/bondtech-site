@@ -8,8 +8,8 @@
 ![Awaiting product image](../../wp-content/uploads/woocommerce-placeholder.webp)
 
 SKU: 10056-1-1
-Categories: [Accessories](../../product-category/accessories/index.html), [Mounts](../../product-category/accessories/bondtech-accessories/mounts/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Mounts](../../product-category/accessories/bondtech-accessories/mounts/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

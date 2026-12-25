@@ -9,7 +9,7 @@ Authorised Resellers Worldwide
 
 Find where to buy from the Bondtech Sales Partner closer to you. Bondtech is continuously expanding its network of resellers around the globe to be able to offer fast deliveries and closer support no matter where you live.
 
-[Or buy directly from Bondtech →](../shop/index.html)
+[Or buy directly from Bondtech →](../shop/README.md)
 
 28+
 Authorised resellers
@@ -216,9 +216,9 @@ We ship worldwide directly from Sweden.
 
 Most orders arrive within 5–7 business days anywhere in the world.
 
-[Buy directly from Bondtech →](../shop/index.html)
+[Buy directly from Bondtech →](../shop/README.md)
 
 **Interested in becoming a Bondtech reseller?**
 We’re always expanding our network.
 
-[Apply here →](../home/become-a-reseller-or-oem/reseller-application/index.html)
+[Apply here →](../home/become-a-reseller-or-oem/reseller-application/README.md)

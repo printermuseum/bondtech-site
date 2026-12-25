@@ -17,9 +17,9 @@
 
 EAN13: 7350011414055
 SKU: 15157
-Categories: [LGX for Artillery](../../product-category/upgrade-kits/lgx/lgx-for-artillery/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Genius](../../product-category/upgrade-kits/artillery/genius/index.html), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/index.html), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/index.html), [Upgrade to 2.85](../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/index.html), [Accessories](../../product-category/accessories/index.html)
-Tags: [ACE Magnum Plus](../../product-tag/ace-magnum-plus/index.html), [Artillery](../../product-tag/artillery/index.html), [Copperhead](../../product-tag/copperhead/index.html), [Genius](../../product-tag/genius/index.html), [LGX](../../product-tag/lgx/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [Sidewinder X1](../../product-tag/sidewinder-x1/index.html), [sidewinder x2](../../product-tag/sidewinder-x2/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX for Artillery](../../product-category/upgrade-kits/lgx/lgx-for-artillery/README.md), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/README.md), [Genius](../../product-category/upgrade-kits/artillery/genius/README.md), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/README.md), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/README.md), [Upgrade to 2.85](../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/README.md), [Accessories](../../product-category/accessories/README.md)
+Tags: [ACE Magnum Plus](../../product-tag/ace-magnum-plus/README.md), [Artillery](../../product-tag/artillery/README.md), [Copperhead](../../product-tag/copperhead/README.md), [Genius](../../product-tag/genius/README.md), [LGX](../../product-tag/lgx/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Mosquito Magnum](../../product-tag/mosquito-magnum/README.md), [Sidewinder X1](../../product-tag/sidewinder-x1/README.md), [sidewinder x2](../../product-tag/sidewinder-x2/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

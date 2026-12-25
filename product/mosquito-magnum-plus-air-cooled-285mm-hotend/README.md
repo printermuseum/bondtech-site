@@ -14,9 +14,9 @@
 [![Mosquito Magnum+ Air-cooled 2.85mm - Image 4](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0505.jpg)](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0505-scaled.jpg)
 
 SKU: 14302
-Categories: [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Magnum+](../../product-category/hotends/slice-engineering-hotends/magnum-plus/index.html)
-Tags: [Air Cooled](../../product-tag/air-cooled/index.html), [high melt flow](../../product-tag/high-melt-flow/index.html), [hotend](../../product-tag/hotend/index.html), [Magnum+](../../product-tag/magnum/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Hotends](../../product-category/hotends/README.md), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/README.md), [Magnum+](../../product-category/hotends/slice-engineering-hotends/magnum-plus/README.md)
+Tags: [Air Cooled](../../product-tag/air-cooled/README.md), [high melt flow](../../product-tag/high-melt-flow/README.md), [hotend](../../product-tag/hotend/README.md), [Magnum+](../../product-tag/magnum/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 
@@ -150,14 +150,14 @@ Add for $24.99 each
 * [![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg) QR-M™ Extruder](../qr-m-extruder/index.html "QR-M™ Extruder")
   $155.00
 
-  [Select options](../qr-m-extruder/index.html)
+  [Select options](../qr-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Aluminum DD Interface Plug](../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px-scaled.jpg) LGX Aluminum DD Interface Plug](../lgx-aluminum-dd-interface-plug/index.html "LGX Aluminum DD Interface Plug")
   $15.00
 * [![BMG-M Extruder IDGA](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg) BMG-M Extruder IDGA](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-m-extruder/index.html)
+  [Select options](../bmg-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
@@ -529,14 +529,14 @@ Includes all of the industry-leading benefits of the Mosquito product line, such
 * [![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg) QR-M™ Extruder](../qr-m-extruder/index.html "QR-M™ Extruder")
   $155.00
 
-  [Select options](../qr-m-extruder/index.html)
+  [Select options](../qr-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 * [![BMG-M Extruder IDGA](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg) BMG-M Extruder IDGA](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-m-extruder/index.html)
+  [Select options](../bmg-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Aluminum DD Interface Plug](../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px-scaled.jpg) LGX Aluminum DD Interface Plug](../lgx-aluminum-dd-interface-plug/index.html "LGX Aluminum DD Interface Plug")
   $15.00

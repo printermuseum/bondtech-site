@@ -11,9 +11,9 @@
 
 EAN13: 7350011413577
 SKU: 14062-4
-Category: [HeatLink](../../product-category/accessories/bondtech-accessories/heatlink/index.html)
-Tags: [HeatLink](../../product-tag/heatlink/index.html), [Interface Cable](../../product-tag/interface-cable/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [HeatLink](../../product-category/accessories/bondtech-accessories/heatlink/README.md)
+Tags: [HeatLink](../../product-tag/heatlink/README.md), [Interface Cable](../../product-tag/interface-cable/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -39,7 +39,7 @@ Bondtech HeatLink JST SMP-02V-BC quantity
 * [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
-  [Read more](../bondtech-heatlink-300c-thermistor/index.html)
+  [Read more](../bondtech-heatlink-300c-thermistor/README.md)
 * [![Bondtech HeatLink 12v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w12v-6182-2500px-scaled.jpg) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
   From: $12.90
 * [![Bondtech HeatLink 24v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px-scaled.jpg) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
@@ -387,7 +387,7 @@ No drawings to show for now.
 * [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
-  [Read more](../bondtech-heatlink-300c-thermistor/index.html)
+  [Read more](../bondtech-heatlink-300c-thermistor/README.md)
 * [![Bondtech HeatLink 24v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px-scaled.jpg) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
   From: $12.90
 

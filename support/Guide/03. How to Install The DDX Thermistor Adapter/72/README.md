@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [DDX for Creality](../../../c/DDX_for_Creality/index.html)
+* [DDX for Creality](../../../c/DDX_for_Creality/README.md)
 
 ## Introduction
 
@@ -40,7 +40,7 @@ This Guide relates to the Bondtech DDX Thermistor Adapter:
 
 Know more about the DDX here:
 
-[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/index.html)
+[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/README.md)
 
 This guide is being illustrated with a Creality CR-10S Pro, but it applies to all other models the DDX is compatible with:
 
@@ -54,16 +54,16 @@ This guide is being illustrated with a Creality CR-10S Pro, but it applies to al
 
 ### Tools
 
-* [![](../../../pictures/NIihKFkIQLOhWUly.jpg)](../../../Item/scissors/index.html)
+* [![](../../../pictures/NIihKFkIQLOhWUly.jpg)](../../../Item/scissors/README.md)
 
-  [scissors](../../../Item/scissors/index.html)
+  [scissors](../../../Item/scissors/README.md)
 
-  [View](../../../Item/scissors/index.html)
-* [![](../../../pictures/EMNCdiNX2VKHMtCH.jpg)](../../../Item/M2.0_Hex_Key/index.html)
+  [View](../../../Item/scissors/README.md)
+* [![](../../../pictures/EMNCdiNX2VKHMtCH.jpg)](../../../Item/M2.0_Hex_Key/README.md)
 
-  [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
+  [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
 
-  [View](../../../Item/M2.0_Hex_Key/index.html)
+  [View](../../../Item/M2.0_Hex_Key/README.md)
 
 ### Parts
 

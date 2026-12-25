@@ -3,23 +3,11 @@
 
 # Your Vote On This Poll Was Confirmed
 
-[Bondtech](../../index.html)
+[Bondtech](../../HOME.md)
 
 /
 
-[Intranet](../index.html)
-
-/
-
-**Your Vote Was Confirmed**
-
-# Your Vote On This Poll Was Confirmed
-
-[Bondtech](../../index.html)
-
-/
-
-[Intranet](../index.html)
+[Intranet](../README.md)
 
 /
 
@@ -27,11 +15,23 @@
 
 # Your Vote On This Poll Was Confirmed
 
-[Bondtech](../../index.html)
+[Bondtech](../../HOME.md)
 
 /
 
-[Intranet](../index.html)
+[Intranet](../README.md)
+
+/
+
+**Your Vote Was Confirmed**
+
+# Your Vote On This Poll Was Confirmed
+
+[Bondtech](../../HOME.md)
+
+/
+
+[Intranet](../README.md)
 
 /
 

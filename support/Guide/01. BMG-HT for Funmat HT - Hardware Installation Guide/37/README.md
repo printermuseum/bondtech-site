@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Bondtech > Intamsys](../../../c/Intamsys/index.html)
+* [Bondtech > Intamsys](../../../c/Intamsys/README.md)
 
 ## Introduction
 
@@ -38,15 +38,15 @@ This Guide relates to this Intamsys Funmat HT Upgrade Kit:
 
 [https://www.bondtech.se/en/product/bmg-h...](https://www.bondtech.se/en/product/bmg-ht-for-funmat-ht/ "https://www.bondtech.se/en/product/bmg-ht-for-funmat-ht/")
 
-**This is a Hardware installation Guide only**. Use the [Firmware Update Guide](../../02.%20BMG-HT%20for%20Funmat%20HT%20-%20Firmware%20Update%20Guide/38/index.html) to finish the BMG-HT for Funmat HT setup
+**This is a Hardware installation Guide only**. Use the [Firmware Update Guide](../../02.%20BMG-HT%20for%20Funmat%20HT%20-%20Firmware%20Update%20Guide/38/README.md) to finish the BMG-HT for Funmat HT setup
 
 ### Tools
 
-* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/index.html)
+* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/README.md)
 
-  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
-  [View](../../../Item/M2.5_Hex_Key/index.html)
+  [View](../../../Item/M2.5_Hex_Key/README.md)
 
 ### Parts
 
@@ -190,7 +190,7 @@ No parts specified.
 - ## [**Step 15** ALERT : Set Stepper Motor Current to 0.7A](#s1054)
 
   * **Stepper motor must run below 1A. We recommended to set current to 0.7A.**
-  * Different Funmat-HT versions come from factory with different stepper driver setups. Be sure your machine is running the extruder stepper motor at 0.7A by checking the driver DIP switches configuration. In case you don’t know how to perform this check, please contact our [Customer Support](../../../../en/customer-service/index.html#tab_12-ask-for-technical-support). Thank you.
+  * Different Funmat-HT versions come from factory with different stepper driver setups. Be sure your machine is running the extruder stepper motor at 0.7A by checking the driver DIP switches configuration. In case you don’t know how to perform this check, please contact our [Customer Support](../../../../en/customer-service/README.md#tab_12-ask-for-technical-support). Thank you.
 - ## [**Step 16**](#s1055)
 
   * Next, some adjustments to the firmware have to be done. Follow up the "**BMG-HT Feeder For Funmat HT - Firmware installation**" guide to complete the setup of your new Bondtech Extruder.

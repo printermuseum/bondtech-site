@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240801163800/http://www.bondtech.se/wp-content/uploads/2018/08/Bondtech-DDG-Ultimaker-V1.0.1.pdf from 2024-08-01. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

@@ -9,8 +9,8 @@
 
 EAN13: 7350011413287
 SKU: 15002B
-Categories: [Spare Parts](../../../product-category/spare-parts/index.html), [Motor Gear](../../../product-category/spare-parts/bondtech-spare-parts/motor-gear/index.html)
-Brand: [Bondtech](../../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../../product-category/spare-parts/README.md), [Motor Gear](../../../product-category/spare-parts/bondtech-spare-parts/motor-gear/README.md)
+Brand: [Bondtech](../../../brand/bondtech/README.md)
 
 Spare Parts
 

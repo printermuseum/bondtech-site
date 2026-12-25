@@ -9,9 +9,9 @@
 
 EAN13: 7350011418176
 SKU: ACC01STS41817
-Categories: [Accessories](../../product-category/indx/accessories-indx/index.html), [INDX](../../product-category/indx/index.html)
-Tags: [custom](../../product-tag/custom/index.html), [docking](../../product-tag/docking/index.html), [hardware](../../product-tag/hardware/index.html), [INDX](../../product-tag/indx/index.html), [mounting](../../product-tag/mounting/index.html), [Open](../../product-tag/open/index.html), [station](../../product-tag/station/index.html), [Tool](../../product-tag/tool/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/indx/accessories-indx/README.md), [INDX](../../product-category/indx/README.md)
+Tags: [custom](../../product-tag/custom/README.md), [docking](../../product-tag/docking/README.md), [hardware](../../product-tag/hardware/README.md), [INDX](../../product-tag/indx/README.md), [mounting](../../product-tag/mounting/README.md), [Open](../../product-tag/open/README.md), [station](../../product-tag/station/README.md), [Tool](../../product-tag/tool/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 INDX
 

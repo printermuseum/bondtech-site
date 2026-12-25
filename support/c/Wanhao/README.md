@@ -3,17 +3,17 @@
 
 # Bondtech > Wanhao - Step By Step Guides
 
-* [Back To Bondtech Shop](../../../shop/index.html)
+* [Back To Bondtech Shop](../../../shop/README.md)
 * **|**
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
-* [Become a Partner](../../../home/become-a-reseller-or-oem/index.html)
-* [Firmware & More](../../../resources/software-and-other-resources/index.html)
+* [Become a Partner](../../../home/become-a-reseller-or-oem/README.md)
+* [Firmware & More](../../../resources/software-and-other-resources/README.md)
 
 [Bondtech > Wanhao](#main)
 
-* [Bondtech Main](../../index/index.html)
+* [Bondtech Main](../../index/README.md)
 
 ![](../../pictures/G3IInwJpQr61VPa4.jpg)
 
@@ -27,39 +27,39 @@ List of the Setup Guides available to help users of our upgrade kits for Wanhao 
 
 [![01. Wanhao i3](../../pictures/Qm2WIAhovLRSx44G.jpg)
 
-01. Wanhao i3](../../Guide/01.%20Wanhao%20i3/20/index.html)
+01. Wanhao i3](../../Guide/01.%20Wanhao%20i3/20/README.md)
 
 [![02. Wanhao D6 / D6 Plus](../../pictures/3VY3H6nummwKgIRS.jpg)
 
-02. Wanhao D6 / D6 Plus](../../Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21/index.html)
+02. Wanhao D6 / D6 Plus](../../Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21/README.md)
 
 [![03. Wanhao D9](../../pictures/kDfMcbmoypYRFfNJ.jpg)
 
-03. Wanhao D9](../../Guide/03.%20Wanhao%20D9/22/index.html)
+03. Wanhao D9](../../Guide/03.%20Wanhao%20D9/22/README.md)
 
 [![04. V1.7 Rebuild kit for Wanhao D9](../../pictures/tcDcuUiHkn5fnseI.jpg)
 
-04. V1.7 Rebuild kit for Wanhao D9](../../Guide/04.%20V1.7%20Rebuild%20kit%20for%20Wanhao%20D9/33/index.html)
+04. V1.7 Rebuild kit for Wanhao D9](../../Guide/04.%20V1.7%20Rebuild%20kit%20for%20Wanhao%20D9/33/README.md)
 
 ###### Products
 
 * [Products](https://www.bondtech.se/en/products/)
 * [Upgrade Kits](https://www.bondtech.se/en/product-category/upgrade-kits/)
-* [Extruders](../../../en/product-category/extruders/index.html)
+* [Extruders](../../../en/product-category/extruders/README.md)
 * [Accessories](https://www.bondtech.se/en/product-category/accessories/)
 * [Spare parts](https://www.bondtech.se/en/product-category/spare-parts/)
 
 ###### Bondtech
 
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
 * [Become a Reseller or OEM Partner](https://www.bondtech.se/en/become-a-reseller-or-oem/)
-* [Customer Service](../../../en/customer-service/index.html)
+* [Customer Service](../../../en/customer-service/README.md)
 
 ###### Customer Service
 
-* [FAQ](../../../customer-service/faq/index.html)
+* [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
 * [Support](https://www.bondtech.se/en/customer-service/support/)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)

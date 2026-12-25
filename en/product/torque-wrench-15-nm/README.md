@@ -13,8 +13,8 @@
 
 EAN13: 0850005423300
 SKU: 14212
-Categories: [Accessories](../../../product-category/accessories/index.html), [Slice Engineering Accessories](../../../product-category/accessories/se-accessories/index.html)
-Brand: [Slice Engineering](../../../brand/slice-engineering/index.html)
+Categories: [Accessories](../../../product-category/accessories/README.md), [Slice Engineering Accessories](../../../product-category/accessories/se-accessories/README.md)
+Brand: [Slice Engineering](../../../brand/slice-engineering/README.md)
 
 Accessories
 
@@ -25,12 +25,12 @@ Accessories
 
 * Specifically designed for changing 6mm hex nozzles
 * 1.5 Nm torque provides correct seal to prevent leaking plastic
-* Perfect tool for one-handed nozzle change when paired with the [Mosquito Hotend](../../../product/mosquito-hotend-bundle/index.html)™
+* Perfect tool for one-handed nozzle change when paired with the [Mosquito Hotend](../../../product/mosquito-hotend-bundle/README.md)™
 * Fits the following nozzles with just enough wiggle room for that baked on plastic:
 
-+ [Vanadium](../../../product/vanadium-nozzle/index.html)
-+ [BridgeMaster](../../../product/bridgemaster-nozzle/index.html)
-+ [Bondtech CHT RepRap](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
++ [Vanadium](../../../product/vanadium-nozzle/README.md)
++ [BridgeMaster](../../../product/bridgemaster-nozzle/README.md)
++ [Bondtech CHT RepRap](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
 * **Fits other styles nozzles with off-the-shelf adapters**
 
@@ -47,14 +47,14 @@ Torque Wrench 1,5 Nm quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
   ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
 * [![3 views of the Vanadium Nozzles](../../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../../../product/vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../../../product/vanadium-nozzle/index.html)
+  [Select options](../../../product/vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -343,12 +343,12 @@ Made in Taiwan, packaged in USA.
 * [![3 views of the Vanadium Nozzles](../../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../../../product/vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../../../product/vanadium-nozzle/index.html)
+  [Select options](../../../product/vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

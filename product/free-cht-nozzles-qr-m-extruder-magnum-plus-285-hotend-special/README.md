@@ -17,9 +17,9 @@
 
 EAN13: 7350011416431
 SKU: DB22-002
-Categories: [On Sale](../../product-category/on-sale/index.html), [Bundles](../../product-category/on-sale/bundles/index.html)
-Tags: [2.85mm](../../product-tag/2-85mm/index.html), [Bondtech](../../product-tag/bondtech/index.html), [direct drive](../../product-tag/direct-drive/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Ender-3](../../product-tag/ender-3/index.html), [FREE CHT nozzles](../../product-tag/free-cht-nozzles/index.html), [Magnum Plus](../../product-tag/magnum-plus/index.html), [Mosquito](../../product-tag/mosquito/index.html), [QR-M](../../product-tag/qr-m/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [On Sale](../../product-category/on-sale/README.md), [Bundles](../../product-category/on-sale/bundles/README.md)
+Tags: [2.85mm](../../product-tag/2-85mm/README.md), [Bondtech](../../product-tag/bondtech/README.md), [direct drive](../../product-tag/direct-drive/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [Ender-3](../../product-tag/ender-3/README.md), [FREE CHT nozzles](../../product-tag/free-cht-nozzles/README.md), [Magnum Plus](../../product-tag/magnum-plus/README.md), [Mosquito](../../product-tag/mosquito/README.md), [QR-M](../../product-tag/qr-m/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md), [Slice Engineering](../../brand/slice-engineering/README.md)
 
 # Free CHT Nozzles | QR-M & Magnum Plus 2.85 | Industrial High Flow Special
 

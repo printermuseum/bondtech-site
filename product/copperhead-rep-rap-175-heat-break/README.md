@@ -15,9 +15,9 @@
 
 EAN13: 0850005423652
 SKU: 14235
-Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [Accessories](../../product-category/accessories/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Tags: [1.75](../../product-tag/1-75/index.html), [Copperhead](../../product-tag/copperhead/index.html), [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [RepRap](../../product-tag/reprap/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/README.md), [Accessories](../../product-category/accessories/README.md), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/README.md)
+Tags: [1.75](../../product-tag/1-75/README.md), [Copperhead](../../product-tag/copperhead/README.md), [heat brake](../../product-tag/heat-brake/README.md), [heat-break](../../product-tag/heat-break/README.md), [heatbreak](../../product-tag/heatbreak/README.md), [RepRap](../../product-tag/reprap/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 

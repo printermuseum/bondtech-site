@@ -19,8 +19,8 @@ ON SALE
 
 EAN13: 7350011412419
 SKU: EXT-KIT-49
-Categories: [Upgrade Kits](../../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../../product-category/upgrade-kits/index.html), [Creality3D](../../../product-category/upgrade-kits/creality3d/index.html), [CR-10S](../../../product-category/upgrade-kits/creality3d/cr-10s/index.html), [CR-10 S4](../../../product-category/upgrade-kits/creality3d/cr-10-s4/index.html), [CR-10 S5](../../../product-category/upgrade-kits/creality3d/cr-10-s5/index.html)
-Brand: [Bondtech](../../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/README.md), [Upgrade Kits](../../../product-category/upgrade-kits/README.md), [Creality3D](../../../product-category/upgrade-kits/creality3d/README.md), [CR-10S](../../../product-category/upgrade-kits/creality3d/cr-10s/README.md), [CR-10 S4](../../../product-category/upgrade-kits/creality3d/cr-10-s4/README.md), [CR-10 S5](../../../product-category/upgrade-kits/creality3d/cr-10-s5/README.md)
+Brand: [Bondtech](../../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -355,7 +355,7 @@ Check the graph above to assure the proper orientation and placement of the moto
 
 ---
 
-## [– Step By Step Guide –](../../../support/c/Creality3D_CR-10S/index.html)
+## [– Step By Step Guide –](../../../support/c/Creality3D_CR-10S/README.md)
 
 ---
 

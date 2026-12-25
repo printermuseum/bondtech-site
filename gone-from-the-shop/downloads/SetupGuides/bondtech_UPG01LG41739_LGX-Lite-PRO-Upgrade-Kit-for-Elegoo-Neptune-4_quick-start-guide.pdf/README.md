@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20250916132100/https://www.bondtech.se/downloads/SetupGuides/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4_quick-start-guide.pdf from 2025-09-16. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+Please wait while your request is being verified...

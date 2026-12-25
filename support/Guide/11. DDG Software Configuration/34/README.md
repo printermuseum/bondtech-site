@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Bondtech > Ultimaker](../../../c/Ultimaker/index.html)
+* [Bondtech > Ultimaker](../../../c/Ultimaker/README.md)
 
 ## Introduction
 
@@ -74,7 +74,7 @@ The following 3D printer's firmware parameters will be adjusted:
 
   * Make sure you have PuTTY installed in your PC.
   * If you haven't, follow our guide:
-  * [How to install PuTTY in Windows](../../How%20to%20install%20PuTTY%20in%20Windows/35/index.html)
+  * [How to install PuTTY in Windows](../../How%20to%20install%20PuTTY%20in%20Windows/35/README.md)
 - ## [**Step 2** Identify The Printers IP Address](#s140)
 
   ![Make sure the printer:](../../../pictures/DoO6dYGZd34SCVLk.jpg)

@@ -27,7 +27,7 @@ Flags
 
 0
 
-* [Bondtech > Ultimaker](../../../c/Ultimaker/index.html)
+* [Bondtech > Ultimaker](../../../c/Ultimaker/README.md)
 
 ## Introduction
 
@@ -60,11 +60,11 @@ A compiled version to run on Windows is available here:
 
 ### Tools
 
-* [![](../../../pictures/EMNCdiNX2VKHMtCH.jpg)](../../../Item/M2.0_Hex_Key/index.html)
+* [![](../../../pictures/EMNCdiNX2VKHMtCH.jpg)](../../../Item/M2.0_Hex_Key/README.md)
 
-  [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
+  [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
 
-  [View](../../../Item/M2.0_Hex_Key/index.html)
+  [View](../../../Item/M2.0_Hex_Key/README.md)
 
 ### Parts
 

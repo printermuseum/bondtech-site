@@ -17,9 +17,9 @@
 
 EAN13: 7350011418381
 SKU: THD01IDX41838
-Category: [INDX](../../product-category/indx/index.html)
-Tags: [INDX](../../product-tag/indx/index.html), [Smart Tool Head](../../product-tag/smart-tool-head/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [INDX](../../product-category/indx/README.md)
+Tags: [INDX](../../product-tag/indx/README.md), [Smart Tool Head](../../product-tag/smart-tool-head/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # INDX Toolhead for Induction Toolchanging and High-Performance 3D Printing
 
@@ -51,7 +51,7 @@ Bondtech INDX Toolhead quantity
 * [![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
   From: $20.90
 
-  [Select options](../indx-cable-harness-short/index.html)
+  [Select options](../indx-cable-harness-short/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
   $14.90
@@ -393,7 +393,7 @@ Designed to mate perfectly with the INDX openable extruder, the Passive Tool fea
 * [![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
   From: $20.90
 
-  [Select options](../indx-cable-harness-short/index.html)
+  [Select options](../indx-cable-harness-short/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
   $14.90

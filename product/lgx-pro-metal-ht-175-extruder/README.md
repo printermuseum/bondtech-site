@@ -17,9 +17,9 @@
 
 EAN13: 7350011416646
 SKU: EXT01LGX41664
-Categories: [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html), [Pro Metal](../../product-category/extruders/lgx-series/pro-metal/index.html)
-Tags: [1.75](../../product-tag/1-75/index.html), [Bowden extruder](../../product-tag/bowden-extruder/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [High Temperature](../../product-tag/high-temperature/index.html), [industrial](../../product-tag/industrial/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [LGX PRO](../../product-tag/lgx-pro/index.html), [Metal](../../product-tag/metal/index.html), [PROduction](../../product-tag/production/index.html), [PROductive](../../product-tag/productive/index.html), [PROfessional](../../product-tag/professional/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Extruders](../../product-category/extruders/README.md), [LGX Series](../../product-category/extruders/lgx-series/README.md), [Pro Metal](../../product-category/extruders/lgx-series/pro-metal/README.md)
+Tags: [1.75](../../product-tag/1-75/README.md), [Bowden extruder](../../product-tag/bowden-extruder/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [High Temperature](../../product-tag/high-temperature/README.md), [industrial](../../product-tag/industrial/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX](../../product-tag/lgx/README.md), [LGX PRO](../../product-tag/lgx-pro/README.md), [Metal](../../product-tag/metal/README.md), [PROduction](../../product-tag/production/README.md), [PROductive](../../product-tag/productive/README.md), [PROfessional](../../product-tag/professional/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Extruders
 
@@ -53,12 +53,12 @@ LGX Pro Metal HT 1.75 eXtruder quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![PrintSmooth High-Performance Gearing Grease](../../wp-content/uploads/2023/11/bondtech_15189_print-smooth-fb-22-high-performance-gearing-grease_pp2_3750x2500-scaled.jpg) PrintSmooth High-Performance Gearing Grease](../printsmooth-high-performance-gearing-grease/index.html "PrintSmooth High-Performance Gearing Grease")
   $3.90
@@ -420,7 +420,7 @@ Click the links below to download STEP files with simplified geometries of each 
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX ACE Magnum+ Hotend](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px-scaled.jpg) LGX ACE Magnum+ Hotend](../lgx-ace-magnum-plus-hotend/index.html "LGX ACE Magnum+ Hotend")
   $289.00
@@ -429,7 +429,7 @@ Click the links below to download STEP files with simplified geometries of each 
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

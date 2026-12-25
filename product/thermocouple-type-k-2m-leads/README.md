@@ -9,8 +9,8 @@
 
 EAN13: 7350011417339
 SKU: ACC02THR41733
-Categories: [Spare Parts](../../product-category/spare-parts/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Spare Parts](../../product-category/spare-parts/README.md), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Spare Parts
 

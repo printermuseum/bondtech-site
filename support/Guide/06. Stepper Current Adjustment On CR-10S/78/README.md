@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [DDX for Creality](../../../c/DDX_for_Creality/index.html)
+* [DDX for Creality](../../../c/DDX_for_Creality/README.md)
 
 ## Introduction
 
@@ -54,9 +54,9 @@ M907 E630
 
 ### Tools
 
-* [Multimeter](../../../Item/Multimeter/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+* [Multimeter](../../../Item/Multimeter/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
 ### Parts
 

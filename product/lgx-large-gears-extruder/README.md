@@ -31,9 +31,9 @@
 
 EAN13: 7350011413607
 SKU: EXT-LGX
-Categories: [LGX for Creality](../../product-category/upgrade-kits/lgx/lgx-for-creality/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html), [Chiron](../../product-category/upgrade-kits/anycubic/chiron/index.html), [Vyper](../../product-category/upgrade-kits/anycubic/vyper/index.html), [Genius](../../product-category/upgrade-kits/artillery/genius/index.html), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/index.html), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/index.html), [Accessories / Elements](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/accessories-elements/index.html), [Spare Parts](../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/index.html), [Extruders](../../product-category/extruders/index.html), [LGX Series](../../product-category/extruders/lgx-series/index.html)
-Tags: [1.75mm](../../product-tag/1-75mm/index.html), [Bowden extruder](../../product-tag/bowden-extruder/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX for Creality](../../product-category/upgrade-kits/lgx/lgx-for-creality/README.md), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/README.md), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/README.md), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/README.md), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/README.md), [Chiron](../../product-category/upgrade-kits/anycubic/chiron/README.md), [Vyper](../../product-category/upgrade-kits/anycubic/vyper/README.md), [Genius](../../product-category/upgrade-kits/artillery/genius/README.md), [SideWinder X1](../../product-category/upgrade-kits/artillery/sidewinder-x1/README.md), [SideWinder X2](../../product-category/upgrade-kits/artillery/sidewinder-x2/README.md), [Accessories / Elements](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/accessories-elements/README.md), [Spare Parts](../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/README.md), [Extruders](../../product-category/extruders/README.md), [LGX Series](../../product-category/extruders/lgx-series/README.md)
+Tags: [1.75mm](../../product-tag/1-75mm/README.md), [Bowden extruder](../../product-tag/bowden-extruder/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX](../../product-tag/lgx/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Extruders
 
@@ -82,7 +82,7 @@ LGX Large Gears eXtruder quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -359,7 +359,7 @@ The Bondtech **LGX®** Large Gears eXtruder is the first of our filament feeders
 * Multiple mounting hole patterns, for easy and flexible setup;
 * A small step for a greener Future, craft boxes without bleaching & no coating.
 
-#### You can read more about the new features by [clicking here](../../about-the-lgx-large-gears-extruder/index.html).
+#### You can read more about the new features by [clicking here](../../about-the-lgx-large-gears-extruder/README.md).
 
 ##### 3D Printed Housing using PA12
 
@@ -567,7 +567,7 @@ Different 3D printer mainboards use different stepper motor drivers. Each type o
 
 You can learn how to adjust the Vref by watching the video or by following this guide as example:
 
-* [Current adjustment on Creality units](../../support/Guide/06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/index.html)
+* [Current adjustment on Creality units](../../support/Guide/06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/README.md)
 
 ![](../../wp-content/uploads/2021/07/SettingCurrentStepperDriverWithMultimeter.jpg)
 
@@ -651,7 +651,7 @@ Click the links below to download STEP files with simplified geometries of each 
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99

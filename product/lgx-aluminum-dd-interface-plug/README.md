@@ -19,9 +19,9 @@
 
 EAN13: 7350011413997
 SKU: 15116
-Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/index.html)
-Tags: [accessory](../../product-tag/accessory/index.html), [aluminum](../../product-tag/aluminum/index.html), [black anodized](../../product-tag/black-anodized/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [high flow applications](../../product-tag/high-flow-applications/index.html), [Interface Plug](../../product-tag/interface-plug/index.html), [LGX](../../product-tag/lgx/index.html), [long hotends](../../product-tag/long-hotends/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/README.md), [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/README.md), [For LGX](../../product-category/spare-parts/bondtech-spare-parts/for-lgx/README.md)
+Tags: [accessory](../../product-tag/accessory/README.md), [aluminum](../../product-tag/aluminum/README.md), [black anodized](../../product-tag/black-anodized/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [high flow applications](../../product-tag/high-flow-applications/README.md), [Interface Plug](../../product-tag/interface-plug/README.md), [LGX](../../product-tag/lgx/README.md), [long hotends](../../product-tag/long-hotends/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

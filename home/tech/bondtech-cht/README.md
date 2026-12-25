@@ -77,77 +77,77 @@ It costs so little saves so much it is paid in less than 10 hours of 3D prints.
 
 **Find this tech in these products**
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
-[Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
-[![Bondtech CHT ® VOL Coated Brass Nozzle](../../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® VOL Coated Brass Nozzle](../../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-volcano-coated-brass-nozzle/README.md)
 
-[Bondtech CHT ® VOL Coated Brass Nozzle](../../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[Bondtech CHT ® VOL Coated Brass Nozzle](../../../product/bondtech-cht-volcano-coated-brass-nozzle/README.md)
 
-[![Bondtech CHT ® MK8 Coated Brass Nozzle](../../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-mk8-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® MK8 Coated Brass Nozzle](../../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-mk8-coated-brass-nozzle/README.md)
 
-[Bondtech CHT ® MK8 Coated Brass Nozzle](../../../product/bondtech-cht-mk8-coated-brass-nozzle/index.html)
+[Bondtech CHT ® MK8 Coated Brass Nozzle](../../../product/bondtech-cht-mk8-coated-brass-nozzle/README.md)
 
-[![Bondtech CHT BiMetal M6 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal M6 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
 
-[Bondtech CHT BiMetal M6 Coated Nozzle](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+[Bondtech CHT BiMetal M6 Coated Nozzle](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
 
-[![Bondtech CHT BiMetal MK8 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal MK8 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
 
-[Bondtech CHT BiMetal MK8 Coated Nozzle](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[Bondtech CHT BiMetal MK8 Coated Nozzle](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
 
-[![Bondtech CHT BiMetal VOL Coated Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal VOL Coated Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/README.md)
 
-[Bondtech CHT BiMetal VOL Coated Nozzle](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[Bondtech CHT BiMetal VOL Coated Nozzle](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/README.md)
 
-[![Bondtech CHT® Spider Coated Brass Nozzle](../../../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-cht-spider-coated-brass-nozzle/index.html)
+[![Bondtech CHT® Spider Coated Brass Nozzle](../../../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-cht-spider-coated-brass-nozzle/README.md)
 
-[Bondtech CHT® Spider Coated Brass Nozzle](../../../product/bondtech-cht-spider-coated-brass-nozzle/index.html)
+[Bondtech CHT® Spider Coated Brass Nozzle](../../../product/bondtech-cht-spider-coated-brass-nozzle/README.md)
 
-[![Bondtech Coated Brass CHT Nozzle Elegoo](../../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg)](../../../product/bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+[![Bondtech Coated Brass CHT Nozzle Elegoo](../../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg)](../../../product/bondtech-coated-brass-cht-nozzle-elegoo/README.md)
 
-[Bondtech Coated Brass CHT Nozzle Elegoo](../../../product/bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+[Bondtech Coated Brass CHT Nozzle Elegoo](../../../product/bondtech-coated-brass-cht-nozzle-elegoo/README.md)
 
-[![Bondtech Coated Copper CHT Nozzle FIN](../../../wp-content/uploads/2024/10/bondtech_NOZ01CHT41462_CHT-Nozzle-FIN-Coated-Copper-04mm_4215_3750x2500-scaled.jpg)](../../../product/bondtech-coated-copper-cht-nozzle-fin/index.html)
+[![Bondtech Coated Copper CHT Nozzle FIN](../../../wp-content/uploads/2024/10/bondtech_NOZ01CHT41462_CHT-Nozzle-FIN-Coated-Copper-04mm_4215_3750x2500-scaled.jpg)](../../../product/bondtech-coated-copper-cht-nozzle-fin/README.md)
 
-[Bondtech Coated Copper CHT Nozzle FIN](../../../product/bondtech-coated-copper-cht-nozzle-fin/index.html)
-
-ON SALE
-
-[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
-
-[Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[Bondtech Coated Copper CHT Nozzle FIN](../../../product/bondtech-coated-copper-cht-nozzle-fin/README.md)
 
 ON SALE
 
-[![Bondtech CHT ® MK8 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2022/12/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-mk8-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/README.md)
 
-[Bondtech CHT ® MK8 Coated Brass Nozzle 5 pack](../../../product/bondtech-cht-mk8-coated-brass-nozzle-5-pack/index.html)
-
-ON SALE
-
-[![Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2022/07/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-vol-coated-brass-nozzle-5-pack/index.html)
-
-[Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](../../../product/bondtech-cht-vol-coated-brass-nozzle-5-pack/index.html)
+[Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/README.md)
 
 ON SALE
 
-[![Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-bimetal-mk8-coated-4-nozzle-pack/index.html)
+[![Bondtech CHT ® MK8 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2022/12/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-mk8-coated-brass-nozzle-5-pack/README.md)
 
-[Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-mk8-coated-4-nozzle-pack/index.html)
-
-ON SALE
-
-[![Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/index.html)
-
-[Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/index.html)
+[Bondtech CHT ® MK8 Coated Brass Nozzle 5 pack](../../../product/bondtech-cht-mk8-coated-brass-nozzle-5-pack/README.md)
 
 ON SALE
 
-[![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html)
+[![Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2022/07/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-vol-coated-brass-nozzle-5-pack/README.md)
 
-[Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html)
+[Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](../../../product/bondtech-cht-vol-coated-brass-nozzle-5-pack/README.md)
+
+ON SALE
+
+[![Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-bimetal-mk8-coated-4-nozzle-pack/README.md)
+
+[Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-mk8-coated-4-nozzle-pack/README.md)
+
+ON SALE
+
+[![Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/README.md)
+
+[Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/README.md)
+
+ON SALE
+
+[![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/README.md)
+
+[Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/README.md)
 
 Wanted to let you know just **how powerful your drive for my Prusa Mini** is. The filament in the roll was not wound properly and tangles up. Your direct drive actually pulls the roll of filament up and out of the base. This has happened 3 times.
 Thought you might like to know how **"BAD ASS" your drive is**. Printing PLA and just realized adjustment is still set for Polypropylene I was originally printing so it isn't even set to grip tighter. **Very Impressive!**
@@ -226,53 +226,53 @@ Visit Product Page
 
 [Click here to open the CHT Coated Brass nozzles' Comparison Chart](#accordion-item-click-here-to-open-the-cht-coated-brass-nozzles'-comparison-chart)
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
 $19.90
 
-[![Bondtech CHT ® MK8 Coated Brass Nozzle](../../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-mk8-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® MK8 Coated Brass Nozzle](../../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-mk8-coated-brass-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-mk8-coated-brass-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-mk8-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT ® MK8 Coated Brass Nozzle](../../../product/bondtech-cht-mk8-coated-brass-nozzle/index.html)
+[Bondtech CHT ® MK8 Coated Brass Nozzle](../../../product/bondtech-cht-mk8-coated-brass-nozzle/README.md)
 
 $19.90
 
-[![Bondtech CHT® Spider Coated Brass Nozzle](../../../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-cht-spider-coated-brass-nozzle/index.html)
+[![Bondtech CHT® Spider Coated Brass Nozzle](../../../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-cht-spider-coated-brass-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-spider-coated-brass-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-spider-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT® Spider Coated Brass Nozzle](../../../product/bondtech-cht-spider-coated-brass-nozzle/index.html)
+[Bondtech CHT® Spider Coated Brass Nozzle](../../../product/bondtech-cht-spider-coated-brass-nozzle/README.md)
 
 $22.90
 
-[![Bondtech CHT ® VOL Coated Brass Nozzle](../../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® VOL Coated Brass Nozzle](../../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-volcano-coated-brass-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-volcano-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT ® VOL Coated Brass Nozzle](../../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[Bondtech CHT ® VOL Coated Brass Nozzle](../../../product/bondtech-cht-volcano-coated-brass-nozzle/README.md)
 
 $24.90
 
-[![Bondtech Coated Brass CHT Nozzle Elegoo](../../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg)](../../../product/bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+[![Bondtech Coated Brass CHT Nozzle Elegoo](../../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg)](../../../product/bondtech-coated-brass-cht-nozzle-elegoo/README.md)
 
-[**+**](../../../product/bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+[**+**](../../../product/bondtech-coated-brass-cht-nozzle-elegoo/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech Coated Brass CHT Nozzle Elegoo](../../../product/bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+[Bondtech Coated Brass CHT Nozzle Elegoo](../../../product/bondtech-coated-brass-cht-nozzle-elegoo/README.md)
 
 $24.90
 
@@ -432,33 +432,33 @@ Neck & head block
 
 [Click here to open the CHT BiMetal nozzles' Comparison Chart](#accordion-item-click-here-to-open-the-cht-bimetal-nozzles'-comparison-chart)
 
-[![Bondtech CHT BiMetal M6 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal M6 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT BiMetal M6 Coated Nozzle](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+[Bondtech CHT BiMetal M6 Coated Nozzle](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
 
 $39.90
 
-[![Bondtech CHT BiMetal MK8 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal MK8 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT BiMetal MK8 Coated Nozzle](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[Bondtech CHT BiMetal MK8 Coated Nozzle](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
 
 $39.90
 
-[![Bondtech CHT BiMetal VOL Coated Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal VOL Coated Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT BiMetal VOL Coated Nozzle](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[Bondtech CHT BiMetal VOL Coated Nozzle](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/README.md)
 
 $44.90
 
@@ -585,7 +585,7 @@ Neck & Head block
 More precision, less filament slipping, tearing and shredding:
 **Better parts.**
 
-[CLICK TO LEARN MORE](../dual-drive-technology/index.html)
+[CLICK TO LEARN MORE](../dual-drive-technology/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_38_Bontech_TECH_Photos_0102-768x432-1.jpg)
 
@@ -594,7 +594,7 @@ More precision, less filament slipping, tearing and shredding:
 No need for tools, just two fingers to setup or release:
 **Easier to use.**
 
-[CLICK TO LEARN MORE](../quick-release/index.html)
+[CLICK TO LEARN MORE](../quick-release/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_39_Bontech_TECH_Photos_0130-768x432-1.jpg)
 
@@ -603,7 +603,7 @@ No need for tools, just two fingers to setup or release:
 Smaller drive gears; great grip & control; room for a gearbox:
 **Less extruder weight.**
 
-[CLICK TO LEARN MORE](../dual-drive-technology-gen2/index.html)
+[CLICK TO LEARN MORE](../dual-drive-technology-gen2/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_40_Bontech_TECH_Photos_0098-768x432-1.jpg)
 
@@ -612,7 +612,7 @@ Smaller drive gears; great grip & control; room for a gearbox:
 CAM mechanism that adjusts the distance between drive gears:
 **More repeatability.**
 
-[CLICK TO LEARN MORE](../pre-tension-lever/index.html)
+[CLICK TO LEARN MORE](../pre-tension-lever/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_41_Bontech_TECH_Photos_0147-768x432-1.jpg)
 
@@ -621,7 +621,7 @@ CAM mechanism that adjusts the distance between drive gears:
 Monolithic construction; less run-out:
 **Better print surface quality.**
 
-[CLICK TO LEARN MORE](../integrated-drive-gear-assembly/index.html)
+[CLICK TO LEARN MORE](../integrated-drive-gear-assembly/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_42_Bontech_TECH_Photos_0140-768x432-1.jpg)
 
@@ -630,7 +630,7 @@ Monolithic construction; less run-out:
 Largest drive gears; leading grip & control:
 **Less failed prints and better surface quality.**
 
-[CLICK TO LEARN MORE](../dual-drive-technology-gen3/index.html)
+[CLICK TO LEARN MORE](../dual-drive-technology-gen3/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_43_Bontech_TECH_Photos_0107-768x432-1.jpg)
 
@@ -639,7 +639,7 @@ Largest drive gears; leading grip & control:
 Our solution to print faster with rigid and flexible materials:
 **More flow and less spring effect.**
 
-[CLICK TO LEARN MORE](../shortcut-toolheads/index.html)
+[CLICK TO LEARN MORE](../shortcut-toolheads/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_44_Bontech_TECH_Photos_0162-768x432-1.jpg)
 
@@ -648,7 +648,7 @@ Our solution to print faster with rigid and flexible materials:
 3-ways filament spliter; triple the heat surface contact:
 **Faster prints and stronger parts.**
 
-[CLICK TO LEARN MORE](index.html)
+[CLICK TO LEARN MORE](README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_45_Bontech_TECH_Photos_0144-768x432-1.jpg)
 
@@ -657,7 +657,7 @@ Our solution to print faster with rigid and flexible materials:
 Steel gears and drive wheels; metal sliding bearings:
 **Raise application limits higher.**
 
-[CLICK TO LEARN MORE](../full-steel-drive-train/index.html)
+[CLICK TO LEARN MORE](../full-steel-drive-train/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_46_BiMetal_CHT_Environment_0328-768x512-1.jpg)
 
@@ -666,4 +666,4 @@ Steel gears and drive wheels; metal sliding bearings:
 Updated CHT nozzles with Copper bodies and Steel inserts:
 **High flow comes to abrasive materials.**
 
-[CLICK TO LEARN MORE](../bondtech-cht-bimetal/index.html)
+[CLICK TO LEARN MORE](../bondtech-cht-bimetal/README.md)

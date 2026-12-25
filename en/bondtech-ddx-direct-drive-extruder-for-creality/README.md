@@ -3,7 +3,7 @@
 
 # Meet the Bondtech DDX Direct Drive eXtruder for Creality Ecosystem
 
-[Bondtech](../../index.html)
+[Bondtech](../../HOME.md)
 
 /
 
@@ -11,7 +11,7 @@
 
 # Meet the Bondtech DDX Direct Drive eXtruder for Creality Ecosystem
 
-[Bondtech](../../index.html)
+[Bondtech](../../HOME.md)
 
 /
 
@@ -19,7 +19,7 @@
 
 # Meet the Bondtech DDX Direct Drive eXtruder for Creality Ecosystem
 
-[Bondtech](../../index.html)
+[Bondtech](../../HOME.md)
 
 /
 
@@ -105,11 +105,11 @@ Different hardware setups and materials will require different settings and fine
 
 ![](../../wp-content/uploads/2020/10/PH2-ProMax-3.jpg)
 
-[![Copperhead for CR-10(S) Pro/Max DDX PH2](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-3723-W-2250x1500-1.jpg)](../../product/copperhead-for-cr-10s-pro-max-on-ddx-ph2/index.html)
+[![Copperhead for CR-10(S) Pro/Max DDX PH2](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-3723-W-2250x1500-1.jpg)](../../product/copperhead-for-cr-10s-pro-max-on-ddx-ph2/README.md)
 
 [Quick View](#quick-view)
 
-[Copperhead for CR-10(S) Pro/Max DDX PH2](../../product/copperhead-for-cr-10s-pro-max-on-ddx-ph2/index.html)
+[Copperhead for CR-10(S) Pro/Max DDX PH2](../../product/copperhead-for-cr-10s-pro-max-on-ddx-ph2/README.md)
 
 $69.99
 
@@ -125,35 +125,35 @@ $69.99
 
 ON SALE
 
-[![DDX PH2 to PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH2-PH3-3744-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph2-to-ph3-copperhead-upgrade/index.html)
+[![DDX PH2 to PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH2-PH3-3744-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph2-to-ph3-copperhead-upgrade/README.md)
 
 [Quick View](#quick-view)
 
-[DDX PH2 to PH3 Copperhead Upgrade](../../product/ddx-ph2-to-ph3-copperhead-upgrade/index.html)
+[DDX PH2 to PH3 Copperhead Upgrade](../../product/ddx-ph2-to-ph3-copperhead-upgrade/README.md)
 
 ~~$74.98~~ Original price was: $74.98.$52.49Current price is: $52.49.
 
-[![DDX PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph3-copperhead-upgrade/index.html)
+[![DDX PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph3-copperhead-upgrade/README.md)
 
 [Quick View](#quick-view)
 
-[DDX PH3 Copperhead Upgrade](../../product/ddx-ph3-copperhead-upgrade/index.html)
+[DDX PH3 Copperhead Upgrade](../../product/ddx-ph3-copperhead-upgrade/README.md)
 
 $109.99
 
-[![DDX PH3 Mosquito Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph3-mosquito-upgrade/index.html)
+[![DDX PH3 Mosquito Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph3-mosquito-upgrade/README.md)
 
 [Quick View](#quick-view)
 
-[DDX PH3 Mosquito Upgrade](../../product/ddx-ph3-mosquito-upgrade/index.html)
+[DDX PH3 Mosquito Upgrade](../../product/ddx-ph3-mosquito-upgrade/README.md)
 
 $159.99
 
-[![DDX PH3 Mosquito Magnum Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-MosquitoMagnum-3763-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph3-mosquito-magnum-upgrade/index.html)
+[![DDX PH3 Mosquito Magnum Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-MosquitoMagnum-3763-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph3-mosquito-magnum-upgrade/README.md)
 
 [Quick View](#quick-view)
 
-[DDX PH3 Mosquito Magnum Upgrade](../../product/ddx-ph3-mosquito-magnum-upgrade/index.html)
+[DDX PH3 Mosquito Magnum Upgrade](../../product/ddx-ph3-mosquito-magnum-upgrade/README.md)
 
 $179.99
 
@@ -179,27 +179,27 @@ $179.99
 
 [Click to visit DDX Phase 4](https://test.bondtech.se/en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/)
 
-[![DDX PH4 300°C 24v 50W for Ender-5](../../wp-content/uploads/2020/11/DDX-PH4-Ender-4200-4205-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph4-300c-24v-50w-for-creality-ender/index.html)
+[![DDX PH4 300°C 24v 50W for Ender-5](../../wp-content/uploads/2020/11/DDX-PH4-Ender-4200-4205-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph4-300c-24v-50w-for-creality-ender/README.md)
 
-[**+**](../../product/ddx-ph4-300c-24v-50w-for-creality-ender/index.html)
+[**+**](../../product/ddx-ph4-300c-24v-50w-for-creality-ender/README.md)
 
 [Quick View](#quick-view)
 
 Out of stock
 
-[DDX PH4 300°C 24v 50W for Ender-5](../../product/ddx-ph4-300c-24v-50w-for-creality-ender/index.html)
+[DDX PH4 300°C 24v 50W for Ender-5](../../product/ddx-ph4-300c-24v-50w-for-creality-ender/README.md)
 
 $49.99
 
-[![DDX PH4 300°C 24v 50W for CR-10(S)Pro/Max](../../wp-content/uploads/2020/11/DDX-PH4-Pro-Max-4202-4211-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph4-300c-24v-50w-for-creality-cr-10s-pro-cr-10-max/index.html)
+[![DDX PH4 300°C 24v 50W for CR-10(S)Pro/Max](../../wp-content/uploads/2020/11/DDX-PH4-Pro-Max-4202-4211-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph4-300c-24v-50w-for-creality-cr-10s-pro-cr-10-max/README.md)
 
-[**+**](../../product/ddx-ph4-300c-24v-50w-for-creality-cr-10s-pro-cr-10-max/index.html)
+[**+**](../../product/ddx-ph4-300c-24v-50w-for-creality-cr-10s-pro-cr-10-max/README.md)
 
 [Quick View](#quick-view)
 
 Out of stock
 
-[DDX PH4 300°C 24v 50W for CR-10(S)Pro/Max](../../product/ddx-ph4-300c-24v-50w-for-creality-cr-10s-pro-cr-10-max/index.html)
+[DDX PH4 300°C 24v 50W for CR-10(S)Pro/Max](../../product/ddx-ph4-300c-24v-50w-for-creality-cr-10s-pro-cr-10-max/README.md)
 
 $49.99
 
@@ -213,138 +213,138 @@ $49.99
 
 [Click to visit DDX Accessories](https://test.bondtech.se/en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/)
 
-[![SLS Universal BL Touch Mount For DDX V3](../../wp-content/uploads/2021/10/Universal_BL_Touch_Mount_for_DDX_V3_10079-66_1007-scaled.jpg)](../../product/sls-universal-bl-touch-mount-for-ddx-v3/index.html)
+[![SLS Universal BL Touch Mount For DDX V3](../../wp-content/uploads/2021/10/Universal_BL_Touch_Mount_for_DDX_V3_10079-66_1007-scaled.jpg)](../../product/sls-universal-bl-touch-mount-for-ddx-v3/README.md)
 
 [Quick View](#quick-view)
 
-[SLS Universal BL Touch Mount For DDX V3](../../product/sls-universal-bl-touch-mount-for-ddx-v3/index.html)
+[SLS Universal BL Touch Mount For DDX V3](../../product/sls-universal-bl-touch-mount-for-ddx-v3/README.md)
 
 $11.90
 
 ON SALE
 
-[![DDX Adapter For CR-10/Ender Hotend](../../wp-content/uploads/2021/02/DDX-v3-5100-3750x2500-1-scaled.jpg)](../../product/ddx-adapter-for-cr-10-ender-hotend/index.html)
+[![DDX Adapter For CR-10/Ender Hotend](../../wp-content/uploads/2021/02/DDX-v3-5100-3750x2500-1-scaled.jpg)](../../product/ddx-adapter-for-cr-10-ender-hotend/README.md)
 
 [Quick View](#quick-view)
 
-[DDX Adapter For CR-10/Ender Hotend](../../product/ddx-adapter-for-cr-10-ender-hotend/index.html)
+[DDX Adapter For CR-10/Ender Hotend](../../product/ddx-adapter-for-cr-10-ender-hotend/README.md)
 
 ~~$9.00~~ Original price was: $9.00.$6.30Current price is: $6.30.
 
-[![DDX v3 PA12 Fan Shroud for 5015 Fans](../../wp-content/uploads/2021/04/DDXaccesories-5015FanShroud-5614-2250x1500-1-scaled.jpg)](../../product/ddx-v3-pa12-5015-fan-shroud-for-cr-10-v2-v3/index.html)
+[![DDX v3 PA12 Fan Shroud for 5015 Fans](../../wp-content/uploads/2021/04/DDXaccesories-5015FanShroud-5614-2250x1500-1-scaled.jpg)](../../product/ddx-v3-pa12-5015-fan-shroud-for-cr-10-v2-v3/README.md)
 
 [Quick View](#quick-view)
 
-[DDX v3 PA12 Fan Shroud for 5015 Fans](../../product/ddx-v3-pa12-5015-fan-shroud-for-cr-10-v2-v3/index.html)
+[DDX v3 PA12 Fan Shroud for 5015 Fans](../../product/ddx-v3-pa12-5015-fan-shroud-for-cr-10-v2-v3/README.md)
 
 $29.00
 
-[![DDX V3 Adapter Set for CR-10 V2 or V3](../../wp-content/uploads/2021/04/DDX_V3_Adapter_Set_For_Creality_EXT-KIT-77-C-V3_0726-scaled.jpg)](../../product/ddx-v3-adapter-set-for-cr-10-v2-v3/index.html)
+[![DDX V3 Adapter Set for CR-10 V2 or V3](../../wp-content/uploads/2021/04/DDX_V3_Adapter_Set_For_Creality_EXT-KIT-77-C-V3_0726-scaled.jpg)](../../product/ddx-v3-adapter-set-for-cr-10-v2-v3/README.md)
 
 [Quick View](#quick-view)
 
-[DDX V3 Adapter Set for CR-10 V2 or V3](../../product/ddx-v3-adapter-set-for-cr-10-v2-v3/index.html)
+[DDX V3 Adapter Set for CR-10 V2 or V3](../../product/ddx-v3-adapter-set-for-cr-10-v2-v3/README.md)
 
 $69.00
 
-[![DDX Z-sensor Plate CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-Z-sensor-plate-5261-3750x2500-1-scaled.jpg)](../../product/ddx-z-sensor-plate-cr-10-v2-v3/index.html)
+[![DDX Z-sensor Plate CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-Z-sensor-plate-5261-3750x2500-1-scaled.jpg)](../../product/ddx-z-sensor-plate-cr-10-v2-v3/README.md)
 
 [Quick View](#quick-view)
 
-[DDX Z-sensor Plate CR-10 v2 & v3](../../product/ddx-z-sensor-plate-cr-10-v2-v3/index.html)
+[DDX Z-sensor Plate CR-10 v2 & v3](../../product/ddx-z-sensor-plate-cr-10-v2-v3/README.md)
 
 $15.00
 
 ON SALE
 
-[![DDX Mount Plate CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-mount-plate-5265-3750x2500-1-scaled.jpg)](../../product/ddx-mount-plate-cr-10-v2-v3/index.html)
+[![DDX Mount Plate CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-mount-plate-5265-3750x2500-1-scaled.jpg)](../../product/ddx-mount-plate-cr-10-v2-v3/README.md)
 
-[**+**](../../product/ddx-mount-plate-cr-10-v2-v3/index.html)
+[**+**](../../product/ddx-mount-plate-cr-10-v2-v3/README.md)
 
 [Quick View](#quick-view)
 
 Out of stock
 
-[DDX Mount Plate CR-10 v2 & v3](../../product/ddx-mount-plate-cr-10-v2-v3/index.html)
+[DDX Mount Plate CR-10 v2 & v3](../../product/ddx-mount-plate-cr-10-v2-v3/README.md)
 
 ~~$24.00~~ Original price was: $24.00.$16.80Current price is: $16.80.
 
-[![DDX Tube Mount for CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-bowden-mount-5263-3750x2500-1-scaled.jpg)](../../product/ddx-tube-mount-for-cr-10-v2-v3/index.html)
+[![DDX Tube Mount for CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-bowden-mount-5263-3750x2500-1-scaled.jpg)](../../product/ddx-tube-mount-for-cr-10-v2-v3/README.md)
 
 [Quick View](#quick-view)
 
-[DDX Tube Mount for CR-10 v2 & v3](../../product/ddx-tube-mount-for-cr-10-v2-v3/index.html)
+[DDX Tube Mount for CR-10 v2 & v3](../../product/ddx-tube-mount-for-cr-10-v2-v3/README.md)
 
 $16.00
 
 ON SALE
 
-[![DDX Tube Mount for CR-10(S) Pro/Max](../../wp-content/uploads/2021/02/DDX-v3-CR-10-Pro-Max-bowden-mount-5104-3750x2500-1-scaled.jpg)](../../product/ddx-v3-tube-mount-for-cr-10s-pro-max/index.html)
+[![DDX Tube Mount for CR-10(S) Pro/Max](../../wp-content/uploads/2021/02/DDX-v3-CR-10-Pro-Max-bowden-mount-5104-3750x2500-1-scaled.jpg)](../../product/ddx-v3-tube-mount-for-cr-10s-pro-max/README.md)
 
 [Quick View](#quick-view)
 
-[DDX Tube Mount for CR-10(S) Pro/Max](../../product/ddx-v3-tube-mount-for-cr-10s-pro-max/index.html)
+[DDX Tube Mount for CR-10(S) Pro/Max](../../product/ddx-v3-tube-mount-for-cr-10s-pro-max/README.md)
 
 ~~$16.00~~ Original price was: $16.00.$11.20Current price is: $11.20.
 
-[![DDX v3 PA12 Fan Shroud for CR-10(S) Pro/Max](../../wp-content/uploads/2021/02/DDXaccesories-40x40x20FanShroud-5618-2250x1500-1-scaled.jpg)](../../product/ddx-v3-pa12-fan-shroud-for-cr-10s-pro-max/index.html)
+[![DDX v3 PA12 Fan Shroud for CR-10(S) Pro/Max](../../wp-content/uploads/2021/02/DDXaccesories-40x40x20FanShroud-5618-2250x1500-1-scaled.jpg)](../../product/ddx-v3-pa12-fan-shroud-for-cr-10s-pro-max/README.md)
 
 [Quick View](#quick-view)
 
-[DDX v3 PA12 Fan Shroud for CR-10(S) Pro/Max](../../product/ddx-v3-pa12-fan-shroud-for-cr-10s-pro-max/index.html)
+[DDX v3 PA12 Fan Shroud for CR-10(S) Pro/Max](../../product/ddx-v3-pa12-fan-shroud-for-cr-10s-pro-max/README.md)
 
 $29.00
 
 ON SALE
 
-[![DDX v3 PA12 Fan Shroud for Ender/CR-10(S)](../../wp-content/uploads/2021/02/DDXaccesories-40x40x10FanShroud-5616-2250x1500-1-scaled.jpg)](../../product/ddx-v3-pa12-fan-shroud-for-ender-cr-10s/index.html)
+[![DDX v3 PA12 Fan Shroud for Ender/CR-10(S)](../../wp-content/uploads/2021/02/DDXaccesories-40x40x10FanShroud-5616-2250x1500-1-scaled.jpg)](../../product/ddx-v3-pa12-fan-shroud-for-ender-cr-10s/README.md)
 
 [Quick View](#quick-view)
 
-[DDX v3 PA12 Fan Shroud for Ender/CR-10(S)](../../product/ddx-v3-pa12-fan-shroud-for-ender-cr-10s/index.html)
+[DDX v3 PA12 Fan Shroud for Ender/CR-10(S)](../../product/ddx-v3-pa12-fan-shroud-for-ender-cr-10s/README.md)
 
 ~~$29.00~~ Original price was: $29.00.$20.30Current price is: $20.30.
 
-[![DDX v3 Front Housing PA12](../../wp-content/uploads/2021/02/DDX-v3-front-housing-5170-3750x2500-1-scaled.jpg)](../../product/ddx-v3-front-housing-pa12/index.html)
+[![DDX v3 Front Housing PA12](../../wp-content/uploads/2021/02/DDX-v3-front-housing-5170-3750x2500-1-scaled.jpg)](../../product/ddx-v3-front-housing-pa12/README.md)
 
 [Quick View](#quick-view)
 
-[DDX v3 Front Housing PA12](../../product/ddx-v3-front-housing-pa12/index.html)
+[DDX v3 Front Housing PA12](../../product/ddx-v3-front-housing-pa12/README.md)
 
 $24.00
 
-[![DDX v3 Rear Housing PA12](../../wp-content/uploads/2021/02/DDX-v3-rear-housing-5152-3750x2500-1-scaled.jpg)](../../product/ddx-v3-rear-housing-pa12/index.html)
+[![DDX v3 Rear Housing PA12](../../wp-content/uploads/2021/02/DDX-v3-rear-housing-5152-3750x2500-1-scaled.jpg)](../../product/ddx-v3-rear-housing-pa12/README.md)
 
 [Quick View](#quick-view)
 
-[DDX v3 Rear Housing PA12](../../product/ddx-v3-rear-housing-pa12/index.html)
+[DDX v3 Rear Housing PA12](../../product/ddx-v3-rear-housing-pa12/README.md)
 
 $18.00
 
-[![DDX Bed Rod Holder Set for Ender-5 Plus](../../wp-content/uploads/2020/10/DDX-BedRodHolder-3787-W-2250x1500-1-scaled.jpg)](../../product/ddx-bed-rod-holder-set-ender-5-plus/index.html)
+[![DDX Bed Rod Holder Set for Ender-5 Plus](../../wp-content/uploads/2020/10/DDX-BedRodHolder-3787-W-2250x1500-1-scaled.jpg)](../../product/ddx-bed-rod-holder-set-ender-5-plus/README.md)
 
 [Quick View](#quick-view)
 
-[DDX Bed Rod Holder Set for Ender-5 Plus](../../product/ddx-bed-rod-holder-set-ender-5-plus/index.html)
+[DDX Bed Rod Holder Set for Ender-5 Plus](../../product/ddx-bed-rod-holder-set-ender-5-plus/README.md)
 
 $29.90
 
 ON SALE
 
-[![SLS 18mm EZABL Mount For DDX](../../wp-content/uploads/2020/10/DDX-EZABL18mmMount-3957-W-2250x1500-1-scaled.jpg)](../../product/sls-18mm-ezabl-mount-for-ddx/index.html)
+[![SLS 18mm EZABL Mount For DDX](../../wp-content/uploads/2020/10/DDX-EZABL18mmMount-3957-W-2250x1500-1-scaled.jpg)](../../product/sls-18mm-ezabl-mount-for-ddx/README.md)
 
 [Quick View](#quick-view)
 
-[SLS 18mm EZABL Mount For DDX](../../product/sls-18mm-ezabl-mount-for-ddx/index.html)
+[SLS 18mm EZABL Mount For DDX](../../product/sls-18mm-ezabl-mount-for-ddx/README.md)
 
 ~~$14.90~~ Original price was: $14.90.$10.43Current price is: $10.43.
 
 ON SALE
 
-[![SLS 12mm EZABL Mount For DDX](../../wp-content/uploads/2020/10/DDX-EZABL12mmMount-3960-W-2250x1500-1-scaled.jpg)](../../product/sls-12mm-ezabl-mount-for-ddx/index.html)
+[![SLS 12mm EZABL Mount For DDX](../../wp-content/uploads/2020/10/DDX-EZABL12mmMount-3960-W-2250x1500-1-scaled.jpg)](../../product/sls-12mm-ezabl-mount-for-ddx/README.md)
 
 [Quick View](#quick-view)
 
-[SLS 12mm EZABL Mount For DDX](../../product/sls-12mm-ezabl-mount-for-ddx/index.html)
+[SLS 12mm EZABL Mount For DDX](../../product/sls-12mm-ezabl-mount-for-ddx/README.md)
 
 ~~$14.90~~ Original price was: $14.90.$10.43Current price is: $10.43.

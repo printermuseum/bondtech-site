@@ -17,9 +17,9 @@ ON SALE
 
 EAN13: 7350011417285
 SKU: EXT-KIT-98-01
-Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX Lite for Creality](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/index.html), [Ender-7](../../product-category/upgrade-kits/creality3d/ender-7/index.html)
-Tags: [3d printer](../../product-tag/3d-printer/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Ender-7](../../product-tag/ender-7/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/README.md), [Upgrade Kits](../../product-category/upgrade-kits/README.md), [LGX Lite for Creality](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/README.md), [Ender-7](../../product-category/upgrade-kits/creality3d/ender-7/README.md)
+Tags: [3d printer](../../product-tag/3d-printer/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Creality](../../product-tag/creality/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [Ender-7](../../product-tag/ender-7/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -49,17 +49,17 @@ LGX Lite Upgrade kit for Ender-7 quantity
 * [![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal MK8 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT® Spider Coated Brass Nozzle](../../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT® Spider Coated Brass Nozzle](../bondtech-cht-spider-coated-brass-nozzle/index.html "Bondtech CHT® Spider Coated Brass Nozzle")
   $22.90
 
-  [Select options](../bondtech-cht-spider-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-spider-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -391,17 +391,17 @@ Click one image below to open/download a PDF file with the step by step guide th
 * [![Bondtech CHT® Spider Coated Brass Nozzle](../../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT® Spider Coated Brass Nozzle](../bondtech-cht-spider-coated-brass-nozzle/index.html "Bondtech CHT® Spider Coated Brass Nozzle")
   $22.90
 
-  [Select options](../bondtech-cht-spider-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-spider-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal MK8 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

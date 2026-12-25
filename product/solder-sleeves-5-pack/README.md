@@ -19,9 +19,9 @@
 
 EAN13: 7350011416325
 SKU: ACC01STS41632
-Categories: [K1 and K1C](../../product-category/upgrade-kits/creality3d/k1-and-k1c/index.html), [K1 Max](../../product-category/upgrade-kits/creality3d/k1-max/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html), [Motors](../../product-category/accessories/bondtech-accessories/motors/index.html)
-Tags: [extend cable](../../product-tag/extend-cable/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [shorten cable](../../product-tag/shorten-cable/index.html), [solder sleeves](../../product-tag/solder-sleeves/index.html), [stepper motor](../../product-tag/stepper-motor/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [K1 and K1C](../../product-category/upgrade-kits/creality3d/k1-and-k1c/README.md), [K1 Max](../../product-category/upgrade-kits/creality3d/k1-max/README.md), [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md), [Cables](../../product-category/accessories/bondtech-accessories/cables/README.md), [Motors](../../product-category/accessories/bondtech-accessories/motors/README.md)
+Tags: [extend cable](../../product-tag/extend-cable/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [shorten cable](../../product-tag/shorten-cable/README.md), [solder sleeves](../../product-tag/solder-sleeves/README.md), [stepper motor](../../product-tag/stepper-motor/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -314,35 +314,35 @@ Solder Sleeves 5-Pack quantity
 
 Use these solder sleeves to shorten the LGX Lite Pro motor wires, for a good fit on the K1, K1C and K1 Max.
 
-[![LGX Lite Pro Upgrade Kit for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html)
+[![LGX Lite Pro Upgrade Kit for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite Pro Upgrade Kit for Creality K1 K1C](../lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html)
+[LGX Lite Pro Upgrade Kit for Creality K1 K1C](../lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/README.md)
 
 $249.00
 
-[![LGX Lite Pro Upgrade Kit for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html)
+[![LGX Lite Pro Upgrade Kit for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../lgx-lite-pro-upgrade-kit-for-creality-k1-max/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite Pro Upgrade Kit for Creality K1 Max](../lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html)
+[LGX Lite Pro Upgrade Kit for Creality K1 Max](../lgx-lite-pro-upgrade-kit-for-creality-k1-max/README.md)
 
 $269.00
 
-[![LGX Lite Pro Accessories for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../lgx-lite-pro-accessories-for-creality-k1-k1c/index.html)
+[![LGX Lite Pro Accessories for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../lgx-lite-pro-accessories-for-creality-k1-k1c/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite Pro Accessories for Creality K1 K1C](../lgx-lite-pro-accessories-for-creality-k1-k1c/index.html)
+[LGX Lite Pro Accessories for Creality K1 K1C](../lgx-lite-pro-accessories-for-creality-k1-k1c/README.md)
 
 $139.00
 
-[![LGX Lite Pro Accessories for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../lgx-lite-pro-accessories-for-creality-k1-max/index.html)
+[![LGX Lite Pro Accessories for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../lgx-lite-pro-accessories-for-creality-k1-max/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite Pro Accessories for Creality K1 Max](../lgx-lite-pro-accessories-for-creality-k1-max/index.html)
+[LGX Lite Pro Accessories for Creality K1 Max](../lgx-lite-pro-accessories-for-creality-k1-max/README.md)
 
 $159.00
 

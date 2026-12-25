@@ -11,8 +11,8 @@ ON SALE
 
 EAN13: 7350011412198
 SKU: 14007
-Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/README.md), [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [Cables](../../product-category/accessories/bondtech-accessories/cables/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

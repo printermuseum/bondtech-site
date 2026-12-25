@@ -13,9 +13,9 @@
 
 EAN13: 7350011412723
 SKU: UPG01CRL41272
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX Lite for Creality](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/index.html), [Creality3D](../../product-category/upgrade-kits/creality3d/index.html), [K1 Max](../../product-category/upgrade-kits/creality3d/k1-max/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [K1 Max](../../product-tag/k1-max/index.html), [LGX Lite PRO](../../product-tag/lgx-lite-pro/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [xy-axis](../../product-tag/xy-axis/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [LGX Lite for Creality](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/README.md), [Creality3D](../../product-category/upgrade-kits/creality3d/README.md), [K1 Max](../../product-category/upgrade-kits/creality3d/k1-max/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Creality](../../product-tag/creality/README.md), [K1 Max](../../product-tag/k1-max/README.md), [LGX Lite PRO](../../product-tag/lgx-lite-pro/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md), [xy-axis](../../product-tag/xy-axis/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -45,12 +45,12 @@ LGX Lite Pro Upgrade Kit for Creality K1 Max quantity
 * [![Bondtech CHT BiMetal VOL Coated Nozzle](../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal VOL Coated Nozzle](../bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
   $44.90
 
-  [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® VOL Coated Brass Nozzle](../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® VOL Coated Brass Nozzle](../bondtech-cht-volcano-coated-brass-nozzle/index.html "Bondtech CHT ® VOL Coated Brass Nozzle")
   $24.90
 
-  [Select options](../bondtech-cht-volcano-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-volcano-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -409,12 +409,12 @@ Click one image below to open/download a PDF file with the step by step guide th
 * [![Bondtech CHT ® VOL Coated Brass Nozzle](../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® VOL Coated Brass Nozzle](../bondtech-cht-volcano-coated-brass-nozzle/index.html "Bondtech CHT ® VOL Coated Brass Nozzle")
   $24.90
 
-  [Select options](../bondtech-cht-volcano-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-volcano-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal VOL Coated Nozzle](../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal VOL Coated Nozzle](../bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
   $44.90
 
-  [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

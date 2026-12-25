@@ -127,31 +127,31 @@ If you are into 3D Printing we will make your time worth while. The **Bondtech N
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![High Performance Fan for Bambu Lab](../wp-content/uploads/2026/01/bondtech_SE_BL_FAN_Parent_BambuLabFan_3750x2500.jpg)](../product/high-performance-fan-for-bambu-lab/index.html)
+[![High Performance Fan for Bambu Lab](../wp-content/uploads/2026/01/bondtech_SE_BL_FAN_Parent_BambuLabFan_3750x2500.jpg)](../product/high-performance-fan-for-bambu-lab/README.md)
 
-[**+**](../product/high-performance-fan-for-bambu-lab/index.html)
+[**+**](../product/high-performance-fan-for-bambu-lab/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[High Performance Fan for Bambu Lab](../product/high-performance-fan-for-bambu-lab/index.html)
+[High Performance Fan for Bambu Lab](../product/high-performance-fan-for-bambu-lab/README.md)
 
-[![LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](../wp-content/uploads/2025/06/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4__DSC0401_3750x2500-scaled.jpg)](../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html)
-
-[Quick View](#quick-view)
-
-[LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html)
-
-[![LGX Lite PRO Accessories for Elegoo Neptune 4](../wp-content/uploads/2025/06/bondtech_ACC01LG41738_LGX-Lite-PRO-Accessories-for-Elegoo-Neptune-4_DSC0403_3750x2500-scaled.jpg)](../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html)
+[![LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](../wp-content/uploads/2025/06/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4__DSC0401_3750x2500-scaled.jpg)](../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PRO Accessories for Elegoo Neptune 4](../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html)
+[LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/README.md)
 
-[![Mako™ Silicone Boot - 1 Pack](../wp-content/uploads/2025/05/Mako-Silicone-Boot-scaled.jpg)](../product/mako-silicone-boot/index.html)
+[![LGX Lite PRO Accessories for Elegoo Neptune 4](../wp-content/uploads/2025/06/bondtech_ACC01LG41738_LGX-Lite-PRO-Accessories-for-Elegoo-Neptune-4_DSC0403_3750x2500-scaled.jpg)](../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/README.md)
 
 [Quick View](#quick-view)
 
-[Mako™ Silicone Boot – 1 Pack](../product/mako-silicone-boot/index.html)
+[LGX Lite PRO Accessories for Elegoo Neptune 4](../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/README.md)
+
+[![Mako™ Silicone Boot - 1 Pack](../wp-content/uploads/2025/05/Mako-Silicone-Boot-scaled.jpg)](../product/mako-silicone-boot/README.md)
+
+[Quick View](#quick-view)
+
+[Mako™ Silicone Boot – 1 Pack](../product/mako-silicone-boot/README.md)
 
 We thank you for your visit and your message.
 

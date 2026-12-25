@@ -11,8 +11,8 @@
 
 EAN13: 7350011418541
 SKU: SPR01HSP41854
-Category: [Spare Parts](../../product-category/indx/spare-parts-indx/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [Spare Parts](../../product-category/indx/spare-parts-indx/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # INDX Cover Set for Prusa CORE One+
 

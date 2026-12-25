@@ -3,19 +3,19 @@
 
 # Ender-5 - Step By Step Guides
 
-* [Back To Bondtech Shop](../../../shop/index.html)
+* [Back To Bondtech Shop](../../../shop/README.md)
 * **|**
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
-* [Become a Partner](../../../home/become-a-reseller-or-oem/index.html)
-* [Firmware & More](../../../resources/software-and-other-resources/index.html)
+* [Become a Partner](../../../home/become-a-reseller-or-oem/README.md)
+* [Firmware & More](../../../resources/software-and-other-resources/README.md)
 
 [Ender-5](#main)
 
-* [Bondtech Main](../../index/index.html)
-* [Creality3D](../Creality3D/index.html)
-* [DDX for Creality](../DDX_for_Creality/index.html)
+* [Bondtech Main](../../index/README.md)
+* [Creality3D](../Creality3D/README.md)
+* [DDX for Creality](../DDX_for_Creality/README.md)
 
 ![](../../pictures/uAjqThTnIJqAckMS.jpg)
 
@@ -29,31 +29,31 @@ Here you will find guides on how to setup the DDX Direct Drive eXtruder on a End
 
 [![01. Stripping Down Your Creality Ender-5](../../pictures/xK3XKPVnKysRDhPD.jpg)
 
-01. Stripping Down Your Creality Ender-5](../../Guide/01.%20Stripping%20Down%20Your%20Creality%20Ender-5/74/index.html)
+01. Stripping Down Your Creality Ender-5](../../Guide/01.%20Stripping%20Down%20Your%20Creality%20Ender-5/74/README.md)
 
 [![02. Installing DDX On Creality Ender-5](../../pictures/Sn1WYFOxVGmYMFK4.jpg)
 
-02. Installing DDX On Creality Ender-5](../../Guide/02.%20Installing%20DDX%20On%20Creality%20Ender-5/75/index.html)
+02. Installing DDX On Creality Ender-5](../../Guide/02.%20Installing%20DDX%20On%20Creality%20Ender-5/75/README.md)
 
 ###### Products
 
 * [Products](https://www.bondtech.se/en/products/)
 * [Upgrade Kits](https://www.bondtech.se/en/product-category/upgrade-kits/)
-* [Extruders](../../../en/product-category/extruders/index.html)
+* [Extruders](../../../en/product-category/extruders/README.md)
 * [Accessories](https://www.bondtech.se/en/product-category/accessories/)
 * [Spare parts](https://www.bondtech.se/en/product-category/spare-parts/)
 
 ###### Bondtech
 
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
 * [Become a Reseller or OEM Partner](https://www.bondtech.se/en/become-a-reseller-or-oem/)
-* [Customer Service](../../../en/customer-service/index.html)
+* [Customer Service](../../../en/customer-service/README.md)
 
 ###### Customer Service
 
-* [FAQ](../../../customer-service/faq/index.html)
+* [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
 * [Support](https://www.bondtech.se/en/customer-service/support/)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)

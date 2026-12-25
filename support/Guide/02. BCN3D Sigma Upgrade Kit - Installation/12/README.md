@@ -27,7 +27,7 @@ Flags
 
 0
 
-* [Bondtech > BCN3D](../../../c/BCN3D/index.html)
+* [Bondtech > BCN3D](../../../c/BCN3D/README.md)
 
 ## Introduction
 
@@ -51,9 +51,9 @@ The upgrade is compatible with the following machines:
 
 ### Tools
 
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [Small Flat Screw Driver](../../../Item/Small_Flat_Screw_Driver/index.html)
-* [M3 Spanner](../../../Item/M3_Spanner/index.html)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [Small Flat Screw Driver](../../../Item/Small_Flat_Screw_Driver/README.md)
+* [M3 Spanner](../../../Item/M3_Spanner/README.md)
 
 ### Parts
 

@@ -19,9 +19,9 @@
 
 EAN13: 7350011416110
 SKU: EXT-KIT-89
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX Lite](../../product-category/upgrade-kits/lgx-lite/index.html), [LGX Lite for Voron](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/index.html), [Voron V0](../../product-category/upgrade-kits/voron/voron-v0/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Mini After LGX Lite](../../product-tag/mini-after-lgx-lite/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [Voron](../../product-tag/voron/index.html), [Voron V0](../../product-tag/voron-v0/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Based on LGX Lite](../../product-category/upgrade-kits/lgx-lite/README.md), [LGX Lite for Voron](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/README.md), [Voron V0](../../product-category/upgrade-kits/voron/voron-v0/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [Mini After LGX Lite](../../product-tag/mini-after-lgx-lite/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md), [Voron](../../product-tag/voron/README.md), [Voron V0](../../product-tag/voron-v0/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -363,7 +363,7 @@ Find STL files in the article mentioned in the description.
 Disassemble current extruder. Some screws and the hotend will be reused.
 
 Add hotend of your choice to the hotend adapter
-[(click here to check all available models)](../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/index.html).
+[(click here to check all available models)](../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/README.md).
 
 [
 

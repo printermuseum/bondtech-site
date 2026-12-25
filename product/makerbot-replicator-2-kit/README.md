@@ -13,8 +13,8 @@ ON SALE
 
 EAN13: 7350011410514
 SKU: EXT-MKB-4
-Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Makerbot](../../product-category/upgrade-kits/makerbot/index.html), [Replicator 2](../../product-category/upgrade-kits/makerbot/replicator-2/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/README.md), [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Makerbot](../../product-category/upgrade-kits/makerbot/README.md), [Replicator 2](../../product-category/upgrade-kits/makerbot/replicator-2/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -326,7 +326,7 @@ On the factory setup there is a low height nut both over and under the coldblock
 
 ---
 
-## [– Installation guide –](../../support/c/Makerbot/index.html)
+## [– Installation guide –](../../support/c/Makerbot/README.md)
 
 ---
 

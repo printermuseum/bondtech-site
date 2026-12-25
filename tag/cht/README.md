@@ -3,18 +3,18 @@
 
 # CHT - Bondtech
 
-[![](../../wp-content/uploads/2024/03/CHT_BiMetal_TALL.jpg)](../../2024/03/04/unleashing-core-heating-technology-cht-in-3d-printing-a-game-changer-for-all-scales/index.html)
+[![](../../wp-content/uploads/2024/03/CHT_BiMetal_TALL.jpg)](../../2024/03/04/unleashing-core-heating-technology-cht-in-3d-printing-a-game-changer-for-all-scales/README.md)
 
-##### [Unleashing Core Heating Technology (CHT) in 3D Printing: A Game-Changer for All Scales](../../2024/03/04/unleashing-core-heating-technology-cht-in-3d-printing-a-game-changer-for-all-scales/index.html)
+##### [Unleashing Core Heating Technology (CHT) in 3D Printing: A Game-Changer for All Scales](../../2024/03/04/unleashing-core-heating-technology-cht-in-3d-printing-a-game-changer-for-all-scales/README.md)
 
 In the ever-evolving landscape of 3D printing technology, a groundbreaking innovation has emerged that promises [...]
 
 04
 Mar
 
-[![Banne with Bondtech logo and four trios of different nozzles](../../wp-content/uploads/2022/03/NOZZLES.jpg)](../../2022/03/29/how-to-choose-a-nozzle/index.html)
+[![Banne with Bondtech logo and four trios of different nozzles](../../wp-content/uploads/2022/03/NOZZLES.jpg)](../../2022/03/29/how-to-choose-a-nozzle/README.md)
 
-##### [How To Choose A Nozzle](../../2022/03/29/how-to-choose-a-nozzle/index.html)
+##### [How To Choose A Nozzle](../../2022/03/29/how-to-choose-a-nozzle/README.md)
 
 Choosing a nozzle may be a complex procedure. What sizes to use? What materials should [...]
 

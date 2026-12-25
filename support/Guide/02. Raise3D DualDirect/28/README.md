@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Bondtech > Raise3D](../../../c/Raise_3d/index.html)
+* [Bondtech > Raise3D](../../../c/Raise_3d/README.md)
 
 ## Introduction
 
@@ -54,11 +54,11 @@ The upgrade is compatible with the following machines:
 
 ### Tools
 
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
-* [3.0mm Hex Key](../../../Item/M3.0_Hex_Key/index.html)
-* [Hobby Knife](../../../Item/Hobby_Knife/index.html)
-* [Pliers](../../../Item/Pliers/index.html)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
+* [3.0mm Hex Key](../../../Item/M3.0_Hex_Key/README.md)
+* [Hobby Knife](../../../Item/Hobby_Knife/README.md)
+* [Pliers](../../../Item/Pliers/README.md)
 
 ### Parts
 

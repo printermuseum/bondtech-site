@@ -3,9 +3,9 @@
 
 # Upgrade Kits - Bondtech
 
-[![](../../wp-content/uploads/2024/03/3D-Metup-Banner.jpg)](../../2024/03/11/bondtech-3d-meetup-2024/index.html)
+[![](../../wp-content/uploads/2024/03/3D-Metup-Banner.jpg)](../../2024/03/11/bondtech-3d-meetup-2024/README.md)
 
-##### [Bondtech @ 3D MEETUP 2024](../../2024/03/11/bondtech-3d-meetup-2024/index.html)
+##### [Bondtech @ 3D MEETUP 2024](../../2024/03/11/bondtech-3d-meetup-2024/README.md)
 
 Bondtech will be at 3D Meetup 2024, in Helsingborg Sweden, showcasing the latest upgrade kits [...]
 

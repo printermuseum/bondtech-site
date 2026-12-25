@@ -19,9 +19,9 @@
 
 EAN13: 7350011413614
 SKU: EXT-LGX-H
-Categories: [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html), [Hotends](../../product-category/hotends/index.html), [Bondtech & Slice](../../product-category/hotends/bondtech-and-slice/index.html), [LGX Shortcut](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/index.html)
-Tags: [Air Cooled](../../product-tag/air-cooled/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Cold Block](../../product-tag/cold-block/index.html), [Copperhead](../../product-tag/copperhead/index.html), [For Flexibles](../../product-tag/for-flexibles/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [Special Setup](../../product-tag/special-setup/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/README.md), [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/README.md), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/README.md), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/README.md), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/README.md), [Hotends](../../product-category/hotends/README.md), [Bondtech & Slice](../../product-category/hotends/bondtech-and-slice/README.md), [LGX Shortcut](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/README.md)
+Tags: [Air Cooled](../../product-tag/air-cooled/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Cold Block](../../product-tag/cold-block/README.md), [Copperhead](../../product-tag/copperhead/README.md), [For Flexibles](../../product-tag/for-flexibles/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX](../../product-tag/lgx/README.md), [Special Setup](../../product-tag/special-setup/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Hotends
 
@@ -55,12 +55,12 @@ LGX Shortcut Copperhead Hotend quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![GammaMaster® Nozzle](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](../gammamaster-nozzle/index.html "GammaMaster® Nozzle")
   $24.99
 
-  [Select options](../gammamaster-nozzle/index.html)
+  [Select options](../gammamaster-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
@@ -453,12 +453,12 @@ Click the links below to download STEP files with simplified geometries of each 
 * [![GammaMaster® Nozzle](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](../gammamaster-nozzle/index.html "GammaMaster® Nozzle")
   $24.99
 
-  [Select options](../gammamaster-nozzle/index.html)
+  [Select options](../gammamaster-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

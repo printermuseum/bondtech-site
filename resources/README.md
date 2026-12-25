@@ -9,26 +9,26 @@
 
 We keep inside this information vault multiple digital resources for Customer Support and free use. Browse through. Find answers to your questions and solutions to issues you may encounter.
 
-[![](../wp-content/uploads/2025/07/imgi_33_Magnifyingglass_page_header-600x240-1.jpg)](../customer-support/resources/software-and-other-resources/index.html)
+[![](../wp-content/uploads/2025/07/imgi_33_Magnifyingglass_page_header-600x240-1.jpg)](../customer-support/resources/software-and-other-resources/README.md)
 
 Software & More
 
-[Open Resource](../customer-support/resources/software-and-other-resources/index.html)
+[Open Resource](../customer-support/resources/software-and-other-resources/README.md)
 
-[![](../wp-content/uploads/2025/07/imgi_39_STLmesh-400x135-1.jpg)](../customer-support/resources/stl-models/index.html)
+[![](../wp-content/uploads/2025/07/imgi_39_STLmesh-400x135-1.jpg)](../customer-support/resources/stl-models/README.md)
 
 STL 3D Models
 
-[Open Resource](../customer-support/resources/stl-models/index.html)
+[Open Resource](../customer-support/resources/stl-models/README.md)
 
-[![](../wp-content/uploads/2023/03/10083-5-LGX-Shortcut-Copperhead-Fan-Shroud-for-Prusa.jpg)](../customer-support/resources/step-models/index.html)
+[![](../wp-content/uploads/2023/03/10083-5-LGX-Shortcut-Copperhead-Fan-Shroud-for-Prusa.jpg)](../customer-support/resources/step-models/README.md)
 
 STEP Geometries
 
-[Open Resource](../customer-support/resources/step-models/index.html)
+[Open Resource](../customer-support/resources/step-models/README.md)
 
-[![](../wp-content/uploads/2025/07/imgi_9_calculusv2-1200x612-1.jpg)](../customer-support/resources/online-print-job-calculator/index.html)
+[![](../wp-content/uploads/2025/07/imgi_9_calculusv2-1200x612-1.jpg)](../customer-support/resources/online-print-job-calculator/README.md)
 
 Print Job Calculator
 
-[Open Resource](../customer-support/resources/online-print-job-calculator/index.html)
+[Open Resource](../customer-support/resources/online-print-job-calculator/README.md)

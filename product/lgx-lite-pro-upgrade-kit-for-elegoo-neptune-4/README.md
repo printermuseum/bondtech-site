@@ -15,9 +15,9 @@
 
 EAN13: 7350011417391
 SKU: UPG01LG41739
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Elegoo](../../product-category/upgrade-kits/elegoo/index.html), [Neptune 4](../../product-category/upgrade-kits/elegoo/neptune-4/index.html)
-Tags: [ACE](../../product-tag/ace/index.html), [budget](../../product-tag/budget/index.html), [Copperhead](../../product-tag/copperhead/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Elegoo](../../product-tag/elegoo/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [Neptune 3 PRO](../../product-tag/neptune-3-pro/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Elegoo](../../product-category/upgrade-kits/elegoo/README.md), [Neptune 4](../../product-category/upgrade-kits/elegoo/neptune-4/README.md)
+Tags: [ACE](../../product-tag/ace/README.md), [budget](../../product-tag/budget/README.md), [Copperhead](../../product-tag/copperhead/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [Elegoo](../../product-tag/elegoo/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX](../../product-tag/lgx/README.md), [Neptune 3 PRO](../../product-tag/neptune-3-pro/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -52,7 +52,7 @@ LGX Lite PRO Upgrade Kit for Elegoo Neptune 4 quantity
 * [![Bondtech Coated Brass CHT Nozzle Elegoo](../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg) Bondtech Coated Brass CHT Nozzle Elegoo](../bondtech-coated-brass-cht-nozzle-elegoo/index.html "Bondtech Coated Brass CHT Nozzle Elegoo")
   $24.90
 
-  [Select options](../bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+  [Select options](../bondtech-coated-brass-cht-nozzle-elegoo/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
@@ -395,7 +395,7 @@ We recommend using the following Print Profiles with your LGX ACE on your Elegoo
 * [![Bondtech Coated Brass CHT Nozzle Elegoo](../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg) Bondtech Coated Brass CHT Nozzle Elegoo](../bondtech-coated-brass-cht-nozzle-elegoo/index.html "Bondtech Coated Brass CHT Nozzle Elegoo")
   $24.90
 
-  [Select options](../bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+  [Select options](../bondtech-coated-brass-cht-nozzle-elegoo/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99

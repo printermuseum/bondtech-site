@@ -11,9 +11,9 @@
 
 EAN13: 7350011411474
 SKU: 14260
-Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html), [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/index.html)
-Tags: [BMG](../../product-tag/bmg/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Copperhead](../../product-tag/copperhead/index.html), [DDX](../../product-tag/ddx/index.html), [heat sink](../../product-tag/heat-sink/index.html), [heat-break](../../product-tag/heat-break/index.html), [Hot Block](../../product-tag/hot-block/index.html), [Hot End](../../product-tag/hot-end/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/README.md), [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/README.md), [Hotends](../../product-category/hotends/README.md), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/README.md), [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/README.md)
+Tags: [BMG](../../product-tag/bmg/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Copperhead](../../product-tag/copperhead/README.md), [DDX](../../product-tag/ddx/README.md), [heat sink](../../product-tag/heat-sink/README.md), [heat-break](../../product-tag/heat-break/README.md), [Hot Block](../../product-tag/hot-block/README.md), [Hot End](../../product-tag/hot-end/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 
@@ -29,14 +29,14 @@ This Copperhead hotend set is the right configuration to install with
 * **LGX Lite Arrow** for Creality.
 
 To use this Copperhead hotend on a **DDX**,
-you will also need the [DDX Adapter set for Copperhead](../ddx-adapter-set-for-copperhead/index.html).
+you will also need the [DDX Adapter set for Copperhead](../ddx-adapter-set-for-copperhead/README.md).
 
 To use this Copperhead hotend on a **LGX** extruder,
 you need no additional accessory.
 This hotend plugs directly into the LGX DD interface plug.
 
 To use this Copperhead hotend on a **LGX Lite Arrow**,
-you will also need the [Arrow Hotend Upgrade Adapter Set](../arrow-hotend-upgrade-adapter-set/index.html).
+you will also need the [Arrow Hotend Upgrade Adapter Set](../arrow-hotend-upgrade-adapter-set/README.md).
 
 **EAN** : 7350011411474
 
@@ -55,14 +55,14 @@ Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow quantity
 * [![GammaMaster® Nozzle](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](../gammamaster-nozzle/index.html "GammaMaster® Nozzle")
   $24.99
 
-  [Select options](../gammamaster-nozzle/index.html)
+  [Select options](../gammamaster-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Lite Arrow for Creality](../../wp-content/uploads/2022/05/LGX_Lite_Arrow_For_Creality_EXT-KIT-90_9822-scaled.jpg) LGX Lite Arrow for Creality](../lgx-lite-arrow-for-creality/index.html "LGX Lite Arrow for Creality")
   $59.90
@@ -331,9 +331,9 @@ Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow quantity
 
 ### Product Includes:
 
-> * [Copperhead Heat Sink (screw mount) G2](../copperhead-heat-sink-screw-mount-g2/index.html)
-> * [Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/_/index.html)
-> * [Copperhead Hot Block](../copperhead-hot-block/index.html)
+> * [Copperhead Heat Sink (screw mount) G2](../copperhead-heat-sink-screw-mount-g2/README.md)
+> * [Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/_/README.md)
+> * [Copperhead Hot Block](../copperhead-hot-block/README.md)
 
 **Nozzle not included : )**
 
@@ -455,12 +455,12 @@ The Copperhead™ Hot Block is available in one variant that fits all Copperhead
 * [![GammaMaster® Nozzle](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](../gammamaster-nozzle/index.html "GammaMaster® Nozzle")
   $24.99
 
-  [Select options](../gammamaster-nozzle/index.html)
+  [Select options](../gammamaster-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Lite Arrow for Creality](../../wp-content/uploads/2022/05/LGX_Lite_Arrow_For_Creality_EXT-KIT-90_9822-scaled.jpg) LGX Lite Arrow for Creality](../lgx-lite-arrow-for-creality/index.html "LGX Lite Arrow for Creality")
   $59.90

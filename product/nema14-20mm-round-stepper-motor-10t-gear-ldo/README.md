@@ -13,9 +13,9 @@
 
 EAN13: 7350011412136
 SKU: ACC01STM41213
-Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html), [Motors](../../product-category/accessories/bondtech-accessories/motors/index.html)
-Tags: [10 teeth motor gear](../../product-tag/10-teeth-motor-gear/index.html), [Bondtech](../../product-tag/bondtech/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Made by LDO](../../product-tag/made-by-ldo/index.html), [stepper motor](../../product-tag/stepper-motor/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md), [Motors](../../product-category/accessories/bondtech-accessories/motors/README.md)
+Tags: [10 teeth motor gear](../../product-tag/10-teeth-motor-gear/README.md), [Bondtech](../../product-tag/bondtech/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [Made by LDO](../../product-tag/made-by-ldo/README.md), [stepper motor](../../product-tag/stepper-motor/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

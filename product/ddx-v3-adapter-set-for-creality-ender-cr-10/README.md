@@ -17,9 +17,9 @@
 
 EAN13: 7350011414086
 SKU: EXT-KIT-77-A-V3
-Category: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html)
-Tags: [CR-10 S4](../../product-tag/cr-10-s4/index.html), [CR-10S](../../product-tag/cr-10s/index.html), [CR-10S5](../../product-tag/cr-10s5/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [DDX Adapter set](../../product-tag/ddx-adapter-set/index.html), [Ender-3](../../product-tag/ender-3/index.html), [Ender-3 Pro](../../product-tag/ender-3-pro/index.html), [Ender-3 v2](../../product-tag/ender-3-v2/index.html), [Ender-5](../../product-tag/ender-5/index.html), [Ender-5 Plus](../../product-tag/ender-5-plus/index.html), [Ender-5 Pro](../../product-tag/ender-5-pro/index.html), [Ender-6](../../product-tag/ender-6/index.html), [SLS](../../product-tag/sls/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/README.md)
+Tags: [CR-10 S4](../../product-tag/cr-10-s4/README.md), [CR-10S](../../product-tag/cr-10s/README.md), [CR-10S5](../../product-tag/cr-10s5/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [DDX Adapter set](../../product-tag/ddx-adapter-set/README.md), [Ender-3](../../product-tag/ender-3/README.md), [Ender-3 Pro](../../product-tag/ender-3-pro/README.md), [Ender-3 v2](../../product-tag/ender-3-v2/README.md), [Ender-5](../../product-tag/ender-5/README.md), [Ender-5 Plus](../../product-tag/ender-5-plus/README.md), [Ender-5 Pro](../../product-tag/ender-5-pro/README.md), [Ender-6](../../product-tag/ender-6/README.md), [SLS](../../product-tag/sls/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

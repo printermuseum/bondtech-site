@@ -228,6 +228,24 @@
 - [Hardened and Tempered Vanadium HSS Nozzles by Slice Engineering](en/product/vanadium-nozzle/README.md)
 - [SLS X-Carriage Kit to Use with Bondtech Upgrade Kit for Prusa i3 MK3S](en/product/x-carriage-kit-for-prusa-i3-mk3s/README.md)
 
+## gone-from-the-shop
+
+- [One moment, please...](gone-from-the-shop/STL/Bowden-clip%201.75.STL/README.md)
+- [One moment, please...](gone-from-the-shop/downloads/STL/Creality/10079-60%20DDX-BL-Touch-Mount-for-Ender-6.STL/README.md)
+- [One moment, please...](gone-from-the-shop/downloads/STL/Creality/ender-5-plus-bed-Z-rod-holder-hotend-fix.STL/README.md)
+- [One moment, please...](gone-from-the-shop/downloads/SetupGuides/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4_quick-start-guide.pdf/README.md)
+- [One moment, please...](gone-from-the-shop/downloads/firmware/prusa/FW3120-Build6193-Bondtech-LGX-Shortcut-MK3S-16-EINSy10a-Copperhead-SliceE-HT.zip/README.md)
+- [One moment, please...](gone-from-the-shop/downloads/firmware/prusa/FW3121-Build6198-Bondtech-LGX-Shortcut-MK3S-16-EINSy10a-Copperhead.zip/README.md)
+- [One moment, please...](gone-from-the-shop/shop/ws71/47371/art0/25618000-a33f8e-Bondtech_Mounts.pdf/README.md)
+- [One moment, please...](gone-from-the-shop/shop/ws71/47371/art86/115327186-686825-BMG_Extruder.STEP/README.md)
+- [PDF.js viewer](gone-from-the-shop/support/Guide/Document/pdfjs%40file%3Dhttps_3A_2F_2Fdozuki-documents.s3.amazonaws.com_2FNNDRLExgoWUkUcFk.pdf/README.md)
+- [One moment, please...](gone-from-the-shop/wp-content/uploads/2018/08/Bondtech-Creality-CR-10-Installation-Guide-V1.0.pdf/README.md)
+- [One moment, please...](gone-from-the-shop/wp-content/uploads/2018/08/Bondtech-DDG-Ultimaker-V1.0.1.pdf/README.md)
+- [One moment, please...](gone-from-the-shop/wp-content/uploads/2018/08/DualDirect.pdf/README.md)
+- [One moment, please...](gone-from-the-shop/wp-content/uploads/2019/01/Assembly-manual-Bondtech_Prusa_i3_V1.01.pdf/README.md)
+- [One moment, please...](gone-from-the-shop/wp-content/uploads/2019/02/13002-Nema17-22mm.pdf/README.md)
+- [One moment, please...](gone-from-the-shop/wp-content/uploads/2019/02/13003-Nema17-25mm.pdf/README.md)
+
 ## home
 
 - [Want to know how can we be small and lead?](home/about-us/bondtech-team/README.md)

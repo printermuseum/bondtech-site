@@ -23,9 +23,9 @@
 
 EAN13: 6548796541230
 SKU: 600-C-CHT-MOS-175
-Categories: [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Bondtech CHT](../../product-tag/bondtech-cht/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [Copperhead](../../product-tag/copperhead/index.html), [E3D Chimera](../../product-tag/e3d-chimera/index.html), [E3D Kraken](../../product-tag/e3d-kraken/index.html), [E3D V4](../../product-tag/e3d-v4/index.html), [E3D V5](../../product-tag/e3d-v5/index.html), [E3D-V6](../../product-tag/e3d-v6/index.html), [M6x1x6x12.5](../../product-tag/m6x1x6x12-5/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [Nickel](../../product-tag/nickel/index.html), [nozzle](../../product-tag/nozzle/index.html), [Prusa Mini](../../product-tag/prusa-mini/index.html), [Prusa MK2](../../product-tag/prusa-mk2/index.html), [Prusa MK2S](../../product-tag/prusa-mk2s/index.html), [Prusa MK3](../../product-tag/prusa-mk3/index.html), [Prusa MK3S](../../product-tag/prusa-mk3s/index.html), [RepRap M6](../../product-tag/reprap-m6/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Nozzles](../../product-category/nozzles/README.md), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/README.md), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/README.md), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Bondtech CHT](../../product-tag/bondtech-cht/README.md), [brass](../../product-tag/brass/README.md), [coated](../../product-tag/coated/README.md), [Copperhead](../../product-tag/copperhead/README.md), [E3D Chimera](../../product-tag/e3d-chimera/README.md), [E3D Kraken](../../product-tag/e3d-kraken/README.md), [E3D V4](../../product-tag/e3d-v4/README.md), [E3D V5](../../product-tag/e3d-v5/README.md), [E3D-V6](../../product-tag/e3d-v6/README.md), [M6x1x6x12.5](../../product-tag/m6x1x6x12-5/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Mosquito Magnum](../../product-tag/mosquito-magnum/README.md), [Nickel](../../product-tag/nickel/README.md), [nozzle](../../product-tag/nozzle/README.md), [Prusa Mini](../../product-tag/prusa-mini/README.md), [Prusa MK2](../../product-tag/prusa-mk2/README.md), [Prusa MK2S](../../product-tag/prusa-mk2s/README.md), [Prusa MK3](../../product-tag/prusa-mk3/README.md), [Prusa MK3S](../../product-tag/prusa-mk3s/README.md), [RepRap M6](../../product-tag/reprap-m6/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Nozzles
 
@@ -72,7 +72,7 @@ Bondtech CHT ® M6 Coated Brass Nozzle quantity
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
@@ -478,7 +478,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

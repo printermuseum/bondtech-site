@@ -3,9 +3,9 @@
 
 # Direct Extruder - Bondtech
 
-[![](../../wp-content/uploads/2022/03/LGX-Lite-on-Strain-Gauge-Crealities.jpg)](../../2022/03/07/how-to-install-the-lgx-lite-on-creality-strain-gauge-carriages/index.html)
+[![](../../wp-content/uploads/2022/03/LGX-Lite-on-Strain-Gauge-Crealities.jpg)](../../2022/03/07/how-to-install-the-lgx-lite-on-creality-strain-gauge-carriages/README.md)
 
-##### [How To Install The LGX Lite On Creality Strain Gauge Carriages](../../2022/03/07/how-to-install-the-lgx-lite-on-creality-strain-gauge-carriages/index.html)
+##### [How To Install The LGX Lite On Creality Strain Gauge Carriages](../../2022/03/07/how-to-install-the-lgx-lite-on-creality-strain-gauge-carriages/README.md)
 
 Learn how to install a LGX Lite extruder on the strain gauge enabled Creality CR-6 [...]
 

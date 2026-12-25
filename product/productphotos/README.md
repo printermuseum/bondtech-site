@@ -8,8 +8,8 @@
 ![Awaiting product image](../../wp-content/uploads/woocommerce-placeholder.webp)
 
 SKU: slask
-Category: [Uncategorized](../../product-category/uncategorized/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [Uncategorized](../../product-category/uncategorized/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # ProductPhotos
 

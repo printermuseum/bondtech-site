@@ -19,9 +19,9 @@
 
 EAN13: 7350011410279
 SKU: EXT-KIT-59
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [D9](../../product-category/upgrade-kits/wanhao/d9/index.html)
-Tags: [D9](../../product-tag/d9/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [Wanhao](../../product-tag/wanhao/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [D9](../../product-category/upgrade-kits/wanhao/d9/README.md)
+Tags: [D9](../../product-tag/d9/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md), [Wanhao](../../product-tag/wanhao/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -347,7 +347,7 @@ E-step value: 415 (Factory value 96)
 
 ---
 
-## [– Installation guide –](../../support/c/Wanhao/index.html)
+## [– Installation guide –](../../support/c/Wanhao/README.md)
 
 ---
 

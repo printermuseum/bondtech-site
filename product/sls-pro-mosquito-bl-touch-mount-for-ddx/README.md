@@ -17,9 +17,9 @@
 
 EAN13: 7350011411818
 SKU: 10079-61
-Category: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
-Tags: [bed levelling sensor](../../product-tag/bed-levelling-sensor/index.html), [BL Touch](../../product-tag/bl-touch/index.html), [CR-10S Pro](../../product-tag/cr-10s-pro/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [Mosquito](../../product-tag/mosquito/index.html), [mount](../../product-tag/mount/index.html), [SLS](../../product-tag/sls/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/README.md)
+Tags: [bed levelling sensor](../../product-tag/bed-levelling-sensor/README.md), [BL Touch](../../product-tag/bl-touch/README.md), [CR-10S Pro](../../product-tag/cr-10s-pro/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [Mosquito](../../product-tag/mosquito/README.md), [mount](../../product-tag/mount/README.md), [SLS](../../product-tag/sls/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -33,7 +33,7 @@ Upgrade Kits
 * Better surface finishing and higher working temperature resistance.
 * The precise height adjustment to use with CR-10S Pro or Mosquito hotends.
 
-**Not compatible with Ender-6**.Look for a compatible bed probe mount [here](../../en/customer-service/faq/index.html#tab_stl-models)
+**Not compatible with Ender-6**.Look for a compatible bed probe mount [here](../../en/customer-service/faq/README.md#tab_stl-models)
 
 To lower our ecological impact we are reducing our use of chemical dyes. This part is supplied with a wax protective coating to lower sensitivity to moisture and grease, while remaining fully functional.
 

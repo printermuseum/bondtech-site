@@ -27,7 +27,7 @@ Flags
 
 0
 
-* [Bondtech Extruders](../../../c/Bondtech_Extruders/index.html)
+* [Bondtech Extruders](../../../c/Bondtech_Extruders/README.md)
 
 ## Introduction
 

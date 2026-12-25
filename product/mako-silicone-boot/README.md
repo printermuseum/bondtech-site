@@ -17,8 +17,8 @@
 
 EAN13: 7350011417575
 SKU: ACC02MAK41757
-Categories: [Mako](../../product-category/hotends/slice-engineering-hotends/mako/index.html), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/index.html), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html), [X1](../../product-category/upgrade-kits/bambu-lab/x1/index.html), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/index.html), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Mako](../../product-category/hotends/slice-engineering-hotends/mako/README.md), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/README.md), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md), [X1](../../product-category/upgrade-kits/bambu-lab/x1/README.md), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/README.md), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 

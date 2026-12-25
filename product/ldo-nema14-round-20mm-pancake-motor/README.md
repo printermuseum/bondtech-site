@@ -13,8 +13,8 @@
 
 EAN13: 7350011415755
 SKU: 13013A
-Categories: [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html), [Motors](../../product-category/accessories/bondtech-accessories/motors/index.html)
-Tags: [Nema14](../../product-tag/nema14/index.html), [Pancake 20mm](../../product-tag/pancake-20mm/index.html), [Round](../../product-tag/round/index.html), [stepper motor](../../product-tag/stepper-motor/index.html)
+Categories: [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md), [Motors](../../product-category/accessories/bondtech-accessories/motors/README.md)
+Tags: [Nema14](../../product-tag/nema14/README.md), [Pancake 20mm](../../product-tag/pancake-20mm/README.md), [Round](../../product-tag/round/README.md), [stepper motor](../../product-tag/stepper-motor/README.md)
 
 Accessories
 

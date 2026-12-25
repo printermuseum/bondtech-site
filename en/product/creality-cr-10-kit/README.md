@@ -15,8 +15,8 @@
 
 EAN13: 7350011412402
 SKU: EXT-KIT-48
-Categories: [Upgrade Kits](../../../product-category/upgrade-kits/index.html), [Creality3D](../../../product-category/upgrade-kits/creality3d/index.html), [Ender-3](../../../product-category/upgrade-kits/creality3d/ender-3/index.html), [Ender-3 Pro](../../../product-category/upgrade-kits/creality3d/ender-3-pro/index.html), [Ender-3 V2](../../../product-category/upgrade-kits/creality3d/ender-3-v2/index.html), [CR-10](../../../product-category/upgrade-kits/creality3d/cr-10/index.html)
-Brand: [Bondtech](../../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../../product-category/upgrade-kits/README.md), [Creality3D](../../../product-category/upgrade-kits/creality3d/README.md), [Ender-3](../../../product-category/upgrade-kits/creality3d/ender-3/README.md), [Ender-3 Pro](../../../product-category/upgrade-kits/creality3d/ender-3-pro/README.md), [Ender-3 V2](../../../product-category/upgrade-kits/creality3d/ender-3-v2/README.md), [CR-10](../../../product-category/upgrade-kits/creality3d/cr-10/README.md)
+Brand: [Bondtech](../../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -363,7 +363,7 @@ Check the graph above to assure the proper orientation and placement of the moto
 
 ---
 
-## [– Step By Step Guide –](../../../support/c/Creality3D_CR-10/index.html)
+## [– Step By Step Guide –](../../../support/c/Creality3D_CR-10/README.md)
 
 ---
 

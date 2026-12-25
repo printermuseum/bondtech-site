@@ -15,9 +15,9 @@
 
 EAN13: 0850035484524
 SKU: 14310
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Mini](../../product-category/upgrade-kits/prusa/mini/index.html), [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/index.html)
-Tags: [Copperhead](../../product-tag/copperhead/index.html), [heat-block](../../product-tag/heat-block/index.html), [heat-break](../../product-tag/heat-break/index.html), [Mini](../../product-tag/mini/index.html), [Prusa](../../product-tag/prusa/index.html), [Prusa Mini](../../product-tag/prusa-mini/index.html), [Silicone Boot](../../product-tag/silicone-boot/index.html), [Silicone sock](../../product-tag/silicone-sock/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Mini](../../product-category/upgrade-kits/prusa/mini/README.md), [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/README.md)
+Tags: [Copperhead](../../product-tag/copperhead/README.md), [heat-block](../../product-tag/heat-block/README.md), [heat-break](../../product-tag/heat-break/README.md), [Mini](../../product-tag/mini/README.md), [Prusa](../../product-tag/prusa/README.md), [Prusa Mini](../../product-tag/prusa-mini/README.md), [Silicone Boot](../../product-tag/silicone-boot/README.md), [Silicone sock](../../product-tag/silicone-sock/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Upgrade Kits
 
@@ -44,12 +44,12 @@ Prusa Mini Copperhead Hotend Upgrade Kit quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![IFS Extruder for Prusa Mini(+) IDGA](../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1-scaled.jpg) IFS Extruder for Prusa Mini(+) IDGA](../ifs-extruder-for-prusa-mini/index.html "IFS Extruder for Prusa Mini(+) IDGA")
   $75.00
@@ -362,12 +362,12 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![IFS Extruder for Prusa Mini(+) IDGA](../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1-scaled.jpg) IFS Extruder for Prusa Mini(+) IDGA](../ifs-extruder-for-prusa-mini/index.html "IFS Extruder for Prusa Mini(+) IDGA")
   $75.00

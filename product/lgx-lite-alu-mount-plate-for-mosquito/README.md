@@ -15,9 +15,9 @@
 
 EAN13: 7350011415793
 SKU: 15300-K
-Category: [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [Mount Plate](../../product-tag/mount-plate/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Mosquito Magnum](../../product-tag/mosquito-magnum/README.md), [Mount Plate](../../product-tag/mount-plate/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

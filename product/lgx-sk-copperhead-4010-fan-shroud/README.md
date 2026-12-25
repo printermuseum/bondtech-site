@@ -11,9 +11,9 @@
 
 EAN13: 7350011415267
 SKU: SPR01FSD41526
-Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/index.html), [Spare Parts](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/spare-parts-lgx-sk-creality3d/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-sk/spare-parts-lgx-sk/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [For LGX SK](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-sk/index.html)
-Tags: [4010](../../product-tag/4010/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [fan shroud](../../product-tag/fan-shroud/index.html), [LGX SK](../../product-tag/lgx-sk/index.html), [Spare Part](../../product-tag/spare-part/index.html), [Sprite](../../product-tag/sprite/index.html), [Sprite Pro](../../product-tag/sprite-pro/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX Spare Parts](../../product-category/upgrade-kits/lgx/lgx-spare-parts/README.md), [Spare Parts](../../product-category/upgrade-kits/creality3d/lgx-sk-creality3d/spare-parts-lgx-sk-creality3d/README.md), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-sk/spare-parts-lgx-sk/README.md), [Spare Parts](../../product-category/spare-parts/README.md), [For LGX SK](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-sk/README.md)
+Tags: [4010](../../product-tag/4010/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Creality](../../product-tag/creality/README.md), [fan shroud](../../product-tag/fan-shroud/README.md), [LGX SK](../../product-tag/lgx-sk/README.md), [Spare Part](../../product-tag/spare-part/README.md), [Sprite](../../product-tag/sprite/README.md), [Sprite Pro](../../product-tag/sprite-pro/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Spare Parts
 
@@ -38,12 +38,12 @@ LGX SK Copperhead 4010 Fan shroud quantity
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX SK Copperhead Hotend](../../wp-content/uploads/2024/07/bondtech_HOT01CPP41429_LGX-SK-Copperhead-Hotend_3924_3750x2500-scaled.jpg) LGX SK Copperhead Hotend](../lgx-sk-copperhead-hotend/index.html "LGX SK Copperhead Hotend")
   $74.90
@@ -340,12 +340,12 @@ All **LGX SK** plastic parts are made of grey Polyamide (PA12) filled with Glass
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX SK Copperhead Hotend](../../wp-content/uploads/2024/07/bondtech_HOT01CPP41429_LGX-SK-Copperhead-Hotend_3924_3750x2500-scaled.jpg) LGX SK Copperhead Hotend](../lgx-sk-copperhead-hotend/index.html "LGX SK Copperhead Hotend")
   $74.90

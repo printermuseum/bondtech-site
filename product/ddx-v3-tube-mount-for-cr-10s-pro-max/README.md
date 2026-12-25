@@ -11,9 +11,9 @@ ON SALE
 
 EAN13: 7350011414222
 SKU: 10079-44
-Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
-Tags: [CR-10 Max](../../product-tag/cr-10-max/index.html), [CR-10S Pro](../../product-tag/cr-10s-pro/index.html), [CR-10S Pro v2](../../product-tag/cr-10s-pro-v2/index.html), [Creality](../../product-tag/creality/index.html), [DDX v3](../../product-tag/ddx-v3/index.html), [DirectDriveeXtruder](../../product-tag/directdriveextruder/index.html), [fan shroud](../../product-tag/fan-shroud/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md), [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/README.md)
+Tags: [CR-10 Max](../../product-tag/cr-10-max/README.md), [CR-10S Pro](../../product-tag/cr-10s-pro/README.md), [CR-10S Pro v2](../../product-tag/cr-10s-pro-v2/README.md), [Creality](../../product-tag/creality/README.md), [DDX v3](../../product-tag/ddx-v3/README.md), [DirectDriveeXtruder](../../product-tag/directdriveextruder/README.md), [fan shroud](../../product-tag/fan-shroud/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

@@ -13,8 +13,8 @@ ON SALE
 
 EAN13: 0123456789012
 SKU: VNOZZLE
-Categories: [Legacy Store](../../../product-category/on-sale/legacy-store/index.html), [Vanadium Nozzles](../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/vanadium-nozzles/index.html), [Nozzles](../../../product-category/nozzles/index.html), [Slice Engineering Nozzles](../../../product-category/nozzles/slice-engineering-nozzles/index.html)
-Brand: [Slice Engineering](../../../brand/slice-engineering/index.html)
+Categories: [Legacy Store](../../../product-category/on-sale/legacy-store/README.md), [Vanadium Nozzles](../../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/vanadium-nozzles/README.md), [Nozzles](../../../product-category/nozzles/README.md), [Slice Engineering Nozzles](../../../product-category/nozzles/slice-engineering-nozzles/README.md)
+Brand: [Slice Engineering](../../../brand/slice-engineering/README.md)
 
 Nozzles
 
@@ -23,7 +23,7 @@ Nozzles
 * [![](../../../wp-content/uploads/2020/02/Brass-E3D-M6x1x7.5-UM2-0867.jpg)](../../../product/rsb-brass-nozzle/index.html "3DSolex RSB Brass 2.85mm nozzle")
 * [![](../../../wp-content/uploads/2018/10/Bondtech-for-TCR-10-and-evo-Tornado-0043-1200x800.jpg)](../../../product/tevo-tornado-kit/index.html "TEVO Tornado Upgrade Kit")
 
-Slice Engineerings Vanadium Nozzles has reached end-of-life and have a limited stock. This product series have been replaced with the [GammaMaster RepRap](../../../product/gammamaster-nozzle/index.html).
+Slice Engineerings Vanadium Nozzles has reached end-of-life and have a limited stock. This product series have been replaced with the [GammaMaster RepRap](../../../product/gammamaster-nozzle/README.md).
 
 Sizes that will not be restocked are the following:
 
@@ -55,7 +55,7 @@ Vanadium Nozzle quantity
 * [![GammaMaster® Nozzle](../../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](../../../product/gammamaster-nozzle/index.html "GammaMaster® Nozzle")
   $24.99
 
-  [Select options](../../../product/gammamaster-nozzle/index.html)
+  [Select options](../../../product/gammamaster-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -364,7 +364,7 @@ Oh, and did we mention that we offer a **lifetime warranty against abrasion**?
 * [![GammaMaster® Nozzle](../../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](../../../product/gammamaster-nozzle/index.html "GammaMaster® Nozzle")
   $24.99
 
-  [Select options](../../../product/gammamaster-nozzle/index.html)
+  [Select options](../../../product/gammamaster-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

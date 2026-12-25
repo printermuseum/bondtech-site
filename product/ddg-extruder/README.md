@@ -15,8 +15,8 @@
 
 EAN13: 7350011416790
 SKU: EXT-DDG
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [UltiMaker](../../product-category/upgrade-kits/ultimaker/index.html), [2+](../../product-category/upgrade-kits/ultimaker/2-plus/index.html), [2 Extended +](../../product-category/upgrade-kits/ultimaker/2-extended-plus/index.html), [3](../../product-category/upgrade-kits/ultimaker/3/index.html), [3 Extended](../../product-category/upgrade-kits/ultimaker/3-extended/index.html), [DDG Series](../../product-category/extruders/ddg-series/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [UltiMaker](../../product-category/upgrade-kits/ultimaker/README.md), [2+](../../product-category/upgrade-kits/ultimaker/2-plus/README.md), [2 Extended +](../../product-category/upgrade-kits/ultimaker/2-extended-plus/README.md), [3](../../product-category/upgrade-kits/ultimaker/3/README.md), [3 Extended](../../product-category/upgrade-kits/ultimaker/3-extended/README.md), [DDG Series](../../product-category/extruders/ddg-series/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -330,7 +330,7 @@ E-steps needs to be updated to 311.
 
 #### Software Updater available
 
-Firmware with adjusted E-step is available for Ultimaker2+, Ultimaker2+ Extended or you can send a M-code to the printer directly to set the e-steps (more info [here](../../customer-service/faq/index.html)) under the section E-steps.
+Firmware with adjusted E-step is available for Ultimaker2+, Ultimaker2+ Extended or you can send a M-code to the printer directly to set the e-steps (more info [here](../../customer-service/faq/README.md)) under the section E-steps.
 
 For Ultimaker 3 there is no firmware available, settings need to be adjusted in the current configuration, check the installation guide that you will find under the tab “Installation guide”
 
@@ -358,7 +358,7 @@ This extruder is developed together with C.Matthes in Germany
 
 ---
 
-## [– Installation guide –](../../support/c/Ultimaker/index.html)
+## [– Installation guide –](../../support/c/Ultimaker/README.md)
 
 ---
 

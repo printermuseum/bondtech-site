@@ -3,9 +3,9 @@
 
 # BCX - Bondtech
 
-[![](../../wp-content/uploads/2019/11/Tweaking-Bondtech-Customer-eXperience-GreyBG-1.jpg)](../../2019/11/04/tweaking-bondtech-customer-experience/index.html)
+[![](../../wp-content/uploads/2019/11/Tweaking-Bondtech-Customer-eXperience-GreyBG-1.jpg)](../../2019/11/04/tweaking-bondtech-customer-experience/README.md)
 
-##### [Tweaking Bondtech Customer eXperience](../../2019/11/04/tweaking-bondtech-customer-experience/index.html)
+##### [Tweaking Bondtech Customer eXperience](../../2019/11/04/tweaking-bondtech-customer-experience/README.md)
 
 In November we will implement some tweaks in our operations in order to improve Customer [...]
 

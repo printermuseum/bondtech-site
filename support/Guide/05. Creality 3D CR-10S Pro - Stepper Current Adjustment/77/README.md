@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [DDX for Creality](../../../c/DDX_for_Creality/index.html)
+* [DDX for Creality](../../../c/DDX_for_Creality/README.md)
 
 ## Introduction
 
@@ -54,16 +54,16 @@ M907 E700
 
 ### Tools
 
-* [![](../../../pictures/qirLXlZTjqOdUWgE.jpg)](../../../Item/Multimeter/index.html)
+* [![](../../../pictures/qirLXlZTjqOdUWgE.jpg)](../../../Item/Multimeter/README.md)
 
-  [Multimeter](../../../Item/Multimeter/index.html)
+  [Multimeter](../../../Item/Multimeter/README.md)
 
-  [View](../../../Item/Multimeter/index.html)
-* [![](../../../pictures/ojt3tmcUPUrvq6eF.jpg)](../../../Item/Philips_Screwdriver/index.html)
+  [View](../../../Item/Multimeter/README.md)
+* [![](../../../pictures/ojt3tmcUPUrvq6eF.jpg)](../../../Item/Philips_Screwdriver/README.md)
 
-  [Phillips Screwdriver](../../../Item/Philips_Screwdriver/index.html)
+  [Phillips Screwdriver](../../../Item/Philips_Screwdriver/README.md)
 
-  [View](../../../Item/Philips_Screwdriver/index.html)
+  [View](../../../Item/Philips_Screwdriver/README.md)
 
 ### Parts
 
@@ -158,7 +158,7 @@ No parts specified.
   ![Connect the flat cable by pressing the connector back in position.](../../../pictures/KfGxRMxRRO26EGf5.jpg)
 
   * Connect the flat cable by pressing the connector back in position.
-  * You are now done with the Stepper Current Adjustment. Please continue to update your firmware. Follow this link: [Creality 3D CR-10S Pro - Firmware](../../23.%20Creality%203D%20CR-10S%20Pro%20-%20Firmware/48/index.html)
+  * You are now done with the Stepper Current Adjustment. Please continue to update your firmware. Follow this link: [Creality 3D CR-10S Pro - Firmware](../../23.%20Creality%203D%20CR-10S%20Pro%20-%20Firmware/48/README.md)
 
 Almost done!
 

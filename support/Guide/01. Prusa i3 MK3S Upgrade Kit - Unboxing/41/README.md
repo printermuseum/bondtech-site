@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [MK2.5S and MK3S](../../../c/MK2.5S_and_MK3S/index.html)
+* [MK2.5S and MK3S](../../../c/MK2.5S_and_MK3S/README.md)
 
 ## Introduction
 

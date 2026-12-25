@@ -23,9 +23,9 @@
 
 EAN13: 7350011414420
 SKU: 14303
-Categories: [Vyper](../../product-category/upgrade-kits/anycubic/vyper/index.html), [Kobra Plus](../../product-category/upgrade-kits/anycubic/kobra-plus/index.html), [Kobra Max](../../product-category/upgrade-kits/anycubic/kobra-max/index.html), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/index.html), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/index.html), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/index.html), [Hotends](../../product-category/hotends/index.html), [Magnum+](../../product-category/hotends/slice-engineering-hotends/magnum-plus/index.html)
-Tags: [Air Cooled](../../product-tag/air-cooled/index.html), [high melt flow](../../product-tag/high-melt-flow/index.html), [hotend](../../product-tag/hotend/index.html), [Magnum+](../../product-tag/magnum/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Vyper](../../product-category/upgrade-kits/anycubic/vyper/README.md), [Kobra Plus](../../product-category/upgrade-kits/anycubic/kobra-plus/README.md), [Kobra Max](../../product-category/upgrade-kits/anycubic/kobra-max/README.md), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/README.md), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/README.md), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/README.md), [Hotends](../../product-category/hotends/README.md), [Magnum+](../../product-category/hotends/slice-engineering-hotends/magnum-plus/README.md)
+Tags: [Air Cooled](../../product-tag/air-cooled/README.md), [high melt flow](../../product-tag/high-melt-flow/README.md), [hotend](../../product-tag/hotend/README.md), [Magnum+](../../product-tag/magnum/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 
@@ -163,14 +163,14 @@ Add for $24.99 each
 * [![BMG-M Extruder IDGA](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg) BMG-M Extruder IDGA](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-m-extruder/index.html)
+  [Select options](../bmg-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 * [![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg) QR-M™ Extruder](../qr-m-extruder/index.html "QR-M™ Extruder")
   $155.00
 
-  [Select options](../qr-m-extruder/index.html)
+  [Select options](../qr-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -542,12 +542,12 @@ Includes all of the industry-leading benefits of the Mosquito® product line, su
 * [![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg) QR-M™ Extruder](../qr-m-extruder/index.html "QR-M™ Extruder")
   $155.00
 
-  [Select options](../qr-m-extruder/index.html)
+  [Select options](../qr-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![BMG-M Extruder IDGA](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg) BMG-M Extruder IDGA](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-m-extruder/index.html)
+  [Select options](../bmg-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

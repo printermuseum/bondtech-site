@@ -3,9 +3,9 @@
 
 # BMG-X2 - Bondtech
 
-[![](../../wp-content/uploads/2023/01/Lemons-and-Lemonade-white-main-gear.jpg)](../../2023/01/26/how-we-improved-our-plastic-main-gear/index.html)
+[![](../../wp-content/uploads/2023/01/Lemons-and-Lemonade-white-main-gear.jpg)](../../2023/01/26/how-we-improved-our-plastic-main-gear/README.md)
 
-##### [Turning Lemons into Lemonade](../../2023/01/26/how-we-improved-our-plastic-main-gear/index.html)
+##### [Turning Lemons into Lemonade](../../2023/01/26/how-we-improved-our-plastic-main-gear/README.md)
 
 we are thrilled to announce that we are launching an improved white Main Gear, now [...]
 

@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/index.html)
+* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/README.md)
 
 ## Introduction
 
@@ -44,17 +44,17 @@ Use protective gear to operate the Soldering Iron that will need to be heated up
 
 ### Tools
 
-* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [Cutting Pliers](../../../Item/Cutting_Pliers/index.html)
-* [Hobby Knife](../../../Item/Hobby_Knife/index.html)
-* [Soldering Station and Soldering Iron](../../../Item/Soldering_Iron/index.html)
+* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [Cutting Pliers](../../../Item/Cutting_Pliers/README.md)
+* [Hobby Knife](../../../Item/Hobby_Knife/README.md)
+* [Soldering Station and Soldering Iron](../../../Item/Soldering_Iron/README.md)
 
 ### Parts
 
-* [Replacement Heater Kit DDS 12v 40W](../../../Item/Replacement_Heater_Kit_DDS_12v_40W/index.html)
+* [Replacement Heater Kit DDS 12v 40W](../../../Item/Replacement_Heater_Kit_DDS_12v_40W/README.md)
 
-  [View](../../../Item/Replacement_Heater_Kit_DDS_12v_40W/index.html)
+  [View](../../../Item/Replacement_Heater_Kit_DDS_12v_40W/README.md)
 
 - ## [**Step 1** Replacement Heater Cartridge Kit Contents](#s411)
 
@@ -70,7 +70,7 @@ Use protective gear to operate the Soldering Iron that will need to be heated up
   ![Follow steps 27 to 14 while reversing the installation of the DDS for CR-10S.](../../../pictures/IkTfMTMcBOxqqIIf.jpg)
 
   * Follow steps 27 to 14 while reversing the installation of the DDS for CR-10S.
-  * Find Step 27 of the Guide [here](../../02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/index.html#s60).
+  * Find Step 27 of the Guide [here](../../02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/README.md#s60).
 - ## [**Step 3** Remove Nozzle Silicone Sock](#s413)
 
   ![After reversing the DDS for CR-10S installation you will reach a status similar to this (on step 14).](../../../pictures/oBdYMctlMU3qkIqE.jpg) ![To continue the repair:](../../../pictures/NCPZbWcawwmDqpyM.jpg) ![Remove the Silicone Sock from the Nozzle.](../../../pictures/HjiMOEHGmapYlluD.jpg)
@@ -363,7 +363,7 @@ Use protective gear to operate the Soldering Iron that will need to be heated up
   ![Follow steps 14 to 27 to resume installation of the DDS for CR-10S.](../../../pictures/AwCwju24NcUI31IF.jpg)
 
   * Follow steps 14 to 27 to resume installation of the DDS for CR-10S.
-  * Find Step 14 of the Guide [here](../../02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/index.html#s47).
+  * Find Step 14 of the Guide [here](../../02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/README.md#s47).
 
 Almost done!
 

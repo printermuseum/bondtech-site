@@ -9,8 +9,8 @@
 
 EAN13:
 SKU: N/A
-Categories: [Accessories](../../../product-category/accessories/index.html), [Slice Engineering Accessories](../../../product-category/accessories/se-accessories/index.html)
-Brand: [Slice Engineering](../../../brand/slice-engineering/index.html)
+Categories: [Accessories](../../../product-category/accessories/README.md), [Slice Engineering Accessories](../../../product-category/accessories/se-accessories/README.md)
+Brand: [Slice Engineering](../../../brand/slice-engineering/README.md)
 
 Accessories
 

@@ -21,9 +21,9 @@ ON SALE
 
 EAN13: 7350011411641
 SKU: 14267
-Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [DDX Phase 3](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Copperhead](../../product-tag/copperhead/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [heat sink](../../product-tag/heat-sink/index.html), [heat-break](../../product-tag/heat-break/index.html), [Hot End](../../product-tag/hot-end/index.html), [PH2](../../product-tag/ph2/index.html), [PH3](../../product-tag/ph3/index.html), [Phase 2](../../product-tag/phase-2/index.html), [Phase 3](../../product-tag/phase-3/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Legacy Store](../../product-category/on-sale/legacy-store/README.md), [DDX Phase 3](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Copperhead](../../product-tag/copperhead/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [heat sink](../../product-tag/heat-sink/README.md), [heat-break](../../product-tag/heat-break/README.md), [Hot End](../../product-tag/hot-end/README.md), [PH2](../../product-tag/ph2/README.md), [PH3](../../product-tag/ph3/README.md), [Phase 2](../../product-tag/phase-2/README.md), [Phase 3](../../product-tag/phase-3/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -55,14 +55,14 @@ DDX PH2 to PH3 Copperhead Upgrade quantity
 * [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../vanadium-nozzle/index.html)
+  [Select options](../vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
   $137.00
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -329,9 +329,9 @@ DDX PH2 to PH3 Copperhead Upgrade quantity
 
 ### Product Includes:
 
-> * [Copperhead Heat Sink (screw mount) G2](../copperhead-heat-sink-screw-mount-g2/index.html)
-> * [Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/_/index.html)
-> * [DDX Adapter For Copperhead Screw Mount](../ddx-adapter-for-copperhead-screw-mount/index.html)
+> * [Copperhead Heat Sink (screw mount) G2](../copperhead-heat-sink-screw-mount-g2/README.md)
+> * [Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/_/README.md)
+> * [DDX Adapter For Copperhead Screw Mount](../ddx-adapter-for-copperhead-screw-mount/README.md)
 
 **Nozzle not included 🙂**
 
@@ -385,14 +385,14 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
   $137.00
 * [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../vanadium-nozzle/index.html)
+  [Select options](../vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

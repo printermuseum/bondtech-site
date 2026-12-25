@@ -17,9 +17,9 @@
 
 EAN13: 7350011411283
 SKU: 14266
-Categories: [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/index.html), [DDX Phase 2](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-2/index.html), [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Copperhead](../../product-tag/copperhead/index.html), [CR-10 Max](../../product-tag/cr-10-max/index.html), [CR-10S Pro](../../product-tag/cr-10s-pro/index.html), [CR-10S Pro v2](../../product-tag/cr-10s-pro-v2/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [heat-break](../../product-tag/heat-break/index.html), [Hot Block](../../product-tag/hot-block/index.html), [Hot End](../../product-tag/hot-end/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/README.md), [DDX Phase 2](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-2/README.md), [Hotends](../../product-category/hotends/README.md), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Copperhead](../../product-tag/copperhead/README.md), [CR-10 Max](../../product-tag/cr-10-max/README.md), [CR-10S Pro](../../product-tag/cr-10s-pro/README.md), [CR-10S Pro v2](../../product-tag/cr-10s-pro-v2/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [heat-break](../../product-tag/heat-break/README.md), [Hot Block](../../product-tag/hot-block/README.md), [Hot End](../../product-tag/hot-end/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 
@@ -55,12 +55,12 @@ Copperhead for CR-10(S) Pro/Max DDX PH2 quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -327,10 +327,10 @@ Copperhead for CR-10(S) Pro/Max DDX PH2 quantity
 
 ### Product Includes:
 
-> * [DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html)
-> * [Copperhead Hot Block](../copperhead-hot-block/index.html)
-> * [Copperhead C-Pro Max Heat Break](../copperhead-c-pro-max-heat-break/index.html)
-> * [0.4mm Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+> * [DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/README.md)
+> * [Copperhead Hot Block](../copperhead-hot-block/README.md)
+> * [Copperhead C-Pro Max Heat Break](../copperhead-c-pro-max-heat-break/README.md)
+> * [0.4mm Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/README.md)
 
 **Heat Sink not included : )**
 
@@ -338,7 +338,7 @@ Copperhead for CR-10(S) Pro/Max DDX PH2 quantity
 
 * 1g bag of Thermal Paste
 
-> For better thermal performance use [Boron Nitride Paste](../../en/product/mosquito-boron-nitride-paste/index.html) from Slice Engineering.
+> For better thermal performance use [Boron Nitride Paste](../../en/product/mosquito-boron-nitride-paste/README.md) from Slice Engineering.
 
 This Copperhead™ set is the right configuration to install with Bondtech **DDX** **D**irect **D**rive e**X**truder for Creality on the following compatible models:
 
@@ -389,12 +389,12 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99

@@ -15,9 +15,9 @@
 
 EAN13: 7350011414185
 SKU: 10079-3-T
-Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
-Tags: [CR-10](../../product-tag/cr-10/index.html), [CR-10 Mini](../../product-tag/cr-10-mini/index.html), [CR-10 S4](../../product-tag/cr-10-s4/index.html), [CR-10 S5](../../product-tag/cr-10-s5/index.html), [CR-10S](../../product-tag/cr-10s/index.html), [Creality](../../product-tag/creality/index.html), [DDX v3](../../product-tag/ddx-v3/index.html), [DirectDriveeXtruder](../../product-tag/directdriveextruder/index.html), [Ender-3](../../product-tag/ender-3/index.html), [Ender-3 Pro](../../product-tag/ender-3-pro/index.html), [Ender-3 v2](../../product-tag/ender-3-v2/index.html), [Ender-5 Plus](../../product-tag/ender-5-plus/index.html), [Ender-5 Pro](../../product-tag/ender-5-pro/index.html), [Ender-6](../../product-tag/ender-6/index.html), [fan shroud](../../product-tag/fan-shroud/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md), [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/README.md)
+Tags: [CR-10](../../product-tag/cr-10/README.md), [CR-10 Mini](../../product-tag/cr-10-mini/README.md), [CR-10 S4](../../product-tag/cr-10-s4/README.md), [CR-10 S5](../../product-tag/cr-10-s5/README.md), [CR-10S](../../product-tag/cr-10s/README.md), [Creality](../../product-tag/creality/README.md), [DDX v3](../../product-tag/ddx-v3/README.md), [DirectDriveeXtruder](../../product-tag/directdriveextruder/README.md), [Ender-3](../../product-tag/ender-3/README.md), [Ender-3 Pro](../../product-tag/ender-3-pro/README.md), [Ender-3 v2](../../product-tag/ender-3-v2/README.md), [Ender-5 Plus](../../product-tag/ender-5-plus/README.md), [Ender-5 Pro](../../product-tag/ender-5-pro/README.md), [Ender-6](../../product-tag/ender-6/README.md), [fan shroud](../../product-tag/fan-shroud/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

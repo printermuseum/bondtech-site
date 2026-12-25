@@ -13,9 +13,9 @@
 
 EAN13: 7350011416165
 SKU: 10090-3
-Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/index.html), [Accessories](../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/index.html)
-Tags: [3007 fan](../../product-tag/3007-fan/index.html), [Bondtech](../../product-tag/bondtech/index.html), [hotend mount](../../product-tag/hotend-mount/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Mini After LGX Lite](../../product-tag/mini-after-lgx-lite/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Voron](../../product-tag/voron/index.html), [Voron V0](../../product-tag/voron-v0/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Legacy Store](../../product-category/on-sale/legacy-store/README.md), [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/accessories-lgx-lite-for-voron/README.md), [Accessories](../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/README.md)
+Tags: [3007 fan](../../product-tag/3007-fan/README.md), [Bondtech](../../product-tag/bondtech/README.md), [hotend mount](../../product-tag/hotend-mount/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [Mini After LGX Lite](../../product-tag/mini-after-lgx-lite/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Voron](../../product-tag/voron/README.md), [Voron V0](../../product-tag/voron-v0/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

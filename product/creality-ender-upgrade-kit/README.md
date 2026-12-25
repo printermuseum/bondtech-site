@@ -19,9 +19,9 @@
 
 EAN13: 0850035484531
 SKU: 14309
-Categories: [Ender-3](../../product-category/upgrade-kits/creality3d/ender-3/index.html), [Ender-3 Pro](../../product-category/upgrade-kits/creality3d/ender-3-pro/index.html), [Ender-3 V2](../../product-category/upgrade-kits/creality3d/ender-3-v2/index.html), [Ender-5](../../product-category/upgrade-kits/creality3d/ender-5/index.html), [Ender-5 Pro](../../product-category/upgrade-kits/creality3d/ender-5-pro/index.html), [Ender-5 Plus](../../product-category/upgrade-kits/creality3d/ender-5-plus/index.html), [Hotends](../../product-category/hotends/index.html), [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/index.html)
-Tags: [Copperhead](../../product-tag/copperhead/index.html), [CR-10](../../product-tag/cr-10/index.html), [Creality](../../product-tag/creality/index.html), [Ender](../../product-tag/ender/index.html), [heat-break](../../product-tag/heat-break/index.html), [Hot Block](../../product-tag/hot-block/index.html), [Hot End](../../product-tag/hot-end/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Ender-3](../../product-category/upgrade-kits/creality3d/ender-3/README.md), [Ender-3 Pro](../../product-category/upgrade-kits/creality3d/ender-3-pro/README.md), [Ender-3 V2](../../product-category/upgrade-kits/creality3d/ender-3-v2/README.md), [Ender-5](../../product-category/upgrade-kits/creality3d/ender-5/README.md), [Ender-5 Pro](../../product-category/upgrade-kits/creality3d/ender-5-pro/README.md), [Ender-5 Plus](../../product-category/upgrade-kits/creality3d/ender-5-plus/README.md), [Hotends](../../product-category/hotends/README.md), [Copperhead](../../product-category/hotends/slice-engineering-hotends/copperhead/README.md)
+Tags: [Copperhead](../../product-tag/copperhead/README.md), [CR-10](../../product-tag/cr-10/README.md), [Creality](../../product-tag/creality/README.md), [Ender](../../product-tag/ender/README.md), [heat-break](../../product-tag/heat-break/README.md), [Hot Block](../../product-tag/hot-block/README.md), [Hot End](../../product-tag/hot-end/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 
@@ -91,12 +91,12 @@ padding-top: 30px;
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal MK8 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -426,12 +426,12 @@ Downloads:
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal MK8 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

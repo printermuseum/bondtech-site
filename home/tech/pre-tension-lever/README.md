@@ -69,33 +69,33 @@ An evolutionary technology you can only use with Bondtech eXtruders.
 
 **Find this tech in these products**
 
-[![LGX Lite V2 Large Gears eXtruder](../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-large-gears-extruder/README.md)
 
-[LGX Lite V2 Large Gears eXtruder](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[LGX Lite V2 Large Gears eXtruder](../../../product/lgx-lite-v2-large-gears-extruder/README.md)
 
-[![LGX Large Gears eXtruder](../../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../../../product/lgx-large-gears-extruder/index.html)
+[![LGX Large Gears eXtruder](../../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../../../product/lgx-large-gears-extruder/README.md)
 
-[LGX Large Gears eXtruder](../../../product/lgx-large-gears-extruder/index.html)
+[LGX Large Gears eXtruder](../../../product/lgx-large-gears-extruder/README.md)
 
-[![LGX Lite PRO eXtruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../product/lgx-lite-pro-extruder/README.md)
 
-[LGX Lite PRO eXtruder](../../../product/lgx-lite-pro-extruder/index.html)
+[LGX Lite PRO eXtruder](../../../product/lgx-lite-pro-extruder/README.md)
 
-[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/README.md)
 
-[LGX PRO Large Gears eXtruder](../../../product/lgx-pro-large-gears-extruder/index.html)
+[LGX PRO Large Gears eXtruder](../../../product/lgx-pro-large-gears-extruder/README.md)
 
-[![LGX PRO 2.85 Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX-PRO.jpg)](../../../product/lgx-pro-285-large-gears-extruder/index.html)
+[![LGX PRO 2.85 Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX-PRO.jpg)](../../../product/lgx-pro-285-large-gears-extruder/README.md)
 
-[LGX PRO 2.85 Large Gears eXtruder](../../../product/lgx-pro-285-large-gears-extruder/index.html)
+[LGX PRO 2.85 Large Gears eXtruder](../../../product/lgx-pro-285-large-gears-extruder/README.md)
 
-[![LGX Pro Metal HT 1.75 eXtruder](../../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0262_3750x2500-scaled.jpg)](../../../product/lgx-pro-metal-ht-175-extruder/index.html)
+[![LGX Pro Metal HT 1.75 eXtruder](../../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0262_3750x2500-scaled.jpg)](../../../product/lgx-pro-metal-ht-175-extruder/README.md)
 
-[LGX Pro Metal HT 1.75 eXtruder](../../../product/lgx-pro-metal-ht-175-extruder/index.html)
+[LGX Pro Metal HT 1.75 eXtruder](../../../product/lgx-pro-metal-ht-175-extruder/README.md)
 
-[![LGX Pro Metal HT 2.85 eXtruder](../../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0261_3750x2500-scaled.jpg)](../../../product/lgx-pro-metal-ht-285-extruder/index.html)
+[![LGX Pro Metal HT 2.85 eXtruder](../../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0261_3750x2500-scaled.jpg)](../../../product/lgx-pro-metal-ht-285-extruder/README.md)
 
-[LGX Pro Metal HT 2.85 eXtruder](../../../product/lgx-pro-metal-ht-285-extruder/index.html)
+[LGX Pro Metal HT 2.85 eXtruder](../../../product/lgx-pro-metal-ht-285-extruder/README.md)
 
 I just installed an LGX on my CR6 Max and I can't thank you enough for the **great installation video**! After following the directions on esteps and setting in the software **it works great.** Printing already! **Great product**....
 
@@ -103,43 +103,43 @@ I just installed an LGX on my CR6 Max and I can't thank you enough for the **gre
 
 [Click here to open the Pre-tension lever enabled extruders' Comparison Chart](#accordion-item-click-here-to-open-the-pre-tension-lever-enabled-extruders'-comparison-chart)
 
-[![LGX Lite V2 Large Gears eXtruder](../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite V2 Large Gears eXtruder](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[LGX Lite V2 Large Gears eXtruder](../../../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 $69.90
 
-[![LGX Large Gears eXtruder](../../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../../../product/lgx-large-gears-extruder/index.html)
+[![LGX Large Gears eXtruder](../../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../../../product/lgx-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Large Gears eXtruder](../../../product/lgx-large-gears-extruder/index.html)
+[LGX Large Gears eXtruder](../../../product/lgx-large-gears-extruder/README.md)
 
 $99.00
 
-[![LGX Lite PRO eXtruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../product/lgx-lite-pro-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PRO eXtruder](../../../product/lgx-lite-pro-extruder/index.html)
+[LGX Lite PRO eXtruder](../../../product/lgx-lite-pro-extruder/README.md)
 
 $119.90
 
-[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX PRO Large Gears eXtruder](../../../product/lgx-pro-large-gears-extruder/index.html)
+[LGX PRO Large Gears eXtruder](../../../product/lgx-pro-large-gears-extruder/README.md)
 
 $149.90
 
-[![LGX Pro Metal 1.75 eXtruder](../../../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../../../product/lgx-pro-metal-1-75-extruder/index.html)
+[![LGX Pro Metal 1.75 eXtruder](../../../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../../../product/lgx-pro-metal-1-75-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Pro Metal 1.75 eXtruder](../../../product/lgx-pro-metal-1-75-extruder/index.html)
+[LGX Pro Metal 1.75 eXtruder](../../../product/lgx-pro-metal-1-75-extruder/README.md)
 
 $249.90
 
@@ -345,27 +345,27 @@ Motor included?
 
 [Click here to open the LGX Lite extruders' Comparison Chart](#accordion-item-click-here-to-open-the-lgx-lite-extruders'-comparison-chart)
 
-[![LGX Lite V2 Large Gears eXtruder](../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite V2 Large Gears eXtruder](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[LGX Lite V2 Large Gears eXtruder](../../../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 $69.90
 
-[![LGX Lite V2 Mirrored Large Gears eXtruder](../../../wp-content/uploads/2024/01/bondtech_EXT01LGX41005_LGX-Lite-V2-Mirrored-Large-Gears-eXtruder_9073_3750x3750-scaled.jpg)](../../../product/lgx-lite-v2-mirrored-with-motor/index.html)
+[![LGX Lite V2 Mirrored Large Gears eXtruder](../../../wp-content/uploads/2024/01/bondtech_EXT01LGX41005_LGX-Lite-V2-Mirrored-Large-Gears-eXtruder_9073_3750x3750-scaled.jpg)](../../../product/lgx-lite-v2-mirrored-with-motor/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite V2 Mirrored Large Gears eXtruder](../../../product/lgx-lite-v2-mirrored-with-motor/index.html)
+[LGX Lite V2 Mirrored Large Gears eXtruder](../../../product/lgx-lite-v2-mirrored-with-motor/README.md)
 
 $69.90
 
-[![LGX Lite PRO eXtruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../product/lgx-lite-pro-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PRO eXtruder](../../../product/lgx-lite-pro-extruder/index.html)
+[LGX Lite PRO eXtruder](../../../product/lgx-lite-pro-extruder/README.md)
 
 $119.90
 
@@ -502,43 +502,43 @@ up to 180° C
 
 [Click here to open the LGX eXtruders' Comparison Chart](#accordion-item-click-here-to-open-the-lgx-extruders'-comparison-chart)
 
-[![LGX Lite V2 Large Gears eXtruder](../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite V2 Large Gears eXtruder](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[LGX Lite V2 Large Gears eXtruder](../../../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 $69.90
 
-[![LGX Large Gears eXtruder](../../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../../../product/lgx-large-gears-extruder/index.html)
+[![LGX Large Gears eXtruder](../../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../../../product/lgx-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Large Gears eXtruder](../../../product/lgx-large-gears-extruder/index.html)
+[LGX Large Gears eXtruder](../../../product/lgx-large-gears-extruder/README.md)
 
 $99.00
 
-[![LGX Lite PRO eXtruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../product/lgx-lite-pro-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PRO eXtruder](../../../product/lgx-lite-pro-extruder/index.html)
+[LGX Lite PRO eXtruder](../../../product/lgx-lite-pro-extruder/README.md)
 
 $119.90
 
-[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX PRO Large Gears eXtruder](../../../product/lgx-pro-large-gears-extruder/index.html)
+[LGX PRO Large Gears eXtruder](../../../product/lgx-pro-large-gears-extruder/README.md)
 
 $149.90
 
-[![LGX Pro Metal 1.75 eXtruder](../../../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../../../product/lgx-pro-metal-1-75-extruder/index.html)
+[![LGX Pro Metal 1.75 eXtruder](../../../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../../../product/lgx-pro-metal-1-75-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Pro Metal 1.75 eXtruder](../../../product/lgx-pro-metal-1-75-extruder/index.html)
+[LGX Pro Metal 1.75 eXtruder](../../../product/lgx-pro-metal-1-75-extruder/README.md)
 
 $249.90
 
@@ -781,43 +781,43 @@ Block **"comparisons-sub-lgx-pro-extruders"** not found
 
 [Click here to open the LGX Pro Metal extruders' Comparison Chart](#accordion-item-click-here-to-open-the-lgx-pro-metal-extruders'-comparison-chart)
 
-[![LGX Lite V2 Large Gears eXtruder](../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite V2 Large Gears eXtruder](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[LGX Lite V2 Large Gears eXtruder](../../../product/lgx-lite-v2-large-gears-extruder/README.md)
 
 $69.90
 
-[![LGX Large Gears eXtruder](../../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../../../product/lgx-large-gears-extruder/index.html)
+[![LGX Large Gears eXtruder](../../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../../../product/lgx-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Large Gears eXtruder](../../../product/lgx-large-gears-extruder/index.html)
+[LGX Large Gears eXtruder](../../../product/lgx-large-gears-extruder/README.md)
 
 $99.00
 
-[![LGX Lite PRO eXtruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../product/lgx-lite-pro-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PRO eXtruder](../../../product/lgx-lite-pro-extruder/index.html)
+[LGX Lite PRO eXtruder](../../../product/lgx-lite-pro-extruder/README.md)
 
 $119.90
 
-[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX PRO Large Gears eXtruder](../../../product/lgx-pro-large-gears-extruder/index.html)
+[LGX PRO Large Gears eXtruder](../../../product/lgx-pro-large-gears-extruder/README.md)
 
 $149.90
 
-[![LGX Pro Metal 1.75 eXtruder](../../../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../../../product/lgx-pro-metal-1-75-extruder/index.html)
+[![LGX Pro Metal 1.75 eXtruder](../../../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../../../product/lgx-pro-metal-1-75-extruder/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Pro Metal 1.75 eXtruder](../../../product/lgx-pro-metal-1-75-extruder/index.html)
+[LGX Pro Metal 1.75 eXtruder](../../../product/lgx-pro-metal-1-75-extruder/README.md)
 
 $249.90
 
@@ -1060,7 +1060,7 @@ up to 180° C
 More precision, less filament slipping, tearing and shredding:
 **Better parts.**
 
-[CLICK TO LEARN MORE](../dual-drive-technology/index.html)
+[CLICK TO LEARN MORE](../dual-drive-technology/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_38_Bontech_TECH_Photos_0102-768x432-1.jpg)
 
@@ -1069,7 +1069,7 @@ More precision, less filament slipping, tearing and shredding:
 No need for tools, just two fingers to setup or release:
 **Easier to use.**
 
-[CLICK TO LEARN MORE](../quick-release/index.html)
+[CLICK TO LEARN MORE](../quick-release/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_39_Bontech_TECH_Photos_0130-768x432-1.jpg)
 
@@ -1078,7 +1078,7 @@ No need for tools, just two fingers to setup or release:
 Smaller drive gears; great grip & control; room for a gearbox:
 **Less extruder weight.**
 
-[CLICK TO LEARN MORE](../dual-drive-technology-gen2/index.html)
+[CLICK TO LEARN MORE](../dual-drive-technology-gen2/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_40_Bontech_TECH_Photos_0098-768x432-1.jpg)
 
@@ -1087,7 +1087,7 @@ Smaller drive gears; great grip & control; room for a gearbox:
 CAM mechanism that adjusts the distance between drive gears:
 **More repeatability.**
 
-[CLICK TO LEARN MORE](index.html)
+[CLICK TO LEARN MORE](README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_41_Bontech_TECH_Photos_0147-768x432-1.jpg)
 
@@ -1096,7 +1096,7 @@ CAM mechanism that adjusts the distance between drive gears:
 Monolithic construction; less run-out:
 **Better print surface quality.**
 
-[CLICK TO LEARN MORE](../integrated-drive-gear-assembly/index.html)
+[CLICK TO LEARN MORE](../integrated-drive-gear-assembly/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_42_Bontech_TECH_Photos_0140-768x432-1.jpg)
 
@@ -1105,7 +1105,7 @@ Monolithic construction; less run-out:
 Largest drive gears; leading grip & control:
 **Less failed prints and better surface quality.**
 
-[CLICK TO LEARN MORE](../dual-drive-technology-gen3/index.html)
+[CLICK TO LEARN MORE](../dual-drive-technology-gen3/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_43_Bontech_TECH_Photos_0107-768x432-1.jpg)
 
@@ -1114,7 +1114,7 @@ Largest drive gears; leading grip & control:
 Our solution to print faster with rigid and flexible materials:
 **More flow and less spring effect.**
 
-[CLICK TO LEARN MORE](../shortcut-toolheads/index.html)
+[CLICK TO LEARN MORE](../shortcut-toolheads/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_44_Bontech_TECH_Photos_0162-768x432-1.jpg)
 
@@ -1123,7 +1123,7 @@ Our solution to print faster with rigid and flexible materials:
 3-ways filament spliter; triple the heat surface contact:
 **Faster prints and stronger parts.**
 
-[CLICK TO LEARN MORE](../bondtech-cht/index.html)
+[CLICK TO LEARN MORE](../bondtech-cht/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_45_Bontech_TECH_Photos_0144-768x432-1.jpg)
 
@@ -1132,7 +1132,7 @@ Our solution to print faster with rigid and flexible materials:
 Steel gears and drive wheels; metal sliding bearings:
 **Raise application limits higher.**
 
-[CLICK TO LEARN MORE](../full-steel-drive-train/index.html)
+[CLICK TO LEARN MORE](../full-steel-drive-train/README.md)
 
 ![](../../../wp-content/uploads/2024/10/imgi_46_BiMetal_CHT_Environment_0328-768x512-1.jpg)
 
@@ -1141,4 +1141,4 @@ Steel gears and drive wheels; metal sliding bearings:
 Updated CHT nozzles with Copper bodies and Steel inserts:
 **High flow comes to abrasive materials.**
 
-[CLICK TO LEARN MORE](../bondtech-cht-bimetal/index.html)
+[CLICK TO LEARN MORE](../bondtech-cht-bimetal/README.md)

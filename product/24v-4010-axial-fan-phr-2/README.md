@@ -13,8 +13,8 @@
 
 EAN13: 7350011411870
 SKU: ACC01FAN41187
-Categories: [Spare Parts](../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/index.html), [Printheads](../../product-category/printheads/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Fans](../../product-category/accessories/bondtech-accessories/fans-bondtech-accessories/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Fans](../../product-category/spare-parts/bondtech-spare-parts/fans/index.html), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/README.md), [Printheads](../../product-category/printheads/README.md), [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [Fans](../../product-category/accessories/bondtech-accessories/fans-bondtech-accessories/README.md), [Spare Parts](../../product-category/spare-parts/README.md), [Fans](../../product-category/spare-parts/bondtech-spare-parts/fans/README.md), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

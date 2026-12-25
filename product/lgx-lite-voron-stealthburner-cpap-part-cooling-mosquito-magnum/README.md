@@ -13,9 +13,9 @@
 
 EAN13: EXT-KIT-97B
 SKU: EXT-KIT-97B
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/index.html), [Housing Sets](../../product-category/upgrade-kits/voron/voron-v24/housing-sets-voron-v24/index.html), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/index.html), [Housing Sets](../../product-category/upgrade-kits/voron/voron-switchwire/housing-sets-voron-switchwire/index.html), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/index.html), [Housing Sets](../../product-category/upgrade-kits/voron/voron-trident/housing-sets-voron-trident/index.html)
-Tags: [AfterBurner](../../product-tag/afterburner/index.html), [CPAP part cooling](../../product-tag/cpap-part-cooling/index.html), [housing set](../../product-tag/housing-set/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Switchwire](../../product-tag/switchwire/index.html), [Trident](../../product-tag/trident/index.html), [Voron](../../product-tag/voron/index.html), [Voron 2.4](../../product-tag/voron-2-4/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/README.md), [Housing Sets](../../product-category/upgrade-kits/voron/voron-v24/housing-sets-voron-v24/README.md), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/README.md), [Housing Sets](../../product-category/upgrade-kits/voron/voron-switchwire/housing-sets-voron-switchwire/README.md), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/README.md), [Housing Sets](../../product-category/upgrade-kits/voron/voron-trident/housing-sets-voron-trident/README.md)
+Tags: [AfterBurner](../../product-tag/afterburner/README.md), [CPAP part cooling](../../product-tag/cpap-part-cooling/README.md), [housing set](../../product-tag/housing-set/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [Switchwire](../../product-tag/switchwire/README.md), [Trident](../../product-tag/trident/README.md), [Voron](../../product-tag/voron/README.md), [Voron 2.4](../../product-tag/voron-2-4/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -55,7 +55,7 @@ Bondtech Housing Set StealthBurner CPAP quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![StealthBurner EBB36 Kit](../../wp-content/uploads/2023/06/Stealthburner_EBB36_Kit_15171_0003-1-scaled.jpg) StealthBurner EBB36 Kit](../stealthburner-ebb36-kit/index.html "StealthBurner EBB36 Kit")
   $114.90
@@ -66,7 +66,7 @@ Bondtech Housing Set StealthBurner CPAP quantity
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
@@ -408,12 +408,12 @@ On our GitHub you will find all the LGX Lite for Voron StealthBurner geometries 
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99

@@ -3,18 +3,18 @@
 
 # MK2 and MK2S - Step By Step Guides
 
-* [Back To Bondtech Shop](../../../shop/index.html)
+* [Back To Bondtech Shop](../../../shop/README.md)
 * **|**
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
-* [Become a Partner](../../../home/become-a-reseller-or-oem/index.html)
-* [Firmware & More](../../../resources/software-and-other-resources/index.html)
+* [Become a Partner](../../../home/become-a-reseller-or-oem/README.md)
+* [Firmware & More](../../../resources/software-and-other-resources/README.md)
 
 [MK2 and MK2S](#main)
 
-* [Bondtech Main](../../index/index.html)
-* [Prusa](../Prusa/index.html)
+* [Bondtech Main](../../index/README.md)
+* [Prusa](../Prusa/README.md)
 
 ![](../../pictures/slU52IJQJI1mWmj1.jpg)
 
@@ -28,35 +28,35 @@ Step by Step Installation Guides for Bondtech units to upgrade Prusa MK2 and MK2
 
 [![01. Prusa i3  MK2 / MK2S Upgrade Kit - Unboxing](../../pictures/wfKQDqSsWOUaLMFC.jpg)
 
-01. Prusa i3 MK2 / MK2S Upgrade Kit - Unboxing](../../Guide/01.%20Prusa%20i3%20MK2%20-%20MK2S%20Upgrade%20Kit%20-%20Unboxing/11/index.html)
+01. Prusa i3 MK2 / MK2S Upgrade Kit - Unboxing](../../Guide/01.%20Prusa%20i3%20MK2%20-%20MK2S%20Upgrade%20Kit%20-%20Unboxing/11/README.md)
 
 [![02. Prusa i3 MK2 / MK2S Upgrade Kit - Installation](../../pictures/s4mlFN4KEtVFTATH.jpg)
 
-02. Prusa i3 MK2 / MK2S Upgrade Kit - Installation](../../Guide/02.%20Prusa%20i3%20MK2%20-%20MK2S%20Upgrade%20Kit%20-%20Installation/7/index.html)
+02. Prusa i3 MK2 / MK2S Upgrade Kit - Installation](../../Guide/02.%20Prusa%20i3%20MK2%20-%20MK2S%20Upgrade%20Kit%20-%20Installation/7/README.md)
 
 [![03. X-Carriage guide](../../pictures/5PuJNORZValEJvmf.jpg)
 
-03. X-Carriage guide](../../Guide/03.%20X-Carriage%20guide/13/index.html)
+03. X-Carriage guide](../../Guide/03.%20X-Carriage%20guide/13/README.md)
 
 ###### Products
 
 * [Products](https://www.bondtech.se/en/products/)
 * [Upgrade Kits](https://www.bondtech.se/en/product-category/upgrade-kits/)
-* [Extruders](../../../en/product-category/extruders/index.html)
+* [Extruders](../../../en/product-category/extruders/README.md)
 * [Accessories](https://www.bondtech.se/en/product-category/accessories/)
 * [Spare parts](https://www.bondtech.se/en/product-category/spare-parts/)
 
 ###### Bondtech
 
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
 * [Become a Reseller or OEM Partner](https://www.bondtech.se/en/become-a-reseller-or-oem/)
-* [Customer Service](../../../en/customer-service/index.html)
+* [Customer Service](../../../en/customer-service/README.md)
 
 ###### Customer Service
 
-* [FAQ](../../../customer-service/faq/index.html)
+* [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
 * [Support](https://www.bondtech.se/en/customer-service/support/)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)

@@ -11,9 +11,9 @@
 
 EAN13: 6547890123456
 SKU: SE\_BL\_FAN\_Parent
-Categories: [Bambu Lab](../../product-category/upgrade-kits/bambu-lab/index.html), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/index.html), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/index.html), [X1](../../product-category/upgrade-kits/bambu-lab/x1/index.html), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/index.html), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/index.html), [Mako](../../product-category/hotends/slice-engineering-hotends/mako/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [BambuLab](../../product-tag/bambulab/index.html), [fan](../../product-tag/fan/index.html), [Mako](../../product-tag/mako/index.html), [P1P](../../product-tag/p1p/index.html), [P1S](../../product-tag/p1s/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html), [X1](../../product-tag/x1/index.html), [X1C](../../product-tag/x1c/index.html), [X1E](../../product-tag/x1e/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Bambu Lab](../../product-category/upgrade-kits/bambu-lab/README.md), [P1P](../../product-category/upgrade-kits/bambu-lab/p1p/README.md), [P1S](../../product-category/upgrade-kits/bambu-lab/p1s/README.md), [X1](../../product-category/upgrade-kits/bambu-lab/x1/README.md), [X1C](../../product-category/upgrade-kits/bambu-lab/x1c/README.md), [X1E](../../product-category/upgrade-kits/bambu-lab/x1e/README.md), [Mako](../../product-category/hotends/slice-engineering-hotends/mako/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md)
+Tags: [BambuLab](../../product-tag/bambulab/README.md), [fan](../../product-tag/fan/README.md), [Mako](../../product-tag/mako/README.md), [P1P](../../product-tag/p1p/README.md), [P1S](../../product-tag/p1s/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md), [X1](../../product-tag/x1/README.md), [X1C](../../product-tag/x1c/README.md), [X1E](../../product-tag/x1e/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 
@@ -40,7 +40,7 @@ High Performance Fan for Bambu Lab quantity
 * [![Mako Hotend for Bambu Lab](../../wp-content/uploads/2024/07/Mako-Hotend-No-Fan-1-scaled.jpg) Mako Hotend for Bambu Lab](../mako-hotend-for-bambu-lab/index.html "Mako Hotend for Bambu Lab")
   From: $129.99
 
-  [Select options](../mako-hotend-for-bambu-lab/index.html)
+  [Select options](../mako-hotend-for-bambu-lab/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mako™ Silicone Boot - 1 Pack](../../wp-content/uploads/2025/05/Mako-Silicone-Boot-scaled.jpg) Mako™ Silicone Boot - 1 Pack](../mako-silicone-boot/index.html "Mako™ Silicone Boot - 1 Pack")
   $4.99
@@ -325,7 +325,7 @@ High Performance Fan for Bambu Lab quantity
 * [![Mako Hotend for Bambu Lab](../../wp-content/uploads/2024/07/Mako-Hotend-No-Fan-1-scaled.jpg) Mako Hotend for Bambu Lab](../mako-hotend-for-bambu-lab/index.html "Mako Hotend for Bambu Lab")
   From: $129.99
 
-  [Select options](../mako-hotend-for-bambu-lab/index.html)
+  [Select options](../mako-hotend-for-bambu-lab/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mako™ Silicone Boot - 1 Pack](../../wp-content/uploads/2025/05/Mako-Silicone-Boot-scaled.jpg) Mako™ Silicone Boot - 1 Pack](../mako-silicone-boot/index.html "Mako™ Silicone Boot - 1 Pack")
   $4.99

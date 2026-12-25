@@ -9,9 +9,9 @@
 
 EAN13: 0850005423898
 SKU: 14307
-Categories: [Spare Parts](../../product-category/spare-parts/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Tags: [2.85mm](../../product-tag/2-85mm/index.html), [Air Cooled](../../product-tag/air-cooled/index.html), [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [Magnum Plus](../../product-tag/magnum-plus/index.html), [Magnum+](../../product-tag/magnum/index.html), [Mosquito](../../product-tag/mosquito/index.html), [replacement part](../../product-tag/replacement-part/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Spare Parts](../../product-category/spare-parts/README.md), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/README.md)
+Tags: [2.85mm](../../product-tag/2-85mm/README.md), [Air Cooled](../../product-tag/air-cooled/README.md), [heat brake](../../product-tag/heat-brake/README.md), [heat-break](../../product-tag/heat-break/README.md), [heatbreak](../../product-tag/heatbreak/README.md), [Magnum Plus](../../product-tag/magnum-plus/README.md), [Magnum+](../../product-tag/magnum/README.md), [Mosquito](../../product-tag/mosquito/README.md), [replacement part](../../product-tag/replacement-part/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Spare Parts
 

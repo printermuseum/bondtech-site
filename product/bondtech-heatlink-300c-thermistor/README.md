@@ -25,9 +25,9 @@
 
 EAN13: 7350011412365
 SKU: 14055
-Categories: [DDX Phase 4](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/index.html), [HeatLink](../../product-category/accessories/bondtech-accessories/heatlink/index.html)
-Tags: [300C](../../product-tag/300c/index.html), [HeatLink](../../product-tag/heatlink/index.html), [Thermistor](../../product-tag/thermistor/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [DDX Phase 4](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-4/README.md), [HeatLink](../../product-category/accessories/bondtech-accessories/heatlink/README.md)
+Tags: [300C](../../product-tag/300c/README.md), [HeatLink](../../product-tag/heatlink/README.md), [Thermistor](../../product-tag/thermistor/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -37,7 +37,7 @@ Accessories
 
 This product has reached end of line and will no longer be supplier.
 
-Please use similar [Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html)
+Please use similar [Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/README.md)
 
 #### Plug & Play Thermistor
 

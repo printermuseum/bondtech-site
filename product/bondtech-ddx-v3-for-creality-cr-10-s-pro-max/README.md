@@ -25,9 +25,9 @@
 
 EAN13: 7350011414130
 SKU: EXT-KIT-77-02-V3
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Creality3D](../../product-category/upgrade-kits/creality3d/index.html), [Direct Drive eXtruder](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/index.html), [DDX Phase 1](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/index.html), [CR-10 Max](../../product-category/upgrade-kits/creality3d/cr-10-max/index.html), [CR-10S Pro](../../product-category/upgrade-kits/creality3d/cr-10s-pro/index.html), [CR-10S Pro V2](../../product-category/upgrade-kits/creality3d/cr-10s-pro-v2/index.html), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/index.html)
-Tags: [CR-10 Max](../../product-tag/cr-10-max/index.html), [CR-10S Pro](../../product-tag/cr-10s-pro/index.html), [CR-10S Pro v2](../../product-tag/cr-10s-pro-v2/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [direct drive](../../product-tag/direct-drive/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Creality3D](../../product-category/upgrade-kits/creality3d/README.md), [Direct Drive eXtruder](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/README.md), [DDX Phase 1](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/README.md), [CR-10 Max](../../product-category/upgrade-kits/creality3d/cr-10-max/README.md), [CR-10S Pro](../../product-category/upgrade-kits/creality3d/cr-10s-pro/README.md), [CR-10S Pro V2](../../product-category/upgrade-kits/creality3d/cr-10s-pro-v2/README.md), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/README.md)
+Tags: [CR-10 Max](../../product-tag/cr-10-max/README.md), [CR-10S Pro](../../product-tag/cr-10s-pro/README.md), [CR-10S Pro v2](../../product-tag/cr-10s-pro-v2/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [direct drive](../../product-tag/direct-drive/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -63,7 +63,7 @@ Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
   $9.00
@@ -336,8 +336,8 @@ Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA quantity
 
 ### Product Includes:
 
-> * [Bondtech DDX v3 For Creality](../bondtech-ddx-v3-for-creality/index.html)
-> * [DDX v3 Adapter Set For Creality CR-10(S)Pro/Max](../ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/index.html)
+> * [Bondtech DDX v3 For Creality](../bondtech-ddx-v3-for-creality/README.md)
+> * [DDX v3 Adapter Set For Creality CR-10(S)Pro/Max](../ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/README.md)
 
 ### The DDX v3 is much easier to install
 
@@ -353,7 +353,7 @@ The **DDX** was designed to allow space for the bed probe to be attached to the 
 
 #### **Bondtech **DDX v3** Direct Drive eXtruder**
 
-This Direct Drive eXtruder from Bondtech is a high performance, high reliability 1,75mm Dual Drive extruder for Creality 3D printers, based on our very popular BMG. Bondtech’s unique Dual-Drive technology combined with either the factory hotend or for even better performance the industry leading hotends [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/index.html) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/index.html) from Slice Engineering, gives you a direct drive extruder with trouble free material feeding and enables the use of a wider range of materials. The housing parts are printed with PA12 (polyamide) for maximum strength and precision using industrial grade SLS technology.
+This Direct Drive eXtruder from Bondtech is a high performance, high reliability 1,75mm Dual Drive extruder for Creality 3D printers, based on our very popular BMG. Bondtech’s unique Dual-Drive technology combined with either the factory hotend or for even better performance the industry leading hotends [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/README.md) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/README.md) from Slice Engineering, gives you a direct drive extruder with trouble free material feeding and enables the use of a wider range of materials. The housing parts are printed with PA12 (polyamide) for maximum strength and precision using industrial grade SLS technology.
 
 #### **Make your 3D printer even better**
 
@@ -522,7 +522,7 @@ To find the stepper motor Technical Data Sheet [click here](../nema17-pancake-st
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![DDX PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1-scaled.jpg) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
   $109.99

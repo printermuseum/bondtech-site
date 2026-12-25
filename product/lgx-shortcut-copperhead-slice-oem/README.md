@@ -10,9 +10,9 @@
 [![LGX Shortcut Copperhead Slice OEM - Image 2](../../wp-content/uploads/2021/02/LGX-logisticBox-4816-3750x2500-1.jpg)](../../wp-content/uploads/2021/02/LGX-logisticBox-4816-3750x2500-1-scaled.jpg)
 
 SKU: EXT-LGX-H-SLI
-Category: [LGX Shortcut](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/index.html)
-Tags: [Air Cooled](../../product-tag/air-cooled/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Cold Block](../../product-tag/cold-block/index.html), [Copperhead](../../product-tag/copperhead/index.html), [For Flexibles](../../product-tag/for-flexibles/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [Special Setup](../../product-tag/special-setup/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [LGX Shortcut](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/README.md)
+Tags: [Air Cooled](../../product-tag/air-cooled/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Cold Block](../../product-tag/cold-block/README.md), [Copperhead](../../product-tag/copperhead/README.md), [For Flexibles](../../product-tag/for-flexibles/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX](../../product-tag/lgx/README.md), [Special Setup](../../product-tag/special-setup/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Hotends
 
@@ -42,12 +42,12 @@ $62.00
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../vanadium-nozzle/index.html)
+  [Select options](../vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
@@ -398,12 +398,12 @@ Click the links below to download STEP files with simplified geometries of each 
 * [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../vanadium-nozzle/index.html)
+  [Select options](../vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00

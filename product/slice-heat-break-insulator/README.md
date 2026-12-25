@@ -10,8 +10,8 @@
 [![Heat Break Insulator for Mosquito® Magnum - Image 2](../../wp-content/uploads/2019/10/HeatBreakInsulatorAppliedView.jpg)](../../wp-content/uploads/2019/10/HeatBreakInsulatorAppliedView.jpg)
 
 SKU: 14222
-Category: [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Category: [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Spare Parts
 

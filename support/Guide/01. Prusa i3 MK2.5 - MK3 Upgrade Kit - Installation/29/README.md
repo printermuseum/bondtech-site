@@ -27,7 +27,7 @@ Flags
 
 0
 
-* [MK2.5 and MK3](../../../c/MK2.5_and_MK3/index.html)
+* [MK2.5 and MK3](../../../c/MK2.5_and_MK3/README.md)
 
 ## Introduction
 
@@ -50,17 +50,17 @@ Download and print out Bondtech’s PTFE cutting fixture for precise measurement
 
 ### Tools
 
-* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
-* [Hobby Knife](../../../Item/Hobby_Knife/index.html)
+* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
+* [Hobby Knife](../../../Item/Hobby_Knife/README.md)
 
 ### Parts
 
-* [![](../../../pictures/U5LBOwqBd6sGnPhp.jpg)](../../../Item/PTFE_fixture_STL/index.html)
+* [![](../../../pictures/U5LBOwqBd6sGnPhp.jpg)](../../../Item/PTFE_fixture_STL/README.md)
 
-  [PTFE cutting fixture STL](../../../Item/PTFE_fixture_STL/index.html)
+  [PTFE cutting fixture STL](../../../Item/PTFE_fixture_STL/README.md)
 
-  [View](../../../Item/PTFE_fixture_STL/index.html)
+  [View](../../../Item/PTFE_fixture_STL/README.md)
 
 ## Featured Document
 

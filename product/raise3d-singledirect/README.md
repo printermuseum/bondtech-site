@@ -11,8 +11,8 @@ ON SALE
 
 EAN13: 7350011412181
 SKU: EXT-KIT-53
-Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Raise3D](../../product-category/upgrade-kits/raise3d/index.html), [N1](../../product-category/upgrade-kits/raise3d/n1/index.html), [N2](../../product-category/upgrade-kits/raise3d/n2/index.html), [N2+](../../product-category/upgrade-kits/raise3d/n2-plus/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/README.md), [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Raise3D](../../product-category/upgrade-kits/raise3d/README.md), [N1](../../product-category/upgrade-kits/raise3d/n1/README.md), [N2](../../product-category/upgrade-kits/raise3d/n2/README.md), [N2+](../../product-category/upgrade-kits/raise3d/n2-plus/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -345,7 +345,7 @@ It has come to our knowledge that if the ribbon cable to the break-out board get
 
 ---
 
-## [– installation guide –](../../support/c/Raise_3d/index.html)
+## [– installation guide –](../../support/c/Raise_3d/README.md)
 
 ---
 

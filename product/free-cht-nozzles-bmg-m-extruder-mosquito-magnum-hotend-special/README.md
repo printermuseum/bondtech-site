@@ -17,9 +17,9 @@
 
 EAN13: 7350011416448
 SKU: DB22-003
-Categories: [On Sale](../../product-category/on-sale/index.html), [Bundles](../../product-category/on-sale/bundles/index.html)
-Tags: [1.75mm](../../product-tag/1-75mm/index.html), [BMG-M](../../product-tag/bmg-m/index.html), [Bondtech](../../product-tag/bondtech/index.html), [direct drive](../../product-tag/direct-drive/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [FREE CHT nozzles](../../product-tag/free-cht-nozzles/index.html), [Magnum+](../../product-tag/magnum/index.html), [Mosquito](../../product-tag/mosquito/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [On Sale](../../product-category/on-sale/README.md), [Bundles](../../product-category/on-sale/bundles/README.md)
+Tags: [1.75mm](../../product-tag/1-75mm/README.md), [BMG-M](../../product-tag/bmg-m/README.md), [Bondtech](../../product-tag/bondtech/README.md), [direct drive](../../product-tag/direct-drive/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [FREE CHT nozzles](../../product-tag/free-cht-nozzles/README.md), [Magnum+](../../product-tag/magnum/README.md), [Mosquito](../../product-tag/mosquito/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md), [Slice Engineering](../../brand/slice-engineering/README.md)
 
 # Free CHT Nozzles | BMG-M & Mosquito Magnum | High Flow Special
 

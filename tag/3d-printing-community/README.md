@@ -3,9 +3,9 @@
 
 # 3d printing community - Bondtech
 
-[![](../../wp-content/uploads/2018/08/DDH_RH.jpg)](../../2017/04/13/3d-printing-community-helped-michael/index.html)
+[![](../../wp-content/uploads/2018/08/DDH_RH.jpg)](../../2017/04/13/3d-printing-community-helped-michael/README.md)
 
-##### [3D printing community helped Michael](../../2017/04/13/3d-printing-community-helped-michael/index.html)
+##### [3D printing community helped Michael](../../2017/04/13/3d-printing-community-helped-michael/README.md)
 
 Michael Hackney is one of Bondtech’s customers, who had a problem which were solved by [...]
 

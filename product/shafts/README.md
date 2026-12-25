@@ -9,7 +9,7 @@
 
 EAN13:
 SKU: N/A
-Categories: [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Shafts](../../product-category/spare-parts/bondtech-spare-parts/shafts/index.html)
+Categories: [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/README.md), [Spare Parts](../../product-category/spare-parts/README.md), [Shafts](../../product-category/spare-parts/bondtech-spare-parts/shafts/README.md)
 
 Spare Parts
 

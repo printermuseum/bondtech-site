@@ -13,8 +13,8 @@
 
 EAN13: 0850005423041
 SKU: 14203
-Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [Magnum+ Elements](../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/index.html), [Mosquito Elements](../../product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/README.md), [Magnum+ Elements](../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/README.md), [Mosquito Elements](../../product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 

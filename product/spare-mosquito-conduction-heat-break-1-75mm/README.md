@@ -8,9 +8,9 @@
 [![Spare Mosquito Conduction Heat-break 1.75mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Conduct.jpg)](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Conduct.jpg)
 
 SKU: 14282
-Categories: [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/index.html), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Tags: [1.75mm](../../product-tag/1-75mm/index.html), [conduction](../../product-tag/conduction/index.html), [heat brake](../../product-tag/heat-brake/index.html), [heat-break](../../product-tag/heat-break/index.html), [heatbreak](../../product-tag/heatbreak/index.html), [hotend](../../product-tag/hotend/index.html), [LGX ACE](../../product-tag/lgx-ace/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html), [Liquid](../../product-tag/liquid/index.html), [Magnum+](../../product-tag/magnum/index.html), [Mosquito](../../product-tag/mosquito/index.html), [replacement part](../../product-tag/replacement-part/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-ace/spare-parts-lgx-ace/README.md), [Spare Parts](../../product-category/hotends/bondtech-and-slice/lgx-shortcut/spare-parts-lgx-shortcut/README.md), [Spare Parts](../../product-category/spare-parts/README.md), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/README.md)
+Tags: [1.75mm](../../product-tag/1-75mm/README.md), [conduction](../../product-tag/conduction/README.md), [heat brake](../../product-tag/heat-brake/README.md), [heat-break](../../product-tag/heat-break/README.md), [heatbreak](../../product-tag/heatbreak/README.md), [hotend](../../product-tag/hotend/README.md), [LGX ACE](../../product-tag/lgx-ace/README.md), [LGX Shortcut](../../product-tag/lgx-shortcut/README.md), [Liquid](../../product-tag/liquid/README.md), [Magnum+](../../product-tag/magnum/README.md), [Mosquito](../../product-tag/mosquito/README.md), [replacement part](../../product-tag/replacement-part/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Spare Parts
 
@@ -45,7 +45,7 @@ Spare Mosquito Conduction Heat-break 1.75mm quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
   $149.00
@@ -336,7 +336,7 @@ The bimetallic heat-break is the core of the technology behind the Mosquito hote
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX ACE Mosquito Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px-scaled.jpg) LGX ACE Mosquito Hotend](../lgx-ace-mosquito-hotend/index.html "LGX ACE Mosquito Hotend")
   $149.00

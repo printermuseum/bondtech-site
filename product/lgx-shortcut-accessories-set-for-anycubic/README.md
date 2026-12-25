@@ -25,9 +25,9 @@
 
 EAN13: 7350011415892
 SKU: 15151
-Categories: [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html), [Accessories](../../product-category/accessories/index.html)
-Tags: [accessories set](../../product-tag/accessories-set/index.html), [Copperhead](../../product-tag/copperhead/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [LGX Shortcut](../../product-tag/lgx-shortcut/index.html), [Mosquito](../../product-tag/mosquito/index.html), [mounting set](../../product-tag/mounting-set/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/README.md), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/README.md), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/README.md), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/README.md), [Accessories](../../product-category/accessories/README.md)
+Tags: [accessories set](../../product-tag/accessories-set/README.md), [Copperhead](../../product-tag/copperhead/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [LGX Shortcut](../../product-tag/lgx-shortcut/README.md), [Mosquito](../../product-tag/mosquito/README.md), [mounting set](../../product-tag/mounting-set/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -2374,25 +2374,25 @@ If you fix your Raise3D Pro2 with our Set, here are some additional options you 
 
 The Coated Brass nozzles with CHT technology from Bondtech enhance the performance of your heat blocks by at least 30%.
 
-[Open product page](../bondtech-cht-coated-brass-nozzle/index.html)
+[Open product page](../bondtech-cht-coated-brass-nozzle/README.md)
 
-[![](../../wp-content/uploads/2021/09/Bondstech-CHT-RepRap-6713-2500px.jpg)](../vanadium-nozzle/index.html)
+[![](../../wp-content/uploads/2021/09/Bondstech-CHT-RepRap-6713-2500px.jpg)](../vanadium-nozzle/README.md)
 
 ### Printing with abrasive materials?
 
 These everlasting Vanadium nozzles from Slice Engineering will give you access to all Carbon or Glass filled materials you will ever need.
 
-[Open product page](../vanadium-nozzle/index.html)
+[Open product page](../vanadium-nozzle/README.md)
 
-[![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px.jpg)](../vanadium-nozzle/index.html)
+[![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px.jpg)](../vanadium-nozzle/README.md)
 
 ### Printing with materials above 300C?
 
 These abrasive resistant and BridgeMaster copper nozzles from Slice Engineering will give you access to materials you need to process above 300°C, like PEI, PPSU, PEEK, Thermax PSU, hi temp Iglidur and many others..
 
-[Open product page](../bridgemaster-nozzle/index.html)
+[Open product page](../bridgemaster-nozzle/README.md)
 
-[![](../../wp-content/uploads/2021/08/BridgeMaster-Nozzle-6251-2500px.jpg)](../bridgemaster-nozzle/index.html)
+[![](../../wp-content/uploads/2021/08/BridgeMaster-Nozzle-6251-2500px.jpg)](../bridgemaster-nozzle/README.md)
 
 [Reviews (0)](#accordion-item-reviews)
 

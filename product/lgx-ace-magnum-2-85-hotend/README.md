@@ -19,9 +19,9 @@
 
 EAN13: 7350011416264
 SKU: EXT-LGX-ACE-MMP-2.85
-Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/index.html), [Upgrade to 2.85](../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/index.html), [Hotends](../../product-category/hotends/index.html), [Bondtech & Slice](../../product-category/hotends/bondtech-and-slice/index.html), [LGX ACE](../../product-category/hotends/bondtech-and-slice/lgx-ace/index.html)
-Tags: [ACE](../../product-tag/ace/index.html), [Air Cooled](../../product-tag/air-cooled/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Cold Block](../../product-tag/cold-block/index.html), [Copperhead](../../product-tag/copperhead/index.html), [For Flexibles](../../product-tag/for-flexibles/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [LGX Accessories](../../product-category/upgrade-kits/lgx/lgx-accessories/README.md), [Upgrade to 2.85](../../product-category/upgrade-kits/artillery/sidewinder-x2/upgrade-to-2-85/README.md), [Hotends](../../product-category/hotends/README.md), [Bondtech & Slice](../../product-category/hotends/bondtech-and-slice/README.md), [LGX ACE](../../product-category/hotends/bondtech-and-slice/lgx-ace/README.md)
+Tags: [ACE](../../product-tag/ace/README.md), [Air Cooled](../../product-tag/air-cooled/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Cold Block](../../product-tag/cold-block/README.md), [Copperhead](../../product-tag/copperhead/README.md), [For Flexibles](../../product-tag/for-flexibles/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX](../../product-tag/lgx/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md), [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 
@@ -60,12 +60,12 @@ LGX ACE Magnum+ 2.85 Hotend quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX PRO 2.85 Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX-PRO.jpg) LGX PRO 2.85 Large Gears eXtruder](../lgx-pro-285-large-gears-extruder/index.html "LGX PRO 2.85 Large Gears eXtruder")
   $149.90
@@ -409,12 +409,12 @@ The **LGX**ACE Magnum+ 2.85 Hotend is **not compatible** with the following item
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX PRO 2.85 Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX-PRO.jpg) LGX PRO 2.85 Large Gears eXtruder](../lgx-pro-285-large-gears-extruder/index.html "LGX PRO 2.85 Large Gears eXtruder")
   $149.90

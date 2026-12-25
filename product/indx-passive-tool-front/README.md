@@ -13,8 +13,8 @@
 
 EAN13: 7350011418558
 SKU: SPR01TOL41855
-Categories: [Spare Parts](../../product-category/indx/spare-parts-indx/index.html), [Tools](../../product-category/indx/tools/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/indx/spare-parts-indx/README.md), [Tools](../../product-category/indx/tools/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # INDX Passive Tool Front
 

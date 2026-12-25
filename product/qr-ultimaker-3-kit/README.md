@@ -15,8 +15,8 @@ ON SALE
 
 EAN13: 7350011412075
 SKU: EXT\_UM3
-Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [UltiMaker](../../product-category/upgrade-kits/ultimaker/index.html), [3](../../product-category/upgrade-kits/ultimaker/3/index.html), [3 Extended](../../product-category/upgrade-kits/ultimaker/3-extended/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/README.md), [Upgrade Kits](../../product-category/upgrade-kits/README.md), [UltiMaker](../../product-category/upgrade-kits/ultimaker/README.md), [3](../../product-category/upgrade-kits/ultimaker/3/README.md), [3 Extended](../../product-category/upgrade-kits/ultimaker/3-extended/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -348,7 +348,7 @@ For best performance also use PTFE tube 3.18/6.4 mm diameter as you can find bel
 
 ---
 
-## [– Installation guide –](../../support/c/Ultimaker/index.html)
+## [– Installation guide –](../../support/c/Ultimaker/README.md)
 
 ---
 

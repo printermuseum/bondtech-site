@@ -14,9 +14,9 @@
 [![Bare leads](../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6273-2500px.jpg)](../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6273-2500px-scaled.jpg)
 
 SKU: 14206
-Category: [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [450C](../../product-tag/450c/index.html), [High Temperature](../../product-tag/high-temperature/index.html), [HT Thermistor](../../product-tag/ht-thermistor/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Category: [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md)
+Tags: [450C](../../product-tag/450c/README.md), [High Temperature](../../product-tag/high-temperature/README.md), [HT Thermistor](../../product-tag/ht-thermistor/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 

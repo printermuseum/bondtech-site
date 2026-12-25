@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240602204715/https://www.bondtech.se/wp-content/uploads/2018/08/DualDirect.pdf from 2024-06-02. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

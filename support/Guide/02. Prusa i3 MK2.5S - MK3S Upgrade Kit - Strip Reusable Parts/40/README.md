@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [MK2.5S and MK3S](../../../c/MK2.5S_and_MK3S/index.html)
+* [MK2.5S and MK3S](../../../c/MK2.5S_and_MK3S/README.md)
 
 ## Introduction
 
@@ -51,9 +51,9 @@ The pictures in this guide is captured using a MK3s printer but can be applied t
 
 ### Tools
 
-* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
-* [Cutting Pliers](../../../Item/Cutting_Pliers/index.html)
+* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
+* [Cutting Pliers](../../../Item/Cutting_Pliers/README.md)
 
 ### Parts
 
@@ -67,7 +67,7 @@ No parts specified.
 
   ![](../../../pictures/xKjCkhQKyOquFfhw.jpg)
 
-  * Before stripping down your printer, you can [buy here](../../../../en/product/x-carriage-kit-for-prusa-i3-mk3s/index.html) or download and 3D print these models using Black PLA:
+  * Before stripping down your printer, you can [buy here](../../../../en/product/x-carriage-kit-for-prusa-i3-mk3s/README.md) or download and 3D print these models using Black PLA:
   * [Download](../../../../downloads/X-Carriage_Rear%28R2%29.stl) X-Carriage R2 Rear
   * **MK3s** users [Download](../../../../downloads/X-Carriage%28R2%29_bondtech_MK3s.stl) this X-Carriage R2 by Bondtech
   * **MK2.5s** users [Download](../../../../downloads/X-carriage%28R2%29_Bondtech_MK2.5s.STL) this X-Carriage R2 by Bondtech
@@ -415,7 +415,7 @@ No parts specified.
   * Use an Hex Key to push each square nut out of the housing.
   * Store the square nuts.
   * The square nuts will be used to assemble the Bondtech MK2.5S / MK3S upgrade.
-  * If you buy our [X-Carriage kit](../../../../index.html), you will not need to remove and store these square nuts.
+  * If you buy our [X-Carriage kit](../../../../HOME.md), you will not need to remove and store these square nuts.
 - ## [**Step 29** Ungroup Hotend, Extruder, and Stepper 1/2](#s201)
 
   ![Unscrew these 2 screws.](../../../pictures/cNq5pJYPcmkYUiNs.jpg) ![Pull the Hotend's front housing upwards.](../../../pictures/dNLASvy2YTTRCiAx.jpg) ![Put it aside.](../../../pictures/35MncYB1r3NPHMGY.jpg)

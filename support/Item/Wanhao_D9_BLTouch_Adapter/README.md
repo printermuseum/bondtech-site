@@ -15,5 +15,5 @@ Download and print this STL file
 
 |  |
 | --- |
-| [03. Wanhao D9](../../Guide/03.%20Wanhao%20D9/22/index.html) |
-| [04. V1.7 Rebuild kit for Wanhao D9](../../Guide/04.%20V1.7%20Rebuild%20kit%20for%20Wanhao%20D9/33/index.html) |
+| [03. Wanhao D9](../../Guide/03.%20Wanhao%20D9/22/README.md) |
+| [04. V1.7 Rebuild kit for Wanhao D9](../../Guide/04.%20V1.7%20Rebuild%20kit%20for%20Wanhao%20D9/33/README.md) |

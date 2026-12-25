@@ -13,9 +13,9 @@
 
 EAN13: 7350011411634
 SKU: UPG01LG41163
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX for Elegoo](../../product-category/upgrade-kits/lgx/lgx-for-elegoo/index.html), [Elegoo](../../product-category/upgrade-kits/elegoo/index.html), [Neptune 3 Plus](../../product-category/upgrade-kits/elegoo/neptune-3-plus/index.html), [Neptune 3 Pro](../../product-category/upgrade-kits/elegoo/neptune-3-pro/index.html)
-Tags: [ACE](../../product-tag/ace/index.html), [budget](../../product-tag/budget/index.html), [Copperhead](../../product-tag/copperhead/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Elegoo](../../product-tag/elegoo/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [Neptune 3 Plus](../../product-tag/neptune-3-plus/index.html), [Neptune 3 PRO](../../product-tag/neptune-3-pro/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [LGX for Elegoo](../../product-category/upgrade-kits/lgx/lgx-for-elegoo/README.md), [Elegoo](../../product-category/upgrade-kits/elegoo/README.md), [Neptune 3 Plus](../../product-category/upgrade-kits/elegoo/neptune-3-plus/README.md), [Neptune 3 Pro](../../product-category/upgrade-kits/elegoo/neptune-3-pro/README.md)
+Tags: [ACE](../../product-tag/ace/README.md), [budget](../../product-tag/budget/README.md), [Copperhead](../../product-tag/copperhead/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [Elegoo](../../product-tag/elegoo/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX](../../product-tag/lgx/README.md), [Neptune 3 Plus](../../product-tag/neptune-3-plus/README.md), [Neptune 3 PRO](../../product-tag/neptune-3-pro/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -46,14 +46,14 @@ LGX ACE Copperhead for Elegoo Neptune 3 Pro quantity
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
   ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack")
   ~~$159.60~~ Original price was: $159.60.$143.64Current price is: $143.64.
@@ -391,7 +391,7 @@ Click one image below to open/download a PDF file with the step by step guide th
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
   ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
@@ -400,7 +400,7 @@ Click one image below to open/download a PDF file with the step by step guide th
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

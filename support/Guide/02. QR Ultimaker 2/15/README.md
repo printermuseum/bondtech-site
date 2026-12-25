@@ -27,7 +27,7 @@ Flags
 
 0
 
-* [Bondtech > Ultimaker](../../../c/Ultimaker/index.html)
+* [Bondtech > Ultimaker](../../../c/Ultimaker/README.md)
 
 ## Introduction
 
@@ -58,16 +58,16 @@ Click the link below to access the new firmware versions:
 
 ### Tools
 
-* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/index.html)
+* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/README.md)
 
-  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
-  [View](../../../Item/M2.5_Hex_Key/index.html)
-* [![](../../../pictures/ZTbAtKi3Ihwj4ZJm.jpg)](../../../Item/M3.0_Hex_Key/index.html)
+  [View](../../../Item/M2.5_Hex_Key/README.md)
+* [![](../../../pictures/ZTbAtKi3Ihwj4ZJm.jpg)](../../../Item/M3.0_Hex_Key/README.md)
 
-  [3.0mm Hex Key](../../../Item/M3.0_Hex_Key/index.html)
+  [3.0mm Hex Key](../../../Item/M3.0_Hex_Key/README.md)
 
-  [View](../../../Item/M3.0_Hex_Key/index.html)
+  [View](../../../Item/M3.0_Hex_Key/README.md)
 
 ### Parts
 

@@ -9,9 +9,9 @@
 
 EAN13: 7350011410255
 SKU: ACC01NYC41025
-Categories: [Vyper](../../product-category/upgrade-kits/anycubic/vyper/index.html), [Kobra Plus](../../product-category/upgrade-kits/anycubic/kobra-plus/index.html), [Kobra Max](../../product-category/upgrade-kits/anycubic/kobra-max/index.html), [Accessories](../../product-category/accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Anycubic](../../product-tag/anycubic/index.html), [kobra max](../../product-tag/kobra-max/index.html), [Kobra Plus](../../product-tag/kobra-plus/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [light](../../product-tag/light/index.html), [mounting set](../../product-tag/mounting-set/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [V2](../../product-tag/v2/index.html), [Vyper](../../product-tag/vyper/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Vyper](../../product-category/upgrade-kits/anycubic/vyper/README.md), [Kobra Plus](../../product-category/upgrade-kits/anycubic/kobra-plus/README.md), [Kobra Max](../../product-category/upgrade-kits/anycubic/kobra-max/README.md), [Accessories](../../product-category/accessories/README.md), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md)
+Tags: [Anycubic](../../product-tag/anycubic/README.md), [kobra max](../../product-tag/kobra-max/README.md), [Kobra Plus](../../product-tag/kobra-plus/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [light](../../product-tag/light/README.md), [mounting set](../../product-tag/mounting-set/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md), [V2](../../product-tag/v2/README.md), [Vyper](../../product-tag/vyper/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # Accessories to Install LGX Lite V2 & PRO on Anycubic Vyper, Kobra Max and Kobra Plus
 

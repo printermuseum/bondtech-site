@@ -21,9 +21,9 @@
 
 EAN13: 7350011417377
 SKU: EXT-KIT-101-02
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX](../../product-category/upgrade-kits/lgx/index.html), [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/index.html), [Anycubic](../../product-category/upgrade-kits/anycubic/index.html), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/index.html), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/index.html), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/index.html)
-Tags: [Anycubic](../../product-tag/anycubic/index.html), [LGX](../../product-tag/lgx/index.html), [Mega-P](../../product-tag/mega-p/index.html), [Mega-Pro](../../product-tag/mega-pro/index.html), [Mega-S](../../product-tag/mega-s/index.html), [Mega-X](../../product-tag/mega-x/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Shortcut](../../product-tag/shortcut/index.html), [Ugrade Kit](../../product-tag/ugrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Based on LGX](../../product-category/upgrade-kits/lgx/README.md), [LGX for Anycubic](../../product-category/upgrade-kits/lgx/lgx-for-anycubic/README.md), [Anycubic](../../product-category/upgrade-kits/anycubic/README.md), [Mega-S](../../product-category/upgrade-kits/anycubic/mega-s/README.md), [Mega-X](../../product-category/upgrade-kits/anycubic/mega-x/README.md), [Mega-P(ro)](../../product-category/upgrade-kits/anycubic/mega-pro/README.md)
+Tags: [Anycubic](../../product-tag/anycubic/README.md), [LGX](../../product-tag/lgx/README.md), [Mega-P](../../product-tag/mega-p/README.md), [Mega-Pro](../../product-tag/mega-pro/README.md), [Mega-S](../../product-tag/mega-s/README.md), [Mega-X](../../product-tag/mega-x/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Shortcut](../../product-tag/shortcut/README.md), [Ugrade Kit](../../product-tag/ugrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -2357,25 +2357,25 @@ If you fix your Raise3D Pro2 with our Set, here are some additional options you 
 
 The Coated Brass nozzles with CHT technology from Bondtech enhance the performance of your heat blocks by at least 30%.
 
-[Open product page](../bondtech-cht-coated-brass-nozzle/index.html)
+[Open product page](../bondtech-cht-coated-brass-nozzle/README.md)
 
-[![](../../wp-content/uploads/2021/09/Bondstech-CHT-RepRap-6713-2500px.jpg)](../vanadium-nozzle/index.html)
+[![](../../wp-content/uploads/2021/09/Bondstech-CHT-RepRap-6713-2500px.jpg)](../vanadium-nozzle/README.md)
 
 ### Printing with abrasive materials?
 
 These everlasting Vanadium nozzles from Slice Engineering will give you access to all Carbon or Glass filled materials you will ever need.
 
-[Open product page](../vanadium-nozzle/index.html)
+[Open product page](../vanadium-nozzle/README.md)
 
-[![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px.jpg)](../vanadium-nozzle/index.html)
+[![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px.jpg)](../vanadium-nozzle/README.md)
 
 ### Printing with materials above 300C?
 
 These abrasive resistant and BridgeMaster copper nozzles from Slice Engineering will give you access to materials you need to process above 300°C, like PEI, PPSU, PEEK, Thermax PSU, hi temp Iglidur and many others..
 
-[Open product page](../bridgemaster-nozzle/index.html)
+[Open product page](../bridgemaster-nozzle/README.md)
 
-[![](../../wp-content/uploads/2021/08/BridgeMaster-Nozzle-6251-2500px.jpg)](../bridgemaster-nozzle/index.html)
+[![](../../wp-content/uploads/2021/08/BridgeMaster-Nozzle-6251-2500px.jpg)](../bridgemaster-nozzle/README.md)
 
 [Reviews (0)](#accordion-item-reviews)
 

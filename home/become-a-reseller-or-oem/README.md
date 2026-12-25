@@ -3,23 +3,11 @@
 
 # Become a Bondtech Sales Partner or a OEM Partner
 
-[Bondtech](../../index.html)
+[Bondtech](../../HOME.md)
 
 /
 
-[Home](../../index.html)
-
-/
-
-**Partnerships**
-
-# Become a Bondtech Sales Partner or a OEM Partner
-
-[Bondtech](../../index.html)
-
-/
-
-[Home](../../index.html)
+[Home](../../HOME.md)
 
 /
 
@@ -27,11 +15,23 @@
 
 # Become a Bondtech Sales Partner or a OEM Partner
 
-[Bondtech](../../index.html)
+[Bondtech](../../HOME.md)
 
 /
 
-[Home](../../index.html)
+[Home](../../HOME.md)
+
+/
+
+**Partnerships**
+
+# Become a Bondtech Sales Partner or a OEM Partner
+
+[Bondtech](../../HOME.md)
+
+/
+
+[Home](../../HOME.md)
 
 /
 
@@ -56,9 +56,9 @@ Would you like to join our journey and make more 3D printers better and get even
 Apply to become a Bondtech Sales or OEM Partner using the [**Reseller**](../xpanse/become-a-reseller-or-oem/reseller-application/index.html "Open the Sales Parnership Application form") or [**OEM**](../xpanse/become-a-reseller-or-oem/oem-application/index.html "Open the OEM Partnership Application form") Application pages
 Join our community and our common journey to optimize the 3D printing experience and provide excellent value to our customers.
 
-[Reseller Application](../xpanse/become-a-reseller-or-oem/reseller-application/index.html)
+[Reseller Application](../xpanse/become-a-reseller-or-oem/reseller-application/README.md)
 
-[OEM Application](../xpanse/become-a-reseller-or-oem/oem-application/index.html)
+[OEM Application](../xpanse/become-a-reseller-or-oem/oem-application/README.md)
 
 ![](../../wp-content/uploads/2019/08/logo_3djake.png)
 

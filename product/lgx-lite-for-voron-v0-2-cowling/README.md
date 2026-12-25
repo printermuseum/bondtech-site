@@ -15,9 +15,9 @@ ON SALE
 
 EAN13: 7350011410927
 SKU: SPR01HSP41092
-Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Spare Parts](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/index.html), [Spare Parts](../../product-category/upgrade-kits/voron/voron-v0-2/spare-parts-voron-v0-2/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Cowling](../../product-tag/cowling/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Spare Part](../../product-tag/spare-part/index.html), [V0.2](../../product-tag/v0-2/index.html), [Voron](../../product-tag/voron/index.html), [Voron V0.2](../../product-tag/voron-v0-2/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md), [Spare Parts](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/spare-parts-lgx-lite-for-voron/README.md), [Spare Parts](../../product-category/upgrade-kits/voron/voron-v0-2/spare-parts-voron-v0-2/README.md), [Spare Parts](../../product-category/spare-parts/README.md), [Bondtech Spare Parts](../../product-category/spare-parts/bondtech-spare-parts/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Cowling](../../product-tag/cowling/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [Spare Part](../../product-tag/spare-part/README.md), [V0.2](../../product-tag/v0-2/README.md), [Voron](../../product-tag/voron/README.md), [Voron V0.2](../../product-tag/voron-v0-2/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

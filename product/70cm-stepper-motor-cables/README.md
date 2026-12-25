@@ -9,8 +9,8 @@
 
 EAN13: 7350011413089
 SKU: 14049
-Categories: [Accessories](../../product-category/accessories/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Cables](../../product-category/accessories/bondtech-accessories/cables/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -326,7 +326,7 @@ This configuration acts as an extension cable, and allows to connect our Nema17 
 This cable is used to connect the DDX Direct Dual eXtruder for Creality.
 For different applications you may need to swap some wires. Please make sure that it follows the schematics for your application.
 
-[![](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg)](../../en/product/nema17-pancake-stepper-25mm/index.html#tab-datasheet)
+[![](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg)](../../en/product/nema17-pancake-stepper-25mm/README.md#tab-datasheet)
 
 [Additional information](#accordion-item-additional_information)
 

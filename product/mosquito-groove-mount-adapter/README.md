@@ -13,8 +13,8 @@ ON SALE
 
 EAN13: 7350011410880
 SKU: 14228
-Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Accessories](../../product-category/accessories/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/README.md), [Accessories](../../product-category/accessories/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 
@@ -23,7 +23,7 @@ Accessories
 * [![](../../wp-content/uploads/2020/05/SliceMountingKit-parts-1200x800-1.jpg)](../mosquito-hot-end-mounting-kit/index.html "Mosquito® Hotend Mounting Kit")
 * [![](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html "Prusa MK3S Mosquito Housing Kit")
 
-Product has reached end of life, is replaceable with the brass version [here](../mosquito-brass-groove-mount-adapter/index.html).
+Product has reached end of life, is replaceable with the brass version [here](../mosquito-brass-groove-mount-adapter/README.md).
 
 Adapt the Mosquito and Mosquito Magnum hotends to Bondtech QR and BMG extruders using the groove mount standard.
 
@@ -40,7 +40,7 @@ Mosquito® Groove Mount Adapter quantity
 * [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-extruder/index.html)
+  [Select options](../bmg-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -329,7 +329,7 @@ Includes:
 * [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-extruder/index.html)
+  [Select options](../bmg-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20251210112846/https://www.bondtech.se/downloads/STL/Creality/ender-5-plus-bed-Z-rod-holder-hotend-fix.STL from 2025-12-10. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+Please wait while your request is being verified...

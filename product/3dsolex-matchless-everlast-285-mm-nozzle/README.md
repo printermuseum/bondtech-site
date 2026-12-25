@@ -13,9 +13,9 @@ ON SALE
 
 EAN13: 7350011416899
 SKU: NZ-3DS-MTCH-EVRL-285
-Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [Nozzles](../../product-category/nozzles/index.html), [3D Solex Nozzles](../../product-category/nozzles/3d-solex-nozzles/index.html), [For E3D V6](../../product-category/nozzles/3d-solex-nozzles/for-e3d-v6/index.html), [For UltiMaker 2 Extended+](../../product-category/nozzles/3d-solex-nozzles/for-um-2-extended-plus/index.html), [For UltiMaker 2+](../../product-category/nozzles/3d-solex-nozzles/for-um2-plus/index.html)
-Tags: [2.85](../../product-tag/2-85/index.html), [3Dsolex](../../product-tag/3dsolex/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [CoreHeating](../../product-tag/coreheating/index.html), [E3D-V6](../../product-tag/e3d-v6/index.html), [Everlast](../../product-tag/everlast/index.html), [Matchless](../../product-tag/matchless/index.html), [nozzle](../../product-tag/nozzle/index.html), [Prusa](../../product-tag/prusa/index.html), [Raise3D-N2](../../product-tag/raise3d-n2/index.html), [Ruby](../../product-tag/ruby/index.html)
-Brand: [3Dsolex](../../brand/3dsolex/index.html)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/README.md), [Nozzles](../../product-category/nozzles/README.md), [3D Solex Nozzles](../../product-category/nozzles/3d-solex-nozzles/README.md), [For E3D V6](../../product-category/nozzles/3d-solex-nozzles/for-e3d-v6/README.md), [For UltiMaker 2 Extended+](../../product-category/nozzles/3d-solex-nozzles/for-um-2-extended-plus/README.md), [For UltiMaker 2+](../../product-category/nozzles/3d-solex-nozzles/for-um2-plus/README.md)
+Tags: [2.85](../../product-tag/2-85/README.md), [3Dsolex](../../product-tag/3dsolex/README.md), [brass](../../product-tag/brass/README.md), [coated](../../product-tag/coated/README.md), [CoreHeating](../../product-tag/coreheating/README.md), [E3D-V6](../../product-tag/e3d-v6/README.md), [Everlast](../../product-tag/everlast/README.md), [Matchless](../../product-tag/matchless/README.md), [nozzle](../../product-tag/nozzle/README.md), [Prusa](../../product-tag/prusa/README.md), [Raise3D-N2](../../product-tag/raise3d-n2/README.md), [Ruby](../../product-tag/ruby/README.md)
+Brand: [3Dsolex](../../brand/3dsolex/README.md)
 
 Nozzles
 

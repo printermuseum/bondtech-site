@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/index.html)
+* [Creality3D CR-10S](../../../c/Creality3D_CR-10S/README.md)
 
 ## Introduction
 
@@ -44,24 +44,24 @@ Bondtech is not supplying the BL Touch. For that reason we are not fully support
 
 ### Tools
 
-* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/index.html)
+* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/README.md)
 
-  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
-  [View](../../../Item/M2.5_Hex_Key/index.html)
+  [View](../../../Item/M2.5_Hex_Key/README.md)
 
 ### Parts
 
-* [![](../../../pictures/CqPLsJoOR6GKQXBD.jpg)](../../../Item/M3_Nut/index.html)
+* [![](../../../pictures/CqPLsJoOR6GKQXBD.jpg)](../../../Item/M3_Nut/README.md)
 
-  [M3 Nut × 2](../../../Item/M3_Nut/index.html)
+  [M3 Nut × 2](../../../Item/M3_Nut/README.md)
 
-  [View](../../../Item/M3_Nut/index.html)
-* [![](../../../pictures/PGYM2ksNZAeKJaJp.jpg)](../../../Item/M3x8_Cylinder_Head_Screw/index.html)
+  [View](../../../Item/M3_Nut/README.md)
+* [![](../../../pictures/PGYM2ksNZAeKJaJp.jpg)](../../../Item/M3x8_Cylinder_Head_Screw/README.md)
 
-  [M3x8 Cylinder Head Cap Screw × 4](../../../Item/M3x8_Cylinder_Head_Screw/index.html)
+  [M3x8 Cylinder Head Cap Screw × 4](../../../Item/M3x8_Cylinder_Head_Screw/README.md)
 
-  [View](../../../Item/M3x8_Cylinder_Head_Screw/index.html)
+  [View](../../../Item/M3x8_Cylinder_Head_Screw/README.md)
 
 - ## [**Step 1** Downloading BL Touch Mount's STL](#s113)
 

@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240619213406/http://www.bondtech.se/shop/ws71/47371/art0/25618000-a33f8e-Bondtech_Mounts.pdf from 2024-06-19. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

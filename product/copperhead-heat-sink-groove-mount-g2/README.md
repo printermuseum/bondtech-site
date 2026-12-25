@@ -15,9 +15,9 @@
 
 EAN13: 0850005423928
 SKU: 14291
-Categories: [Accessories](../../product-category/accessories/index.html), [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [BMG](../../product-tag/bmg/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Copperhead](../../product-tag/copperhead/index.html), [Groove Mount](../../product-tag/groove-mount/index.html), [heat sink](../../product-tag/heat-sink/index.html), [heatsink](../../product-tag/heatsink/index.html), [QR](../../product-tag/qr/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Copperhead Elements](../../product-category/hotends/slice-engineering-hotends/copperhead/copperhead-elements/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md)
+Tags: [BMG](../../product-tag/bmg/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Copperhead](../../product-tag/copperhead/README.md), [Groove Mount](../../product-tag/groove-mount/README.md), [heat sink](../../product-tag/heat-sink/README.md), [heatsink](../../product-tag/heatsink/README.md), [QR](../../product-tag/qr/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Accessories
 

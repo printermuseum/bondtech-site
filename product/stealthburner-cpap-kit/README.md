@@ -9,9 +9,9 @@
 
 EAN13: 7350011416769
 SKU: 15173
-Categories: [Accessory Kits](../../product-category/upgrade-kits/voron/voron-v24/accessory-kits-voron-v24/index.html), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-switchwire/accessory-kits-voron-switchwire/index.html), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-trident/accessory-kits-voron-trident/index.html)
-Tags: [AfterBurner](../../product-tag/afterburner/index.html), [CPAP](../../product-tag/cpap/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [part cooling](../../product-tag/part-cooling/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [Voron 2.4](../../product-tag/voron-2-4/index.html), [Voron SwitchWire](../../product-tag/voron-switchwire/index.html), [Voron Trident](../../product-tag/voron-trident/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessory Kits](../../product-category/upgrade-kits/voron/voron-v24/accessory-kits-voron-v24/README.md), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-switchwire/accessory-kits-voron-switchwire/README.md), [Accessory Kits](../../product-category/upgrade-kits/voron/voron-trident/accessory-kits-voron-trident/README.md)
+Tags: [AfterBurner](../../product-tag/afterburner/README.md), [CPAP](../../product-tag/cpap/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [part cooling](../../product-tag/part-cooling/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md), [Voron 2.4](../../product-tag/voron-2-4/README.md), [Voron SwitchWire](../../product-tag/voron-switchwire/README.md), [Voron Trident](../../product-tag/voron-trident/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -38,14 +38,14 @@ CPAP Kit quantity
 * [![Bondtech Housing Set StealthBurner CPAP](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_EXT-KIT-97-03_2469-scaled.jpg) Bondtech Housing Set StealthBurner CPAP](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner CPAP")
   $169.90
 
-  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html)
+  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![StealthBurner CPAP PCB Cover](../../wp-content/uploads/2023/06/StealthBurner_CPAP_PCB_Cover_10100-22-T_003-scaled.jpg) StealthBurner CPAP PCB Cover](../stealthburner-cpap-pcb-cover/index.html "StealthBurner CPAP PCB Cover")
   ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.
 * [![Bondtech Housing Set StealthBurner CPAP PLUS](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_PLUS_EXT-KIT-97-04_2478-scaled.jpg) Bondtech Housing Set StealthBurner CPAP PLUS](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html "Bondtech Housing Set StealthBurner CPAP PLUS")
   $169.90
 
-  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html)
+  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -348,14 +348,14 @@ Click each image below to open/download a PDF file with the step by step guide.
 * [![Bondtech Housing Set StealthBurner CPAP PLUS](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_PLUS_EXT-KIT-97-04_2478-scaled.jpg) Bondtech Housing Set StealthBurner CPAP PLUS](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html "Bondtech Housing Set StealthBurner CPAP PLUS")
   $169.90
 
-  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html)
+  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![StealthBurner CPAP Hose Mount](../../wp-content/uploads/2023/06/StealthBurner_CPAP_Hose_Mount_10100-21-T_002-scaled.jpg) StealthBurner CPAP Hose Mount](../stealthburner-cpap-hose-mount/index.html "StealthBurner CPAP Hose Mount")
   $5.90
 * [![Bondtech Housing Set StealthBurner CPAP](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_EXT-KIT-97-03_2469-scaled.jpg) Bondtech Housing Set StealthBurner CPAP](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner CPAP")
   $169.90
 
-  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html)
+  [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![StealthBurner CPAP PCB Cover](../../wp-content/uploads/2023/06/StealthBurner_CPAP_PCB_Cover_10100-22-T_003-scaled.jpg) StealthBurner CPAP PCB Cover](../stealthburner-cpap-pcb-cover/index.html "StealthBurner CPAP PCB Cover")
   ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.

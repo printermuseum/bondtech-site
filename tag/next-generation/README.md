@@ -3,9 +3,9 @@
 
 # Next Generation - Bondtech
 
-[![](../../wp-content/uploads/2019/10/What-Are-You-Working-On.jpg)](../../2019/10/14/martin-shows-next-generation-dual-drive-extruder/index.html)
+[![](../../wp-content/uploads/2019/10/What-Are-You-Working-On.jpg)](../../2019/10/14/martin-shows-next-generation-dual-drive-extruder/README.md)
 
-##### [Dual Drive Technology’s Next Level](../../2019/10/14/martin-shows-next-generation-dual-drive-extruder/index.html)
+##### [Dual Drive Technology’s Next Level](../../2019/10/14/martin-shows-next-generation-dual-drive-extruder/README.md)
 
 Martin Bondéus, founder of Bondtech, unveils next generation Dual Drive Technology after a glimpse of [...]
 

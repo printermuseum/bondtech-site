@@ -33,7 +33,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### How to install the PTFE tube
 
-[Heat-break Upgrade Kit Step by step setup guide](../../../support/Guide/01.%20Heat-break%20Upgrade%20Kit/60/index.html)
+[Heat-break Upgrade Kit Step by step setup guide](../../../support/Guide/01.%20Heat-break%20Upgrade%20Kit/60/README.md)
 
 Learn below a better method to install the PTFE tube in the Bondtech Heat Break for Prusa Mini.
 
@@ -95,11 +95,11 @@ These kits offer a higher performance extrusion system because they are enabled 
 
 The housing parts are professionally 3D printed in polyamide for maximum strength and precision.
 
-[Click here to buy this or other extruders at our shop](../../../en/product-category/extruders/index.html)
+[Click here to buy this or other extruders at our shop](../../../en/product-category/extruders/README.md)
 
-[![](../../../wp-content/uploads/2020/06/BMG-Standard-2019-7019-1200x800-1.jpg)](../../../en/product/ddg-extruder/index.html)
+[![](../../../wp-content/uploads/2020/06/BMG-Standard-2019-7019-1200x800-1.jpg)](../../../en/product/ddg-extruder/README.md)
 
-[![](../../../wp-content/uploads/2020/06/BMG-Mirrored-2019-7021-1200x800-1.jpg)](../../../en/product/ddg-extruder/index.html)
+[![](../../../wp-content/uploads/2020/06/BMG-Mirrored-2019-7021-1200x800-1.jpg)](../../../en/product/ddg-extruder/README.md)
 
 ##### Want to know more?
 

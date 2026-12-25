@@ -11,9 +11,9 @@
 
 EAN13: 7350011413584
 SKU: 14062-5
-Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/index.html), [HeatLink](../../product-category/accessories/bondtech-accessories/heatlink/index.html)
-Tags: [HeatLink](../../product-tag/heatlink/index.html), [Interface Cable](../../product-tag/interface-cable/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/on-sale/legacy-store/accessories-legacy-store/README.md), [HeatLink](../../product-category/accessories/bondtech-accessories/heatlink/README.md)
+Tags: [HeatLink](../../product-tag/heatlink/README.md), [Interface Cable](../../product-tag/interface-cable/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -39,7 +39,7 @@ Bondtech HeatLink™ Molex MX-50-57-9002 quantity
 * [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
-  [Read more](../bondtech-heatlink-300c-thermistor/index.html)
+  [Read more](../bondtech-heatlink-300c-thermistor/README.md)
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
 
@@ -381,7 +381,7 @@ No drawings to show for now.
 * [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
-  [Read more](../bondtech-heatlink-300c-thermistor/index.html)
+  [Read more](../bondtech-heatlink-300c-thermistor/README.md)
 
 ---
 

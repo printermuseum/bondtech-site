@@ -9,8 +9,8 @@
 
 EAN13: 7350011418428
 SKU: ACC01SEN41842
-Categories: [INDX](../../product-category/indx/index.html), [Accessories](../../product-category/indx/accessories-indx/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [INDX](../../product-category/indx/README.md), [Accessories](../../product-category/indx/accessories-indx/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # INDX Eddy Current Scanner
 

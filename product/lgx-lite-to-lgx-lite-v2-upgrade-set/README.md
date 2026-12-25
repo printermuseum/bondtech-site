@@ -15,9 +15,9 @@
 
 EAN13: 7350011410132
 SKU: ACC01STS41013
-Categories: [Accessories](../../product-category/accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [compact](../../product-tag/compact/index.html), [Extruder](../../product-tag/extruder/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [light](../../product-tag/light/index.html), [upgrade set](../../product-tag/upgrade-set/index.html), [V2](../../product-tag/v2/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md)
+Tags: [compact](../../product-tag/compact/README.md), [Extruder](../../product-tag/extruder/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [light](../../product-tag/light/README.md), [upgrade set](../../product-tag/upgrade-set/README.md), [V2](../../product-tag/v2/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -47,7 +47,7 @@ LGX Lite to LGX Lite V2 Upgrade Set quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Lite ALU Mount Plate for Mosquito](../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px-scaled.jpg) LGX Lite ALU Mount Plate for Mosquito](../lgx-lite-alu-mount-plate-for-mosquito/index.html "LGX Lite ALU Mount Plate for Mosquito")
   $14.90
@@ -374,7 +374,7 @@ Click one image below to open/download a PDF file with the step by step guide th
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

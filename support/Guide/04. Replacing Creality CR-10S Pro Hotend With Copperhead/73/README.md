@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [DDX for Creality](../../../c/DDX_for_Creality/index.html)
+* [DDX for Creality](../../../c/DDX_for_Creality/README.md)
 
 ## Introduction
 
@@ -44,7 +44,7 @@ And Copperhead™ Hotend from Slice Engineering:
 
 Know more about the DDX here:
 
-[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/index.html)
+[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/README.md)
 
 The Copperhead™ compatible with this procedure is made of the following 3 elements:
 
@@ -64,12 +64,12 @@ This guide is being illustrated with a Creality CR-10S Pro, but with the necessa
 
 ### Tools
 
-* [Cutting Pliers](../../../Item/Cutting_Pliers/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [Star Screw Driver](../../../Item/Star_Screw_Driver/index.html)
-* [Hobby Knife](../../../Item/Hobby_Knife/index.html)
-* [scissors](../../../Item/scissors/index.html)
+* [Cutting Pliers](../../../Item/Cutting_Pliers/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [Star Screw Driver](../../../Item/Star_Screw_Driver/README.md)
+* [Hobby Knife](../../../Item/Hobby_Knife/README.md)
+* [scissors](../../../Item/scissors/README.md)
 
 ### Parts
 
@@ -515,8 +515,8 @@ No parts specified.
 
 Almost done!
 
-To continue and finish the installation **jump to step 23 of the [02. Installing DDX On Creality CR-10S Pro](../../02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66/index.html#s819) step by step guide.**
+To continue and finish the installation **jump to step 23 of the [02. Installing DDX On Creality CR-10S Pro](../../02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66/README.md#s819) step by step guide.**
 
 Conclusion
 
-To continue and finish the installation **jump to step 23 of the [02. Installing DDX On Creality CR-10S Pro](../../02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66/index.html#s819) step by step guide.**
+To continue and finish the installation **jump to step 23 of the [02. Installing DDX On Creality CR-10S Pro](../../02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66/README.md#s819) step by step guide.**

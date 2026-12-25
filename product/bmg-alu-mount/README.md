@@ -15,8 +15,8 @@
 
 EAN13: 7350011410330
 SKU: 10115
-Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Mounts](../../product-category/accessories/bondtech-accessories/mounts/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [Mounts](../../product-category/accessories/bondtech-accessories/mounts/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -42,7 +42,7 @@ BMG ALU-Mount quantity
 * [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-extruder/index.html)
+  [Select options](../bmg-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -327,7 +327,7 @@ Mounting holes in the bottom flange is 4.2 mm in diameter. vertical 18.0 mm, hor
 * [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-extruder/index.html)
+  [Select options](../bmg-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

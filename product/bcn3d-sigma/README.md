@@ -15,8 +15,8 @@ ON SALE
 
 EAN13: 7350011412204
 SKU: EXT-SIGMA-3.0
-Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [BCN3D](../../product-category/upgrade-kits/bcn3d/index.html), [Epsilon](../../product-category/upgrade-kits/bcn3d/epsilon/index.html), [Sigma](../../product-category/upgrade-kits/bcn3d/sigma/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/README.md), [Upgrade Kits](../../product-category/upgrade-kits/README.md), [BCN3D](../../product-category/upgrade-kits/bcn3d/README.md), [Epsilon](../../product-category/upgrade-kits/bcn3d/epsilon/README.md), [Sigma](../../product-category/upgrade-kits/bcn3d/sigma/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -345,7 +345,7 @@ This set is compatible with the following BCN3D product lines:
 
 ---
 
-## [– Installation guide –](../../support/c/BCN3D/index.html)
+## [– Installation guide –](../../support/c/BCN3D/README.md)
 
 ---
 

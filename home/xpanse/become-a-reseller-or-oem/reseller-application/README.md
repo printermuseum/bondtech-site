@@ -3,31 +3,15 @@
 
 # Sales Partner Application - Bondtech
 
-[Bondtech](../../../../index.html)
+[Bondtech](../../../../HOME.md)
 
 /
 
-[Home](../../../../index.html)
+[Home](../../../../HOME.md)
 
 /
 
-[Partnerships](../../../become-a-reseller-or-oem/index.html)
-
-/
-
-**Sales Partner Application**
-
-# Sales Partner Application
-
-[Bondtech](../../../../index.html)
-
-/
-
-[Home](../../../../index.html)
-
-/
-
-[Partnerships](../../../become-a-reseller-or-oem/index.html)
+[Partnerships](../../../become-a-reseller-or-oem/README.md)
 
 /
 
@@ -35,15 +19,31 @@
 
 # Sales Partner Application
 
-[Bondtech](../../../../index.html)
+[Bondtech](../../../../HOME.md)
 
 /
 
-[Home](../../../../index.html)
+[Home](../../../../HOME.md)
 
 /
 
-[Partnerships](../../../become-a-reseller-or-oem/index.html)
+[Partnerships](../../../become-a-reseller-or-oem/README.md)
+
+/
+
+**Sales Partner Application**
+
+# Sales Partner Application
+
+[Bondtech](../../../../HOME.md)
+
+/
+
+[Home](../../../../HOME.md)
+
+/
+
+[Partnerships](../../../become-a-reseller-or-oem/README.md)
 
 /
 

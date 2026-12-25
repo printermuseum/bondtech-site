@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Bondtech > Intamsys](../../../c/Intamsys/index.html)
+* [Bondtech > Intamsys](../../../c/Intamsys/README.md)
 
 ## Introduction
 
@@ -38,14 +38,14 @@ This Guide relates to this Intamsys Funmat HT Upgrade Kit:
 
 [https://www.bondtech.se/en/product/bmg-h...](https://www.bondtech.se/en/product/bmg-ht-for-funmat-ht/ "https://www.bondtech.se/en/product/bmg-ht-for-funmat-ht/")
 
-**This is a Firmware Update Guide only**. Use the [Hardware Installation Guide](../../01.%20BMG-HT%20for%20Funmat%20HT%20-%20Hardware%20Installation%20Guide/37/index.html) to start the BMG-HT for Funmat HT setup.
+**This is a Firmware Update Guide only**. Use the [Hardware Installation Guide](../../01.%20BMG-HT%20for%20Funmat%20HT%20-%20Hardware%20Installation%20Guide/37/README.md) to start the BMG-HT for Funmat HT setup.
 
 - ## [**Step 1** ALERT : Set Stepper Motor Current to 0.7A](#s1056)
 
   * **Stepper motor must run below 1A. We recommended to set current to 0.7A.**
   * Different Funmat-HT versions come from factory with different stepper driver setups. Be sure your machine is running the extruder stepper motor at 0.7A by checking the driver DIP switches configuration.
   * **Checking the current in the User Interface as shown above may not be enough.**
-  * In case you don’t know how to perform this check, please contact our [Customer Support](../../../../en/customer-service/index.html#tab_12-ask-for-technical-support). Thank you.
+  * In case you don’t know how to perform this check, please contact our [Customer Support](../../../../en/customer-service/README.md#tab_12-ask-for-technical-support). Thank you.
 - ## [**Step 2** Navigate to Other Params](#s167)
 
   ![Use the touch display interface to setup the Extruder Current](../../../pictures/rPpxQDgFCtWiVYho.jpg) ![Press &quot;Settings&quot;](../../../pictures/riGpK6cZrOZaocWO.jpg)
@@ -135,7 +135,7 @@ This Guide relates to this Intamsys Funmat HT Upgrade Kit:
   * **Stepper motor must run below 1A. We recommended to set current to 0.7A.**
   * Different Funmat-HT versions come from factory with different stepper driver setups. Be sure your machine is running the extruder stepper motor at 0.7A by checking the driver DIP switches configuration.
   * **Checking the current in the User Interface as shown below may not be enough.**
-  * In case you don’t know how to perform this check, please contact our [Customer Support](../../../../en/customer-service/index.html#tab_12-ask-for-technical-support). Thank you.
+  * In case you don’t know how to perform this check, please contact our [Customer Support](../../../../en/customer-service/README.md#tab_12-ask-for-technical-support). Thank you.
 
 Almost done!
 

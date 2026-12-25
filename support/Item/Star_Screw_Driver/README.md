@@ -11,4 +11,4 @@
 
 |  |
 | --- |
-| [04. Replacing Creality CR-10S Pro Hotend With Copperhead™](../../Guide/04.%20Replacing%20Creality%20CR-10S%20Pro%20Hotend%20With%20Copperhead/73/index.html) |
+| [04. Replacing Creality CR-10S Pro Hotend With Copperhead™](../../Guide/04.%20Replacing%20Creality%20CR-10S%20Pro%20Hotend%20With%20Copperhead/73/README.md) |

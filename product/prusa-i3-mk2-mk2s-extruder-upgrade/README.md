@@ -25,8 +25,8 @@
 
 EAN13: 7350011410934
 SKU: EXT-KIT-62
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Prusa](../../product-category/upgrade-kits/prusa/index.html), [i3 MK2](../../product-category/upgrade-kits/prusa/i3-mk2/index.html), [i3 MK2S](../../product-category/upgrade-kits/prusa/i3-mk2s/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Prusa](../../product-category/upgrade-kits/prusa/README.md), [i3 MK2](../../product-category/upgrade-kits/prusa/i3-mk2/README.md), [i3 MK2S](../../product-category/upgrade-kits/prusa/i3-mk2s/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -377,7 +377,7 @@ All credits to Leon Van Roosmalen for his amazing design. Find more information 
 
 ---
 
-**[– Click here to access the Step By Step Guides –](../../support/c/MK2_and_MK2S/index.html)**
+**[– Click here to access the Step By Step Guides –](../../support/c/MK2_and_MK2S/README.md)**
 
 ---
 

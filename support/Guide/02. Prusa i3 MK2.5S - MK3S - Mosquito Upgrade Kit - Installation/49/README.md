@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [MK2.5S and MK3S Mosquito](../../../c/MK2.5S_and_MK3S_Mosquito/index.html)
+* [MK2.5S and MK3S Mosquito](../../../c/MK2.5S_and_MK3S_Mosquito/README.md)
 
 ## Introduction
 
@@ -51,14 +51,14 @@ The pictures in this guide is captured using a MK3s printer but can be applied t
 
 Before installing your MK2.5S/MK3S Upgrade Kit with Mosquito fit, make sure you first performed the Strip Reusable Parts procedure which Guide you can find here:
 
-[02. Prusa i3 MK2.5S / MK3S Upgrade Kit - Strip Reusable Parts](../../02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/index.html)
+[02. Prusa i3 MK2.5S / MK3S Upgrade Kit - Strip Reusable Parts](../../02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/README.md)
 
 ### Tools
 
-* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
-* [Cutting Pliers](../../../Item/Cutting_Pliers/index.html)
+* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
+* [Cutting Pliers](../../../Item/Cutting_Pliers/README.md)
 
 ### Parts
 
@@ -826,7 +826,7 @@ No parts specified.
 
   ![To complete the installation you need to flash our updated firmware onto your printer. You can find our guide here: Firmware Update](../../../pictures/ArLVasPEJkbONlNc.jpg)
 
-  * To complete the installation you need to flash our updated firmware onto your printer. You can find our guide here: [Firmware Update](../../00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html)
+  * To complete the installation you need to flash our updated firmware onto your printer. You can find our guide here: [Firmware Update](../../00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/README.md)
 
 Almost done!
 

@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [MK2.5S and MK3S Mosquito](../../../c/MK2.5S_and_MK3S_Mosquito/index.html)
+* [MK2.5S and MK3S Mosquito](../../../c/MK2.5S_and_MK3S_Mosquito/README.md)
 
 ## Introduction
 

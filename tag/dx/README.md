@@ -3,9 +3,9 @@
 
 # DX - Bondtech
 
-[![](../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
+[![](../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../2025/04/04/what-dx-means-in-bondtech-indx/README.md)
 
-##### [What DX means, in Bondtech INDX](../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
+##### [What DX means, in Bondtech INDX](../../2025/04/04/what-dx-means-in-bondtech-indx/README.md)
 
 Today we unveil a bit more about the Bondtech INDX. We explain what the DX [...]
 

@@ -14,4 +14,4 @@ The following is changed from the default firmware New E-step value to 415 Reduc
 
 |  |
 | --- |
-| [02. Wanhao D6 / D6 Plus](../../Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21/index.html) |
+| [02. Wanhao D6 / D6 Plus](../../Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21/README.md) |

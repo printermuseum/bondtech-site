@@ -3,31 +3,15 @@
 
 # Bondtech Technology Blog - Events
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Home](../../../index.html)
+[Home](../../../HOME.md)
 
 /
 
-[Bondtech Blog](../index.html)
-
-/
-
-**Events**
-
-# Bondtech Technology Blog - Events
-
-[Bondtech](../../../index.html)
-
-/
-
-[Home](../../../index.html)
-
-/
-
-[Bondtech Blog](../index.html)
+[Bondtech Blog](../README.md)
 
 /
 
@@ -35,15 +19,15 @@
 
 # Bondtech Technology Blog - Events
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Home](../../../index.html)
+[Home](../../../HOME.md)
 
 /
 
-[Bondtech Blog](../index.html)
+[Bondtech Blog](../README.md)
 
 /
 
@@ -51,29 +35,45 @@
 
 # Bondtech Technology Blog - Events
 
-[All](../index.html)
+[Bondtech](../../../HOME.md)
 
-[Events](index.html)
+/
 
-[Learn](../learn/index.html)
+[Home](../../../HOME.md)
 
-[News](../news/index.html)
+/
 
-[Team](../team/index.html)
+[Bondtech Blog](../README.md)
 
-[Products](../products/index.html)
+/
 
-[Sharing](../sharing/index.html)
+**Events**
 
-[Stories](../stories/index.html)
+# Bondtech Technology Blog - Events
+
+[All](../README.md)
+
+[Events](README.md)
+
+[Learn](../learn/README.md)
+
+[News](../news/README.md)
+
+[Team](../team/README.md)
+
+[Products](../products/README.md)
+
+[Sharing](../sharing/README.md)
+
+[Stories](../stories/README.md)
 
 Search for:
 
-[![](../../../wp-content/uploads/2024/03/3D-Metup-Banner.jpg)](../../../2024/03/11/bondtech-3d-meetup-2024/index.html)
+[![](../../../wp-content/uploads/2024/03/3D-Metup-Banner.jpg)](../../../2024/03/11/bondtech-3d-meetup-2024/README.md)
 
 EVENTS
 
-##### [Bondtech @ 3D MEETUP 2024](../../../2024/03/11/bondtech-3d-meetup-2024/index.html)
+##### [Bondtech @ 3D MEETUP 2024](../../../2024/03/11/bondtech-3d-meetup-2024/README.md)
 
 March 11, 2024
 

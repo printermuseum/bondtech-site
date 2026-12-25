@@ -11,8 +11,8 @@
 
 EAN13: 7350011413003
 SKU: 15021
-Categories: [Spare Parts](../../../product-category/spare-parts/index.html), [Shaft Assembly](../../../product-category/spare-parts/bondtech-spare-parts/shaft-assembly/index.html)
-Brand: [Bondtech](../../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../../product-category/spare-parts/README.md), [Shaft Assembly](../../../product-category/spare-parts/bondtech-spare-parts/shaft-assembly/README.md)
+Brand: [Bondtech](../../../brand/bondtech/README.md)
 
 Spare Parts
 
@@ -39,7 +39,7 @@ Main Shaft Assembly quantity
 * [![BMG Extruder IDGA](../../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../../../product/bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](../../../product/bmg-extruder/index.html)
+  [Select options](../../../product/bmg-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![DualDirect Extruder for Raise3D N Series](../../../wp-content/uploads/2018/08/DualDirect_web.jpg) DualDirect Extruder for Raise3D N Series](../../../product/raise3d-dualdirect/index.html "DualDirect Extruder for Raise3D N Series")
   $200.00
@@ -320,7 +320,7 @@ Main Shaft Assembly quantity
 * [![BMG Extruder IDGA](../../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../../../product/bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](../../../product/bmg-extruder/index.html)
+  [Select options](../../../product/bmg-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Singledirect Extruder for Raise3D N Series](../../../wp-content/uploads/2018/08/SingleDirect_web-1.jpg) Singledirect Extruder for Raise3D N Series](../../../product/raise3d-singledirect/index.html "Singledirect Extruder for Raise3D N Series")
   ~~$110.00~~ Original price was: $110.00.$77.00Current price is: $77.00.

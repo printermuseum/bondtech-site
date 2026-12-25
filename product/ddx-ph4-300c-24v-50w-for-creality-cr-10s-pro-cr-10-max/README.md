@@ -13,9 +13,9 @@
 
 EAN13: 7350011411702
 SKU: 14277
-Category: [Uncategorized](../../product-category/uncategorized/index.html)
-Tags: [CR-10 Max](../../product-tag/cr-10-max/index.html), [CR-10S Pro](../../product-tag/cr-10s-pro/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [heater](../../product-tag/heater/index.html), [PH4](../../product-tag/ph4/index.html), [Phase 4](../../product-tag/phase-4/index.html), [Thermistor](../../product-tag/thermistor/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [Uncategorized](../../product-category/uncategorized/README.md)
+Tags: [CR-10 Max](../../product-tag/cr-10-max/README.md), [CR-10S Pro](../../product-tag/cr-10s-pro/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [heater](../../product-tag/heater/README.md), [PH4](../../product-tag/ph4/README.md), [Phase 4](../../product-tag/phase-4/README.md), [Thermistor](../../product-tag/thermistor/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # DDX PH4 300°C Thermistor 24V 50W Heater for Creality CR-10(S)Pro/Max
 

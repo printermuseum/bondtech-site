@@ -172,7 +172,7 @@ His successor will keep this tradition and work hard to deserve even more praise
 
 ![New BMG is the inspection bench](../../../wp-content/uploads/2019/09/BMGinspection-6632_W1600px.jpg)
 
-### The New [Bondtech Mini Geared](../../../en/product/bmg-extruder/index.html)
+### The New [Bondtech Mini Geared](../../../en/product/bmg-extruder/README.md)
 
 … only perfection cannot be improved so we took something excellent and made it even better. Although our **BMG™** extruder is the most popular choice amongst our customers, the continuous feedback we got from our community made us think of some small details we could improve upon.
 
@@ -184,23 +184,23 @@ And we did!
 
 The corrosion resistant material will stop the very low frequency of oxidation issues that happened to the steel gears.
 
-[Motor Gear as spare part](../../../en/product/motor-gear/index.html)
+[Motor Gear as spare part](../../../en/product/motor-gear/README.md)
 
-[![](../../../wp-content/uploads/2019/09/Brass-Motor-Gear-7005.jpg)](../../../en/product/motor-gear/index.html)
+[![](../../../wp-content/uploads/2019/09/Brass-Motor-Gear-7005.jpg)](../../../en/product/motor-gear/README.md)
 
 #### The POM Gear attached to the Main Shaft is now Black
 
 This is a pure aesthetical upgrade to mask out the dirt that shows too much on white.
 
-[Main Shaft Assembly as spare part](../../../en/product/motor-gear/index.html)
+[Main Shaft Assembly as spare part](../../../en/product/motor-gear/README.md)
 
-[![](../../../wp-content/uploads/2019/09/Main-Shaft-Assembly-7004.jpg)](../../../en/product/shaft-assembly/index.html)
+[![](../../../wp-content/uploads/2019/09/Main-Shaft-Assembly-7004.jpg)](../../../en/product/shaft-assembly/README.md)
 
 #### The Push-Fit is now threaded
 
 It can be removed and/or replaced to make it easier to solve clogs without ruining the **BMG™**‘s housing.
 
-[![](../../../wp-content/uploads/2019/09/Threaded-Push-fit-7002.jpg)](../../../en/product/metal-push-fit-connector/index.html)
+[![](../../../wp-content/uploads/2019/09/Threaded-Push-fit-7002.jpg)](../../../en/product/metal-push-fit-connector/README.md)
 
 This is now a 3rd Generation website: fresh style; better coding; faster page loading. Overall, more reliability, more performance, and easier to use.
 
@@ -214,7 +214,7 @@ PageSpeed wise we are now blasting above 90% for Desktop and around 60% on mobil
 
 In the months to come we will work on improving our contents and on enlarging our product offer, mainly in the spare parts area. This comes as a request from so many of our customers.
 
-Parallel to this developments, our support platform continues to grow at [https://support.bondtech.se/](../../../support/index.html) .
+Parallel to this developments, our support platform continues to grow at [https://support.bondtech.se/](../../../support/README.md) .
 
 **We appreciate all the Community support.**
 
@@ -222,7 +222,7 @@ To improve more and more we also count on our community to tip us on improvement
 
 Thank you.
 
-Bondtech is presenting today a new product that was eagerly awaited by the Prusa community for so long. The [Bondtech Upgrade Kit for Prusa i3 MK3S and MK2.5S Mosquito](../../../en/product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html) fit is finally here.
+Bondtech is presenting today a new product that was eagerly awaited by the Prusa community for so long. The [Bondtech Upgrade Kit for Prusa i3 MK3S and MK2.5S Mosquito](../../../en/product/prusa-i3-mk3s-mosquito-extruder-upgrade/README.md) fit is finally here.
 
 By re-imagining how a hotend is designed and structured from the ground up, Slice Engineering gave birth to a gem when they created the Mosquito. Seasoned 3D printer users know that with a Mosquito hotend they can access higher resolution and create their envisioned parts with engineering-grade plastics that would be hard to use with other solutions.
 
@@ -242,7 +242,7 @@ In return we express our satisfaction as well to see our products being used to 
 
 Check out their [website](https://www.cr-3d.de/) to know more.
 
-2 month have passed since we launched the [**DDS for CR-10S**](../../../en/product/direct-drive-upgrade-kit-creality3d-cr10s/index.html) and the interest in this Bondtech upgrade keeps on growing.
+2 month have passed since we launched the [**DDS for CR-10S**](../../../en/product/direct-drive-upgrade-kit-creality3d-cr10s/README.md) and the interest in this Bondtech upgrade keeps on growing.
 The price level is still on everyone’s mind although most people recognize the quality and value brought by our product largely exceeds its cost.a
 
 The **3D Free** YouTube channel, brought by Mouss, published recently an independent review of **Bondtech DDS for CR-10S** running on a **Creality3D CR-10 S5**. Although Muss is a French Author, the video has both French and English captions.
@@ -269,7 +269,7 @@ Share it with us. Let us know in the comments.
 The project is featuring in Architects3DP’s YouTube channel.
 To check out on Mateo’s project [**click here**](https://www.youtube.com/watch?v=8mhHOAQoTz0).
 
-Bondtech launches an [Extruder Body Rebuild Set](../../../en/product/body-rebuild-set-update-mk2-3-to-mk3s/index.html) to update MK2.5/3 Upgrade Kits, after several owners requested it.
+Bondtech launches an [Extruder Body Rebuild Set](../../../en/product/body-rebuild-set-update-mk2-3-to-mk3s/README.md) to update MK2.5/3 Upgrade Kits, after several owners requested it.
 This new product is aimed to update those kits up to the MK3S level.
 
 ### Prusa i3 MK3S
@@ -284,10 +284,10 @@ In response to this evolution, we updated the design of our previous model and l
 
 As always, Bondtech maintains the mission of securing and improving the value our customers derive from their 3D printers, and it is this focus on customer relationships and the quality of our products that ensures us, and will keep us ensuring, the position of market leader.
 
-* [1](../1/index.html)
+* [1](../1/README.md)
 * …
-* [3](../3/index.html)
-* [4](../4/index.html)
-* [5](../5/index.html)
+* [3](../3/README.md)
+* [4](../4/README.md)
+* [5](../5/README.md)
 * 6
-* [7](../7/index.html)
+* [7](../7/README.md)

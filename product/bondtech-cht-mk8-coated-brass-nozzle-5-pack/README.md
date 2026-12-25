@@ -23,9 +23,9 @@ ON SALE
 
 EAN13: 7350011414918
 SKU: 600-C-CHT-MK8-175-T
-Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Bondtech CHT](../../product-tag/bondtech-cht/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [CR-10](../../product-tag/cr-10/index.html), [CR-10 Pro](../../product-tag/cr-10-pro/index.html), [CR-10 Smart](../../product-tag/cr-10-smart/index.html), [CR-10S](../../product-tag/cr-10s/index.html), [Craftbot](../../product-tag/craftbot/index.html), [Creality](../../product-tag/creality/index.html), [Ender-2](../../product-tag/ender-2/index.html), [Ender-3 Pro](../../product-tag/ender-3-pro/index.html), [Ender-5](../../product-tag/ender-5/index.html), [M6x1x5x13](../../product-tag/m6x1x5x13/index.html), [MK8](../../product-tag/mk8/index.html), [Nickel](../../product-tag/nickel/index.html), [nozzle](../../product-tag/nozzle/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/README.md), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Bondtech CHT](../../product-tag/bondtech-cht/README.md), [brass](../../product-tag/brass/README.md), [coated](../../product-tag/coated/README.md), [CR-10](../../product-tag/cr-10/README.md), [CR-10 Pro](../../product-tag/cr-10-pro/README.md), [CR-10 Smart](../../product-tag/cr-10-smart/README.md), [CR-10S](../../product-tag/cr-10s/README.md), [Craftbot](../../product-tag/craftbot/README.md), [Creality](../../product-tag/creality/README.md), [Ender-2](../../product-tag/ender-2/README.md), [Ender-3 Pro](../../product-tag/ender-3-pro/README.md), [Ender-5](../../product-tag/ender-5/README.md), [M6x1x5x13](../../product-tag/m6x1x5x13/README.md), [MK8](../../product-tag/mk8/README.md), [Nickel](../../product-tag/nickel/README.md), [nozzle](../../product-tag/nozzle/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Nozzles
 
@@ -64,7 +64,7 @@ Bondtech CHT ® MK8 Coated Brass Nozzle 5 pack quantity
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -442,7 +442,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99

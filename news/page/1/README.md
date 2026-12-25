@@ -180,7 +180,7 @@ We remain committed to helping our US customers navigate this process as smoothl
 
 Multi-color, multi-material, and multi-nozzle applications found the smartest solution available, and we believe it will influence the whole filament 3D printing market from now on.
 
-[Visit the INDX info page](../../../indx-by-bondtech/index.html)
+[Visit the INDX info page](../../../indx-by-bondtech/README.md)
 
 Two weeks ago we revealed what [**DX**](../../../2025/04/04/what-dx-means-in-bondtech-indx/index.html "INDX by Bondtech") in **INDX** means. The Dynamic eXtruder is reactive, it self-adjusts to filament type, volumetric flow and other printing conditions. It sets the proper filament pre-tension on its own.
 
@@ -233,7 +233,7 @@ Basicaly the wheel re-invented. Not totaly new, but never used this way either. 
 It took us that much to get here, and the path is far from ending. The **INDX** is still in a state of flux. The geometries are not frozen. Much feedback is being received from our community of makers and creators.
 
 As a proof of concept, we believe the **INDX** earned its stripes already, but work continues.
-We also need your creativity and ingenuity to implement the **INDX** the best we can. Drop on us some (good : ) ideas [here](../../../contact/index.html#tab_other-messages-or-requests).
+We also need your creativity and ingenuity to implement the **INDX** the best we can. Drop on us some (good : ) ideas [here](../../../contact/README.md#tab_other-messages-or-requests).
 
 Also visit our [**INDX**](../../../indx-by-bondtech/index.html "All about the Bondtech INDX") page and talk to us about multi-material printing.
 Join our [**Discord**](https://discord.gg/YX78J235JD "Join the Bondtech Discord server") or our [**Facebook group**](https://www.facebook.com/groups/bondtech "Join the Bondtech Facebook group").

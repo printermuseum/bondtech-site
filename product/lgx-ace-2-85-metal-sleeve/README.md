@@ -9,8 +9,8 @@
 
 EAN13: 7350011417964
 SKU: 11069
-Categories: [Spare Parts](../../product-category/spare-parts/index.html), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/spare-parts/README.md), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Spare Parts
 

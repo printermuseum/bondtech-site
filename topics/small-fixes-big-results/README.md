@@ -3,7 +3,7 @@
 
 # Small Fixes, Big Results - Bondtech
 
-##### [Surprising Improvement From Simple Maintenance Task](../../2019/08/07/surprising-improvement-from-simple-maintenance-task/index.html)
+##### [Surprising Improvement From Simple Maintenance Task](../../2019/08/07/surprising-improvement-from-simple-maintenance-task/README.md)
 
 August 7, 2019
 

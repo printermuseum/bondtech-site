@@ -3,18 +3,18 @@
 
 # Creality CR-10S Pro - Step By Step Guides
 
-* [Back To Bondtech Shop](../../../shop/index.html)
+* [Back To Bondtech Shop](../../../shop/README.md)
 * **|**
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
-* [Become a Partner](../../../home/become-a-reseller-or-oem/index.html)
-* [Firmware & More](../../../resources/software-and-other-resources/index.html)
+* [Become a Partner](../../../home/become-a-reseller-or-oem/README.md)
+* [Firmware & More](../../../resources/software-and-other-resources/README.md)
 
 [Creality CR-10S Pro](#main)
 
-* [Bondtech Main](../../index/index.html)
-* [Creality3D](../Creality3D/index.html)
+* [Bondtech Main](../../index/README.md)
+* [Creality3D](../Creality3D/README.md)
 
 ![](../../pictures/wUqXVYbys1b5ejsR.jpg)
 
@@ -28,35 +28,35 @@ Sub Category of Bondtech's Upgrade Kits for Creality3D limited to kits that are 
 
 [![21. Creality 3D CR-10S Pro - Installation](../../pictures/sHKAsNpRNHVf1wYD.jpg)
 
-21. Creality 3D CR-10S Pro - Installation](../../Guide/21.%20Creality%203D%20CR-10S%20Pro%20-%20Installation/45/index.html)
+21. Creality 3D CR-10S Pro - Installation](../../Guide/21.%20Creality%203D%20CR-10S%20Pro%20-%20Installation/45/README.md)
 
 [![22. Creality 3D CR-10S Pro - Stepper Current Adjustment](../../pictures/5fVTfWZVdOCYdAKJ.jpg)
 
-22. Creality 3D CR-10S Pro - Stepper Current Adjustment](../../Guide/22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/index.html)
+22. Creality 3D CR-10S Pro - Stepper Current Adjustment](../../Guide/22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/README.md)
 
 [![23. Creality 3D CR-10S Pro - Firmware](../../pictures/kRuHOGnMDZVIypON.jpg)
 
-23. Creality 3D CR-10S Pro - Firmware](../../Guide/23.%20Creality%203D%20CR-10S%20Pro%20-%20Firmware/48/index.html)
+23. Creality 3D CR-10S Pro - Firmware](../../Guide/23.%20Creality%203D%20CR-10S%20Pro%20-%20Firmware/48/README.md)
 
 ###### Products
 
 * [Products](https://www.bondtech.se/en/products/)
 * [Upgrade Kits](https://www.bondtech.se/en/product-category/upgrade-kits/)
-* [Extruders](../../../en/product-category/extruders/index.html)
+* [Extruders](../../../en/product-category/extruders/README.md)
 * [Accessories](https://www.bondtech.se/en/product-category/accessories/)
 * [Spare parts](https://www.bondtech.se/en/product-category/spare-parts/)
 
 ###### Bondtech
 
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
 * [Become a Reseller or OEM Partner](https://www.bondtech.se/en/become-a-reseller-or-oem/)
-* [Customer Service](../../../en/customer-service/index.html)
+* [Customer Service](../../../en/customer-service/README.md)
 
 ###### Customer Service
 
-* [FAQ](../../../customer-service/faq/index.html)
+* [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
 * [Support](https://www.bondtech.se/en/customer-service/support/)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)

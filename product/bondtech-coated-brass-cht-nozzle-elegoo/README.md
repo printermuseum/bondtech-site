@@ -23,9 +23,9 @@
 
 EAN13: 7350011417544
 SKU: NOZ01CHT417
-Categories: [Neptune 4](../../product-category/upgrade-kits/elegoo/neptune-4/index.html), [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Bondtech CHT](../../product-tag/bondtech-cht/index.html), [coated](../../product-tag/coated/index.html), [Elegoo](../../product-tag/elegoo/index.html), [Neptune 4 Max](../../product-tag/neptune-4-max/index.html), [Neptune 4 Plus](../../product-tag/neptune-4-plus/index.html), [Nickel](../../product-tag/nickel/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Neptune 4](../../product-category/upgrade-kits/elegoo/neptune-4/README.md), [Nozzles](../../product-category/nozzles/README.md), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/README.md), [Bondtech CHT](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/README.md), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Bondtech CHT](../../product-tag/bondtech-cht/README.md), [coated](../../product-tag/coated/README.md), [Elegoo](../../product-tag/elegoo/README.md), [Neptune 4 Max](../../product-tag/neptune-4-max/README.md), [Neptune 4 Plus](../../product-tag/neptune-4-plus/README.md), [Nickel](../../product-tag/nickel/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Nozzles
 
@@ -61,7 +61,7 @@ Bondtech Coated Brass CHT Nozzle Elegoo quantity
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Filament Drying Desiccant 2-pack](../../wp-content/uploads/2024/09/20240410-desiccant_packaging-single-SAMPLE_1-scaled.jpg) Filament Drying Desiccant 2-pack](../filament-drying-desiccant-2-pack/index.html "Filament Drying Desiccant 2-pack")
   ~~$19.99~~ Original price was: $19.99.$12.80Current price is: $12.80.
@@ -395,7 +395,7 @@ These Bondtech Coated Brass CHT Nozzles fit the following Elegoo 3D printer mode
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

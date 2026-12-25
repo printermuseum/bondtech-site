@@ -13,9 +13,9 @@
 
 EAN13: 7350011414734
 SKU: 15149
-Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html)
-Tags: [assembly](../../product-tag/assembly/index.html), [drive gear](../../product-tag/drive-gear/index.html), [HextrudORT](../../product-tag/hextrudort/index.html), [integrated](../../product-tag/integrated/index.html), [replacement part](../../product-tag/replacement-part/index.html), [ReversORT](../../product-tag/reversort/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/README.md)
+Tags: [assembly](../../product-tag/assembly/README.md), [drive gear](../../product-tag/drive-gear/README.md), [HextrudORT](../../product-tag/hextrudort/README.md), [integrated](../../product-tag/integrated/README.md), [replacement part](../../product-tag/replacement-part/README.md), [ReversORT](../../product-tag/reversort/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

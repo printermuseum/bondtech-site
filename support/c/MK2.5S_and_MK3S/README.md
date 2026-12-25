@@ -3,18 +3,18 @@
 
 # MK2.5S and MK3S - Step By Step Guides
 
-* [Back To Bondtech Shop](../../../shop/index.html)
+* [Back To Bondtech Shop](../../../shop/README.md)
 * **|**
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
-* [Become a Partner](../../../home/become-a-reseller-or-oem/index.html)
-* [Firmware & More](../../../resources/software-and-other-resources/index.html)
+* [Become a Partner](../../../home/become-a-reseller-or-oem/README.md)
+* [Firmware & More](../../../resources/software-and-other-resources/README.md)
 
 [MK2.5S and MK3S](#main)
 
-* [Bondtech Main](../../index/index.html)
-* [Prusa](../Prusa/index.html)
+* [Bondtech Main](../../index/README.md)
+* [Prusa](../Prusa/README.md)
 
 ![](../../pictures/CRFGEPyctq6jeX5T.jpg)
 
@@ -28,39 +28,39 @@ Step by Step Installation Guides for Bondtech units to upgrade Prusa MK2.5S and 
 
 [![00. Bondtech Prusa i3 - Firmware Update](../../pictures/Kn1CCUeeReSMyoMH.jpg)
 
-00. Bondtech Prusa i3 - Firmware Update](../../Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html)
+00. Bondtech Prusa i3 - Firmware Update](../../Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/README.md)
 
 [![01 - Prusa i3 MK3S Upgrade Kit - Unboxing](../../pictures/jHeQpTPTG6jFFpEu.jpg)
 
-01 - Prusa i3 MK3S Upgrade Kit - Unboxing](../../Guide/01.%20Prusa%20i3%20MK3S%20Upgrade%20Kit%20-%20Unboxing/41/index.html)
+01 - Prusa i3 MK3S Upgrade Kit - Unboxing](../../Guide/01.%20Prusa%20i3%20MK3S%20Upgrade%20Kit%20-%20Unboxing/41/README.md)
 
 [![02. Prusa i3 MK2.5S / MK3S Upgrade Kit - Strip Reusable Parts](../../pictures/xUCFjNLG4MdF2WWS.jpg)
 
-02. Prusa i3 MK2.5S / MK3S Upgrade Kit - Strip Reusable Parts](../../Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/index.html)
+02. Prusa i3 MK2.5S / MK3S Upgrade Kit - Strip Reusable Parts](../../Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/README.md)
 
 [![03. Prusa i3 MK2.5S / MK3S Upgrade Kit - Installation](../../pictures/BwWRiWkj1bVQDfon.jpg)
 
-03. Prusa i3 MK2.5S / MK3S Upgrade Kit - Installation](../../Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43/index.html)
+03. Prusa i3 MK2.5S / MK3S Upgrade Kit - Installation](../../Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43/README.md)
 
 ###### Products
 
 * [Products](https://www.bondtech.se/en/products/)
 * [Upgrade Kits](https://www.bondtech.se/en/product-category/upgrade-kits/)
-* [Extruders](../../../en/product-category/extruders/index.html)
+* [Extruders](../../../en/product-category/extruders/README.md)
 * [Accessories](https://www.bondtech.se/en/product-category/accessories/)
 * [Spare parts](https://www.bondtech.se/en/product-category/spare-parts/)
 
 ###### Bondtech
 
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
 * [Become a Reseller or OEM Partner](https://www.bondtech.se/en/become-a-reseller-or-oem/)
-* [Customer Service](../../../en/customer-service/index.html)
+* [Customer Service](../../../en/customer-service/README.md)
 
 ###### Customer Service
 
-* [FAQ](../../../customer-service/faq/index.html)
+* [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
 * [Support](https://www.bondtech.se/en/customer-service/support/)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)

@@ -17,9 +17,9 @@
 
 EAN13: 7350011415830
 SKU: 15304
-Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [carriage](../../product-tag/carriage/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [linear motion](../../product-tag/linear-motion/index.html), [MGN9C](../../product-tag/mgn9c/index.html), [MGN9H](../../product-tag/mgn9h/index.html), [mount](../../product-tag/mount/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [carriage](../../product-tag/carriage/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [linear motion](../../product-tag/linear-motion/README.md), [MGN9C](../../product-tag/mgn9c/README.md), [MGN9H](../../product-tag/mgn9h/README.md), [mount](../../product-tag/mount/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

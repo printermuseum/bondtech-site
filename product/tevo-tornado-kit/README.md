@@ -11,8 +11,8 @@ ON SALE
 
 EAN13: 7350011412396
 SKU: EXT-KIT-48-1
-Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Tevo](../../product-category/upgrade-kits/tevo/index.html), [Tornado](../../product-category/upgrade-kits/tevo/tornado/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Legacy Store](../../product-category/on-sale/legacy-store/README.md), [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Tevo](../../product-category/upgrade-kits/tevo/README.md), [Tornado](../../product-category/upgrade-kits/tevo/tornado/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -336,7 +336,7 @@ This extruder upgrade kit for the Tevo Tornado, Creality CR10, Ender, and other 
 
 ---
 
-## [– Installation Guide –](../../support/c/Tevo/index.html)
+## [– Installation Guide –](../../support/c/Tevo/README.md)
 
 ---
 

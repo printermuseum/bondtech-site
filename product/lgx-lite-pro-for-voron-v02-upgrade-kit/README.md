@@ -17,9 +17,9 @@
 
 EAN13: 7350011411948
 SKU: UPG01VRN41194
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX Lite](../../product-category/upgrade-kits/lgx-lite/index.html), [LGX Lite for Voron](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/index.html), [Voron V0.2](../../product-category/upgrade-kits/voron/voron-v0-2/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [LGX Lite PRO](../../product-tag/lgx-lite-pro/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [V0.2](../../product-tag/v0-2/index.html), [Voron](../../product-tag/voron/index.html), [Voron V0.2](../../product-tag/voron-v0-2/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Based on LGX Lite](../../product-category/upgrade-kits/lgx-lite/README.md), [LGX Lite for Voron](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-voron/README.md), [Voron V0.2](../../product-category/upgrade-kits/voron/voron-v0-2/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [LGX Lite PRO](../../product-tag/lgx-lite-pro/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md), [V0.2](../../product-tag/v0-2/README.md), [Voron](../../product-tag/voron/README.md), [Voron V0.2](../../product-tag/voron-v0-2/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -47,12 +47,12 @@ LGX Lite PRO for Voron V0.2 Upgrade Kit quantity
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Lite for Voron V0.2 Mosquito Hotend Adapter](../../wp-content/uploads/2024/02/Bondtech_ACC01ADP41116_LGX-Lite-for-Voron-V02-Mosquito-Hotend-Adapter_3624-HDR_3750x2500-scaled.jpg) LGX Lite for Voron V0.2 Mosquito Hotend Adapter](../lgx-lite-for-voron-v0-2-mosquito-hotend-adapter/index.html "LGX Lite for Voron V0.2 Mosquito Hotend Adapter")
   $13.90
@@ -414,7 +414,7 @@ Coming soon…
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
@@ -423,7 +423,7 @@ Coming soon…
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

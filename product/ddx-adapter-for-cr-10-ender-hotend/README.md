@@ -13,9 +13,9 @@ ON SALE
 
 EAN13: 7350011411481
 SKU: 10079-33
-Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
-Tags: [AllMetal](../../product-tag/allmetal/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [DDX Adapter](../../product-tag/ddx-adapter/index.html), [hotend](../../product-tag/hotend/index.html), [MicroSwiss](../../product-tag/microswiss/index.html), [SLS](../../product-tag/sls/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md), [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/README.md)
+Tags: [AllMetal](../../product-tag/allmetal/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [DDX Adapter](../../product-tag/ddx-adapter/README.md), [hotend](../../product-tag/hotend/README.md), [MicroSwiss](../../product-tag/microswiss/README.md), [SLS](../../product-tag/sls/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

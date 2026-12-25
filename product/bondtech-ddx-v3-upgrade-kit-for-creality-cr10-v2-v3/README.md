@@ -19,9 +19,9 @@
 
 EAN13: 7350011414147
 SKU: EXT-KIT-77-03-V3
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [DDX Phase 1](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/index.html), [CR-10 V2](../../product-category/upgrade-kits/creality3d/cr10-v2/index.html), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/index.html)
-Tags: [CR-10 v2](../../product-tag/cr-10-v2/index.html), [CR-10 v3](../../product-tag/cr-10-v3/index.html), [Creality](../../product-tag/creality/index.html), [DDX v3](../../product-tag/ddx-v3/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [extruder upgrade](../../product-tag/extruder-upgrade/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [DDX Phase 1](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-1/README.md), [CR-10 V2](../../product-category/upgrade-kits/creality3d/cr10-v2/README.md), [DDX Series](../../product-category/extruders/bmg-series/ddx-type/README.md)
+Tags: [CR-10 v2](../../product-tag/cr-10-v2/README.md), [CR-10 v3](../../product-tag/cr-10-v3/README.md), [Creality](../../product-tag/creality/README.md), [DDX v3](../../product-tag/ddx-v3/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [extruder upgrade](../../product-tag/extruder-upgrade/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -57,14 +57,14 @@ Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA quantity
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![DDX PH3 Mosquito Magnum Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-MosquitoMagnum-3763-W-2250x1500-1-scaled.jpg) DDX PH3 Mosquito Magnum Upgrade](../ddx-ph3-mosquito-magnum-upgrade/index.html "DDX PH3 Mosquito Magnum Upgrade")
   $179.99
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
   $9.00
@@ -337,8 +337,8 @@ Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA quantity
 
 ### Product Includes:
 
-> * [Bondtech DDX v3 For Creality](../bondtech-ddx-v3-for-creality/index.html)
-> * [DDX V3 Adapter Set for CR-10 V2 or V3](../ddx-v3-adapter-set-for-cr-10-v2-v3/index.html)
+> * [Bondtech DDX v3 For Creality](../bondtech-ddx-v3-for-creality/README.md)
+> * [DDX V3 Adapter Set for CR-10 V2 or V3](../ddx-v3-adapter-set-for-cr-10-v2-v3/README.md)
 
 ### The DDX v3 is much easier to install
 
@@ -354,7 +354,7 @@ The DDX was designed to allow space for the bed probe to be attached to the x-ca
 
 #### **Bondtech DDX Direct Drive eXtruder**
 
-This Direct Drive eXtruder from Bondtech is a high performance, high reliability 1,75mm Dual Drive extruder for Creality 3D printers, based on our very popular BMG. Bondtech’s unique Dual-Drive technology combined with either the factory hotend or for even better performance the industry leading hotends [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/index.html) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/index.html) from Slice Engineering, gives you a direct drive extruder with trouble free material feeding and enables the use of a wider range of materials. The housing parts are printed with PA12 (polyamide) for maximum strength and precision using industrial grade SLS technology.
+This Direct Drive eXtruder from Bondtech is a high performance, high reliability 1,75mm Dual Drive extruder for Creality 3D printers, based on our very popular BMG. Bondtech’s unique Dual-Drive technology combined with either the factory hotend or for even better performance the industry leading hotends [Copperhead™](../../en/product-category/hotends/slice-engineering-hotends/copperhead/README.md) or [Mosquito™](../../en/product-category/hotends/slice-engineering-hotends/mosquito/README.md) from Slice Engineering, gives you a direct drive extruder with trouble free material feeding and enables the use of a wider range of materials. The housing parts are printed with PA12 (polyamide) for maximum strength and precision using industrial grade SLS technology.
 
 #### **Make your 3D printer even better**
 
@@ -509,7 +509,7 @@ To find the stepper motor Technical Data Sheet [click here](../nema17-pancake-st
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![DDX PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1-scaled.jpg) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
   $109.99
@@ -520,7 +520,7 @@ To find the stepper motor Technical Data Sheet [click here](../nema17-pancake-st
 * [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

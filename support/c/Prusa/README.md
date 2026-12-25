@@ -3,17 +3,17 @@
 
 # Bondtech > Prusa - Step By Step Guides
 
-* [Back To Bondtech Shop](../../../shop/index.html)
+* [Back To Bondtech Shop](../../../shop/README.md)
 * **|**
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
-* [Become a Partner](../../../home/become-a-reseller-or-oem/index.html)
-* [Firmware & More](../../../resources/software-and-other-resources/index.html)
+* [Become a Partner](../../../home/become-a-reseller-or-oem/README.md)
+* [Firmware & More](../../../resources/software-and-other-resources/README.md)
 
 [Bondtech > Prusa](#main)
 
-* [Bondtech Main](../../index/index.html)
+* [Bondtech Main](../../index/README.md)
 
 ![](../../pictures/LCKVblhDbgeWK1RA.jpg)
 
@@ -27,43 +27,43 @@ List of the Setup Guides available to help users of our upgrade kits for Prusa R
 
 [![MK2 and MK2S](../../pictures/slU52IJQJI1mWmj1.jpg)
 
-##### MK2 and MK2S](../MK2_and_MK2S/index.html)
+##### MK2 and MK2S](../MK2_and_MK2S/README.md)
 
 [![MK2.5 and MK3](../../pictures/JU1N4LjMwUVUSLkY.jpg)
 
-##### MK2.5 and MK3](../MK2.5_and_MK3/index.html)
+##### MK2.5 and MK3](../MK2.5_and_MK3/README.md)
 
 [![MK2.5S and MK3S](../../pictures/CRFGEPyctq6jeX5T.jpg)
 
-##### MK2.5S and MK3S](../MK2.5S_and_MK3S/index.html)
+##### MK2.5S and MK3S](../MK2.5S_and_MK3S/README.md)
 
 [![MK2.5S and MK3S Mosquito](../../pictures/nlImhFhLYKn1LWNc.jpg)
 
-##### MK2.5S and MK3S Mosquito](../MK2.5S_and_MK3S_Mosquito/index.html)
+##### MK2.5S and MK3S Mosquito](../MK2.5S_and_MK3S_Mosquito/README.md)
 
 [![Prusa Mini](../../pictures/INiXfBA2yFKW52F1.jpg)
 
-##### Prusa Mini](../Prusa_Mini/index.html)
+##### Prusa Mini](../Prusa_Mini/README.md)
 
 ###### Products
 
 * [Products](https://www.bondtech.se/en/products/)
 * [Upgrade Kits](https://www.bondtech.se/en/product-category/upgrade-kits/)
-* [Extruders](../../../en/product-category/extruders/index.html)
+* [Extruders](../../../en/product-category/extruders/README.md)
 * [Accessories](https://www.bondtech.se/en/product-category/accessories/)
 * [Spare parts](https://www.bondtech.se/en/product-category/spare-parts/)
 
 ###### Bondtech
 
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
 * [Become a Reseller or OEM Partner](https://www.bondtech.se/en/become-a-reseller-or-oem/)
-* [Customer Service](../../../en/customer-service/index.html)
+* [Customer Service](../../../en/customer-service/README.md)
 
 ###### Customer Service
 
-* [FAQ](../../../customer-service/faq/index.html)
+* [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
 * [Support](https://www.bondtech.se/en/customer-service/support/)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)

@@ -17,9 +17,9 @@
 
 EAN13: 7350011414581
 SKU: 15064
-Category: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/index.html)
-Tags: [CR-10 v2](../../product-tag/cr-10-v2/index.html), [Creality](../../product-tag/creality/index.html), [FDM](../../product-tag/fdm/index.html), [Filament Sensor](../../product-tag/filament-sensor/index.html), [mount](../../product-tag/mount/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [DDX Elements](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-elements/README.md)
+Tags: [CR-10 v2](../../product-tag/cr-10-v2/README.md), [Creality](../../product-tag/creality/README.md), [FDM](../../product-tag/fdm/README.md), [Filament Sensor](../../product-tag/filament-sensor/README.md), [mount](../../product-tag/mount/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -45,7 +45,7 @@ FDM Sensor Spacer for Creality CR-10 V2 quantity
 * [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-extruder/index.html)
+  [Select options](../bmg-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Product Pic](../../wp-content/uploads/2018/08/MotorGear-6733-1200x800.jpg) Motor Gear](../motor-gear/index.html "Motor Gear")
   $6.50
@@ -341,7 +341,7 @@ This 3D printed part is printed using FDM/FFF technology with Black HT-PLA.
 * [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-extruder/index.html)
+  [Select options](../bmg-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Product Pic](../../wp-content/uploads/2018/08/MotorGear-6733-1200x800.jpg) Motor Gear](../motor-gear/index.html "Motor Gear")
   $6.50

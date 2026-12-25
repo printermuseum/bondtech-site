@@ -27,7 +27,7 @@ Flags
 
 0
 
-* [MK2.5 and MK3](../../../c/MK2.5_and_MK3/index.html)
+* [MK2.5 and MK3](../../../c/MK2.5_and_MK3/README.md)
 
 ## Introduction
 
@@ -49,16 +49,16 @@ You can find it on Thingiverse: [Sensor Add-On](https://www.thingiverse.com/thin
 
 ### Tools
 
-* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/index.html)
+* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/README.md)
 
-  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
-  [View](../../../Item/M2.5_Hex_Key/index.html)
-* [![](https://support.bondtech.se/igi/bondtech/CFOghH6KLeeuQ4eh.mini)](../../../Item/M1.5_Hex_Key/index.html)
+  [View](../../../Item/M2.5_Hex_Key/README.md)
+* [![](https://support.bondtech.se/igi/bondtech/CFOghH6KLeeuQ4eh.mini)](../../../Item/M1.5_Hex_Key/README.md)
 
-  [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
+  [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
 
-  [View](../../../Item/M1.5_Hex_Key/index.html)
+  [View](../../../Item/M1.5_Hex_Key/README.md)
 
 ### Parts
 

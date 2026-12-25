@@ -25,9 +25,9 @@
 
 EAN13:
 SKU: EXT-BMGX2
-Categories: [Extruders](../../../product-category/extruders/index.html), [BMG Series](../../../product-category/extruders/bmg-series/index.html)
-Tags: [BMG](../../../product-tag/bmg/index.html), [Dual Extrusion](../../../product-tag/dual-extrusion/index.html), [E3D Chimera](../../../product-tag/e3d-chimera/index.html), [E3D Cyclops](../../../product-tag/e3d-cyclops/index.html)
-Brand: [Bondtech](../../../brand/bondtech/index.html)
+Categories: [Extruders](../../../product-category/extruders/README.md), [BMG Series](../../../product-category/extruders/bmg-series/README.md)
+Tags: [BMG](../../../product-tag/bmg/README.md), [Dual Extrusion](../../../product-tag/dual-extrusion/README.md), [E3D Chimera](../../../product-tag/e3d-chimera/README.md), [E3D Cyclops](../../../product-tag/e3d-cyclops/README.md)
+Brand: [Bondtech](../../../brand/bondtech/README.md)
 
 Extruders
 
@@ -79,7 +79,7 @@ BMG-X2 Dual Extruder IDGA quantity
 * [![Bondtech HeatLink 300°C Thermistor](../../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../../../product/bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
-  [Read more](../../../product/bondtech-heatlink-300c-thermistor/index.html)
+  [Read more](../../../product/bondtech-heatlink-300c-thermistor/README.md)
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
 
@@ -456,7 +456,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 * [![Bondtech HeatLink 300°C Thermistor](../../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../../../product/bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
-  [Read more](../../../product/bondtech-heatlink-300c-thermistor/index.html)
+  [Read more](../../../product/bondtech-heatlink-300c-thermistor/README.md)
 * [![Bondtech HeatLink 24v 50W Heater](../../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px-scaled.jpg) Bondtech HeatLink 24v 50W Heater](../../../product/bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
   From: $12.90
 * [![Bondtech HeatLink 12v 50W Heater](../../../wp-content/uploads/2021/07/BondtechHeater-50w12v-6182-2500px-scaled.jpg) Bondtech HeatLink 12v 50W Heater](../../../product/bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")

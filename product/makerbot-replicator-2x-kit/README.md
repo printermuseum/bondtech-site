@@ -13,8 +13,8 @@ ON SALE
 
 EAN13: 7350011410507
 SKU: EXT-MKB-1
-Categories: [Makerbot](../../product-category/upgrade-kits/makerbot/index.html), [Replicator 2X](../../product-category/upgrade-kits/makerbot/replicator-2x/index.html), [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Makerbot](../../product-category/upgrade-kits/makerbot/README.md), [Replicator 2X](../../product-category/upgrade-kits/makerbot/replicator-2x/README.md), [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Upgrade Kits](../../product-category/on-sale/legacy-store/upgrade-kits-legacy-store/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -330,7 +330,7 @@ It is possible to adjust the nozzle height without removing the motors by loosen
 
 ---
 
-## [– Installation guide –](../../support/c/Makerbot/index.html)
+## [– Installation guide –](../../support/c/Makerbot/README.md)
 
 ---
 

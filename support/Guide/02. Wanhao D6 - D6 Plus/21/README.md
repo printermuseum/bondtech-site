@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Bondtech > Wanhao](../../../c/Wanhao/index.html)
+* [Bondtech > Wanhao](../../../c/Wanhao/README.md)
 
 ## Introduction
 
@@ -60,27 +60,27 @@ After the Factory Reset, **don’t forget to level your build plate.**
 
 ### Tools
 
-* [![](../../../pictures/EMNCdiNX2VKHMtCH.jpg)](../../../Item/M2.0_Hex_Key/index.html)
+* [![](../../../pictures/EMNCdiNX2VKHMtCH.jpg)](../../../Item/M2.0_Hex_Key/README.md)
 
-  [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
+  [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
 
-  [View](../../../Item/M2.0_Hex_Key/index.html)
-* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/index.html)
+  [View](../../../Item/M2.0_Hex_Key/README.md)
+* [![](../../../pictures/SSkNDAkrxqjFosPp.jpg)](../../../Item/M2.5_Hex_Key/README.md)
 
-  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
+  [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 
-  [View](../../../Item/M2.5_Hex_Key/index.html)
+  [View](../../../Item/M2.5_Hex_Key/README.md)
 
 ### Parts
 
-* [End Stop Guide](../../../Item/End_stop_guide/index.html)
+* [End Stop Guide](../../../Item/End_stop_guide/README.md)
 
   https://www.bondtech.se/wp-content/uploads/2018/09/Bondtech-Wanhao-D6-Endstop-Y-axis.pdf
 
-  [View](../../../Item/End_stop_guide/index.html)
-* [Wanhao D6 Firmware](../../../Item/Wanhao_D6_Firmware/index.html)
+  [View](../../../Item/End_stop_guide/README.md)
+* [Wanhao D6 Firmware](../../../Item/Wanhao_D6_Firmware/README.md)
 
-  [View](../../../Item/Wanhao_D6_Firmware/index.html)
+  [View](../../../Item/Wanhao_D6_Firmware/README.md)
 
 - ## [**Step 1** Turn Printer Off](#s107)
 
@@ -159,7 +159,7 @@ After the Factory Reset, **don’t forget to level your build plate.**
 
   ![](../../../pictures/ZvUX31dKSqBHLDCQ.jpg)
 
-  * **THIS STEP IS NOT REQUIRED IF YOU ARE PLANNING TO UPDATE YOUR FIRMWARE WITH OUR [CUSTOM VERSION](../../../../en/knowledge-base/firmware-updates-for-wanhao/index.html).**
+  * **THIS STEP IS NOT REQUIRED IF YOU ARE PLANNING TO UPDATE YOUR FIRMWARE WITH OUR [CUSTOM VERSION](../../../../en/knowledge-base/firmware-updates-for-wanhao/README.md).**
   * Because we are using a geared extruder we need to change the position of the motor cable wires, otherwise the motor will rotate the wrong way.
   * Use a sharp tool to press down the small locktab in the crimping contact to remove the 2 left most wires.
 - ## [**Step 11** New Mouting Bracket](#s122)
@@ -219,7 +219,7 @@ After the Factory Reset, **don’t forget to level your build plate.**
 
   * Congratulation! You are done with the installation.
   * To work with our extruder upgrade **you need to perform some updates on your firmware**.
-  * [Click here](../../../../en/knowledge-base/firmware-updates-for-wanhao/index.html) **to** visit the page where you can **download our custom firmware**.
+  * [Click here](../../../../en/knowledge-base/firmware-updates-for-wanhao/README.md) **to** visit the page where you can **download our custom firmware**.
   * After installing the new firmware **perform a "Restore to factory defaults"** from the LCD panel to make sure the new values are used.
   * After the Factory Reset, don’t forget to **level your build plate**.
 

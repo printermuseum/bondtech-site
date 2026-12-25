@@ -3,17 +3,17 @@
 
 # Bondtech Extruders - Step By Step Guides
 
-* [Back To Bondtech Shop](../../../shop/index.html)
+* [Back To Bondtech Shop](../../../shop/README.md)
 * **|**
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
-* [Become a Partner](../../../home/become-a-reseller-or-oem/index.html)
-* [Firmware & More](../../../resources/software-and-other-resources/index.html)
+* [Become a Partner](../../../home/become-a-reseller-or-oem/README.md)
+* [Firmware & More](../../../resources/software-and-other-resources/README.md)
 
 [Bondtech Extruders](#main)
 
-* [Bondtech Main](../../index/index.html)
+* [Bondtech Main](../../index/README.md)
 
 ![](../../pictures/kEYcVmidA2eNrhA1.jpg)
 
@@ -27,31 +27,31 @@ List of the Setup Guides available to help users of our Bondtech Extruders
 
 [![BMG - How To Attach a V6 Hotend](../../pictures/F4p2oxsBVaVWpUwH.jpg)
 
-BMG - How To Attach a V6 Hotend](../../Guide/BMG%20-%20How%20To%20Attach%20a%20V6%20Hotend/61/index.html)
+BMG - How To Attach a V6 Hotend](../../Guide/BMG%20-%20How%20To%20Attach%20a%20V6%20Hotend/61/README.md)
 
 [![BMG-M - How To Attach a Mosquito Hotend](../../pictures/sFJkYq4PNLhSDSfH.jpg)
 
-BMG-M - How To Attach a Mosquito Hotend](../../Guide/BMG-M%20-%20How%20To%20Attach%20a%20Mosquito%20Hotend/62/index.html)
+BMG-M - How To Attach a Mosquito Hotend](../../Guide/BMG-M%20-%20How%20To%20Attach%20a%20Mosquito%20Hotend/62/README.md)
 
 ###### Products
 
 * [Products](https://www.bondtech.se/en/products/)
 * [Upgrade Kits](https://www.bondtech.se/en/product-category/upgrade-kits/)
-* [Extruders](../../../en/product-category/extruders/index.html)
+* [Extruders](../../../en/product-category/extruders/README.md)
 * [Accessories](https://www.bondtech.se/en/product-category/accessories/)
 * [Spare parts](https://www.bondtech.se/en/product-category/spare-parts/)
 
 ###### Bondtech
 
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
 * [Become a Reseller or OEM Partner](https://www.bondtech.se/en/become-a-reseller-or-oem/)
-* [Customer Service](../../../en/customer-service/index.html)
+* [Customer Service](../../../en/customer-service/README.md)
 
 ###### Customer Service
 
-* [FAQ](../../../customer-service/faq/index.html)
+* [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
 * [Support](https://www.bondtech.se/en/customer-service/support/)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)

@@ -25,8 +25,8 @@ Bondtech · Sweden
 
 Bondtech started in 2014 with one idea: Dual Drive, two gears that grip the filament to avoid slipping and grinding. That idea grew into extruders and upgrade kits, then CHT nozzles for faster melting, and now INDX, a tool changer that builds on both. Fit them to the printer you already own.
 
-[Shop all products](shop/index.html)
-[Find a reseller](shop/where-to-buy/index.html)
+[Shop all products](shop/README.md)
+[Find a reseller](shop/where-to-buy/README.md)
 
 ![INDX](wp-content/uploads/2025/11/INDX_ToolChanger_v17_Header_Logo.jpg)
 
@@ -36,8 +36,8 @@ Your Printer. Your Rules.
 
 Bondtech INDX for the Prusa CORE One+, or the INDX Development Kit for the printer you build.
 
-[See how it works](home/tech/induction-dynamic-extruder-automatic-tool-changer/index.html)
-[Get INDX](indx-by-bondtech/index.html)
+[See how it works](home/tech/induction-dynamic-extruder-automatic-tool-changer/README.md)
+[Get INDX](indx-by-bondtech/README.md)
 
 Start here
 
@@ -47,22 +47,22 @@ Start here
 
 ### Upgrade my printer
 
-Kits for Prusa, Creality, Voron, Bambu Lab and more](product-category/upgrade-kits/index.html)
+Kits for Prusa, Creality, Voron, Bambu Lab and more](product-category/upgrade-kits/README.md)
 [Builders
 
 ### Add tool changing
 
-INDX for the Prusa CORE One+ or your own build](indx-by-bondtech/index.html)
+INDX for the Prusa CORE One+ or your own build](indx-by-bondtech/README.md)
 [OEMs and resellers
 
 ### Partner with Bondtech
 
-Build Bondtech into your printer, or sell our products](home/become-a-reseller-or-oem/index.html)
+Build Bondtech into your printer, or sell our products](home/become-a-reseller-or-oem/README.md)
 [Owners
 
 ### Get help
 
-Troubleshooting, setup guides and FAQ](troubleshooting/index.html)
+Troubleshooting, setup guides and FAQ](troubleshooting/README.md)
 
 Shop
 
@@ -73,29 +73,29 @@ Shop
 ### INDX
 
 Passive tools, Tool Docks and accessories
-Shop INDX](product-category/indx/index.html)
+Shop INDX](product-category/indx/README.md)
 [![LGX Large Gears eXtruder](wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)
 
 ### Extruders and Upgrade Kits
 
 Upgrade kits for Prusa, Creality, Voron, Bambu Lab and more
-Shop upgrade kits](product-category/upgrade-kits/index.html)
+Shop upgrade kits](product-category/upgrade-kits/README.md)
 [![Bondtech CHT coated brass nozzles](wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg)
 
 ### Nozzles
 
 Bondtech CHT, brass and coated nozzles
-Shop nozzles](product-category/nozzles/index.html)
+Shop nozzles](product-category/nozzles/README.md)
 [![Slice Engineering Mosquito hotend](wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500.jpg)
 
 ### Hotends and Hotend Parts
 
 Slice Engineering Mosquito and Copperhead hotends, heat breaks and hot blocks
-Shop hotends](product-category/hotends/index.html)
+Shop hotends](product-category/hotends/README.md)
 [Where To Buy
 28+
 Authorised resellers in 19 countries, or buy directly from Bondtech.
-Find a reseller](shop/where-to-buy/index.html)
+Find a reseller](shop/where-to-buy/README.md)
 
 Technology · 2015 to today
 
@@ -112,7 +112,7 @@ INDX grips with its own Dynamic eXtruder (DX), developed from ten years of Dual 
 Two counter-rotating drive gears grip the filament from both sides.
 Top precision and full control.
 Less slipping and grinding
-See how Dual Drive works](home/tech/dual-drive-technology/index.html)
+See how Dual Drive works](home/tech/dual-drive-technology/README.md)
 [![Pre-tension Lever on an extruder](wp-content/uploads/2024/12/imgi_50_Bondtech_TECH_Photos_0098-scaled-1.jpg)
 
 2019
@@ -121,7 +121,7 @@ See how Dual Drive works](home/tech/dual-drive-technology/index.html)
 
 Flick a lever to set the filament pre-tension.
 Get the same results when using the same materials and settings.
-See how the lever works](home/tech/pre-tension-lever/index.html)
+See how the lever works](home/tech/pre-tension-lever/README.md)
 [![Bondtech CHT nozzles](wp-content/uploads/2025/03/imgi_62_Bontech_TECH_Photos_0162-1536x864-1.jpg)
 
 2021
@@ -130,7 +130,7 @@ See how the lever works](home/tech/pre-tension-lever/index.html)
 
 By splitting the filament into three thinner strands, the nozzle melts material from within, significantly boosting flow rates and ensuring strong layer adhesion even at high print speeds.
 Print faster at the same quality
-See how CHT works](home/tech/bondtech-cht/index.html)
+See how CHT works](home/tech/bondtech-cht/README.md)
 [![INDX toolhead opened, line drawing](wp-content/uploads/2026/10/indx-prev-indx-devkit-v04.jpg)
 
 2025
@@ -140,20 +140,20 @@ See how CHT works](home/tech/bondtech-cht/index.html)
 One head does the work. The tools stay simple.
 Near zero purge waste and zero cross-contamination between materials.
 Each tool lands within about 10 µm of the same spot at every pickup.
-From a hand-wound coil in 2020 to INDX: read the story](home/tech/induction-dynamic-extruder-automatic-tool-changer/index.html)
+From a hand-wound coil in 2020 to INDX: read the story](home/tech/induction-dynamic-extruder-automatic-tool-changer/README.md)
 
 The full line, 2015 to 2025
 
-1. [2015Dual Drive](home/tech/dual-drive-technology/index.html)
-2. [2016Quick Release](home/tech/quick-release/index.html)
-3. [2017Mini Dual Drive](home/tech/dual-drive-technology-gen2/index.html)
-4. [2019Pre-tension Lever](home/tech/pre-tension-lever/index.html)
+1. [2015Dual Drive](home/tech/dual-drive-technology/README.md)
+2. [2016Quick Release](home/tech/quick-release/README.md)
+3. [2017Mini Dual Drive](home/tech/dual-drive-technology-gen2/README.md)
+4. [2019Pre-tension Lever](home/tech/pre-tension-lever/README.md)
 5. [2020IDGA](home/tech/integrated-drive-gear-assembly/index.html "Integrated Drive Gear Assembly")
-6. [2021Large Dual Drive](home/tech/dual-drive-technology-gen3/index.html)
-7. [2021Short Filament Path](home/tech/shortcut-toolheads/index.html)
-8. [2021CHT](home/tech/bondtech-cht/index.html)
-9. [2022Full Steel Drive Train](home/tech/full-steel-drive-train/index.html)
-10. [2025INDX](home/tech/induction-dynamic-extruder-automatic-tool-changer/index.html)
+6. [2021Large Dual Drive](home/tech/dual-drive-technology-gen3/README.md)
+7. [2021Short Filament Path](home/tech/shortcut-toolheads/README.md)
+8. [2021CHT](home/tech/bondtech-cht/README.md)
+9. [2022Full Steel Drive Train](home/tech/full-steel-drive-train/README.md)
+10. [2025INDX](home/tech/induction-dynamic-extruder-automatic-tool-changer/README.md)
 
 The people
 
@@ -161,9 +161,9 @@ The people
 
 ![]()
 
-[Contact Customer Support](contact/index.html)
+[Contact Customer Support](contact/README.md)
 
-[Meet the whole Bondtech team](home/about-us/bondtech-team/index.html)
+[Meet the whole Bondtech team](home/about-us/bondtech-team/README.md)
 
 Community
 
@@ -187,7 +187,7 @@ Learn
 Build guides, tech deep-dives and community showcases, plus news and stories on the blog.
 
 * [YouTube](https://www.youtube.com/@bondtechab)
-* [Blog](home/bondtech-blog/index.html)
+* [Blog](home/bondtech-blog/README.md)
 
 Build
 
@@ -195,8 +195,8 @@ Build
 
 STL and STEP models of Bondtech parts, firmware resources and printer configs.
 
-* [STL models](stl-models/index.html)
-* [STEP models](resources/step-models/index.html)
+* [STL models](stl-models/README.md)
+* [STEP models](resources/step-models/README.md)
 * [GitHub](https://github.com/BondtechAB)
 
 Follow
@@ -217,4 +217,4 @@ Newsletter
 
 Product launches, technology news and campaigns. Choose the topics you want to hear about.
 
-[Sign up to the newsletter](home/bondtech-blog/sign-up-to-bondtech-newsletter/index.html)
+[Sign up to the newsletter](home/bondtech-blog/sign-up-to-bondtech-newsletter/README.md)

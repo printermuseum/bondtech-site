@@ -9,8 +9,8 @@
 
 EAN13: 7350011412310
 SKU: 10103
-Categories: [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Mounts](../../product-category/accessories/bondtech-accessories/mounts/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [Mounts](../../product-category/accessories/bondtech-accessories/mounts/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

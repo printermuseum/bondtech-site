@@ -19,9 +19,9 @@
 
 EAN13: 7350011410170
 SKU: UPG01NYC41017
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [LGX Lite for Anycubic](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-anycubic/index.html), [Anycubic](../../product-category/upgrade-kits/anycubic/index.html), [Vyper](../../product-category/upgrade-kits/anycubic/vyper/index.html), [Kobra Plus](../../product-category/upgrade-kits/anycubic/kobra-plus/index.html), [Kobra Max](../../product-category/upgrade-kits/anycubic/kobra-max/index.html)
-Tags: [3d printer](../../product-tag/3d-printer/index.html), [Anycubic](../../product-tag/anycubic/index.html), [Bondtech](../../product-tag/bondtech/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [kobra max](../../product-tag/kobra-max/index.html), [Kobra Plus](../../product-tag/kobra-plus/index.html), [LGX Lite V2](../../product-tag/lgx-lite-v2/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html), [Vyper](../../product-tag/vyper/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [LGX Lite for Anycubic](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-anycubic/README.md), [Anycubic](../../product-category/upgrade-kits/anycubic/README.md), [Vyper](../../product-category/upgrade-kits/anycubic/vyper/README.md), [Kobra Plus](../../product-category/upgrade-kits/anycubic/kobra-plus/README.md), [Kobra Max](../../product-category/upgrade-kits/anycubic/kobra-max/README.md)
+Tags: [3d printer](../../product-tag/3d-printer/README.md), [Anycubic](../../product-tag/anycubic/README.md), [Bondtech](../../product-tag/bondtech/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [kobra max](../../product-tag/kobra-max/README.md), [Kobra Plus](../../product-tag/kobra-plus/README.md), [LGX Lite V2](../../product-tag/lgx-lite-v2/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md), [Vyper](../../product-tag/vyper/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -57,19 +57,19 @@ LGX Lite for Vyper Upgrade Kit quantity
 * [![Bondtech CHT BiMetal MK8 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Metal Push-Fit Connector](../../wp-content/uploads/2018/08/Pushfit_12012_Web.jpg) Metal Push-Fit Connector](../metal-push-fit-connector/index.html "Metal Push-Fit Connector")
   $2.10
 * [![Bondtech CHT® Spider Coated Brass Nozzle](../../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT® Spider Coated Brass Nozzle](../bondtech-cht-spider-coated-brass-nozzle/index.html "Bondtech CHT® Spider Coated Brass Nozzle")
   $22.90
 
-  [Select options](../bondtech-cht-spider-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-spider-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -351,9 +351,9 @@ The Vyper includes a high flow hotend with 21mm long nozzles. To use Bondtech CH
 * Bondtech CHT Vol nozzle, for non-abrasive materials
 * Bondtech CHT BiMetal Vol nozzle, for abrasive materials
 
-[![](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_1920x1080.jpg)](../bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[![](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_1920x1080.jpg)](../bondtech-cht-volcano-coated-brass-nozzle/README.md)
 
-[![](../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_1920x1080.jpg)](../bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[![](../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_1920x1080.jpg)](../bondtech-cht-bimetal-vol-coated-nozzle/README.md)
 
 [Additional information](#accordion-item-additional_information)
 
@@ -408,13 +408,13 @@ The guides above use the optional accessories below to manage the bowden tube be
 
 [![](../../wp-content/uploads/2021/02/DDX-CR-10v2-bowden-mount-5263-3750x2500-1.jpg)
 
-Bowden tube mount](../ddx-tube-mount-for-cr-10-v2-v3/index.html)
+Bowden tube mount](../ddx-tube-mount-for-cr-10-v2-v3/README.md)
 
 [![](../../wp-content/uploads/2018/08/Pushfit_12012_Web.jpg)
 
-4mm push-fit adapter](../metal-push-fit-connector/index.html)
+4mm push-fit adapter](../metal-push-fit-connector/README.md)
 
-[![](../../wp-content/uploads/2023/12/LGX-Lite-V2-on-Vyper-bowden-mount.png)](../ddx-tube-mount-for-cr-10-v2-v3/index.html)
+[![](../../wp-content/uploads/2023/12/LGX-Lite-V2-on-Vyper-bowden-mount.png)](../ddx-tube-mount-for-cr-10-v2-v3/README.md)
 
 [Reviews (0)](#accordion-item-reviews)
 
@@ -423,21 +423,21 @@ Bowden tube mount](../ddx-tube-mount-for-cr-10-v2-v3/index.html)
 * [![Bondtech CHT® Spider Coated Brass Nozzle](../../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT® Spider Coated Brass Nozzle](../bondtech-cht-spider-coated-brass-nozzle/index.html "Bondtech CHT® Spider Coated Brass Nozzle")
   $22.90
 
-  [Select options](../bondtech-cht-spider-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-spider-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Metal Push-Fit Connector](../../wp-content/uploads/2018/08/Pushfit_12012_Web.jpg) Metal Push-Fit Connector](../metal-push-fit-connector/index.html "Metal Push-Fit Connector")
   $2.10
 * [![Bondtech CHT BiMetal MK8 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
   $39.90
 
-  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+  [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![DDX Tube Mount for CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-bowden-mount-5263-3750x2500-1-scaled.jpg) DDX Tube Mount for CR-10 v2 & v3](../ddx-tube-mount-for-cr-10-v2-v3/index.html "DDX Tube Mount for CR-10 v2 & v3")
   $16.00
 * [![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® MK8 Coated Brass Nozzle](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-mk8-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

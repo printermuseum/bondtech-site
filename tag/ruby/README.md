@@ -3,9 +3,9 @@
 
 # Ruby - Bondtech
 
-[![Banne with Bondtech logo and four trios of different nozzles](../../wp-content/uploads/2022/03/NOZZLES.jpg)](../../2022/03/29/how-to-choose-a-nozzle/index.html)
+[![Banne with Bondtech logo and four trios of different nozzles](../../wp-content/uploads/2022/03/NOZZLES.jpg)](../../2022/03/29/how-to-choose-a-nozzle/README.md)
 
-##### [How To Choose A Nozzle](../../2022/03/29/how-to-choose-a-nozzle/index.html)
+##### [How To Choose A Nozzle](../../2022/03/29/how-to-choose-a-nozzle/README.md)
 
 Choosing a nozzle may be a complex procedure. What sizes to use? What materials should [...]
 

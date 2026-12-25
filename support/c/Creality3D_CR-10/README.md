@@ -3,18 +3,18 @@
 
 # Creality3D CR-10 - Step By Step Guides
 
-* [Back To Bondtech Shop](../../../shop/index.html)
+* [Back To Bondtech Shop](../../../shop/README.md)
 * **|**
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
-* [Become a Partner](../../../home/become-a-reseller-or-oem/index.html)
-* [Firmware & More](../../../resources/software-and-other-resources/index.html)
+* [Become a Partner](../../../home/become-a-reseller-or-oem/README.md)
+* [Firmware & More](../../../resources/software-and-other-resources/README.md)
 
 [Creality3D CR-10](#main)
 
-* [Bondtech Main](../../index/index.html)
-* [Creality3D](../Creality3D/index.html)
+* [Bondtech Main](../../index/README.md)
+* [Creality3D](../Creality3D/README.md)
 
 ![](../../pictures/BgnaETSsORCpgiNN.jpg)
 
@@ -28,31 +28,31 @@ Sub Category of Bondtech's Upgrade Kits for Creality3D limited to kits that are 
 
 [![11. Creality CR-10 Kit.](../../pictures/UJuyoB5NSe2Wl4ny.jpg)
 
-11. Creality CR-10 Kit.](../../Guide/11.%20Creality%20CR-10%20Kit/17/index.html)
+11. Creality CR-10 Kit.](../../Guide/11.%20Creality%20CR-10%20Kit/17/README.md)
 
 [![13. Creality CR-10 Kit without mount](../../pictures/YPjDoPrIQWQ1jGSD.jpg)
 
-13. Creality CR-10 Kit without mount](../../Guide/13.%20Creality%20CR-10%20Kit%20without%20mount/19/index.html)
+13. Creality CR-10 Kit without mount](../../Guide/13.%20Creality%20CR-10%20Kit%20without%20mount/19/README.md)
 
 ###### Products
 
 * [Products](https://www.bondtech.se/en/products/)
 * [Upgrade Kits](https://www.bondtech.se/en/product-category/upgrade-kits/)
-* [Extruders](../../../en/product-category/extruders/index.html)
+* [Extruders](../../../en/product-category/extruders/README.md)
 * [Accessories](https://www.bondtech.se/en/product-category/accessories/)
 * [Spare parts](https://www.bondtech.se/en/product-category/spare-parts/)
 
 ###### Bondtech
 
-* [About](../../../home/about-us/index.html)
-* [News](../../../home/bondtech-blog/index.html)
+* [About](../../../home/about-us/README.md)
+* [News](../../../home/bondtech-blog/README.md)
 * [Where To Buy](https://www.bondtech.se/where-to-buy/)
 * [Become a Reseller or OEM Partner](https://www.bondtech.se/en/become-a-reseller-or-oem/)
-* [Customer Service](../../../en/customer-service/index.html)
+* [Customer Service](../../../en/customer-service/README.md)
 
 ###### Customer Service
 
-* [FAQ](../../../customer-service/faq/index.html)
+* [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
 * [Support](https://www.bondtech.se/en/customer-service/support/)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)

@@ -11,9 +11,9 @@
 
 EAN13: 7350011417841
 SKU: ACC01MT41784
-Categories: [INDX](../../product-category/indx/index.html), [Accessories](../../product-category/indx/accessories-indx/index.html)
-Tags: [bed leveling sensor](../../product-tag/bed-leveling-sensor/index.html), [eddy currents](../../product-tag/eddy-currents/index.html), [INDX](../../product-tag/indx/index.html), [scanner](../../product-tag/scanner/index.html), [surface](../../product-tag/surface/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [INDX](../../product-category/indx/README.md), [Accessories](../../product-category/indx/accessories-indx/README.md)
+Tags: [bed leveling sensor](../../product-tag/bed-leveling-sensor/README.md), [eddy currents](../../product-tag/eddy-currents/README.md), [INDX](../../product-tag/indx/README.md), [scanner](../../product-tag/scanner/README.md), [surface](../../product-tag/surface/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 INDX
 

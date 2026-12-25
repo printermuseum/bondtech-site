@@ -3,31 +3,15 @@
 
 # Bondtech Technology Blog - Success Stories
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Home](../../../index.html)
+[Home](../../../HOME.md)
 
 /
 
-[Bondtech Blog](../index.html)
-
-/
-
-**Stories**
-
-# Bondtech Technology Blog - Success Stories
-
-[Bondtech](../../../index.html)
-
-/
-
-[Home](../../../index.html)
-
-/
-
-[Bondtech Blog](../index.html)
+[Bondtech Blog](../README.md)
 
 /
 
@@ -35,15 +19,15 @@
 
 # Bondtech Technology Blog - Success Stories
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Home](../../../index.html)
+[Home](../../../HOME.md)
 
 /
 
-[Bondtech Blog](../index.html)
+[Bondtech Blog](../README.md)
 
 /
 
@@ -51,69 +35,85 @@
 
 # Bondtech Technology Blog - Success Stories
 
-[All](../index.html)
+[Bondtech](../../../HOME.md)
 
-[Events](../events/index.html)
+/
 
-[Learn](../learn/index.html)
+[Home](../../../HOME.md)
 
-[News](../news/index.html)
+/
 
-[Team](../team/index.html)
+[Bondtech Blog](../README.md)
 
-[Products](../products/index.html)
+/
 
-[Sharing](../sharing/index.html)
+**Stories**
 
-[Stories](index.html)
+# Bondtech Technology Blog - Success Stories
+
+[All](../README.md)
+
+[Events](../events/README.md)
+
+[Learn](../learn/README.md)
+
+[News](../news/README.md)
+
+[Team](../team/README.md)
+
+[Products](../products/README.md)
+
+[Sharing](../sharing/README.md)
+
+[Stories](README.md)
 
 Search for:
 
-[![](../../../wp-content/uploads/2023/03/Lemons_v04.jpg)](../../../2023/03/09/turning-lemons-into-lemonade-chapter-two/index.html)
+[![](../../../wp-content/uploads/2023/03/Lemons_v04.jpg)](../../../2023/03/09/turning-lemons-into-lemonade-chapter-two/README.md)
 
 STORIES
 
-##### [Turning Lemons into Lemonade Chapter two](../../../2023/03/09/turning-lemons-into-lemonade-chapter-two/index.html)
+##### [Turning Lemons into Lemonade Chapter two](../../../2023/03/09/turning-lemons-into-lemonade-chapter-two/README.md)
 
 March 9, 2023
 
 After improving our Main Shaft Assembly, we now have the new BMG Reverse Integrated Drive Gear Assembly.
 
-[![](../../../wp-content/uploads/2023/01/Lemons-and-Lemonade-white-main-gear.jpg)](../../../2023/01/26/how-we-improved-our-plastic-main-gear/index.html)
+[![](../../../wp-content/uploads/2023/01/Lemons-and-Lemonade-white-main-gear.jpg)](../../../2023/01/26/how-we-improved-our-plastic-main-gear/README.md)
 
 STORIES
 
-##### [Turning Lemons into Lemonade](../../../2023/01/26/how-we-improved-our-plastic-main-gear/index.html)
+##### [Turning Lemons into Lemonade](../../../2023/01/26/how-we-improved-our-plastic-main-gear/README.md)
 
 January 26, 2023
 
 we are thrilled to announce that we are launching an improved white Main Gear, now made of a new white technical thermoplastic, that reduces the [...]
 
-[![](../../../wp-content/uploads/2021/01/GANTRI-uses-BMG-FB.jpg)](../../../2021/01/28/gantri-adopts-bondtech-bmg-extruder-upgrades-at-their-3d-print-farm/index.html)
+[![](../../../wp-content/uploads/2021/01/GANTRI-uses-BMG-FB.jpg)](../../../2021/01/28/gantri-adopts-bondtech-bmg-extruder-upgrades-at-their-3d-print-farm/README.md)
 
 STORIES
 
-##### [Gantri Adopts Bondtech BMG™ Extruder Upgrades at their 3D print-farm](../../../2021/01/28/gantri-adopts-bondtech-bmg-extruder-upgrades-at-their-3d-print-farm/index.html)
+##### [Gantri Adopts Bondtech BMG™ Extruder Upgrades at their 3D print-farm](../../../2021/01/28/gantri-adopts-bondtech-bmg-extruder-upgrades-at-their-3d-print-farm/README.md)
 
 January 28, 2021
 
 Gantri, manufacturer of luxury quality designer lighting luminaires, adopts Bondtech BMG to upgrade hundreds of printers at their print farm.
 
-[![](../../../wp-content/uploads/2020/02/saddex3d-Pulse-Rifle-Replica.jpg)](../../../2020/02/13/making-of-aliens-m41a-pulse-rifle-replica/index.html)
+[![](../../../wp-content/uploads/2020/02/saddex3d-Pulse-Rifle-Replica.jpg)](../../../2020/02/13/making-of-aliens-m41a-pulse-rifle-replica/README.md)
 
 STORIES
 
-##### [Making of Aliens’ M41A Pulse Rifle Replica, by saddex3d](../../../2020/02/13/making-of-aliens-m41a-pulse-rifle-replica/index.html)
+##### [Making of Aliens’ M41A Pulse Rifle Replica, by saddex3d](../../../2020/02/13/making-of-aliens-m41a-pulse-rifle-replica/README.md)
 
 February 13, 2020
 
 Bondtech sponsored 3D Artist extraordinaire Saddex3D takes us through the first installment of the Making Of Aliens' M41A Pulse Rifle Replica trilogy.
 
-[![](../../../wp-content/uploads/2019/10/CoreXYUVAV-from-Deckingman.jpg)](../../../2019/10/06/the-corexyuvab-3d-printer/index.html)
+[![](../../../wp-content/uploads/2019/10/CoreXYUVAV-from-Deckingman.jpg)](../../../2019/10/06/the-corexyuvab-3d-printer/README.md)
 
 STORIES
 
-##### [The CoreXYUVAB 3D Printer](../../../2019/10/06/the-corexyuvab-3d-printer/index.html)
+##### [The CoreXYUVAB 3D Printer](../../../2019/10/06/the-corexyuvab-3d-printer/README.md)
 
 October 6, 2019
 
@@ -145,7 +145,7 @@ Leave this field empty if you're human:
 
 STORIES
 
-##### [BMG™ Feeds Big Architects3DP Mega 3D Printer](../../../2019/08/05/bmg-feeds-big-architects3dp-mega-3d-printer/index.html)
+##### [BMG™ Feeds Big Architects3DP Mega 3D Printer](../../../2019/08/05/bmg-feeds-big-architects3dp-mega-3d-printer/README.md)
 
 August 5, 2019
 

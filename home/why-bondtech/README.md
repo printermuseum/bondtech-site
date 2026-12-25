@@ -44,37 +44,37 @@ Thought you might like to know how **"BAD ASS" your drive is**. Printing PLA and
 
 ### User experiences Bondtech strives to improve for you.
 
-[![](../../wp-content/uploads/2024/10/WhyBondtech_PrintFails.webp)](../tech/dual-drive-technology/index.html)
+[![](../../wp-content/uploads/2024/10/WhyBondtech_PrintFails.webp)](../tech/dual-drive-technology/README.md)
 
 #### PRINTS FAIL TOO OFTEN?
 
 Spaghetti should be a tasteful meal, not a 3D printing problem. Unreliable extrusion can cause this and much more.
 
-[Use Mini Dual Drive Tech](../tech/dual-drive-technology-gen2/index.html)[Use Dual Drive Tech](../tech/dual-drive-technology/index.html)[Use Large Dual Drive Tech](../tech/dual-drive-technology-gen3/index.html)
+[Use Mini Dual Drive Tech](../tech/dual-drive-technology-gen2/README.md)[Use Dual Drive Tech](../tech/dual-drive-technology/README.md)[Use Large Dual Drive Tech](../tech/dual-drive-technology-gen3/README.md)
 
 #### UGLY AND/OR WEAK PRINTS?
 
 Cold core extrusion with insufficient melting make parts flawed and fragile. Extrusion fails and layers don’t bond.
 
-[Use Bondtech CHT](../tech/bondtech-cht/index.html)
+[Use Bondtech CHT](../tech/bondtech-cht/README.md)
 
-[![](../../wp-content/uploads/2024/10/WhyBondtech_UglyPrint.webp)](../tech/bondtech-cht/index.html)
+[![](../../wp-content/uploads/2024/10/WhyBondtech_UglyPrint.webp)](../tech/bondtech-cht/README.md)
 
-[![](../../wp-content/uploads/2024/10/WhyBondtech_WantMore.webp)](../tech/dual-drive-technology/index.html)
+[![](../../wp-content/uploads/2024/10/WhyBondtech_WantMore.webp)](../tech/dual-drive-technology/README.md)
 
 #### YOU WANT MORE?
 
 Your printer is slow and unstable. Extrusion keeps failing when you try to speed up.
 
-[Use Bondtech CHT](../tech/bondtech-cht/index.html)[Use Mini Dual Drive Tech](../tech/dual-drive-technology-gen2/index.html)[Use Dual Drive Tech](../tech/dual-drive-technology/index.html)[Use Large Dual Drive Tech](../tech/dual-drive-technology-gen3/index.html)
+[Use Bondtech CHT](../tech/bondtech-cht/README.md)[Use Mini Dual Drive Tech](../tech/dual-drive-technology-gen2/README.md)[Use Dual Drive Tech](../tech/dual-drive-technology/README.md)[Use Large Dual Drive Tech](../tech/dual-drive-technology-gen3/README.md)
 
 #### NOT EASY TO USE?
 
 Tinkering is not your thing and you just want the extruder to be easy to feed and to work well. To help you, we created user friendly devices like the following:
 
-[Use Quick Release](../tech/quick-release/index.html)[Use Pre-tension Lever](../tech/pre-tension-lever/index.html)
+[Use Quick Release](../tech/quick-release/README.md)[Use Pre-tension Lever](../tech/pre-tension-lever/README.md)
 
-[![](../../wp-content/uploads/2024/10/WhyBondtech_NotEasy_PreSetLever.webp)](../tech/bondtech-cht/index.html)
+[![](../../wp-content/uploads/2024/10/WhyBondtech_NotEasy_PreSetLever.webp)](../tech/bondtech-cht/README.md)
 
 ### Bondtech is trusted by many worldwide known industrial makers that create some of the most popular 3D printers in the market.
 

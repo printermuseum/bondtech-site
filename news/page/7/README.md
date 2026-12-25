@@ -107,7 +107,7 @@ He searched the internet for information and realized that the problem with unre
 
 Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this video.
 
-More information [here.](../../../en/product-category/extruders/index.html)
+More information [here.](../../../en/product-category/extruders/README.md)
 
 Martin Bondéus is the founder of Bondtech. As a child Martin had a big interest in technology. Besides carpentry he also liked to tinker with cars, mopeds and build radio controlled airplanes.
 
@@ -131,11 +131,11 @@ Martin realized that he had found a solution to a problem that he shared with a 
 
 ### Extruders for a lot of printers
 
-After a while he got some new observations. People thought it was a bit clumsy to shift materials. Martin took out a new version of the extruder, with a QuickRelease button to easily displace the material, if needed. Martin thought that the design of the extruder was a bit too cute, so he took the opportunity to release the new improved version of the extruder with a new design. After this version, he has also developed a few [different extruder models](../../../en/product-category/extruders/index.html), for 1.75 and 3.0 mm and also a right-hand and a left-hand version of theese.
+After a while he got some new observations. People thought it was a bit clumsy to shift materials. Martin took out a new version of the extruder, with a QuickRelease button to easily displace the material, if needed. Martin thought that the design of the extruder was a bit too cute, so he took the opportunity to release the new improved version of the extruder with a new design. After this version, he has also developed a few [different extruder models](../../../en/product-category/extruders/README.md), for 1.75 and 3.0 mm and also a right-hand and a left-hand version of theese.
 
 ![](https://www.bondtech.se.hemsida.eu/wp-content/uploads/2017/03/extrudor-3d-technology-2.jpg)
 
-Martin have continued to develop customized feeders for a perfect replacement on several of the most popular 3D-printers on the market and are continuing to create feeding solutions for more and more printers in order to help people all over the world solving their extrusion issues. Today Martin have manufactured [extruders for a lot of different printers](../../../en/product-category/extruders/index.html).
+Martin have continued to develop customized feeders for a perfect replacement on several of the most popular 3D-printers on the market and are continuing to create feeding solutions for more and more printers in order to help people all over the world solving their extrusion issues. Today Martin have manufactured [extruders for a lot of different printers](../../../en/product-category/extruders/README.md).
 
 Martin is really passionate about using technology, he thinks that the most amazing about technology is how quickly it develops. He is absolutely convinced that there soon will be a printer on every development department throughout Sweden.
 
@@ -143,9 +143,9 @@ Stepper motors natural behavior that it moves in steps instead of a continues mo
 
 ![](https://www.bondtech.se.hemsida.eu/wp-content/uploads/2017/01/UM2_mount_1-830x746-300x270.jpeg) ![](https://www.bondtech.se.hemsida.eu/wp-content/uploads/2017/01/UM2_mount_2-350x287-300x246.jpeg)
 
-* [1](../1/index.html)
+* [1](../1/README.md)
 * …
-* [4](../4/index.html)
-* [5](../5/index.html)
-* [6](../6/index.html)
+* [4](../4/README.md)
+* [5](../5/README.md)
+* [6](../6/README.md)
 * 7

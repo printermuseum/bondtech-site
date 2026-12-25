@@ -11,7 +11,7 @@ Bondtech / Home / Tech / **INDX**
 
 One head does the work. The tools stay simple.
 
-Looking for configurations and prices? [Go to the INDX page](../../../indx-by-bondtech/index.html)
+Looking for configurations and prices? [Go to the INDX page](../../../indx-by-bondtech/README.md)
 
 The challenge
 
@@ -248,7 +248,7 @@ It took six years and a lot of broken parts to get from a hand-wound coil to IND
 
 Build, mod and experiment at home as much as you like: the patents are for products sold at scale, not for your workshop.
 
-[See the patents behind INDX](../../../patents/index.html)
+[See the patents behind INDX](../../../patents/README.md)
 
 Built on ten years of Bondtech tech
 
@@ -256,21 +256,21 @@ Built on ten years of Bondtech tech
 
 INDX carries forward Dual Drive grip from 2015, the pre-tension work from 2019 and Core Heating Technology from 2021.
 
-[![](../../../wp-content/uploads/2026/10/indx-prev-l2015.jpg)2015**Dual Drive**Grip from both sides of the filament](../dual-drive-technology/index.html)+[![](../../../wp-content/uploads/2026/10/indx-prev-l2019.jpg)2019**Pre-tension Lever**Grip that is set for the filament](../pre-tension-lever/index.html)+[![](../../../wp-content/uploads/2026/10/indx-prev-l2021c.jpg)2021**CHT**Melts from within, inside every passive tool](../bondtech-cht/index.html)=[![The INDX toolhead in the same line-art style](../../../wp-content/uploads/2026/10/indx-prev-lindx.jpg)
+[![](../../../wp-content/uploads/2026/10/indx-prev-l2015.jpg)2015**Dual Drive**Grip from both sides of the filament](../dual-drive-technology/README.md)+[![](../../../wp-content/uploads/2026/10/indx-prev-l2019.jpg)2019**Pre-tension Lever**Grip that is set for the filament](../pre-tension-lever/README.md)+[![](../../../wp-content/uploads/2026/10/indx-prev-l2021c.jpg)2021**CHT**Melts from within, inside every passive tool](../bondtech-cht/README.md)=[![The INDX toolhead in the same line-art style](../../../wp-content/uploads/2026/10/indx-prev-lindx.jpg)
 
 2025**INDX**All three, in a toolhead that changes tools](#how)
 
 The full line, 2015 to 2025
 
-1. [![](../../../wp-content/uploads/2026/10/indx-prev-l2015-2.jpg)2015Dual Drive](../dual-drive-technology/index.html)
-2. [![](../../../wp-content/uploads/2026/10/indx-prev-l2016.jpg)2016Quick Release](../quick-release/index.html)
-3. [![](../../../wp-content/uploads/2026/10/indx-prev-l2017.jpg)2017Mini Dual Drive](../dual-drive-technology-gen2/index.html)
-4. [![](../../../wp-content/uploads/2026/10/indx-prev-l2019-2.jpg)2019Pre-tension Lever](../pre-tension-lever/index.html)
-5. [![](../../../wp-content/uploads/2026/10/indx-prev-l2020.jpg)2020IDGA](../integrated-drive-gear-assembly/index.html)
-6. [![](../../../wp-content/uploads/2026/10/indx-prev-l2021a.jpg)2021Large Dual Drive](../dual-drive-technology-gen3/index.html)
-7. [![](../../../wp-content/uploads/2026/10/indx-prev-l2021b.jpg)2021Short Filament Path](../shortcut-toolheads/index.html)
-8. [![](../../../wp-content/uploads/2026/10/indx-prev-l2021c-2.jpg)2021CHT](../bondtech-cht/index.html)
-9. [![](../../../wp-content/uploads/2026/10/indx-prev-l2022.jpg)2022Full Steel Drive Train](../full-steel-drive-train/index.html)
+1. [![](../../../wp-content/uploads/2026/10/indx-prev-l2015-2.jpg)2015Dual Drive](../dual-drive-technology/README.md)
+2. [![](../../../wp-content/uploads/2026/10/indx-prev-l2016.jpg)2016Quick Release](../quick-release/README.md)
+3. [![](../../../wp-content/uploads/2026/10/indx-prev-l2017.jpg)2017Mini Dual Drive](../dual-drive-technology-gen2/README.md)
+4. [![](../../../wp-content/uploads/2026/10/indx-prev-l2019-2.jpg)2019Pre-tension Lever](../pre-tension-lever/README.md)
+5. [![](../../../wp-content/uploads/2026/10/indx-prev-l2020.jpg)2020IDGA](../integrated-drive-gear-assembly/README.md)
+6. [![](../../../wp-content/uploads/2026/10/indx-prev-l2021a.jpg)2021Large Dual Drive](../dual-drive-technology-gen3/README.md)
+7. [![](../../../wp-content/uploads/2026/10/indx-prev-l2021b.jpg)2021Short Filament Path](../shortcut-toolheads/README.md)
+8. [![](../../../wp-content/uploads/2026/10/indx-prev-l2021c-2.jpg)2021CHT](../bondtech-cht/README.md)
+9. [![](../../../wp-content/uploads/2026/10/indx-prev-l2022.jpg)2022Full Steel Drive Train](../full-steel-drive-train/README.md)
 10. [![](../../../wp-content/uploads/2026/10/indx-prev-lindx-2.jpg)2025INDX](#how)
 
 Ready to build with it?
@@ -279,4 +279,4 @@ Ready to build with it?
 
 Configurations, full specifications and where to buy are on the INDX page.
 
-[Go to the INDX page](../../../indx-by-bondtech/index.html)
+[Go to the INDX page](../../../indx-by-bondtech/README.md)

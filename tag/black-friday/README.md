@@ -3,9 +3,9 @@
 
 # Black Friday - Bondtech
 
-[![](../../wp-content/uploads/2019/11/BlackFriday-post-ad.png)](../../2019/11/25/bondtech-black-friday/index.html)
+[![](../../wp-content/uploads/2019/11/BlackFriday-post-ad.png)](../../2019/11/25/bondtech-black-friday/README.md)
 
-##### [Bondtech Black Friday](../../2019/11/25/bondtech-black-friday/index.html)
+##### [Bondtech Black Friday](../../2019/11/25/bondtech-black-friday/README.md)
 
 Black Friday is back at Bondtech. Come to bondtech.se between 00:00 @NewZeland and 24:00 @SanFrancisco [...]
 

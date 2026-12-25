@@ -34,7 +34,7 @@ Source for Klicky integration:
 
 Click the button below to send us a message. Let us know if you would buy this **Mini After-LGX-Lite** plastic parts set from Bondtech, made of PA12 using laser sintering. Tell us also about the other parts. Would you need them as well?
 
-[Click here to send us feedback](../../../contact/index.html#tab_other-messages-or-requests)
+[Click here to send us feedback](../../../contact/README.md#tab_other-messages-or-requests)
 > Find all the forked files below.
 
 Most screws required to perform the installation should be already on your kit. You may need some additional sizes and types. The following list identifies them:
@@ -268,7 +268,7 @@ You may find his contribution here: [Cowling For Voron V0.1 With LGX Lite](https
 Disassemble current extruder. Some screws and the hotend will be reused.
 
 Add hotend of your choice to the hotend adapter
-[(click here to check all available models)](../../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/index.html).
+[(click here to check all available models)](../../../product-category/upgrade-kits/voron/voron-v0/mini-after-lgx-lite-accessories/README.md).
 
 [
 
@@ -336,29 +336,29 @@ Attach the assembly to the X-carriage using two M3x30 with the motor and tighten
 
 Your browser does not support the video tag.](https://www.bondtech.se/video/MiniAfterLGXlite/stage06_step02_assemble.mp4)
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
 $19.90
 
-[![Mosquito Silicone Boot](../../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px-scaled.jpg)](../../../product/mosquito-silicone-boot/index.html)
+[![Mosquito Silicone Boot](../../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px-scaled.jpg)](../../../product/mosquito-silicone-boot/README.md)
 
 [Quick View](#quick-view)
 
-[Mosquito Silicone Boot](../../../product/mosquito-silicone-boot/index.html)
+[Mosquito Silicone Boot](../../../product/mosquito-silicone-boot/README.md)
 
 $9.99
 
-[![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg)](../../../product/copperhead-for-ddx-lgx/index.html)
+[![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg)](../../../product/copperhead-for-ddx-lgx/README.md)
 
 [Quick View](#quick-view)
 
-[Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../../product/copperhead-for-ddx-lgx/index.html)
+[Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../../product/copperhead-for-ddx-lgx/README.md)
 
 $99.97
 
@@ -423,7 +423,7 @@ Orders will open next week, between the 6th and 10th of December.
 We will inform exactly when on our newsletter.
 Thank you for your patience.
 
-[Click here to tell us how would you use it](../../../contact/index.html#tab_other-messages-or-requests)
+[Click here to tell us how would you use it](../../../contact/README.md#tab_other-messages-or-requests)
 
 #### You will be able to order the **LGX® Lite** from the following Bondtech Sales Partners :
 
@@ -451,39 +451,39 @@ Thank you for your patience.
 
 #### Or to order **LGX Lite** directly from Bondtech here:
 
-[![LGX Lite PA12 Mount for MGN7 Carriages](../../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px-scaled.jpg)](../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN7 Carriages](../../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px-scaled.jpg)](../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PA12 Mount for MGN7 Carriages](../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
+[LGX Lite PA12 Mount for MGN7 Carriages](../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/README.md)
 
 $9.90
 
 ON SALE
 
-[![LGX Lite PA12 Mount for MGN9 Carriages](../../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px-scaled.jpg)](../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN9 Carriages](../../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px-scaled.jpg)](../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PA12 Mount for MGN9 Carriages](../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
+[LGX Lite PA12 Mount for MGN9 Carriages](../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/README.md)
 
 ~~$9.90~~ Original price was: $9.90.$6.93Current price is: $6.93.
 
-[![LGX Lite PA12 Mount for MGN12 Carriages](../../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px-scaled.jpg)](../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN12 Carriages](../../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px-scaled.jpg)](../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/README.md)
 
 [Quick View](#quick-view)
 
-[LGX Lite PA12 Mount for MGN12 Carriages](../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
+[LGX Lite PA12 Mount for MGN12 Carriages](../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/README.md)
 
 $9.90
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
 $19.90
 
@@ -626,7 +626,7 @@ Our Product Development team came up with some design options for the Front Cove
 
 The results were very even. There is a clear winner, but the advantage is not overwhelming. We may consider to offer the remaining designs as optional accessories. What is your opinion on that?
 
-[CLick here to let us know](../../../contact/index.html#tab_other-messages-or-requests)
+[CLick here to let us know](../../../contact/README.md#tab_other-messages-or-requests)
 
 Tell us if you would buy the Front Cover as an optional accessory, and what model would you buy. Thank you.
 
@@ -861,25 +861,25 @@ This list will be updated regularly. We will try to have it as up to date as pos
 | TinyMachines3D | tinymachines3d.com | USA (TX) |
 | Unique Prints | uniqueprints.shop | Australia (VI) |
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/README.md)
 
 $84.58
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
 $19.90
 
-#### [Click here](../../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/index.html) to know more about the Bondtech CHT ® nozzles.
+#### [Click here](../../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/README.md) to know more about the Bondtech CHT ® nozzles.
 
 ##### Want to know more?
 
@@ -901,7 +901,7 @@ We did a deep study and published the White Paper “Increasing Melt Capacity Wi
 
 It shows the Bondtech CHT ® nozzles bring average gains on Volumetric Flow Rate performance above 60%.
 
-[Read White Paper](../../../intranet/white-paper-max-flow-rate/index.html)
+[Read White Paper](../../../intranet/white-paper-max-flow-rate/README.md)
 
 > The video below shows a challenge between two 0.6 mm nozzles running on a Prusa MK3S with an LGX® Shortcut Copperhead™ Upgrade Kit and a Bondtech® 50W heater. To the left a Standard Coated Brass nozzle. To the right a Bondtech CHT ® nozzle.
 >
@@ -972,21 +972,21 @@ Standard vs. Bondtech CHT ®
 
 * After **30 hours** printing **you save at least 10*** Each **machine-hour** saved **cost at most $1 . 99 USD*** **The nozzle is then on for free**
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/README.md)
 
 $84.58
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
-[**+**](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[**+**](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 This product has multiple variants. The options may be chosen on the product page
 [Quick View](#quick-view)
 
-[Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[Bondtech CHT ® M6 Coated Brass Nozzle](../../../product/bondtech-cht-coated-brass-nozzle/README.md)
 
 $19.90
 

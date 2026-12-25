@@ -9,9 +9,9 @@
 
 EAN13: 7350011417261
 SKU: 15181
-Category: [Ender-7](../../product-category/upgrade-kits/creality3d/ender-7/index.html)
-Tags: [3d printer](../../product-tag/3d-printer/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Creality](../../product-tag/creality/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Ender-7](../../product-tag/ender-7/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [Ender-7](../../product-category/upgrade-kits/creality3d/ender-7/README.md)
+Tags: [3d printer](../../product-tag/3d-printer/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Creality](../../product-tag/creality/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [Ender-7](../../product-tag/ender-7/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

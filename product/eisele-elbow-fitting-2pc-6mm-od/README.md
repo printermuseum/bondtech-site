@@ -17,8 +17,8 @@
 
 EAN13: 0850005423751
 SKU: 14216
-Categories: [Mosquito Elements](../../product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/index.html), [Magnum+ Elements](../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Mosquito Elements](../../product-category/hotends/slice-engineering-hotends/mosquito/mosquito-elements/README.md), [Magnum+ Elements](../../product-category/hotends/slice-engineering-hotends/magnum-plus/magnum-plus-elements/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md), [Slice Engineering Spare Parts](../../product-category/spare-parts/se-spare-parts/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 
@@ -48,12 +48,12 @@ Eisele Elbow fitting 2pc 6mm OD (pair) quantity
 * [![BMG-M Extruder IDGA](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg) BMG-M Extruder IDGA](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-m-extruder/index.html)
+  [Select options](../bmg-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg) QR-M™ Extruder](../qr-m-extruder/index.html "QR-M™ Extruder")
   $155.00
 
-  [Select options](../qr-m-extruder/index.html)
+  [Select options](../qr-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
@@ -360,14 +360,14 @@ Each package comes with 2 Eisele Elbow Fittings.
 * [![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg) QR-M™ Extruder](../qr-m-extruder/index.html "QR-M™ Extruder")
   $155.00
 
-  [Select options](../qr-m-extruder/index.html)
+  [Select options](../qr-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mosquito Magnum+ Liquid-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0508-scaled.jpg) Mosquito Magnum+ Liquid-cooled 1.75mm](../mosquito-magnum-plus-liquid-cooled-175mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 1.75mm")
   From: $374.99
 * [![BMG-M Extruder IDGA](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg) BMG-M Extruder IDGA](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-m-extruder/index.html)
+  [Select options](../bmg-m-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Mosquito Magnum+ Liquid-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0509-scaled.jpg) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
   From: $374.99

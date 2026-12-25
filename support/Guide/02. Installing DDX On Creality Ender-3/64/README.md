@@ -30,25 +30,25 @@ Flags
 
 0
 
-* [Ender-3](../../../c/Ender-3/index.html)
+* [Ender-3](../../../c/Ender-3/README.md)
 
 ## Introduction
 
 This Guide relates to the following Bondtech Direct Drive upgrade kit and Adapter Set:
 
-[DDX Direct Drive eXtruder for Creality](../../../../en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/index.html)
+[DDX Direct Drive eXtruder for Creality](../../../../en/product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/README.md)
 
 [DDX Adapter Set For Creality Ender-3 / CR-10](https://www.bondtech.se/en/product/sls-ddx-adapter-set-for-creality-ender-3-cr-10/)
 
 Know more about the DDX here:
 
-[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/index.html)
+[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/README.md)
 
 This guide can also be used to install a DDX on a Ender-5, CR-10 and CR-10S.
 
 The actions in this guide should be performed only after the ones from the following guide:
 
-[01. Stripping Down Your Creality Ender-3](../../01.%20Stripping%20Down%20Your%20Creality%20Ender-3/63/index.html)
+[01. Stripping Down Your Creality Ender-3](../../01.%20Stripping%20Down%20Your%20Creality%20Ender-3/63/README.md)
 
 **The Capricorn Cutting Fixture you must print before stripping down your 3D printer.**
 
@@ -56,11 +56,11 @@ And the following:
 
 ### Tools
 
-* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
-* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/index.html)
-* [Cutting Pliers](../../../Item/Cutting_Pliers/index.html)
-* [Hobby Knife](../../../Item/Hobby_Knife/index.html)
+* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
+* [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
+* [Cutting Pliers](../../../Item/Cutting_Pliers/README.md)
+* [Hobby Knife](../../../Item/Hobby_Knife/README.md)
 
 ### Parts
 
@@ -528,25 +528,25 @@ No parts specified.
 
   * **Due to the fact that the DDX uses a 3:1 gearing ratio and includes a stepper motor that is rated to run at 0.7A, nearly half of the current stock Creality stepper motors run at, we recommend to lower the Vref of the driver serving the extruder motor.**
   * The following guide will help you with the task:
-  * [06. Stepper Current Adjustment On CR-10S](../../06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/index.html)
+  * [06. Stepper Current Adjustment On CR-10S](../../06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/README.md)
 - ## [**Step 36** 3 Steps Before You Are Ready To Print](#s842)
 
   ![3 STEPS UNTIL YOU ARE READY 2 PRINT](../../../pictures/KmLOVuMGkho3oTS5.jpg)
 
   * 3 STEPS UNTIL YOU ARE READY 2 PRINT
-  * **Properly tighten the thumbscrew**. [Click here to see how to do it.](../../../../en/customer-service/faq/index.html#tab_hinge-&-thumbscrew)
+  * **Properly tighten the thumbscrew**. [Click here to see how to do it.](../../../../en/customer-service/faq/README.md#tab_hinge-&-thumbscrew)
   * **Perform a bed leveling.**
   * **After completing this guide you should move on to the following guide:**
-  * [00. Changing Machine Settings](../../00.%20Changing%20Machine%20Settings/70/index.html)
+  * [00. Changing Machine Settings](../../00.%20Changing%20Machine%20Settings/70/README.md)
 
 Almost done!
 
-1. Remember to properly tighten the thumb screw. Find out how to do it here: [tighten thumbscrew](../../../../en/customer-service/faq/index.html#tab_hinge-&-thumbscrew)
+1. Remember to properly tighten the thumb screw. Find out how to do it here: [tighten thumbscrew](../../../../en/customer-service/faq/README.md#tab_hinge-&-thumbscrew)
 2. Perform a bed levelling.
-3. [Change The Machine Settings](../../00.%20Changing%20Machine%20Settings/70/index.html) using Cura.
+3. [Change The Machine Settings](../../00.%20Changing%20Machine%20Settings/70/README.md) using Cura.
 
 Conclusion
 
-1. Remember to properly tighten the thumb screw. Find out how to do it here: [tighten thumbscrew](../../../../en/customer-service/faq/index.html#tab_hinge-&-thumbscrew)
+1. Remember to properly tighten the thumb screw. Find out how to do it here: [tighten thumbscrew](../../../../en/customer-service/faq/README.md#tab_hinge-&-thumbscrew)
 2. Perform a bed levelling.
-3. [Change The Machine Settings](../../00.%20Changing%20Machine%20Settings/70/index.html) using Cura.
+3. [Change The Machine Settings](../../00.%20Changing%20Machine%20Settings/70/README.md) using Cura.

@@ -11,9 +11,9 @@
 
 EAN13: 7350011411856
 SKU: SPR01MT41185
-Categories: [Spare Parts](../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/index.html), [Spare Parts](../../product-category/spare-parts/index.html), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/index.html)
-Tags: [CR-10 v2](../../product-tag/cr-10-v2/index.html), [CR-10 v3](../../product-tag/cr-10-v3/index.html), [Creality](../../product-tag/creality/index.html), [DDX v3](../../product-tag/ddx-v3/index.html), [DirectDriveeXtruder](../../product-tag/directdriveextruder/index.html), [fan shroud](../../product-tag/fan-shroud/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/upgrade-kits/elegoo/neptune-3-pro/spare-parts-neptune-3-pro/README.md), [Spare Parts](../../product-category/spare-parts/README.md), [For LGX ACE](../../product-category/spare-parts/bondtech-spare-parts/for-lgx-ace/README.md)
+Tags: [CR-10 v2](../../product-tag/cr-10-v2/README.md), [CR-10 v3](../../product-tag/cr-10-v3/README.md), [Creality](../../product-tag/creality/README.md), [DDX v3](../../product-tag/ddx-v3/README.md), [DirectDriveeXtruder](../../product-tag/directdriveextruder/README.md), [fan shroud](../../product-tag/fan-shroud/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Spare Parts
 

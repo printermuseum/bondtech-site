@@ -9,7 +9,7 @@
 
 EAN13:
 SKU: P6SS
-Categories: [Spare Parts](../../product-category/spare-parts/index.html), [Set Screws](../../product-category/spare-parts/bondtech-spare-parts/set-screws/index.html)
+Categories: [Spare Parts](../../product-category/spare-parts/README.md), [Set Screws](../../product-category/spare-parts/bondtech-spare-parts/set-screws/README.md)
 
 Spare Parts
 

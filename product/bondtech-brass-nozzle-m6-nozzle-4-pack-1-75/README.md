@@ -21,9 +21,9 @@ ON SALE
 
 EAN13: 7350011417476
 SKU: 600-B-MOS-175-T
-Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/index.html), [Brass Nozzles](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/brass-nozzles-2/index.html), [Nozzles](../../product-category/nozzles/index.html), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/index.html), [Brass Nozzles](../../product-category/nozzles/bondtech-nozzles/brass-nozzles/index.html), [Rep-Rap M6](../../product-category/nozzles/bondtech-nozzles/brass-nozzles/brass-rep-rap-m6/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [brass](../../product-tag/brass/index.html), [Copperhead](../../product-tag/copperhead/index.html), [E3D Chimera](../../product-tag/e3d-chimera/index.html), [E3D Kraken](../../product-tag/e3d-kraken/index.html), [E3D V4](../../product-tag/e3d-v4/index.html), [E3D V5](../../product-tag/e3d-v5/index.html), [E3D-V6](../../product-tag/e3d-v6/index.html), [M6x1x6x12.5](../../product-tag/m6x1x6x12-5/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [nozzle](../../product-tag/nozzle/index.html), [Prusa Mini](../../product-tag/prusa-mini/index.html), [Prusa MK2](../../product-tag/prusa-mk2/index.html), [Prusa MK2S](../../product-tag/prusa-mk2s/index.html), [Prusa MK3](../../product-tag/prusa-mk3/index.html), [Prusa MK3S](../../product-tag/prusa-mk3s/index.html), [RepRap M6](../../product-tag/reprap-m6/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/README.md), [Brass Nozzles](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-nozzles/brass-nozzles-2/README.md), [Nozzles](../../product-category/nozzles/README.md), [Bondtech Nozzles](../../product-category/nozzles/bondtech-nozzles/README.md), [Brass Nozzles](../../product-category/nozzles/bondtech-nozzles/brass-nozzles/README.md), [Rep-Rap M6](../../product-category/nozzles/bondtech-nozzles/brass-nozzles/brass-rep-rap-m6/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [brass](../../product-tag/brass/README.md), [Copperhead](../../product-tag/copperhead/README.md), [E3D Chimera](../../product-tag/e3d-chimera/README.md), [E3D Kraken](../../product-tag/e3d-kraken/README.md), [E3D V4](../../product-tag/e3d-v4/README.md), [E3D V5](../../product-tag/e3d-v5/README.md), [E3D-V6](../../product-tag/e3d-v6/README.md), [M6x1x6x12.5](../../product-tag/m6x1x6x12-5/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Mosquito Magnum](../../product-tag/mosquito-magnum/README.md), [nozzle](../../product-tag/nozzle/README.md), [Prusa Mini](../../product-tag/prusa-mini/README.md), [Prusa MK2](../../product-tag/prusa-mk2/README.md), [Prusa MK2S](../../product-tag/prusa-mk2s/README.md), [Prusa MK3](../../product-tag/prusa-mk3/README.md), [Prusa MK3S](../../product-tag/prusa-mk3s/README.md), [RepRap M6](../../product-tag/reprap-m6/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -73,7 +73,7 @@ Bondtech Brass Nozzle M6 Nozzle 4 Pack 1.75 quantity
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -401,7 +401,7 @@ We recommend changing nozzles when changing materials.
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [M6×1×7.5×12.5 1.75](../../en/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html) | [M6×1×5×13 1.75](../../en/product/bondtech-brass-nozzle-m6x1x5x13-175/index.html) | [M6×0.75×5×13 1.75](../../en/product/bondtech-brass-nozzle-m6x075x5x13-175/index.html) | [M6×1×5.5×14 1.75](https://www.bondtech.se/en/product/bondtech-brass-nozzle-m6x1x55x14-175-raise3d-pro2) |
+| [M6×1×7.5×12.5 1.75](../../en/product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/README.md) | [M6×1×5×13 1.75](../../en/product/bondtech-brass-nozzle-m6x1x5x13-175/README.md) | [M6×0.75×5×13 1.75](../../en/product/bondtech-brass-nozzle-m6x075x5x13-175/README.md) | [M6×1×5.5×14 1.75](https://www.bondtech.se/en/product/bondtech-brass-nozzle-m6x1x55x14-175-raise3d-pro2) |
 | **List of Hotends** | | | |
 | Mosquito  Mosquito Magnum  Copperhead  E3D V4, V5 and V6 blocks  E3D Chimera  E3D Kraken  RepRap M6 |  |  |  |
 | **List of 3D Printers** | | | |
@@ -422,7 +422,7 @@ We recommend changing nozzles when changing materials.
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

@@ -19,9 +19,9 @@
 
 EAN13: 7350011413737
 SKU: EXT-KIT-81
-Category: [Uncategorized](../../product-category/uncategorized/index.html)
-Tags: [Anycubic](../../product-tag/anycubic/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Bowden Setup](../../product-tag/bowden-setup/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [Mega-X](../../product-tag/mega-x/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [Uncategorized](../../product-category/uncategorized/README.md)
+Tags: [Anycubic](../../product-tag/anycubic/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Bowden Setup](../../product-tag/bowden-setup/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX](../../product-tag/lgx/README.md), [Mega-X](../../product-tag/mega-x/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # Bondtech LGX Bowden eXtruder Upgrade Kit for Anycubic Mega-X
 
@@ -303,7 +303,7 @@ Bondtech LGX B for Anycubic Mega-X quantity
 
 ### Product Includes:
 
-> * [**LGX** Large Gears eXtruder](../lgx-large-gears-extruder/index.html)
+> * [**LGX** Large Gears eXtruder](../lgx-large-gears-extruder/README.md)
 
 ### Drop-in Replacement
 
@@ -334,7 +334,7 @@ Start using our newest extruder with our new Dual Drive Technology based on larg
 * Multiple mounting hole patterns, for easy and flexible setup;
 * A small step for a greener Future, craft boxes without bleaching & no coating.
 
-You can read more about the new features by clicking [here](../../en/LGX/index.html).
+You can read more about the new features by clicking [here](../../en/LGX/README.md).
 
 ##### 3D Printed Housing using PA12
 

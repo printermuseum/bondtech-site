@@ -23,9 +23,9 @@
 
 EAN13:
 SKU: EXT\_UNI\_QR
-Categories: [Extruders](../../product-category/extruders/index.html), [QR Series](../../product-category/extruders/qr-series/index.html)
-Tags: [1:5.18 gearing ratio](../../product-tag/15-18-gearing-ratio/index.html), [8.0mm drive gears](../../product-tag/8-0mm-drive-gears/index.html), [high push force](../../product-tag/high-push-force/index.html), [quick release](../../product-tag/quick-release/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Extruders](../../product-category/extruders/README.md), [QR Series](../../product-category/extruders/qr-series/README.md)
+Tags: [1:5.18 gearing ratio](../../product-tag/15-18-gearing-ratio/README.md), [8.0mm drive gears](../../product-tag/8-0mm-drive-gears/README.md), [high push force](../../product-tag/high-push-force/README.md), [quick release](../../product-tag/quick-release/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Extruders
 
@@ -353,7 +353,7 @@ The QR feeds material with equal force in both directions so it is flexible when
 
 This extruder can be used in a Bowden or direct setups and gives you the flexibility to choose what works best for your application. In addition it features an integrated hotend retention method compatible with the E3D-V6 hotends or others using the Groove Mount standard. Mounting your hotend is simple, secure, and wobble free by means of just three bolts.
 
-**Delivers without a mount, see available mounts below. You can either buy a complete mount or download the stl-file and print one yourself, add required fasteners and thread bushings that are available [here](../../en/customer-service/faq/index.html#tab_stl-models).**
+**Delivers without a mount, see available mounts below. You can either buy a complete mount or download the stl-file and print one yourself, add required fasteners and thread bushings that are available [here](../../en/customer-service/faq/README.md#tab_stl-models).**
 
 For documentation look under “Datasheet” tab.
 

@@ -21,8 +21,8 @@
 
 EAN13: 7350011410651
 SKU: EXT-KIT-68
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Prusa](../../product-category/upgrade-kits/prusa/index.html), [i3 MK2.5S](../../product-category/upgrade-kits/prusa/i3-mk25s/index.html), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [i3 MK3S Plus](../../product-category/upgrade-kits/prusa/i3-mk3s-plus/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Prusa](../../product-category/upgrade-kits/prusa/README.md), [i3 MK2.5S](../../product-category/upgrade-kits/prusa/i3-mk25s/README.md), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/README.md), [i3 MK3S Plus](../../product-category/upgrade-kits/prusa/i3-mk3s-plus/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -66,12 +66,12 @@ Prusa I3 MK2.5S / MK3S / MK3S+ Extruder upgrade IDGA quantity
 * [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
-  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
-  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![SLS X-Carriage kit for Prusa i3 MK3S](../../wp-content/uploads/2019/12/X_Carriage_Prusa_i3_MK3S_SLS_15058_0984-scaled.jpg) SLS X-Carriage kit for Prusa i3 MK3S](../sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage kit for Prusa i3 MK3S")
   $38.00
@@ -609,12 +609,12 @@ MK2.5S / MK3S: [Click here to download the Rear.](../../downloads/X-Carriage_Rea
 * [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
-  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
-  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+  [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![SLS X-Carriage kit for Prusa i3 MK3S](../../wp-content/uploads/2019/12/X_Carriage_Prusa_i3_MK3S_SLS_15058_0984-scaled.jpg) SLS X-Carriage kit for Prusa i3 MK3S](../sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage kit for Prusa i3 MK3S")
   $38.00

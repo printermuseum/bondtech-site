@@ -15,9 +15,9 @@
 
 EAN13: 7350011412716
 SKU: HOT02MSQ41271
-Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/index.html), [Vyper](../../product-category/upgrade-kits/anycubic/vyper/index.html), [Kobra Plus](../../product-category/upgrade-kits/anycubic/kobra-plus/index.html), [Kobra Max](../../product-category/upgrade-kits/anycubic/kobra-max/index.html), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/index.html), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/index.html), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/index.html), [Hotends](../../product-category/hotends/index.html), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/index.html), [Mosquito](../../product-category/hotends/slice-engineering-hotends/mosquito/index.html), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/index.html)
-Tags: [affordable](../../product-tag/affordable/index.html), [barebones](../../product-tag/barebones/index.html), [hotend](../../product-tag/hotend/index.html), [Magnum+](../../product-tag/magnum/index.html), [Mosquito](../../product-tag/mosquito/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Accessories](../../product-category/upgrade-kits/lgx-lite/lgx-lite-for-creality/accessories-lgx-lite-for-creality/README.md), [Vyper](../../product-category/upgrade-kits/anycubic/vyper/README.md), [Kobra Plus](../../product-category/upgrade-kits/anycubic/kobra-plus/README.md), [Kobra Max](../../product-category/upgrade-kits/anycubic/kobra-max/README.md), [Voron V2.4](../../product-category/upgrade-kits/voron/voron-v24/README.md), [Voron SwitchWire](../../product-category/upgrade-kits/voron/voron-switchwire/README.md), [Voron Trident](../../product-category/upgrade-kits/voron/voron-trident/README.md), [Hotends](../../product-category/hotends/README.md), [Slice Engineering](../../product-category/hotends/slice-engineering-hotends/README.md), [Mosquito](../../product-category/hotends/slice-engineering-hotends/mosquito/README.md), [Slice Engineering Accessories](../../product-category/accessories/se-accessories/README.md)
+Tags: [affordable](../../product-tag/affordable/README.md), [barebones](../../product-tag/barebones/README.md), [hotend](../../product-tag/hotend/README.md), [Magnum+](../../product-tag/magnum/README.md), [Mosquito](../../product-tag/mosquito/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 Hotends
 
@@ -63,7 +63,7 @@ Mosquito® Magnum Hotend - Bare Bones quantity
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -433,7 +433,7 @@ And it gives you a great anecdote for the next 3D printing convention.
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Slice 300°C Thermistor](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg) Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html "Slice 300°C Thermistor")
   $24.99

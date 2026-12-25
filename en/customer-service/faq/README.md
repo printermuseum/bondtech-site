@@ -3,23 +3,11 @@
 
 # Find the most Frequently Asked Questions here - Bondtech FAQ
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Customer Service](../../../customer-service/index.html)
-
-/
-
-**Most common questions and their answers**
-
-# Find the most Frequently Asked Questions here - Bondtech FAQ
-
-[Bondtech](../../../index.html)
-
-/
-
-[Customer Service](../../../customer-service/index.html)
+[Customer Service](../../../customer-service/README.md)
 
 /
 
@@ -27,11 +15,23 @@
 
 # Find the most Frequently Asked Questions here - Bondtech FAQ
 
-[Bondtech](../../../index.html)
+[Bondtech](../../../HOME.md)
 
 /
 
-[Customer Service](../../../customer-service/index.html)
+[Customer Service](../../../customer-service/README.md)
+
+/
+
+**Most common questions and their answers**
+
+# Find the most Frequently Asked Questions here - Bondtech FAQ
+
+[Bondtech](../../../HOME.md)
+
+/
+
+[Customer Service](../../../customer-service/README.md)
 
 /
 
@@ -204,18 +204,18 @@ To install a Bondtech upgrade kit for the Prusa MK2.5S or MK3S you need to:
 
 1. **Strip reusable parts** from your Prusa
    Step by step guide :
-    [https://support.bondtech.se/Guide/12.+Prusa+i3+MK2.5S+-+MK3S+Upgrade+Kit+-+Strip+Reusable+Parts/40](../../../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/index.html)
+    [https://support.bondtech.se/Guide/12.+Prusa+i3+MK2.5S+-+MK3S+Upgrade+Kit+-+Strip+Reusable+Parts/40](../../../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/README.md)
 2. **Install the upgrade kit.**
    Step by step guide (standard):
-    [https://support.bondtech.se/Guide/13.+Prusa+i3+MK2.5S+-+MK3S+Upgrade+Kit+-+Installation/43](../../../support/Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43/index.html)
+    [https://support.bondtech.se/Guide/13.+Prusa+i3+MK2.5S+-+MK3S+Upgrade+Kit+-+Installation/43](../../../support/Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43/README.md)
 
    OR
 
    Step by step guide (Mosquito):
-    [https://support.bondtech.se/Guide/23.+Prusa+i3+MK2.5S+-+MK3S+-+Mosquito+Upgrade+Kit+-+Installation/49](../../../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20-%20Mosquito%20Upgrade%20Kit%20-%20Installation/49/index.html)
+    [https://support.bondtech.se/Guide/23.+Prusa+i3+MK2.5S+-+MK3S+-+Mosquito+Upgrade+Kit+-+Installation/49](../../../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20-%20Mosquito%20Upgrade%20Kit%20-%20Installation/49/README.md)
 3. **Update the firmware.**
    Step by step guide :
-    [https://support.bondtech.se/Guide/00.+Bondtech+Prusa+i3+-+Firmware+Update/44](../../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html)
+    [https://support.bondtech.se/Guide/00.+Bondtech+Prusa+i3+-+Firmware+Update/44](../../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/README.md)
 
 [How to install a Bondtech DDS upgrade kit for Creality CR-10S?](#accordion-item-how-to-install-a-bondtech-dds-upgrade-kit-for-creality-cr-10s?)
 
@@ -223,21 +223,21 @@ To install a Bondtech upgrade kit for the Prusa MK2.5S or MK3S you need to:
 
 1. **Strip down** your CR-10S
    Step by step guide :
-    [https://support.bondtech.se/Guide/02.+Stripping+Down+Your+Creality+CR-10S/8](../../../support/Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/index.html)
+    [https://support.bondtech.se/Guide/02.+Stripping+Down+Your+Creality+CR-10S/8](../../../support/Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/README.md)
 2. **Install the DDS upgrade kit.**
    Step by step guide (Gen I):
-    [https://support.bondtech.se/Guide/02b.+Direct+Drive+for+CR-10S+Gen+I+-+Installation/51](../../../support/Guide/02b.%20Direct%20Drive%20for%20CR-10S%20Gen%20I%20-%20Installation/51/index.html)
+    [https://support.bondtech.se/Guide/02b.+Direct+Drive+for+CR-10S+Gen+I+-+Installation/51](../../../support/Guide/02b.%20Direct%20Drive%20for%20CR-10S%20Gen%20I%20-%20Installation/51/README.md)
 
    OR
 
    Step by step guide (Gen II):
-    [https://support.bondtech.se/Guide/02c.+Direct+Drive+for+CR-10S+Gen+II+-+Installation/52](../../../support/Guide/02c.%20Direct%20Drive%20for%20CR-10S%20Gen%20II%20-%20Installation/52/index.html)
+    [https://support.bondtech.se/Guide/02c.+Direct+Drive+for+CR-10S+Gen+II+-+Installation/52](../../../support/Guide/02c.%20Direct%20Drive%20for%20CR-10S%20Gen%20II%20-%20Installation/52/README.md)
 3. **Update the firmware.**
    Step by step guide :
-    [https://support.bondtech.se/Guide/03.+Direct+Drive+for+CR-10S+-+Firmware+Update/10](../../../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/index.html)
+    [https://support.bondtech.se/Guide/03.+Direct+Drive+for+CR-10S+-+Firmware+Update/10](../../../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/README.md)
 4. If you want to **add a BL Touch**
    Step by step guide :
-    [https://support.bondtech.se/Guide/04.+Direct+Drive+for+CR-10S+-+BL+Touch/31](../../../support/Guide/04.%20Direct%20Drive%20for%20CR-10S%20-%20BL%20Touch/31/index.html)
+    [https://support.bondtech.se/Guide/04.+Direct+Drive+for+CR-10S+-+BL+Touch/31](../../../support/Guide/04.%20Direct%20Drive%20for%20CR-10S%20-%20BL%20Touch/31/README.md)
 
 [How to check Bondtech extruders compatibility?](#accordion-item-how-to-check-bondtech-extruders-compatibility?)
 
@@ -418,7 +418,7 @@ It is recommended to perform this procedure with the filament loaded into the ex
 |  | | | | | |
 |  | Cabel Clip | **Bondtech DDX for Creality** |  | [Click to download](../../../downloads/STL/Creality/15039CabelClip.stl "Download Cable Clip for Creality with DDX") |  |
 |  | DDX Universal BL Touch Mount | **Bondtech DDX for Creality** |  | [Click to download](../../../downloads/STL/Creality/10079-60_DDX_BL_Touch_Mount_Universal.STL "Download DDX Universal BL Touch Mount STL file") |  |
-| [![](../../../wp-content/uploads/2021/10/Add2Cart.jpg "Buy SLS PA12 DDX Universal BL Touch Mount For Ender-6")](../../../product/sls-universal-bl-touch-mount-for-ddx-v3/index.html) | DDX Universal BL Touch Mount For Ender-6 | **Bondtech DDX v3 for Creality** |  | [Click to download](../../../downloads/STL/Creality/10079-60%20DDX-BL-Touch-Mount-for-Ender-6.STL "Download DDX Universal BL Touch Mount For Ender-6 STL file") |  |
+| [![](../../../wp-content/uploads/2021/10/Add2Cart.jpg "Buy SLS PA12 DDX Universal BL Touch Mount For Ender-6")](../../../product/sls-universal-bl-touch-mount-for-ddx-v3/README.md) | DDX Universal BL Touch Mount For Ender-6 | **Bondtech DDX v3 for Creality** |  | [Click to download](../../../downloads/STL/Creality/10079-60%20DDX-BL-Touch-Mount-for-Ender-6.STL "Download DDX Universal BL Touch Mount For Ender-6 STL file") |  |
 |  | DDX EZABL 18mm Mount For Ender-6 | **Bondtech DDX v3 for Creality** |  | [Click to download](../../../downloads/STL/Creality/10079-64-DDX-EZABL-18mm-Mount-Ender-6.STL "Download DDX EZABL 18mm Mount For Ender-6 STL file") |  |
 |  | DDX BLTouch Mount CR-10S Pro/V2/Max & Mosquito | **Bondtech DDX for Creality** |  | [Click to download](../../../downloads/STL/Creality/10079-61_DDX_BLTouch_Mount_for_ProMosquito.STL "Download DDX BLTouch Mount CR-10S Pro/V2/Max & Mosquito STL file") |  |
 |  | DDX BLTouch Mount Copperhead | **Bondtech DDX for Creality** |  | [Click to download](../../../downloads/STL/Creality/10079-62_DDX_BLTouch_Mount_for_Copperhead.STL "Download DDX BLTouch Mount Copperhead STL file") |  |

@@ -9,8 +9,8 @@
 
 EAN13: 7350011412303
 SKU: 10106
-Categories: [Legacy Store](../../product-category/on-sale/legacy-store/index.html), [Accessories](../../product-category/accessories/index.html), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html), [Mounts](../../product-category/accessories/bondtech-accessories/mounts/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Legacy Store](../../product-category/on-sale/legacy-store/README.md), [Accessories](../../product-category/accessories/README.md), [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/README.md), [Mounts](../../product-category/accessories/bondtech-accessories/mounts/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

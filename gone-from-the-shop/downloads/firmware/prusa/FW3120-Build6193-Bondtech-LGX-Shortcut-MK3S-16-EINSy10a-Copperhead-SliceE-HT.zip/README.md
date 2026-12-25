@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240918090329/https://www.bondtech.se/downloads/firmware/prusa/FW3120-Build6193-Bondtech-LGX-Shortcut-MK3S-16-EINSy10a-Copperhead-SliceE-HT.zip from 2024-09-18. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

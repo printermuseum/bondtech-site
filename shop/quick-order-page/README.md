@@ -296,6 +296,6 @@ Search for:
 
 Your cart is currently empty.
 
-[Return to shop](../index.html)
+[Return to shop](../README.md)
 
 [Clear Shopping Cart](https://test.bondtech.se/en/quick-order-page/?clear-cart)

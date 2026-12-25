@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Ender-5](../../../c/Ender-5/index.html)
+* [Ender-5](../../../c/Ender-5/README.md)
 
 ## Introduction
 
@@ -42,30 +42,30 @@ This Guide relates to the following Bondtech Direct Drive upgrade kit and Adapte
 
 Know more about the DDX here:
 
-[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/index.html)
+[About the DDX Direct Drive eXtruder for Creality](../../../../en/2020/05/21/about-bondtech-ddx-direct-drive-extruder-for-creality/README.md)
 
-If you are using a BL Touch, you need to print the [DDX Mount for BL Touch](../../../../en/customer-service/faq/index.html#tab_stl-models). Use parts of this guide: [01. Mechanical Installation Of A BL Touch Levelling Sensor](../../01.%20Mechanical%20Installation%20of%20a%20BL%20Touch%20levelling%20sensor/71/index.html) to know how the mount can be installed on the DDX.
+If you are using a BL Touch, you need to print the [DDX Mount for BL Touch](../../../../en/customer-service/faq/README.md#tab_stl-models). Use parts of this guide: [01. Mechanical Installation Of A BL Touch Levelling Sensor](../../01.%20Mechanical%20Installation%20of%20a%20BL%20Touch%20levelling%20sensor/71/README.md) to know how the mount can be installed on the DDX.
 
 After completing the actions in this guide you should perform the ones from the following guide:
 
-[02. Installing DDX On Creality Ender-5](../../02.%20Installing%20DDX%20On%20Creality%20Ender-5/75/index.html)
+[02. Installing DDX On Creality Ender-5](../../02.%20Installing%20DDX%20On%20Creality%20Ender-5/75/README.md)
 
-If you use a BLtouch 3D print the [DDX Mount for BL Touch](../../../../en/customer-service/faq/index.html#tab_stl-models) model supplied in this guide.
+If you use a BLtouch 3D print the [DDX Mount for BL Touch](../../../../en/customer-service/faq/README.md#tab_stl-models) model supplied in this guide.
 
 ### Tools
 
-* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/index.html)
-* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/index.html)
+* [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
+* [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
 * [Wrench Size 10](https://support.bondtech.se/Item/Wrench_Size_10)
-* [Cutting Pliers](../../../Item/Cutting_Pliers/index.html)
+* [Cutting Pliers](../../../Item/Cutting_Pliers/README.md)
 
 ### Parts
 
-* [![](../../../pictures/UXTFDDFgeoc6tnqw.jpg)](../../../Item/STL_model_of_PTFE_cuting_fixture/index.html)
+* [![](../../../pictures/UXTFDDFgeoc6tnqw.jpg)](../../../Item/STL_model_of_PTFE_cuting_fixture/README.md)
 
-  [STL model of PTFE cutting fixture](../../../Item/STL_model_of_PTFE_cuting_fixture/index.html)
+  [STL model of PTFE cutting fixture](../../../Item/STL_model_of_PTFE_cuting_fixture/README.md)
 
-  [View](../../../Item/STL_model_of_PTFE_cuting_fixture/index.html)
+  [View](../../../Item/STL_model_of_PTFE_cuting_fixture/README.md)
 
 - ## [**Step 1** Print PTFE Cutting Fixture](#s919)
 
@@ -77,8 +77,8 @@ If you use a BLtouch 3D print the [DDX Mount for BL Touch](../../../../en/custo
 
   * **Before you strip down the Ender-5:**
   * download and 3D print the following STL models:
-  * [Fixture to cut the PTFE tube.](../../../../en/customer-service/faq/index.html#tab_stl-models)
-  * **In case you use a BL Touch** 3D print also the [DDX BL Touch mount](../../../../en/customer-service/faq/index.html#tab_stl-models).
+  * [Fixture to cut the PTFE tube.](../../../../en/customer-service/faq/README.md#tab_stl-models)
+  * **In case you use a BL Touch** 3D print also the [DDX BL Touch mount](../../../../en/customer-service/faq/README.md#tab_stl-models).
   * After 3D printing the model:
   * Unload material;
   * Shut the printer down;

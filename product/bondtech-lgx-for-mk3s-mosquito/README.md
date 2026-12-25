@@ -25,9 +25,9 @@
 
 EAN13: 7350011414789
 SKU: EXT-KIT-84
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Based on LGX](../../product-category/upgrade-kits/lgx/index.html), [LGX for Prusa](../../product-category/upgrade-kits/lgx/lgx-for-prusa/index.html), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/index.html), [i3 MK3S Plus](../../product-category/upgrade-kits/prusa/i3-mk3s-plus/index.html)
-Tags: [1.75mm](../../product-tag/1-75mm/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX](../../product-tag/lgx/index.html), [MK3S](../../product-tag/mk3s/index.html), [Mosquito](../../product-tag/mosquito/index.html), [Mosquito Magnum](../../product-tag/mosquito-magnum/index.html), [Prusa](../../product-tag/prusa/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Based on LGX](../../product-category/upgrade-kits/lgx/README.md), [LGX for Prusa](../../product-category/upgrade-kits/lgx/lgx-for-prusa/README.md), [i3 MK3S](../../product-category/upgrade-kits/prusa/i3-mk3s/README.md), [i3 MK3S Plus](../../product-category/upgrade-kits/prusa/i3-mk3s-plus/README.md)
+Tags: [1.75mm](../../product-tag/1-75mm/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX](../../product-tag/lgx/README.md), [MK3S](../../product-tag/mk3s/README.md), [Mosquito](../../product-tag/mosquito/README.md), [Mosquito Magnum](../../product-tag/mosquito-magnum/README.md), [Prusa](../../product-tag/prusa/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -335,8 +335,8 @@ Add for $38.00 each
 
 ### Product Includes:
 
-> * [LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html)
-> * [LGX Accessories for MK3S & Mosquito](../../lgx-accessories-for-mk3s-mosquito/index.html)
+> * [LGX Large Gears eXtruder](../lgx-large-gears-extruder/README.md)
+> * [LGX Accessories for MK3S & Mosquito](../../lgx-accessories-for-mk3s-mosquito/README.md)
 
 ### Direct Drive Upgrade
 
@@ -380,7 +380,7 @@ Start using our newest extruder with our new Dual Drive Technology based on larg
 * Multiple mounting hole patterns, for easy and flexible setup;
 * A small step for a greener Future, craft boxes without bleaching & no coating.
 
-You can read more about the new features by clicking [here](../../en/LGX/index.html).
+You can read more about the new features by clicking [here](../../en/LGX/README.md).
 
 ##### 3D Printed Housing using PA12
 
@@ -518,7 +518,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 In case you need guidance to strip down the printer, use the following [“Strip down Prusa MK3S” guide.](../../support/Guide/01.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20Mosquito%20-%20Strip%20Reusable%20Parts/56/index.html "Strip down Prusa MK3S")
 **Visit the Latest Firmware Tab on this page to download the latest firmware**.
 
-Visit the [step by step guide on how to update the firmware](../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/57/index.html).
+Visit the [step by step guide on how to update the firmware](../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/57/README.md).
 
 **03 – Finishing The Installation**
 

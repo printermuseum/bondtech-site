@@ -13,8 +13,8 @@
 
 EAN13: 7350011410590
 SKU: EXT-KIT-61
-Categories: [Upgrade Kits](../../product-category/upgrade-kits/index.html), [Wanhao](../../product-category/upgrade-kits/wanhao/index.html), [D9](../../product-category/upgrade-kits/wanhao/d9/index.html), [Accessories](../../product-category/accessories/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Upgrade Kits](../../product-category/upgrade-kits/README.md), [Wanhao](../../product-category/upgrade-kits/wanhao/README.md), [D9](../../product-category/upgrade-kits/wanhao/d9/README.md), [Accessories](../../product-category/accessories/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 
@@ -319,7 +319,7 @@ This kit will make it possible to rebuild the Bondtech Extruder kit for the Wanh
 
 ---
 
-## [– Installation guide –](../../support/c/Wanhao/index.html)
+## [– Installation guide –](../../support/c/Wanhao/README.md)
 
 ---
 

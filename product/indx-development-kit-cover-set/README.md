@@ -15,8 +15,8 @@
 
 EAN13: 7350011418534
 SKU: SPR01HSP41853
-Category: [Spare Parts](../../product-category/indx/spare-parts-indx/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [Spare Parts](../../product-category/indx/spare-parts-indx/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 INDX
 

@@ -25,9 +25,9 @@
 
 EAN13: 7350011414109
 SKU: EXT-KIT-77-C-V3
-Category: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/index.html)
-Tags: [Adapter Set](../../product-tag/adapter-set/index.html), [CR-10 v2](../../product-tag/cr-10-v2/index.html), [CR-10 v3](../../product-tag/cr-10-v3/index.html), [Creality](../../product-tag/creality/index.html), [DDX v3](../../product-tag/ddx-v3/index.html), [Direct Drive eXtruder](../../product-tag/direct-drive-extruder/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [DDX Accessories](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-accessories/README.md)
+Tags: [Adapter Set](../../product-tag/adapter-set/README.md), [CR-10 v2](../../product-tag/cr-10-v2/README.md), [CR-10 v3](../../product-tag/cr-10-v3/README.md), [Creality](../../product-tag/creality/README.md), [DDX v3](../../product-tag/ddx-v3/README.md), [Direct Drive eXtruder](../../product-tag/direct-drive-extruder/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

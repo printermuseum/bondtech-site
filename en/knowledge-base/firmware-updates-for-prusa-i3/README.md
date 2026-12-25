@@ -63,27 +63,27 @@ If there is no mention to thermistor or hotend models, the firmware file is used
 
 Applies to the following models:
 
-[![Prusa I3 MK2.5-MK3 Extruder upgrade](../../../wp-content/uploads/2018/12/Prusa-MKX-1_web.jpg)](../../../product/prusa-i3-mk2-5-mk3-extruder-upgrade/index.html)
+[![Prusa I3 MK2.5-MK3 Extruder upgrade](../../../wp-content/uploads/2018/12/Prusa-MKX-1_web.jpg)](../../../product/prusa-i3-mk2-5-mk3-extruder-upgrade/README.md)
 
 [Quick View](#quick-view)
 
-[Prusa I3 MK2.5-MK3 Extruder upgrade](../../../product/prusa-i3-mk2-5-mk3-extruder-upgrade/index.html)
+[Prusa I3 MK2.5-MK3 Extruder upgrade](../../../product/prusa-i3-mk2-5-mk3-extruder-upgrade/README.md)
 
 $105.00
 
-[![Product image of a Bondtech BMG extruder upgrade for Prusa i3 MK3S](../../../wp-content/uploads/2019/06/Prusa-i3-MK3S-1200x800-7.jpg)](../../../product/prusa-i3-mk3s-extruder-upgrade/index.html)
+[![Product image of a Bondtech BMG extruder upgrade for Prusa i3 MK3S](../../../wp-content/uploads/2019/06/Prusa-i3-MK3S-1200x800-7.jpg)](../../../product/prusa-i3-mk3s-extruder-upgrade/README.md)
 
 [Quick View](#quick-view)
 
-[Prusa I3 MK2.5S / MK3S / MK3S+ Extruder upgrade IDGA](../../../product/prusa-i3-mk3s-extruder-upgrade/index.html)
+[Prusa I3 MK2.5S / MK3S / MK3S+ Extruder upgrade IDGA](../../../product/prusa-i3-mk3s-extruder-upgrade/README.md)
 
 $110.00
 
-[![Product picture](../../../wp-content/uploads/2019/08/ProductPic-6579-1200x1200.jpg)](../../../product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html)
+[![Product picture](../../../wp-content/uploads/2019/08/ProductPic-6579-1200x1200.jpg)](../../../product/prusa-i3-mk3s-mosquito-extruder-upgrade/README.md)
 
 [Quick View](#quick-view)
 
-[Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA](../../../product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html)
+[Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA](../../../product/prusa-i3-mk3s-mosquito-extruder-upgrade/README.md)
 
 $113.00
 
@@ -782,11 +782,11 @@ Click the link below to visit our GitHub and browse to clone or download.
 
 Applies to the following models:
 
-[![right view](../../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
+[![right view](../../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../../../product/bondtech-lgx-for-mk3s-mosquito/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech LGX for MK3S & Mosquito](../../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
+[Bondtech LGX for MK3S & Mosquito](../../../product/bondtech-lgx-for-mk3s-mosquito/README.md)
 
 From: $178.00
 
@@ -909,19 +909,19 @@ Click the link below to visit our GitHub and browse to clone or download.
 
 Applies to the following models:
 
-[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
+[Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/README.md)
 
 From: $229.00
 
-[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/README.md)
 
 [Quick View](#quick-view)
 
-[Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
+[Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/README.md)
 
 From: $290.00
 

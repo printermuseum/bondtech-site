@@ -23,9 +23,9 @@
 
 EAN13: 7350011411658
 SKU: 14268
-Category: [DDX Phase 3](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Copperhead](../../product-tag/copperhead/index.html), [Creality](../../product-tag/creality/index.html), [DDX](../../product-tag/ddx/index.html), [Hot End](../../product-tag/hot-end/index.html), [PH3](../../product-tag/ph3/index.html), [Phase 3](../../product-tag/phase-3/index.html), [Slice Engineering](../../product-tag/slice-engineering/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Category: [DDX Phase 3](../../product-category/upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Copperhead](../../product-tag/copperhead/README.md), [Creality](../../product-tag/creality/README.md), [DDX](../../product-tag/ddx/README.md), [Hot End](../../product-tag/hot-end/README.md), [PH3](../../product-tag/ph3/README.md), [Phase 3](../../product-tag/phase-3/README.md), [Slice Engineering](../../product-tag/slice-engineering/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 
@@ -59,12 +59,12 @@ DDX PH3 Copperhead Upgrade quantity
 * [![3DSolex Matchless Everlast 2.85mm Nozzle](../../wp-content/uploads/2020/02/Brass-CHT-Coated-E3D-Everlast-M6x1x7.5-Ruby-UM2-0862.jpg) 3DSolex Matchless Everlast 2.85mm Nozzle](../3dsolex-matchless-everlast-285-mm-nozzle/index.html "3DSolex Matchless Everlast 2.85mm Nozzle")
   ~~$67.85~~ $47.50
 
-  [Select options](../3dsolex-matchless-everlast-285-mm-nozzle/index.html)
+  [Select options](../3dsolex-matchless-everlast-285-mm-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../vanadium-nozzle/index.html)
+  [Select options](../vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-CR-20-Pro-Max-5095-3750x2500-1-scaled.jpg) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
   $142.00
@@ -333,11 +333,11 @@ DDX PH3 Copperhead Upgrade quantity
 
 ### Product Includes:
 
-> * [Copperhead Heat Sink (screw mount) G2](../copperhead-heat-sink-screw-mount-g2/index.html)
-> * [Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/_/index.html)
-> * [Copperhead Hot Block](../copperhead-hot-block/index.html)
-> * [DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html)
-> * [DDX Adapter For Copperhead Screw Mount](../ddx-adapter-for-copperhead-screw-mount/index.html)
+> * [Copperhead Heat Sink (screw mount) G2](../copperhead-heat-sink-screw-mount-g2/README.md)
+> * [Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/_/README.md)
+> * [Copperhead Hot Block](../copperhead-hot-block/README.md)
+> * [DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/README.md)
+> * [DDX Adapter For Copperhead Screw Mount](../ddx-adapter-for-copperhead-screw-mount/README.md)
 
 **Nozzle not included 🙂**
 
@@ -416,12 +416,12 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 * [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
-  [Select options](../vanadium-nozzle/index.html)
+  [Select options](../vanadium-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![3DSolex Matchless Everlast 2.85mm Nozzle](../../wp-content/uploads/2020/02/Brass-CHT-Coated-E3D-Everlast-M6x1x7.5-Ruby-UM2-0862.jpg) 3DSolex Matchless Everlast 2.85mm Nozzle](../3dsolex-matchless-everlast-285-mm-nozzle/index.html "3DSolex Matchless Everlast 2.85mm Nozzle")
   ~~$67.85~~ $47.50
 
-  [Select options](../3dsolex-matchless-everlast-285-mm-nozzle/index.html)
+  [Select options](../3dsolex-matchless-everlast-285-mm-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

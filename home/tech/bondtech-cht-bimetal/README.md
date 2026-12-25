@@ -21,9 +21,9 @@ ON SALE
 
 EAN13: 7350011416288
 SKU: 600-A-CHT-MK8-175-T
-Categories: [Nozzle Packs](../../../product-category/on-sale/nozzle-packs/index.html), [Nozzles](../../../product-category/nozzles/index.html), [For Abrasive Materials](../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/index.html)
-Tags: [abrasive materials](../../../product-tag/abrasive-materials/index.html), [Bondtech](../../../product-tag/bondtech/index.html), [Bondtech CHT](../../../product-tag/bondtech-cht/index.html), [BQ](../../../product-tag/bq/index.html), [coated](../../../product-tag/coated/index.html), [Copper](../../../product-tag/copper/index.html), [Creality](../../../product-tag/creality/index.html), [Makerbot](../../../product-tag/makerbot/index.html), [MK8](../../../product-tag/mk8/index.html), [Nickel](../../../product-tag/nickel/index.html), [nozzle](../../../product-tag/nozzle/index.html), [vanadium steel](../../../product-tag/vanadium-steel/index.html)
-Brand: [Bondtech](../../../brand/bondtech/index.html)
+Categories: [Nozzle Packs](../../../product-category/on-sale/nozzle-packs/README.md), [Nozzles](../../../product-category/nozzles/README.md), [For Abrasive Materials](../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-abrasive-materials/README.md)
+Tags: [abrasive materials](../../../product-tag/abrasive-materials/README.md), [Bondtech](../../../product-tag/bondtech/README.md), [Bondtech CHT](../../../product-tag/bondtech-cht/README.md), [BQ](../../../product-tag/bq/README.md), [coated](../../../product-tag/coated/README.md), [Copper](../../../product-tag/copper/README.md), [Creality](../../../product-tag/creality/README.md), [Makerbot](../../../product-tag/makerbot/README.md), [MK8](../../../product-tag/mk8/README.md), [Nickel](../../../product-tag/nickel/README.md), [nozzle](../../../product-tag/nozzle/README.md), [vanadium steel](../../../product-tag/vanadium-steel/README.md)
+Brand: [Bondtech](../../../brand/bondtech/README.md)
 
 Nozzles
 
@@ -61,7 +61,7 @@ Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack quantity
 * [![Slice Engineering Thermal Paste](../../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../../../product/mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../../../product/mosquito-boron-nitride-paste/index.html)
+  [Select options](../../../product/mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../../../product/torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
@@ -418,7 +418,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 * [![Slice Engineering Thermal Paste](../../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../../../product/mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../../../product/mosquito-boron-nitride-paste/index.html)
+  [Select options](../../../product/mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Plastic Repellent Paint™](../../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../../../product/plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99

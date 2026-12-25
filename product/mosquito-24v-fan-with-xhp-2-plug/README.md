@@ -15,8 +15,8 @@ ON SALE
 
 EAN13: 7350011411191
 SKU: 14202-A
-Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [Uncategorized](../../product-category/uncategorized/index.html)
-Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md), [Uncategorized](../../product-category/uncategorized/README.md)
+Brand: [Slice Engineering](../../brand/slice-engineering/README.md)
 
 # Mosquito® 24V Fan with XHP-2 Plug
 

@@ -11,9 +11,9 @@ ON SALE
 
 EAN13: 7350011415724
 SKU: 10087-1C
-Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Bondtech](../../product-tag/bondtech/index.html), [Cubes](../../product-tag/cubes/index.html), [Direct Drive Setup](../../product-tag/direct-drive-setup/index.html), [Large Gears eXtruder](../../product-tag/large-gears-extruder/index.html), [LGX Lite](../../product-tag/lgx-lite/index.html), [Spare Part](../../product-tag/spare-part/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/on-sale/legacy-store/spare-parts-legacy-store/README.md), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md)
+Tags: [Bondtech](../../product-tag/bondtech/README.md), [Cubes](../../product-tag/cubes/README.md), [Direct Drive Setup](../../product-tag/direct-drive-setup/README.md), [Large Gears eXtruder](../../product-tag/large-gears-extruder/README.md), [LGX Lite](../../product-tag/lgx-lite/README.md), [Spare Part](../../product-tag/spare-part/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

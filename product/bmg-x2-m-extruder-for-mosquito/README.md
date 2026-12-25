@@ -21,9 +21,9 @@ New
 
 EAN13: 7350011410668
 SKU: EXT-BMGX2-M
-Categories: [Extruders](../../product-category/extruders/index.html), [BMG Series](../../product-category/extruders/bmg-series/index.html)
-Tags: [1.75mm](../../product-tag/1-75mm/index.html), [BMG-X2](../../product-tag/bmg-x2/index.html), [Bondtech Mini Geared](../../product-tag/bondtech-mini-geared/index.html), [direct extruder](../../product-tag/direct-extruder/index.html), [Dual Extrusion](../../product-tag/dual-extrusion/index.html), [Mosquito](../../product-tag/mosquito/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Extruders](../../product-category/extruders/README.md), [BMG Series](../../product-category/extruders/bmg-series/README.md)
+Tags: [1.75mm](../../product-tag/1-75mm/README.md), [BMG-X2](../../product-tag/bmg-x2/README.md), [Bondtech Mini Geared](../../product-tag/bondtech-mini-geared/README.md), [direct extruder](../../product-tag/direct-extruder/README.md), [Dual Extrusion](../../product-tag/dual-extrusion/README.md), [Mosquito](../../product-tag/mosquito/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Extruders
 
@@ -64,7 +64,7 @@ BMG-X2-M Dual Extruder For Mosquito IDGA quantity
 * [![Thermistor cartridge](../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6269-2500px-scaled.jpg) Mosquito® HT Thermistor 450°C](../mosquito-thermistor/index.html "Mosquito® HT Thermistor 450°C")
   $69.99
 
-  [Read more](../mosquito-thermistor/index.html)
+  [Read more](../mosquito-thermistor/README.md)
 * [![BMG ALU-Mount](../../wp-content/uploads/2018/08/BMG_ALU_Mount_10115_0689-scaled.jpg) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
   $15.70
 * [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
@@ -74,7 +74,7 @@ BMG-X2-M Dual Extruder For Mosquito IDGA quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -591,14 +591,14 @@ A full assembly will include a couple of Mosquito fans, thermistors and heaters
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![BMG ALU-Mount](../../wp-content/uploads/2018/08/BMG_ALU_Mount_10115_0689-scaled.jpg) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
   $15.70
 * [![Thermistor cartridge](../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6269-2500px-scaled.jpg) Mosquito® HT Thermistor 450°C](../mosquito-thermistor/index.html "Mosquito® HT Thermistor 450°C")
   $69.99
 
-  [Read more](../mosquito-thermistor/index.html)
+  [Read more](../mosquito-thermistor/README.md)
 * [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
 

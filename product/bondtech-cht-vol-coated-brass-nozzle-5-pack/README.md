@@ -21,9 +21,9 @@
 
 EAN13: 7350011415083
 SKU: 600-C-CHT-VOL-175-T
-Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/index.html), [Nozzles](../../product-category/nozzles/index.html), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/index.html)
-Tags: [Anycubic Vyper](../../product-tag/anycubic-vyper/index.html), [Bondtech](../../product-tag/bondtech/index.html), [Bondtech CHT](../../product-tag/bondtech-cht/index.html), [brass](../../product-tag/brass/index.html), [coated](../../product-tag/coated/index.html), [FL Sun SR](../../product-tag/fl-sun-sr/index.html), [M6x1x6x12.5](../../product-tag/m6x1x6x12-5/index.html), [Nickel](../../product-tag/nickel/index.html), [nozzle](../../product-tag/nozzle/index.html), [sidewinder x2](../../product-tag/sidewinder-x2/index.html), [sidewinderX1](../../product-tag/sidewinderx1/index.html), [Volcan](../../product-tag/volcan/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Nozzle Packs](../../product-category/on-sale/nozzle-packs/README.md), [Nozzles](../../product-category/nozzles/README.md), [For Non-Abrasive Materials](../../product-category/nozzles/bondtech-nozzles/bondtech-cht/cht-for-non-abrasive-materials/README.md)
+Tags: [Anycubic Vyper](../../product-tag/anycubic-vyper/README.md), [Bondtech](../../product-tag/bondtech/README.md), [Bondtech CHT](../../product-tag/bondtech-cht/README.md), [brass](../../product-tag/brass/README.md), [coated](../../product-tag/coated/README.md), [FL Sun SR](../../product-tag/fl-sun-sr/README.md), [M6x1x6x12.5](../../product-tag/m6x1x6x12-5/README.md), [Nickel](../../product-tag/nickel/README.md), [nozzle](../../product-tag/nozzle/README.md), [sidewinder x2](../../product-tag/sidewinder-x2/README.md), [sidewinderX1](../../product-tag/sidewinderx1/README.md), [Volcan](../../product-tag/volcan/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Nozzles
 
@@ -62,7 +62,7 @@ Bondtech CHT ® VOL Coated Brass Nozzle 5 pack quantity
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
@@ -356,7 +356,7 @@ Nozzles for 3D printers made of metal with at least **one or a multitude of hole
 
 "Increasing Melt Capacity With 3 Nozzle Features"
 
-#### [Click here](../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/index.html) to know more about the Bondtech CHT ® nozzles.
+#### [Click here](../../2021/09/30/the-bondtech-cht-nozzles-are-available-now/README.md) to know more about the Bondtech CHT ® nozzles.
 
 #### Advantages of the Bondtech CHT ® technology:
 
@@ -486,7 +486,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
-  [Select options](../mosquito-boron-nitride-paste/index.html)
+  [Select options](../mosquito-boron-nitride-paste/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

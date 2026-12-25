@@ -11,9 +11,9 @@
 
 EAN13: 7350011417384
 SKU: ACC01LG41738
-Categories: [Elegoo](../../product-category/upgrade-kits/elegoo/index.html), [Neptune 4](../../product-category/upgrade-kits/elegoo/neptune-4/index.html), [Accessories](../../product-category/accessories/index.html), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/index.html)
-Tags: [Copperhead](../../product-tag/copperhead/index.html), [Elegoo](../../product-tag/elegoo/index.html), [LGX ACE](../../product-tag/lgx-ace/index.html), [Mosquito](../../product-tag/mosquito/index.html), [mounting set](../../product-tag/mounting-set/index.html), [Neptune 3 PRO](../../product-tag/neptune-3-pro/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Elegoo](../../product-category/upgrade-kits/elegoo/README.md), [Neptune 4](../../product-category/upgrade-kits/elegoo/neptune-4/README.md), [Accessories](../../product-category/accessories/README.md), [For LGX Lite](../../product-category/accessories/bondtech-accessories/for-lgx-lite/README.md)
+Tags: [Copperhead](../../product-tag/copperhead/README.md), [Elegoo](../../product-tag/elegoo/README.md), [LGX ACE](../../product-tag/lgx-ace/README.md), [Mosquito](../../product-tag/mosquito/README.md), [mounting set](../../product-tag/mounting-set/README.md), [Neptune 3 PRO](../../product-tag/neptune-3-pro/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # Accessories to Setup Bondtech LGX Lite Pro eXtruder on Elegoo Neptune 4
 
@@ -51,7 +51,7 @@ LGX Lite PRO Accessories for Elegoo Neptune 4 quantity
 * [![Bondtech Coated Brass CHT Nozzle Elegoo](../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg) Bondtech Coated Brass CHT Nozzle Elegoo](../bondtech-coated-brass-cht-nozzle-elegoo/index.html "Bondtech Coated Brass CHT Nozzle Elegoo")
   $24.90
 
-  [Select options](../bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+  [Select options](../bondtech-coated-brass-cht-nozzle-elegoo/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX Lite PRO eXtruder](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
   $119.90
@@ -375,7 +375,7 @@ Click one image below to open/download a PDF file with the step by step guide th
 * [![Bondtech Coated Brass CHT Nozzle Elegoo](../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg) Bondtech Coated Brass CHT Nozzle Elegoo](../bondtech-coated-brass-cht-nozzle-elegoo/index.html "Bondtech Coated Brass CHT Nozzle Elegoo")
   $24.90
 
-  [Select options](../bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+  [Select options](../bondtech-coated-brass-cht-nozzle-elegoo/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---

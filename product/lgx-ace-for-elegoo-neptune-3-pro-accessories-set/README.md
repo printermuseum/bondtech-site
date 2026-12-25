@@ -11,9 +11,9 @@
 
 EAN13: 7350011411559
 SKU: ACC01LG41155
-Categories: [Elegoo](../../product-category/upgrade-kits/elegoo/index.html), [Neptune 3 Plus](../../product-category/upgrade-kits/elegoo/neptune-3-plus/index.html), [Neptune 3 Pro](../../product-category/upgrade-kits/elegoo/neptune-3-pro/index.html), [Accessories](../../product-category/accessories/index.html), [For LGX](../../product-category/accessories/bondtech-accessories/for-lgx-pro/index.html)
-Tags: [Copperhead](../../product-tag/copperhead/index.html), [Elegoo](../../product-tag/elegoo/index.html), [LGX ACE](../../product-tag/lgx-ace/index.html), [Mosquito](../../product-tag/mosquito/index.html), [mounting set](../../product-tag/mounting-set/index.html), [Neptune 3 Plus](../../product-tag/neptune-3-plus/index.html), [Neptune 3 PRO](../../product-tag/neptune-3-pro/index.html), [Upgrade Kit](../../product-tag/upgrade-kit/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Elegoo](../../product-category/upgrade-kits/elegoo/README.md), [Neptune 3 Plus](../../product-category/upgrade-kits/elegoo/neptune-3-plus/README.md), [Neptune 3 Pro](../../product-category/upgrade-kits/elegoo/neptune-3-pro/README.md), [Accessories](../../product-category/accessories/README.md), [For LGX](../../product-category/accessories/bondtech-accessories/for-lgx-pro/README.md)
+Tags: [Copperhead](../../product-tag/copperhead/README.md), [Elegoo](../../product-tag/elegoo/README.md), [LGX ACE](../../product-tag/lgx-ace/README.md), [Mosquito](../../product-tag/mosquito/README.md), [mounting set](../../product-tag/mounting-set/README.md), [Neptune 3 Plus](../../product-tag/neptune-3-plus/README.md), [Neptune 3 PRO](../../product-tag/neptune-3-pro/README.md), [Upgrade Kit](../../product-tag/upgrade-kit/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 # Accessories to Install a Bondtech LGX ACE on Elegoo Neptune 3 Pro
 
@@ -41,7 +41,7 @@ LGX ACE for Elegoo Neptune 3 Pro Accessories Set quantity
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX ACE Mosquito Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px-scaled.jpg) LGX ACE Mosquito Hotend](../lgx-ace-mosquito-hotend/index.html "LGX ACE Mosquito Hotend")
   $149.00
@@ -385,7 +385,7 @@ This Accessories Sett is compatible with the following printers:
 * [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
-  [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
+  [Select options](../bondtech-cht-coated-brass-nozzle/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![LGX ACE Copperhead Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px-scaled.jpg) LGX ACE Copperhead Hotend](../lgx-ace-copperhead-hotend/index.html "LGX ACE Copperhead Hotend")
   $79.00

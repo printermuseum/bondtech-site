@@ -15,9 +15,9 @@
 
 EAN13: 7350011417094
 SKU: 10100-19
-Categories: [Spare Parts](../../product-category/upgrade-kits/voron/voron-v24/spare-parts-voron-v24/index.html), [Spare Parts](../../product-category/upgrade-kits/voron/voron-switchwire/spare-parts-voron-switchwire/index.html), [Spare Parts](../../product-category/upgrade-kits/voron/voron-trident/spare-parts-voron-trident/index.html)
-Tags: [Spare Part](../../product-tag/spare-part/index.html), [Voron AfterBurner](../../product-tag/voron-afterburner/index.html), [Voron SwitchWire](../../product-tag/voron-switchwire/index.html), [Voron Trident](../../product-tag/voron-trident/index.html), [Voron v2.4](../../product-tag/voron-v2-4/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Spare Parts](../../product-category/upgrade-kits/voron/voron-v24/spare-parts-voron-v24/README.md), [Spare Parts](../../product-category/upgrade-kits/voron/voron-switchwire/spare-parts-voron-switchwire/README.md), [Spare Parts](../../product-category/upgrade-kits/voron/voron-trident/spare-parts-voron-trident/README.md)
+Tags: [Spare Part](../../product-tag/spare-part/README.md), [Voron AfterBurner](../../product-tag/voron-afterburner/README.md), [Voron SwitchWire](../../product-tag/voron-switchwire/README.md), [Voron Trident](../../product-tag/voron-trident/README.md), [Voron v2.4](../../product-tag/voron-v2-4/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Upgrade Kits
 

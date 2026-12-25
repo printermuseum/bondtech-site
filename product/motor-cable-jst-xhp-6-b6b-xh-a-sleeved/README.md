@@ -13,9 +13,9 @@
 
 EAN13: 7350011416417
 SKU: 14082
-Categories: [Accessories](../../product-category/accessories/index.html), [Cables](../../product-category/accessories/bondtech-accessories/cables/index.html)
-Tag: [85444993](../../product-tag/85444993/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [Accessories](../../product-category/accessories/README.md), [Cables](../../product-category/accessories/bondtech-accessories/cables/README.md)
+Tag: [85444993](../../product-tag/85444993/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Accessories
 

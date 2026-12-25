@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Creality CR-10S Pro](../../../c/Creality_CR-10S_Pro/index.html)
+* [Creality CR-10S Pro](../../../c/Creality_CR-10S_Pro/README.md)
 
 ## Introduction
 
@@ -50,13 +50,13 @@ Z\_MAX\_POS **385**
 
 ### Tools
 
-* [![](../../../pictures/JSelYcuLmmJSGSEC.jpg)](../../../Item/Mini_USB/index.html)
+* [![](../../../pictures/JSelYcuLmmJSGSEC.jpg)](../../../Item/Mini_USB/README.md)
 
-  [Mini USB](../../../Item/Mini_USB/index.html)
+  [Mini USB](../../../Item/Mini_USB/README.md)
 
   Cable
 
-  [View](../../../Item/Mini_USB/index.html)
+  [View](../../../Item/Mini_USB/README.md)
 
 ### Parts
 
@@ -113,7 +113,7 @@ No parts specified.
   ![Congratulation you have now updated your firmware.](../../../pictures/KPtIJdBxnmGbJEaQ.jpg)
 
   * Congratulation you have now updated your firmware.
-  * If you missed adjusting the stepper current, you can follow our guide: [Creality 3D CR-10S Pro - Stepper Current Adjustment](../../22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/index.html)
+  * If you missed adjusting the stepper current, you can follow our guide: [Creality 3D CR-10S Pro - Stepper Current Adjustment](../../22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/README.md)
 
 Almost done!
 

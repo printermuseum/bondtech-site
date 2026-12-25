@@ -9,9 +9,9 @@
 
 EAN13: 7350011413119
 SKU: 15026
-Categories: [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/index.html), [Thumbscrew Assembly](../../product-category/spare-parts/bondtech-spare-parts/thumbscrew-assembly/index.html)
-Tags: [Spare Part](../../product-tag/spare-part/index.html), [thumbscrew](../../product-tag/thumbscrew/index.html)
-Brand: [Bondtech](../../brand/bondtech/index.html)
+Categories: [For OEM & Open Source](../../product-category/accessories/bondtech-accessories/for-oem-open-source-projects/README.md), [Thumbscrew Assembly](../../product-category/spare-parts/bondtech-spare-parts/thumbscrew-assembly/README.md)
+Tags: [Spare Part](../../product-tag/spare-part/README.md), [thumbscrew](../../product-tag/thumbscrew/README.md)
+Brand: [Bondtech](../../brand/bondtech/README.md)
 
 Spare Parts
 
@@ -35,7 +35,7 @@ Thumbscrew Assembly quantity
 * [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-extruder/index.html)
+  [Select options](../bmg-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 * [![SKU : EXT-KIT-77](../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
   $99.00
@@ -320,7 +320,7 @@ Thumbscrew Assembly quantity
 * [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
-  [Select options](../bmg-extruder/index.html)
+  [Select options](../bmg-extruder/README.md)
   This product has multiple variants. The options may be chosen on the product page
 
 ---
