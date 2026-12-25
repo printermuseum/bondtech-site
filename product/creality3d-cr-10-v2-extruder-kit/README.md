@@ -367,7 +367,7 @@ Check the graph above to assure the proper orientation and placement of the moto
 
 #### **These are the guides that apply to the Bondtech Upgrade Kit for Creality3D CR-10 V2**
 
-[**01. Creality 3D CR-10 V2 – Installation**](https://support.bondtech.se/Guide/01.%20BMG%20for%20Creality%20CR-10%20V2%20-%20Installation/53.html "Click to visit this Step By Step Guide")
+[**01. Creality 3D CR-10 V2 – Installation**](../../support/Guide/01.%20BMG%20for%20Creality%20CR-10%20V2%20-%20Installation/53/index.html "Click to visit this Step By Step Guide")
 
 [Technical Datasheet](#accordion-item-technical-datasheet)
 

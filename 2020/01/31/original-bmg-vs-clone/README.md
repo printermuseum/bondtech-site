@@ -60,7 +60,7 @@ Clone to the left. Bondtech to the right.](../../../../wp-content/uploads/2020/0
 
 The damage shown in the clone’s main gear teeth (white POM gear on image above and below) was caused by user error. Not by manufacturing or material quality, to be fair.
 
-This damage is caused by [installing the motor gear into the main shaft](https://support.bondtech.se/Guide/01.+BMG+for+Creality+CR-10+V2+-+Installation/53?lang=en#s506) using the wrong orientation and distance.
+This damage is caused by [installing the motor gear into the main shaft](../../../../support/Guide/01.%20BMG%20for%20Creality%20CR-10%20V2%20-%20Installation/53/index.html#s506) using the wrong orientation and distance.
 
 ##### Primary Drive Gear
 

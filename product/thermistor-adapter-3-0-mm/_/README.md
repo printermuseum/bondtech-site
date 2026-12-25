@@ -334,7 +334,7 @@ DDX Thermistor Adapter 3.0 mm quantity
 
 ## STEP BY STEP GUIDES
 
-[Click here to visit the 03. How To Install The DDX Thermistor Adapter](https://support.bondtech.se/Guide/03.%20How%20to%20Install%20The%20DDX%20Thermistor%20Adapter/72.html "Step by step guide 03. How To Install The DDX Thermistor Adapter")
+[Click here to visit the 03. How To Install The DDX Thermistor Adapter](../../../support/Guide/03.%20How%20to%20Install%20The%20DDX%20Thermistor%20Adapter/72/index.html "Step by step guide 03. How To Install The DDX Thermistor Adapter")
 
 [Reviews (0)](#accordion-item-reviews)
 

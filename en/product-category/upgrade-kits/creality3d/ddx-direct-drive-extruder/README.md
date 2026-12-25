@@ -543,7 +543,7 @@ A light and versatile **Direct Drive eXtruder** that will perfectly fit most of 
 Born from our BMG Bondtech Mini Geared, this is an extruder that even as a new model, has already proven so much. The **DDX** is the lightest and most compact direct drive extruder for Creality, and enjoys the popular reliability and performance of its parent.
 
 > Like the BMG, the **DDX** also has a higher resolution than the stock extruder, and it requires to use an updated e-steps value of 415. We have a guide on how to
-> [Change Machine Settings](https://support.bondtech.se/Guide/00.+Changing+Machine+Settings/70 "Changing Machine Settings")…
+> [Change Machine Settings](../../../../../support/Guide/00.%20Changing%20Machine%20Settings/70/index.html "Changing Machine Settings")…
 
 > … or just download and “3D print” this
 > [g-code file](../../../../../wp-content/uploads/2021/03/set-e-steps-to-415.zip "Download and 3D print set-e-steps-to-415-gcode") in case your printer can save values to the EEPROM.
@@ -557,7 +557,7 @@ Born from our BMG Bondtech Mini Geared, this is an extruder that even as a new m
 
 > The **DDX** enables to raise the max nozzle temperature of the compatible Creality 3D printers up to 300°C, using a PHase 4 upgrade, that gives new thermistor, heater and firmware to the setup.
 
-> [**Find the DDX Step By Step Guides by clicking here.**](https://support.bondtech.se/c/DDX_for_Creality "Step by step guides for DDX installation")
+> [**Find the DDX Step By Step Guides by clicking here.**](../../../../../support/c/DDX_for_Creality/index.html "Step by step guides for DDX installation")
 
 [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../../../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg)](../../../../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
 

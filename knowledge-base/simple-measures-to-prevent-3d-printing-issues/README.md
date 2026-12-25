@@ -77,7 +77,7 @@ We have a very good content where you can check all the latest Prusa firmware ve
 After downloading the right firmware for your machine
 **click this image to visit our Prusa Firmware setup guide >**
 
-[![](../../wp-content/uploads/2019/11/Prusa-i3-MK3S-5815.jpg)](https://support.bondtech.se/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44.html)
+[![](../../wp-content/uploads/2019/11/Prusa-i3-MK3S-5815.jpg)](../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html)
 
 [Creality 3D Printers](#accordion-item-creality-3d-%20printers)
 
@@ -272,7 +272,7 @@ You will also need a bitholder and tool bit
 
 We created a Bondtech Customer Support platform where you can find many Step by Step Guides and other support content from which you can learn even more.
 
-[Click Here To Browse The Platform](https://support.bondtech.se/index.html)
+[Click Here To Browse The Platform](../../support/index/index.html)
 
 ##### We are always open to comments, discussions, ideas and suggestions
 

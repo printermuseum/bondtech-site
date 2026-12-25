@@ -414,7 +414,7 @@ Check the graph above to assure the proper orientation and placement of the moto
 
 ## Step By Step Guide
 
-[Follow this guide](https://support.bondtech.se/Guide/BMG-M%20-%20How%20To%20Attach%20a%20Mosquito%20Hotend/62.html "BMG-M - How To Attach a Mosquito Hotend") to learn how to attach a Mosquito hotend ot the BMG-M.
+[Follow this guide](../../../support/Guide/BMG-M%20-%20How%20To%20Attach%20a%20Mosquito%20Hotend/62/index.html "BMG-M - How To Attach a Mosquito Hotend") to learn how to attach a Mosquito hotend ot the BMG-M.
 
 [About the e-steps](#accordion-item-about-the-e-steps)
 

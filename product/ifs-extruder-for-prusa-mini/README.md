@@ -394,7 +394,7 @@ Hinge: injection molded.
 
 If you are installing the Bondtech IFS extruder and your Prusa still uses the stock extruder mind the following:
 
-* Use Steps [**One**](https://support.bondtech.se/Guide/01.%20Feeder%20Upgrade%20Kit/59.html#s574 "Step One") through [**Fifteen**](https://support.bondtech.se/Guide/01.%20Feeder%20Upgrade%20Kit/59.html#s588 "Step Fifteen") of this guide [**01. Feeder Upgrade Kit**](https://support.bondtech.se/Guide/01.%20Feeder%20Upgrade%20Kit/59.html "Prusa Mini Feeder Upgrade Kit Setup Guide") to extract the extruder and re-usable parts;
+* Use Steps [**One**](../../support/Guide/01.%20Feeder%20Upgrade%20Kit/59/index.html#s574 "Step One") through [**Fifteen**](../../support/Guide/01.%20Feeder%20Upgrade%20Kit/59/index.html#s588 "Step Fifteen") of this guide [**01. Feeder Upgrade Kit**](../../support/Guide/01.%20Feeder%20Upgrade%20Kit/59/index.html "Prusa Mini Feeder Upgrade Kit Setup Guide") to extract the extruder and re-usable parts;
 
 * Attach the motor gear to the stepper motor correctly by following this video:
 
@@ -408,7 +408,7 @@ If you are installing the Bondtech IFS extruder and your Prusa still uses the st
 
   Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this video.
 
-  **If you are using firmware 4.3.3 don’t perform this step.** Use the parameter “Extruder Direction” to reverse the extruder direction instead (know more about it [here](https://support.bondtech.se/Guide/01.%20Feeder%20Upgrade%20Kit/59.html#s1059 "Prusa Mini Experimental HW settings")).
+  **If you are using firmware 4.3.3 don’t perform this step.** Use the parameter “Extruder Direction” to reverse the extruder direction instead (know more about it [here](../../support/Guide/01.%20Feeder%20Upgrade%20Kit/59/index.html#s1059 "Prusa Mini Experimental HW settings")).
 
 * Use the video below starting at [**05:39**](https://youtu.be/uTAkm-mmHGI?t=339 "Setting up the IFS Extruder").
 
@@ -422,7 +422,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 #### Don’t forget to update the e-steps
 
-If you are upgrading from stock extruder to IFS, you must update the e-steps value to 415.When using firmware 4.3.3 or newer, update the e-steps value using the new Hardware Settings to customize the extruder. Check [step 30](https://support.bondtech.se/Guide/01.%20Feeder%20Upgrade%20Kit/59.html#s1059 "Prusa Mini Experimental HW settings") of our old setup guide for more guidance.When using previous versions check steps [**Thirty Nine** to **Forty One** on our Step By Step Guide](https://support.bondtech.se/Guide/01.%20Feeder%20Upgrade%20Kit/59.html#s656 "Setting Up E-step Value For IFS Extruder").
+If you are upgrading from stock extruder to IFS, you must update the e-steps value to 415.When using firmware 4.3.3 or newer, update the e-steps value using the new Hardware Settings to customize the extruder. Check [step 30](../../support/Guide/01.%20Feeder%20Upgrade%20Kit/59/index.html#s1059 "Prusa Mini Experimental HW settings") of our old setup guide for more guidance.When using previous versions check steps [**Thirty Nine** to **Forty One** on our Step By Step Guide](../../support/Guide/01.%20Feeder%20Upgrade%20Kit/59/index.html#s656 "Setting Up E-step Value For IFS Extruder").
 
 [E-steps and Klipper settings](#accordion-item-e-steps-and-klipper-settings)
 

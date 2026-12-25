@@ -363,7 +363,7 @@ Check the graph above to assure the proper orientation and placement of the moto
 
 ---
 
-## [– Step By Step Guide –](https://support.bondtech.se/c/Creality3D_CR-10.html)
+## [– Step By Step Guide –](../../../support/c/Creality3D_CR-10/index.html)
 
 ---
 

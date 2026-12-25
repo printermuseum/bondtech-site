@@ -340,7 +340,7 @@ Full installation video guide available at the tab STEP BY STEP GUIDES.
 
 #### **This is the guide that applies to the Bondtech Upgrade Kit for Wanhao D6**
 
-[**02. Wanhao D6**](https://support.bondtech.se/Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21.html "Click to visit this Step By Step Guide")
+[**02. Wanhao D6**](../../support/Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21/index.html "Click to visit this Step By Step Guide")
 
 [Datasheet](#accordion-item-datasheet)
 

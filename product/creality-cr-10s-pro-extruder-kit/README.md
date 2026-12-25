@@ -357,9 +357,9 @@ Check the graph above to assure the proper orientation and placement of the moto
 
 h4>**These are the guides that apply to the Bondtech Upgrade Kit for Creality3D CR-10S Pro**
 
-[**21. Creality 3D CR-10S Pro – Installation**](https://support.bondtech.se/Guide/21.%20Creality%203D%20CR-10S%20Pro%20-%20Installation/45.html "Click to visit this Step By Step Guide")
- [**22. Creality 3D CR-10S Pro – Stepper Current Adjustment**](https://support.bondtech.se/Guide/22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47.html "Click to visit this Step By Step Guide")
- [**23. Creality 3D CR-10S Pro – Firmware**](https://support.bondtech.se/Guide/23.%20Creality%203D%20CR-10S%20Pro%20-%20Firmware/48.html "Click to visit this Step By Step Guide")
+[**21. Creality 3D CR-10S Pro – Installation**](../../support/Guide/21.%20Creality%203D%20CR-10S%20Pro%20-%20Installation/45/index.html "Click to visit this Step By Step Guide")
+ [**22. Creality 3D CR-10S Pro – Stepper Current Adjustment**](../../support/Guide/22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/index.html "Click to visit this Step By Step Guide")
+ [**23. Creality 3D CR-10S Pro – Firmware**](../../support/Guide/23.%20Creality%203D%20CR-10S%20Pro%20-%20Firmware/48/index.html "Click to visit this Step By Step Guide")
 
 [Technical Datasheet](#accordion-item-technical-datasheet)
 

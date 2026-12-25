@@ -331,16 +331,16 @@ With the integrated fan shroud and mount included in the **DDX v3** adapter sets
 
 #### **These are the guides that apply to the DDX Direct Drive eXtruder for Creality:**
 
-[**DDX For Creality Step By Step Guides**](https://support.bondtech.se/c/DDX_for_Creality.html "Click to visit this Step By Step Guides Category")
- [**00. Changing Machine Settings**](https://support.bondtech.se/Guide/00.%20Changing%20Machine%20Settings/70.html "Click to visit this Step By Step Guide")
+[**DDX For Creality Step By Step Guides**](../../support/c/DDX_for_Creality/index.html "Click to visit this Step By Step Guides Category")
+ [**00. Changing Machine Settings**](../../support/Guide/00.%20Changing%20Machine%20Settings/70/index.html "Click to visit this Step By Step Guide")
 
 ---
 
 ### Guides For Ender-3 and similar
 
-[**01. Stripping Down Your Creality Ender-3**](https://support.bondtech.se/Guide/01.%20Stripping%20Down%20Your%20Creality%20Ender-3/63.html "Click to visit this Step By Step Guide")
+[**01. Stripping Down Your Creality Ender-3**](../../support/Guide/01.%20Stripping%20Down%20Your%20Creality%20Ender-3/63/index.html "Click to visit this Step By Step Guide")
 
-[**02. Installing DDX On Creality Ender-3**](https://support.bondtech.se/Guide/02.%20Installing%20DDX%20On%20Creality%20Ender-3/64.html "Click to visit this Step By Step Guide")“;}i:1;a:3:{s:5:”title”;s:19:”Compatibility Table”;s:2:”id”;s:19:”compatibility-table”;s:7:”content”;s:351:”**To use with 40x40x10 fans on:**
+[**02. Installing DDX On Creality Ender-3**](../../support/Guide/02.%20Installing%20DDX%20On%20Creality%20Ender-3/64/index.html "Click to visit this Step By Step Guide")“;}i:1;a:3:{s:5:”title”;s:19:”Compatibility Table”;s:2:”id”;s:19:”compatibility-table”;s:7:”content”;s:351:”**To use with 40x40x10 fans on:**
 
 * Creality Ender-3
 * Ender-3 v2

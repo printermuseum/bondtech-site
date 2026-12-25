@@ -447,18 +447,18 @@ The main shaft assembly holds the following parts:
 
 You may use them to install the DDX V3 considering some specific and minor changes.
 **For detailed guidance on installing a DDX V3, please use the video under the “Video Guides” tab.**
- [**DDX For Creality Step By Step Guides**](https://support.bondtech.se/c/DDX_for_Creality.html "Click to visit this Step By Step Guides Category")
- [**00. Changing Machine Settings**](https://support.bondtech.se/Guide/00.%20Changing%20Machine%20Settings/70.html "Click to visit this Step By Step Guide")
+ [**DDX For Creality Step By Step Guides**](../../support/c/DDX_for_Creality/index.html "Click to visit this Step By Step Guides Category")
+ [**00. Changing Machine Settings**](../../support/Guide/00.%20Changing%20Machine%20Settings/70/index.html "Click to visit this Step By Step Guide")
 
 ---
 
 ### Guides For CR-10S Pro and similar
 
-[**01. Stripping Down Your Creality CR-10S Pro**](https://support.bondtech.se/Guide/01.%20Stripping%20Down%20Your%20Creality%20CR-10S%20Pro/65.html "Click to visit this Step By Step Guide")
+[**01. Stripping Down Your Creality CR-10S Pro**](../../support/Guide/01.%20Stripping%20Down%20Your%20Creality%20CR-10S%20Pro/65/index.html "Click to visit this Step By Step Guide")
 
-[**02. Installing DDX V2 On Creality CR-10S Pro**](https://support.bondtech.se/Guide/02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66.html "Click to visit this Step By Step Guide")
+[**02. Installing DDX V2 On Creality CR-10S Pro**](../../support/Guide/02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66/index.html "Click to visit this Step By Step Guide")
 
-[**05. Creality 3D CR-10S Pro Stepper Motor Current Adjustment**](https://support.bondtech.se/Guide/05.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/77.html "Click to visit this Step By Step Guide")
+[**05. Creality 3D CR-10S Pro Stepper Motor Current Adjustment**](../../support/Guide/05.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/77/index.html "Click to visit this Step By Step Guide")
 
 [E-steps and Klipper settings](#accordion-item-e-steps-and-klipper-settings)
 

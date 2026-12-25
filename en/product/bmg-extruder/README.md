@@ -400,7 +400,7 @@ Check the graph above to assure the proper orientation and placement of the moto
 
 ### How To Attach a V6 Hotend
 
-[Click here to open the Guide](https://support.bondtech.se/Guide/BMG%20-%20How%20To%20Attach%20a%20V6%20Hotend/61.html "BMG - How To Attach a V6 Hotend")
+[Click here to open the Guide](../../../support/Guide/BMG%20-%20How%20To%20Attach%20a%20V6%20Hotend/61/index.html "BMG - How To Attach a V6 Hotend")
 
 [About the e-steps](#accordion-item-about-the-e-steps)
 

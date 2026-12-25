@@ -15,7 +15,7 @@ PageSpeed wise we are now blasting above 90% for Desktop and around 60% on mobil
 
 In the months to come we will work on improving our contents and on enlarging our product offer, mainly in the spare parts area. This comes as a request from so many of our customers.
 
-Parallel to this developments, our support platform continues to grow at <https://support.bondtech.se/> .
+Parallel to this developments, our support platform continues to grow at [https://support.bondtech.se/](../../../../support/index.html) .
 
 **We appreciate all the Community support.**
 

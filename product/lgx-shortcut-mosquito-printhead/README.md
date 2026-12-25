@@ -493,7 +493,7 @@ Different 3D printer mainboards use different stepper motor drivers. Each type o
 
 You can learn how to adjust the Vref by watching the video or by following this guide as example:
 
-* [Current adjustment on Creality units](https://support.bondtech.se/Guide/06.+Stepper+Current+Adjustment+On+CR-10S/78)
+* [Current adjustment on Creality units](../../support/Guide/06.%20Stepper%20Current%20Adjustment%20On%20CR-10S/78/index.html)
 
 ![](../../wp-content/uploads/2021/07/SettingCurrentStepperDriverWithMultimeter.jpg)
 

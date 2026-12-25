@@ -319,7 +319,7 @@ This kit will make it possible to rebuild the Bondtech Extruder kit for the Wanh
 
 ---
 
-## [– Installation guide –](https://support.bondtech.se/c/Wanhao.html)
+## [– Installation guide –](../../support/c/Wanhao/index.html)
 
 ---
 

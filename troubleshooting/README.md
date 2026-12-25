@@ -101,9 +101,9 @@ X-section of QR 1.75](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2
 
 X-section of QR 2.85/3.00](../wp-content/uploads/2018/09/QR-3.0-Bowden-adapter-264x300.png "X-section of QR 2.85/3.00")
 
-To learn how to setup a E3D V6 hotend on a BMG check [this guide](https://support.bondtech.se/Guide/BMG+-+How+To+Attach+a+V6+Hotend/61 "How to attach a V6 hotend on the BMG extruder").
+To learn how to setup a E3D V6 hotend on a BMG check [this guide](../support/Guide/BMG%20-%20How%20To%20Attach%20a%20V6%20Hotend/61/index.html "How to attach a V6 hotend on the BMG extruder").
 
-To learn how to setup a Mosquito hotend on a BMG check [this guide](https://support.bondtech.se/Guide/BMG-M+-+How+To+Attach+a+Mosquito+Hotend/62 "How to attach a V6 hotend on the BMG extruder").
+To learn how to setup a Mosquito hotend on a BMG check [this guide](../support/Guide/BMG-M%20-%20How%20To%20Attach%20a%20Mosquito%20Hotend/62/index.html "How to attach a V6 hotend on the BMG extruder").
 
 [Cable connectors](#accordion-item-cable-connectors)
 
@@ -615,66 +615,66 @@ From standard extruders to full integrated upgrade kits, Bondtech supplies many 
 
 | > | Model | Upgrade  Kit | Stripping  Down | Bondtech  Installation | Firmware  Update | Current  Adjustment |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | BCN3D Sigma | [EXT-SIGMA-3.0](../product/bcn3d-sigma/index.html "BCN3D Sigma Kit") | Yes -> | [Yes](https://support.bondtech.se/Guide/02.%20BCN3D%20Sigma%20Upgrade%20Kit%20-%20Installation/12.html "Visit our BCN3D Sigma Upgrade Kit Installation Guide") | <- Yes | No |
+|  | BCN3D Sigma | [EXT-SIGMA-3.0](../product/bcn3d-sigma/index.html "BCN3D Sigma Kit") | Yes -> | [Yes](../support/Guide/02.%20BCN3D%20Sigma%20Upgrade%20Kit%20-%20Installation/12/index.html "Visit our BCN3D Sigma Upgrade Kit Installation Guide") | <- Yes | No |
 
 [Creality](#accordion-item-creality)
 
 | > | Model | Upgrade  Kit | Stripping  Down | Bondtech  Installation | Firmware  Update | Current  Adjustment |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Creality Ender 3  Creality Ender 3 Pro  Creality CR-10  Creality Cr-10S  Creality CR-10 S4  Creality CR-10 S5  Creality CR-10S Pro  Creality CR-10 V2 | [EXT-KIT-48](../product/creality-cr-10-kit/index.html "Visit Creality3D CR-10/Ender3 Upgrade Kit") | Yes -> | [Yes](https://support.bondtech.se/Guide/11.%20Creality%20CR-10%20Kit/17.html "Visit our 11. Creality CR-10 Kit Installation Guide") | [Yes](../index.html#tab_using-a-bmg-based-kit "Visit Firmware Updates For Creality") | [Yes](https://support.bondtech.se/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46.html "Visit 00. Stepper Current Adjustment On CR-10S") |
-|  | Creality Cr-10S  Creality CR-10 S4  Creality CR-10 S5 | [EXT-KIT-49](../product/creality-cr-10s-kit/index.html "Visit Creality3D CR-10S Kit") | Yes -> | [Yes](https://support.bondtech.se/Guide/12.%20Creality%20CR-10S%20Kit/18.html "Visit 12. Creality CR-10S Kit.") | [Yes](../index.html#tab_using-a-bmg-based-kit "Visit Firmware Updates For Creality") | [Yes](https://support.bondtech.se/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46.html "Visit 00. Stepper Current Adjustment On CR-10S") |
-|  | Creality Ender 3  Creality Ender 3 Pro  Creality CR-10  Creality Cr-10S  Creality CR-10 S4  Creality CR-10 S5  Creality CR-10 V2 | [EXT-KIT-50](../product/creality-extruder-kit/index.html "Visit Creality3D CR-10/Ender3 Kit Without Mount") | Yes -> | [Yes](https://support.bondtech.se/Guide/11.%20Creality%20CR-10%20Kit/17.html "Visit 11. Creality CR-10 Kit Installation Guide") | [Yes](../index.html#tab_using-a-bmg-based-kit "Visit Firmware Updates For Creality") | [Yes](https://support.bondtech.se/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46.html "Visit 00. Stepper Current Adjustment On CR-10S") |
-|  | Creality CR-10S Pro | [EXT-KIT-50](../product/creality-extruder-kit/index.html "Visit Creality3D CR-10/Ender3 Kit Without Mount") | Yes -> | [Yes](https://support.bondtech.se/Guide/11.%20Creality%20CR-10%20Kit/17.html "Visit 11. Creality CR-10 Kit Installation Guide") | [Yes](../index.html#tab_using-a-bmg-based-kit "Visit Firmware Updates For Creality") | [Yes](https://support.bondtech.se/Guide/22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47.html "Visit 22. Creality 3D CR-10S Pro - Stepper Current Adjustment") |
-|  | Creality Cr-10S  Creality CR-10 S4  Creality CR-10 S5 | EXT-KIT-66 gen I (EOL) | [Yes](https://support.bondtech.se/Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8.html "Visit 02. Stripping Down Your Creality CR-10S") | [Yes](https://support.bondtech.se/Guide/02b.%20Direct%20Drive%20for%20CR-10S%20Gen%20I%20-%20Installation/51.html "Visit 02c. Direct Drive for CR-10S Gen I - Installation") | [Yes](../index.html#tab_using-a-dds-based-kit "Visit Updating Creality Printers with DDS") | [Yes](https://support.bondtech.se/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46.html "Visit 00. Stepper Current Adjustment On CR-10S") |
-|  | Creality Cr-10S  Creality CR-10 S4  Creality CR-10 S5 | EXT-KIT-66 gen II (EOL) | [Yes](https://support.bondtech.se/Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8.html "Visit 02. Stripping Down Your Creality CR-10S") | [Yes](https://support.bondtech.se/Guide/02c.%20Direct%20Drive%20for%20CR-10S%20Gen%20II%20-%20Installation/52.html "Visit 02c. Direct Drive for CR-10S Gen II - Installation") | [Yes](../index.html#tab_using-a-dds-based-kit "Visit Updating Creality Printers with DDS") | [Yes](https://support.bondtech.se/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46.html "Visit 00. Stepper Current Adjustment On CR-10S") |
-|  | Creality Cr-10S Pro | [EXT-KIT-72](../product/creality-cr-10s-pro-extruder-kit/index.html "Visit Creality3D CR-10S PRO Extruder Kit") | Yes -> | [Yes](https://support.bondtech.se/Guide/21.%20Creality%203D%20CR-10S%20Pro%20-%20Installation/45.html "Visit 21. Creality 3D CR-10S Pro - Installation") | [Yes](https://support.bondtech.se/Guide/23.%20Creality%203D%20CR-10S%20Pro%20-%20Firmware/48.html "Visit 23. Creality 3D CR-10S Pro - Firmware") | [Yes](https://support.bondtech.se/Guide/22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47.html "Visit 22. Creality 3D CR-10S Pro - Stepper Current Adjustment") |
-|  | Creality Cr-10 V2 | [EXT-KIT-75](../product/creality3d-cr-10-v2-extruder-kit/index.html "Visit Creality3D CR-10 V2 Extruder Kit") | Yes -> | [Yes](https://support.bondtech.se/Guide/01.%20BMG%20for%20Creality%20CR-10%20V2%20-%20Installation/53.html "Visit 01. BMG for Creality CR-10 V2 - Installation") | <- Yes | [Yes](https://support.bondtech.se/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46.html "Visit 00. Stepper Current Adjustment On CR-10S") |
+|  | Creality Ender 3  Creality Ender 3 Pro  Creality CR-10  Creality Cr-10S  Creality CR-10 S4  Creality CR-10 S5  Creality CR-10S Pro  Creality CR-10 V2 | [EXT-KIT-48](../product/creality-cr-10-kit/index.html "Visit Creality3D CR-10/Ender3 Upgrade Kit") | Yes -> | [Yes](../support/Guide/11.%20Creality%20CR-10%20Kit/17/index.html "Visit our 11. Creality CR-10 Kit Installation Guide") | [Yes](../index.html#tab_using-a-bmg-based-kit "Visit Firmware Updates For Creality") | [Yes](../support/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/index.html "Visit 00. Stepper Current Adjustment On CR-10S") |
+|  | Creality Cr-10S  Creality CR-10 S4  Creality CR-10 S5 | [EXT-KIT-49](../product/creality-cr-10s-kit/index.html "Visit Creality3D CR-10S Kit") | Yes -> | [Yes](../support/Guide/12.%20Creality%20CR-10S%20Kit/18/index.html "Visit 12. Creality CR-10S Kit.") | [Yes](../index.html#tab_using-a-bmg-based-kit "Visit Firmware Updates For Creality") | [Yes](../support/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/index.html "Visit 00. Stepper Current Adjustment On CR-10S") |
+|  | Creality Ender 3  Creality Ender 3 Pro  Creality CR-10  Creality Cr-10S  Creality CR-10 S4  Creality CR-10 S5  Creality CR-10 V2 | [EXT-KIT-50](../product/creality-extruder-kit/index.html "Visit Creality3D CR-10/Ender3 Kit Without Mount") | Yes -> | [Yes](../support/Guide/11.%20Creality%20CR-10%20Kit/17/index.html "Visit 11. Creality CR-10 Kit Installation Guide") | [Yes](../index.html#tab_using-a-bmg-based-kit "Visit Firmware Updates For Creality") | [Yes](../support/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/index.html "Visit 00. Stepper Current Adjustment On CR-10S") |
+|  | Creality CR-10S Pro | [EXT-KIT-50](../product/creality-extruder-kit/index.html "Visit Creality3D CR-10/Ender3 Kit Without Mount") | Yes -> | [Yes](../support/Guide/11.%20Creality%20CR-10%20Kit/17/index.html "Visit 11. Creality CR-10 Kit Installation Guide") | [Yes](../index.html#tab_using-a-bmg-based-kit "Visit Firmware Updates For Creality") | [Yes](../support/Guide/22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/index.html "Visit 22. Creality 3D CR-10S Pro - Stepper Current Adjustment") |
+|  | Creality Cr-10S  Creality CR-10 S4  Creality CR-10 S5 | EXT-KIT-66 gen I (EOL) | [Yes](../support/Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/index.html "Visit 02. Stripping Down Your Creality CR-10S") | [Yes](../support/Guide/02b.%20Direct%20Drive%20for%20CR-10S%20Gen%20I%20-%20Installation/51/index.html "Visit 02c. Direct Drive for CR-10S Gen I - Installation") | [Yes](../index.html#tab_using-a-dds-based-kit "Visit Updating Creality Printers with DDS") | [Yes](../support/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/index.html "Visit 00. Stepper Current Adjustment On CR-10S") |
+|  | Creality Cr-10S  Creality CR-10 S4  Creality CR-10 S5 | EXT-KIT-66 gen II (EOL) | [Yes](../support/Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/index.html "Visit 02. Stripping Down Your Creality CR-10S") | [Yes](../support/Guide/02c.%20Direct%20Drive%20for%20CR-10S%20Gen%20II%20-%20Installation/52/index.html "Visit 02c. Direct Drive for CR-10S Gen II - Installation") | [Yes](../index.html#tab_using-a-dds-based-kit "Visit Updating Creality Printers with DDS") | [Yes](../support/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/index.html "Visit 00. Stepper Current Adjustment On CR-10S") |
+|  | Creality Cr-10S Pro | [EXT-KIT-72](../product/creality-cr-10s-pro-extruder-kit/index.html "Visit Creality3D CR-10S PRO Extruder Kit") | Yes -> | [Yes](../support/Guide/21.%20Creality%203D%20CR-10S%20Pro%20-%20Installation/45/index.html "Visit 21. Creality 3D CR-10S Pro - Installation") | [Yes](../support/Guide/23.%20Creality%203D%20CR-10S%20Pro%20-%20Firmware/48/index.html "Visit 23. Creality 3D CR-10S Pro - Firmware") | [Yes](../support/Guide/22.%20Creality%203D%20CR-10S%20Pro%20-%20Stepper%20Current%20Adjustment/47/index.html "Visit 22. Creality 3D CR-10S Pro - Stepper Current Adjustment") |
+|  | Creality Cr-10 V2 | [EXT-KIT-75](../product/creality3d-cr-10-v2-extruder-kit/index.html "Visit Creality3D CR-10 V2 Extruder Kit") | Yes -> | [Yes](../support/Guide/01.%20BMG%20for%20Creality%20CR-10%20V2%20-%20Installation/53/index.html "Visit 01. BMG for Creality CR-10 V2 - Installation") | <- Yes | [Yes](../support/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/index.html "Visit 00. Stepper Current Adjustment On CR-10S") |
 
 [Flashforge](#accordion-item-flashforge)
 
 | > | Model | Upgrade  Kit | Stripping  Down | Bondtech  Installation | Firmware  Update | Current  Adjustment |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Flashforge Creator Pro 2016 | [EXT-MKB-5](../product/flashforge-pro-2016-kit/index.html "Flashforge Creator Pro 2016 Kit") | Yes -> | [Yes](https://support.bondtech.se/Guide/03.%20Flashforge%20Creator%20Pro%202016/25.html "Visit our 03. Flashforge Creator Pro 2016 Installation Guide") | <- Yes | <- Yes |
+|  | Flashforge Creator Pro 2016 | [EXT-MKB-5](../product/flashforge-pro-2016-kit/index.html "Flashforge Creator Pro 2016 Kit") | Yes -> | [Yes](../support/Guide/03.%20Flashforge%20Creator%20Pro%202016/25/index.html "Visit our 03. Flashforge Creator Pro 2016 Installation Guide") | <- Yes | <- Yes |
 
 [Prusa](#accordion-item-prusa)
 
 | > | Model | Upgrade  Kit | Stripping  Down | Bondtech  Installation | Firmware  Update | Current  Adjustment |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Prusa i3 MK2  Prusa i3 MK2S | [EXT-KIT-62](../product/prusa-i3-mk2-mk2s-extruder-upgrade/index.html "Prusa I3 MK2/MK2S extruder upgrade") | Yes -> | [Yes](https://support.bondtech.se/Guide/02.%20Prusa%20i3%20MK2%20-%20MK2S%20Upgrade%20Kit%20-%20Installation/7.html "Visit 02. Prusa i3 MK2 / MK2S Upgrade Kit - Installation") | <- Yes | No |
-|  | Prusa i3 MK2.5  Prusa i3 MK3 | [EXT-KIT-63](../product/prusa-i3-mk2-5-mk3-extruder-upgrade/index.html "Prusa I3 MK2.5-MK3 Extruder upgrade") | Yes | [Yes](https://support.bondtech.se/Guide/01.%20Prusa%20i3%20MK2.5%20-%20MK3%20Upgrade%20Kit%20-%20Installation/29.html "Visit 03. Prusa i3 MK2.5 / MK3 Upgrade Kit - Installation") | <- Yes | No |
-|  | Prusa i3 MK2.5S  Prusa i3 MK3S | [EXT-KIT-68](../product/prusa-i3-mk3s-extruder-upgrade/index.html "Prusa I3 MK2.5S / MK3S Extruder upgrade") | [Yes](https://support.bondtech.se/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40.html "Visit 12. Prusa i3 MK2.5S / MK3S Upgrade Kit – Strip Reusable Parts") | [Yes](https://support.bondtech.se/Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43.html "Visit 13. Prusa i3 MK2.5S / MK3S Upgrade Kit – Installation") | [Yes](https://support.bondtech.se/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44.html "Visit 00. Bondtech Prusa i3 – Firmware Update") | No |
-|  | Prusa i3 MK2.5S  Prusa i3 MK3S | [EXT-KIT-69](../product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html "Prusa i3 MK3S / MK2.5S Mosquito") | [Yes](https://support.bondtech.se/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40.html "Visit 12. Prusa i3 MK2.5S / MK3S Upgrade Kit – Strip Reusable Parts") | [Yes](https://support.bondtech.se/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20-%20Mosquito%20Upgrade%20Kit%20-%20Installation/49.html "Visit 23. Prusa i3 MK2.5S / MK3S – Mosquito Upgrade Kit – Installation") | [Yes](https://support.bondtech.se/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44.html "Visit 00. Bondtech Prusa i3 – Firmware Update") | No |
+|  | Prusa i3 MK2  Prusa i3 MK2S | [EXT-KIT-62](../product/prusa-i3-mk2-mk2s-extruder-upgrade/index.html "Prusa I3 MK2/MK2S extruder upgrade") | Yes -> | [Yes](../support/Guide/02.%20Prusa%20i3%20MK2%20-%20MK2S%20Upgrade%20Kit%20-%20Installation/7/index.html "Visit 02. Prusa i3 MK2 / MK2S Upgrade Kit - Installation") | <- Yes | No |
+|  | Prusa i3 MK2.5  Prusa i3 MK3 | [EXT-KIT-63](../product/prusa-i3-mk2-5-mk3-extruder-upgrade/index.html "Prusa I3 MK2.5-MK3 Extruder upgrade") | Yes | [Yes](../support/Guide/01.%20Prusa%20i3%20MK2.5%20-%20MK3%20Upgrade%20Kit%20-%20Installation/29/index.html "Visit 03. Prusa i3 MK2.5 / MK3 Upgrade Kit - Installation") | <- Yes | No |
+|  | Prusa i3 MK2.5S  Prusa i3 MK3S | [EXT-KIT-68](../product/prusa-i3-mk3s-extruder-upgrade/index.html "Prusa I3 MK2.5S / MK3S Extruder upgrade") | [Yes](../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/index.html "Visit 12. Prusa i3 MK2.5S / MK3S Upgrade Kit – Strip Reusable Parts") | [Yes](../support/Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43/index.html "Visit 13. Prusa i3 MK2.5S / MK3S Upgrade Kit – Installation") | [Yes](../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html "Visit 00. Bondtech Prusa i3 – Firmware Update") | No |
+|  | Prusa i3 MK2.5S  Prusa i3 MK3S | [EXT-KIT-69](../product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html "Prusa i3 MK3S / MK2.5S Mosquito") | [Yes](../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/index.html "Visit 12. Prusa i3 MK2.5S / MK3S Upgrade Kit – Strip Reusable Parts") | [Yes](../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20-%20Mosquito%20Upgrade%20Kit%20-%20Installation/49/index.html "Visit 23. Prusa i3 MK2.5S / MK3S – Mosquito Upgrade Kit – Installation") | [Yes](../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html "Visit 00. Bondtech Prusa i3 – Firmware Update") | No |
 
 [Raise3D](#accordion-item-raise3d)
 
 | > | Model | Upgrade  Kit | Stripping  Down | Bondtech  Installation | Firmware  Update | Current  Adjustment |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Raise3D N1  Raise3D N2  Raise3D N2+ | [EXT-KIT-38](../product/raise3d-dualdirect/index.html "Visit Raise3D DualDirect") | Yes -> | [Yes](https://support.bondtech.se/Guide/02.%20Raise3D%20DualDirect/28.html "Visit 02. Raise3D DualDirect PDF Guide") | <- Yes | <- Yes |
-|  | Raise3D N1  Raise3D N2  Raise3D N2+ | [EXT-KIT-53](../product/raise3d-singledirect/index.html "Visit Raise3D Singledirect") | Yes -> | [Yes](https://support.bondtech.se/Guide/01.%20Raise3D%20SingleDirect/27.html "Visit 01. Raise3D SingleDirect PDF Guide") | <- Yes | <- Yes |
+|  | Raise3D N1  Raise3D N2  Raise3D N2+ | [EXT-KIT-38](../product/raise3d-dualdirect/index.html "Visit Raise3D DualDirect") | Yes -> | [Yes](../support/Guide/02.%20Raise3D%20DualDirect/28/index.html "Visit 02. Raise3D DualDirect PDF Guide") | <- Yes | <- Yes |
+|  | Raise3D N1  Raise3D N2  Raise3D N2+ | [EXT-KIT-53](../product/raise3d-singledirect/index.html "Visit Raise3D Singledirect") | Yes -> | [Yes](../support/Guide/01.%20Raise3D%20SingleDirect/27/index.html "Visit 01. Raise3D SingleDirect PDF Guide") | <- Yes | <- Yes |
 
 [Tevo](#accordion-item-tevo)
 
 | > | Model | Upgrade  Kit | Stripping  Down | Bondtech  Installation | Firmware  Update | Current  Adjustment |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Tevo Tornado | [EXT-KIT-48](../product/creality-cr-10-kit/index.html "Creality3D CR-10/Ender3 Upgrade Kit") | Yes -> | [Yes](https://support.bondtech.se/Guide/11.%20Creality%20CR-10%20Kit/17.html "Visit our 11. Creality CR-10 Kit Installation Guide") | [Yes](../index.html#tab_using-a-bmg-based-kit "Visit Firmware Updates For Creality") | [Yes](https://support.bondtech.se/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46.html "Visit 00. Stepper Current Adjustment On CR-10S") |
-|  | Tevo Tornado | [EXT-KIT-50](../product/creality-extruder-kit/index.html "Creality3D CR-10/Ender3 Kit Without Mount") | Yes -> | [Yes](https://support.bondtech.se/Guide/11.%20Creality%20CR-10%20Kit/17.html "Visit 11. Creality CR-10 Kit Installation Guide") | [Yes](../index.html#tab_using-a-bmg-based-kit "Visit Firmware Updates For Creality") | [Yes](https://support.bondtech.se/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46.html "Visit 00. Stepper Current Adjustment On CR-10S") |
+|  | Tevo Tornado | [EXT-KIT-48](../product/creality-cr-10-kit/index.html "Creality3D CR-10/Ender3 Upgrade Kit") | Yes -> | [Yes](../support/Guide/11.%20Creality%20CR-10%20Kit/17/index.html "Visit our 11. Creality CR-10 Kit Installation Guide") | [Yes](../index.html#tab_using-a-bmg-based-kit "Visit Firmware Updates For Creality") | [Yes](../support/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/index.html "Visit 00. Stepper Current Adjustment On CR-10S") |
+|  | Tevo Tornado | [EXT-KIT-50](../product/creality-extruder-kit/index.html "Creality3D CR-10/Ender3 Kit Without Mount") | Yes -> | [Yes](../support/Guide/11.%20Creality%20CR-10%20Kit/17/index.html "Visit 11. Creality CR-10 Kit Installation Guide") | [Yes](../index.html#tab_using-a-bmg-based-kit "Visit Firmware Updates For Creality") | [Yes](../support/Guide/00.%20Stepper%20Current%20Adjustment%20On%20CR-10S/46/index.html "Visit 00. Stepper Current Adjustment On CR-10S") |
 
 [Ultimaker](#accordion-item-ultimaker)
 
 | > | Model | Upgrade  Kit | Stripping  Down | Bondtech  Installation | Firmware  Update | Current  Adjustment |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Ultimaker 2 Go  Ultimaker 2 Ultimaker 2 Extended  Ultimaker 2+  Ultimaker 2 Extended + | [EXT\_UM2](../product/qr-ultimaker-2-kit/index.html "QR Ultimaker 2 Kit") | Yes -> | [Yes](https://support.bondtech.se/Guide/02.%20QR%20Ultimaker%202/15.html "Visit 02. QR Ultimaker 2") | <- Yes | No |
-|  | Ultimaker 3  Ultimaker 3 Extended | [EXT\_UM3](../product/qr-ultimaker-3-kit/index.html "QR Ultimaker 3 Kit") | Yes -> | [Yes](https://support.bondtech.se/Guide/03.%20QR%20for%20Ultimaker%203/14.html "Visit 03. QR for Ultimaker 3") | [Yes](https://support.bondtech.se/Guide/21.%20QR%20Software%20Configuration/36.html "Visit 21. QR Software Configuration") | No |
-|  | Ultimaker 2+  Ultimaker 2 Extended + | [EXT-DDG](../product/ddg-extruder/index.html "DDG for Ultimaker 2+ and 3") | Yes -> | [Yes](https://support.bondtech.se/Guide/01.%20DDG%20For%20Ultimaker%202%20and%203/16.html "Visit 01. DDG For Ultimaker 2+ and 3") | <- Yes | No |
-|  | Ultimaker 3  Ultimaker 3 Extended | [EXT-DDG](../product/ddg-extruder/index.html "DDG for Ultimaker 2+ and 3") | Yes -> | [Yes](https://support.bondtech.se/Guide/01.%20DDG%20For%20Ultimaker%202%20and%203/16.html "Visit 01. DDG For Ultimaker 2+ and 3") | [Yes](https://support.bondtech.se/Guide/11.%20DDG%20Software%20Configuration/34.html "Visit 11. DDG Software Configuration") | No |
+|  | Ultimaker 2 Go  Ultimaker 2 Ultimaker 2 Extended  Ultimaker 2+  Ultimaker 2 Extended + | [EXT\_UM2](../product/qr-ultimaker-2-kit/index.html "QR Ultimaker 2 Kit") | Yes -> | [Yes](../support/Guide/02.%20QR%20Ultimaker%202/15/index.html "Visit 02. QR Ultimaker 2") | <- Yes | No |
+|  | Ultimaker 3  Ultimaker 3 Extended | [EXT\_UM3](../product/qr-ultimaker-3-kit/index.html "QR Ultimaker 3 Kit") | Yes -> | [Yes](../support/Guide/03.%20QR%20for%20Ultimaker%203/14/index.html "Visit 03. QR for Ultimaker 3") | [Yes](../support/Guide/21.%20QR%20Software%20Configuration/36/index.html "Visit 21. QR Software Configuration") | No |
+|  | Ultimaker 2+  Ultimaker 2 Extended + | [EXT-DDG](../product/ddg-extruder/index.html "DDG for Ultimaker 2+ and 3") | Yes -> | [Yes](../support/Guide/01.%20DDG%20For%20Ultimaker%202%20and%203/16/index.html "Visit 01. DDG For Ultimaker 2+ and 3") | <- Yes | No |
+|  | Ultimaker 3  Ultimaker 3 Extended | [EXT-DDG](../product/ddg-extruder/index.html "DDG for Ultimaker 2+ and 3") | Yes -> | [Yes](../support/Guide/01.%20DDG%20For%20Ultimaker%202%20and%203/16/index.html "Visit 01. DDG For Ultimaker 2+ and 3") | [Yes](../support/Guide/11.%20DDG%20Software%20Configuration/34/index.html "Visit 11. DDG Software Configuration") | No |
 
 [Wanhao](#accordion-item-wanhao)
 
 | > | Model | Upgrade  Kit | Stripping  Down | Bondtech  Installation | Firmware  Update | Current  Adjustment |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Wanhao i3 | [EXT-KIT-24](../product/wanhao-i3-extruder/index.html "Wanhao i3 Kit") | Yes -> | [Yes](https://support.bondtech.se/Guide/01.%20Wanhao%20i3/20.html "Visit 01. Wanhao i3 PDF Guide") | <- Yes | No |
-|  | Wanhao Duplicator 6  Monoprice Duplicator 6 | [EXT-KIT-39](../product/wanhao-d6-kit/index.html "Wanhao D6 Kit") | Yes -> | [Yes](https://support.bondtech.se/Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21.html "Visit 02. Wanhao D6 Step By Step Guide") | [Yes](../index.html "Visit Firmware Updates for Wanhao") | No |
-|  | Wanhao D9 / bob V1.5  Wanhao D9 / bob V1.7 | [EXT-KIT-59](../product/wanhao-d9-kit/index.html "Wanhao D9 Kit") | Yes -> | [Yes](https://support.bondtech.se/Guide/03.%20Wanhao%20D9/22.html "Visit 03. Wanhao D9 PDF Guide") | <- Yes | No |
+|  | Wanhao i3 | [EXT-KIT-24](../product/wanhao-i3-extruder/index.html "Wanhao i3 Kit") | Yes -> | [Yes](../support/Guide/01.%20Wanhao%20i3/20/index.html "Visit 01. Wanhao i3 PDF Guide") | <- Yes | No |
+|  | Wanhao Duplicator 6  Monoprice Duplicator 6 | [EXT-KIT-39](../product/wanhao-d6-kit/index.html "Wanhao D6 Kit") | Yes -> | [Yes](../support/Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21/index.html "Visit 02. Wanhao D6 Step By Step Guide") | [Yes](../index.html "Visit Firmware Updates for Wanhao") | No |
+|  | Wanhao D9 / bob V1.5  Wanhao D9 / bob V1.7 | [EXT-KIT-59](../product/wanhao-d9-kit/index.html "Wanhao D9 Kit") | Yes -> | [Yes](../support/Guide/03.%20Wanhao%20D9/22/index.html "Visit 03. Wanhao D9 PDF Guide") | <- Yes | No |
 
 [^ Back to 0 Start](../customer-service/index.html#tab_0-start)
 
@@ -857,7 +857,7 @@ This issue will occur if the firmware was not updated.
 
 1. **Firmware update**
    Because our Upgrade Kits for Prusa change the z position of the tip of the nozzle, there is a need to correct that setting.
-   > [Verify here](../en/knowledge-base/firmware-updates-for-prusa-i3/index.html "Visit Firmware Updates For Prusa") what is the version you should use on your setup, download the file and find [here](https://support.bondtech.se/c/Prusa) a guide for your printer to perform the firmware update.
+   > [Verify here](../en/knowledge-base/firmware-updates-for-prusa-i3/index.html "Visit Firmware Updates For Prusa") what is the version you should use on your setup, download the file and find [here](../support/c/Prusa/index.html) a guide for your printer to perform the firmware update.
 
 [My DDS is grinding the filament and the motor is getting too hot](#accordion-item-my-dds-is-grinding-the-filament-and-the-motor-is-getting-too-hot)
 
@@ -1004,7 +1004,7 @@ There are two ways of solving this issue depending on what DDS for CR-10S genera
 
 1. **On DDS Gen I**
    The heater cartridge has a long lead that goes from the cartridge to the controller box.
-   > To perform this repair, please follow this [step by step guide](https://support.bondtech.se/Guide/05.%20How%20To%20Replace%20The%20Heater%20Cartridge%20On%20DDS%20for%20CR-10S/50.html "Visit 05. How To Replace The Heater Cartridge On DDS for CR-10S").
+   > To perform this repair, please follow this [step by step guide](../support/Guide/05.%20How%20To%20Replace%20The%20Heater%20Cartridge%20On%20DDS%20for%20CR-10S/50/index.html "Visit 05. How To Replace The Heater Cartridge On DDS for CR-10S").
 2. **On DDS Gen II**
    The heater cartridge has a short lead and connector that is much easier to replace.
    > Remove the extruder from the printer;
@@ -1165,18 +1165,18 @@ To install a Bondtech upgrade kit for the Prusa MK2.5S or MK3S you need to:
 
 1. **Strip reusable parts** from your Prusa
    Step by step guide :
-    [02. Prusa i3 MK2.5S - MK3S Upgrade Kit - Strip Reusable Parts/40.html](https://support.bondtech.se/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40.html)
+    [02. Prusa i3 MK2.5S - MK3S Upgrade Kit - Strip Reusable Parts/40.html](../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Strip%20Reusable%20Parts/40/index.html)
 2. **Install the upgrade kit.**
    Step by step guide (standard):
-    [03. Prusa i3 MK2.5S - MK3S Upgrade Kit - Installation/43.html](https://support.bondtech.se/Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43.html)
+    [03. Prusa i3 MK2.5S - MK3S Upgrade Kit - Installation/43.html](../support/Guide/03.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20-%20Installation/43/index.html)
 
    OR
 
    Step by step guide (Mosquito):
-    [02. Prusa i3 MK2.5S - MK3S - Mosquito Upgrade Kit - Installation/49.html](https://support.bondtech.se/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20-%20Mosquito%20Upgrade%20Kit%20-%20Installation/49.html)
+    [02. Prusa i3 MK2.5S - MK3S - Mosquito Upgrade Kit - Installation/49.html](../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20-%20Mosquito%20Upgrade%20Kit%20-%20Installation/49/index.html)
 3. **Update the firmware.**
    Step by step guide :
-    [00. Bondtech Prusa i3 - Firmware Update/44.html](https://support.bondtech.se/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44.html)
+    [00. Bondtech Prusa i3 - Firmware Update/44.html](../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html)
 
 [How to install a Bondtech DDS upgrade kit for Creality CR-10S?](#accordion-item-how-to-install-a-bondtech-dds-upgrade-kit-for-creality-cr-10s?)
 
@@ -1184,21 +1184,21 @@ To install a Bondtech upgrade kit for the Prusa MK2.5S or MK3S you need to:
 
 1. **Strip down** your CR-10S
    Step by step guide :
-    [02. Stripping Down Your Creality CR-10S/8.html](https://support.bondtech.se/Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8.html)
+    [02. Stripping Down Your Creality CR-10S/8.html](../support/Guide/02.%20Stripping%20Down%20Your%20Creality%20CR-10S/8/index.html)
 2. **Install the DDS upgrade kit.**
    Step by step guide (Gen I):
-    [02b. Direct Drive for CR-10S Gen I - Installation/51.html](https://support.bondtech.se/Guide/02b.%20Direct%20Drive%20for%20CR-10S%20Gen%20I%20-%20Installation/51.html)
+    [02b. Direct Drive for CR-10S Gen I - Installation/51.html](../support/Guide/02b.%20Direct%20Drive%20for%20CR-10S%20Gen%20I%20-%20Installation/51/index.html)
 
    OR
 
    Step by step guide (Gen II):
-    [02c. Direct Drive for CR-10S Gen II - Installation/52.html](https://support.bondtech.se/Guide/02c.%20Direct%20Drive%20for%20CR-10S%20Gen%20II%20-%20Installation/52.html)
+    [02c. Direct Drive for CR-10S Gen II - Installation/52.html](../support/Guide/02c.%20Direct%20Drive%20for%20CR-10S%20Gen%20II%20-%20Installation/52/index.html)
 3. **Update the firmware.**
    Step by step guide :
-    [03. Direct Drive for CR-10S - Firmware Update/10.html](https://support.bondtech.se/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10.html)
+    [03. Direct Drive for CR-10S - Firmware Update/10.html](../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/index.html)
 4. If you want to **add a BL Touch**
    Step by step guide :
-    [04. Direct Drive for CR-10S - BL Touch/31.html](https://support.bondtech.se/Guide/04.%20Direct%20Drive%20for%20CR-10S%20-%20BL%20Touch/31.html)
+    [04. Direct Drive for CR-10S - BL Touch/31.html](../support/Guide/04.%20Direct%20Drive%20for%20CR-10S%20-%20BL%20Touch/31/index.html)
 
 [How to check Bondtech extruders compatibility?](#accordion-item-how-to-check-bondtech-extruders-compatibility?)
 

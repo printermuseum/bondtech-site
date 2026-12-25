@@ -515,10 +515,10 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this video.
 
 **Before installing this upgrade kit** you need to remove the whole printhead carriage and save all cabled items to re-use them later.
-In case you need guidance to strip down the printer, use the following [“Strip down Prusa MK3S” guide.](https://support.bondtech.se/Guide/01.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20Mosquito%20-%20Strip%20Reusable%20Parts/56.html "Strip down Prusa MK3S")
+In case you need guidance to strip down the printer, use the following [“Strip down Prusa MK3S” guide.](../../support/Guide/01.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20Mosquito%20-%20Strip%20Reusable%20Parts/56/index.html "Strip down Prusa MK3S")
 **Visit the Latest Firmware Tab on this page to download the latest firmware**.
 
-Visit the [step by step guide on how to update the firmware](https://support.bondtech.se/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/57.html).
+Visit the [step by step guide on how to update the firmware](../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/57/index.html).
 
 **03 – Finishing The Installation**
 
@@ -594,7 +594,7 @@ For older versions **[Click here](../../knowledge-base/firmware-updates-for-prus
 
 ##### To learn how to install a firmware update on your Prusa i3
 
-[**Click here**](https://support.bondtech.se/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44.html "00. Bondtech Prusa i3 - Firmware Update Guide")
+[**Click here**](../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html "00. Bondtech Prusa i3 - Firmware Update Guide")
 
 [Product Videos](#accordion-item-product-videos)
 

@@ -309,7 +309,7 @@ Heater Cartridge for DDS Gen II quantity
 #### Step by Step Guide
 
 Please use the following guide making the necessary adjustments:
-[How to replace the Heat Cartridge on the DDS Gen I](https://support.bondtech.se/Guide/05.+How+To+Replace+The+Heater+Cartridge+On+DDS+for+CR-10S/50 "Design Upgrade on the DDS")
+[How to replace the Heat Cartridge on the DDS Gen I](../../support/Guide/05.%20How%20To%20Replace%20The%20Heater%20Cartridge%20On%20DDS%20for%20CR-10S/50/index.html "Design Upgrade on the DDS")
 
 We will have a new guide during the current week to guide you install this specific heater cartridge.
 

@@ -643,4 +643,4 @@ $31.99
 
 ---
 
-> **Find the DDX Step By Step Guides by [clicking here](https://support.bondtech.se/c/DDX_for_Creality "Step by step guides for DDX installation").**
+> **Find the DDX Step By Step Guides by [clicking here](../../../../../support/c/DDX_for_Creality/index.html "Step by step guides for DDX installation").**

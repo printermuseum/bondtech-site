@@ -345,7 +345,7 @@ This set is compatible with the following BCN3D product lines:
 
 ---
 
-## [– Installation guide –](https://support.bondtech.se/c/BCN3D.html)
+## [– Installation guide –](../../support/c/BCN3D/index.html)
 
 ---
 

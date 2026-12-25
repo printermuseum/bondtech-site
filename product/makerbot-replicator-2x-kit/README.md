@@ -330,7 +330,7 @@ It is possible to adjust the nozzle height without removing the motors by loosen
 
 ---
 
-## [– Installation guide –](https://support.bondtech.se/c/Makerbot.html)
+## [– Installation guide –](../../support/c/Makerbot/index.html)
 
 ---
 

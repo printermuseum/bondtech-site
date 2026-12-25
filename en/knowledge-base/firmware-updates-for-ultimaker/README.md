@@ -103,7 +103,7 @@ Same as Ultimaker Extended 2.
 
 [For Ultimaker 3 and Ultimaker 3 Extended](#accordion-item-for-ultimaker-3-and-ultimaker-3-extended)
 
-[![](../../../wp-content/uploads/2019/11/Ultimaker-3-QR-Updater-01.png)](https://support.bondtech.se/Guide/21.+QR+Software+Configuration/36)
+[![](../../../wp-content/uploads/2019/11/Ultimaker-3-QR-Updater-01.png)](../../../support/Guide/21.%20QR%20Software%20Configuration/36/index.html)
 
 After installing the Bondtech hardware and downloading the right updater software for your machine you need to set it up.
 
@@ -163,7 +163,7 @@ The Ultimaker firmware needs to be updated since the new feeder uses another E-s
 
 [For Ultimaker 3 and Ultimaker 3 Extended](#accordion-item-for-ultimaker-3-and-ultimaker-3-extended)
 
-[![](../../../wp-content/uploads/2019/11/Ultimaker-3-DDG-Updater-01.png)](https://support.bondtech.se/Guide/11.+DDG+Software+Configuration/34)
+[![](../../../wp-content/uploads/2019/11/Ultimaker-3-DDG-Updater-01.png)](../../../support/Guide/11.%20DDG%20Software%20Configuration/34/index.html)
 
 After installing the Bondtech hardware and downloading the right updater software for your machine you need to set it up.
 **< click this image to visit our DDG Software Configuration guide**.

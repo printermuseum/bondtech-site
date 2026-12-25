@@ -357,7 +357,7 @@ This heat-break design was proposed to us by [**Olof Ogland**](https://www.olofo
 
 ## STEP BY STEP GUIDES
 
-Find our [Step By Step Guide to install the Bondtech Heat-break for Prusa Mini here](https://support.bondtech.se/Guide/01.%20Heat-break%20Upgrade%20Kit/60.html "01. Heat-break Upgrade Kit")
+Find our [Step By Step Guide to install the Bondtech Heat-break for Prusa Mini here](../../support/Guide/01.%20Heat-break%20Upgrade%20Kit/60/index.html "01. Heat-break Upgrade Kit")
 
 [Teaching Tech Video](#accordion-item-teaching-tech-video)
 

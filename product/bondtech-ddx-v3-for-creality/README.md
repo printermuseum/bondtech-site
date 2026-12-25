@@ -387,28 +387,28 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 #### **These are the guides that apply to the DDX Direct Drive eXtruder for Creality:**
 
-[**DDX For Creality Step By Step Guides**](https://support.bondtech.se/c/DDX_for_Creality.html "Click to visit this Step By Step Guides Category")
- [**00. Changing Machine Settings**](https://support.bondtech.se/Guide/00.%20Changing%20Machine%20Settings/70.html "Click to visit this Step By Step Guide")
+[**DDX For Creality Step By Step Guides**](../../support/c/DDX_for_Creality/index.html "Click to visit this Step By Step Guides Category")
+ [**00. Changing Machine Settings**](../../support/Guide/00.%20Changing%20Machine%20Settings/70/index.html "Click to visit this Step By Step Guide")
 
 ---
 
 ### Guides For CR-10S Pro and similar
 
-[**01. Stripping Down Your Creality CR-10S Pro**](https://support.bondtech.se/Guide/01.%20Stripping%20Down%20Your%20Creality%20CR-10S%20Pro/65.html "Click to visit this Step By Step Guide")
+[**01. Stripping Down Your Creality CR-10S Pro**](../../support/Guide/01.%20Stripping%20Down%20Your%20Creality%20CR-10S%20Pro/65/index.html "Click to visit this Step By Step Guide")
 
-[**02. Installing DDX On Creality CR-10S Pro**](https://support.bondtech.se/Guide/02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66.html "Click to visit this Step By Step Guide")
+[**02. Installing DDX On Creality CR-10S Pro**](../../support/Guide/02.%20Installing%20DDX%20On%20Creality%20CR-10S%20Pro/66/index.html "Click to visit this Step By Step Guide")
 
 ### Guides For Ender-3 and similar
 
-[**01. Stripping Down Your Creality Ender-3**](https://support.bondtech.se/Guide/01.%20Stripping%20Down%20Your%20Creality%20Ender-3/63.html "Click to visit this Step By Step Guide")
+[**01. Stripping Down Your Creality Ender-3**](../../support/Guide/01.%20Stripping%20Down%20Your%20Creality%20Ender-3/63/index.html "Click to visit this Step By Step Guide")
 
-[**02. Installing DDX On Creality Ender-3**](https://support.bondtech.se/Guide/02.%20Installing%20DDX%20On%20Creality%20Ender-3/64.html "Click to visit this Step By Step Guide")
+[**02. Installing DDX On Creality Ender-3**](../../support/Guide/02.%20Installing%20DDX%20On%20Creality%20Ender-3/64/index.html "Click to visit this Step By Step Guide")
 
 ### Guides For Ender-5 and similar
 
-[**01. Stripping Down Your Creality Ender-5**](https://support.bondtech.se/Guide/01.%20Stripping%20Down%20Your%20Creality%20Ender-5/74.html "Click to visit this Step By Step Guide")
+[**01. Stripping Down Your Creality Ender-5**](../../support/Guide/01.%20Stripping%20Down%20Your%20Creality%20Ender-5/74/index.html "Click to visit this Step By Step Guide")
 
-[**02. Installing DDX On Creality Ender-5**](https://support.bondtech.se/Guide/02.%20Installing%20DDX%20On%20Creality%20Ender-5/75.html "Click to visit this Step By Step Guide")
+[**02. Installing DDX On Creality Ender-5**](../../support/Guide/02.%20Installing%20DDX%20On%20Creality%20Ender-5/75/index.html "Click to visit this Step By Step Guide")
 
 [E-steps and Klipper settings](#accordion-item-e-steps-and-klipper-settings)
 

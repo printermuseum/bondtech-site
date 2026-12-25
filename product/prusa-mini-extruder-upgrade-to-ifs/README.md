@@ -373,7 +373,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 #### Don’t forget to keep the e-steps
 
 If you are upgrading the Bondtech Extruder for Prusa Mini to IFS, you must keep the e-steps value on 415.When using firmware 4.3.3 or newer, change the e-steps value using the new Hardware Settings to customize the extruder. Check this article for more guidance :
-[No more difficulty with Bondtech on Prusa Mini](../../2021/09/10/no-more-difficulty-with-bondtech-on-prusa-mini/index.html "New Hardware Settings of Prusa Mini's firmware")When using previous versions check steps [**Thirty Nine** to **Forty One** on our Step By Step Guide](https://support.bondtech.se/Guide/01.%20Feeder%20Upgrade%20Kit/59.html#s656 "Setting Up E-step Value For IFS Extruder").
+[No more difficulty with Bondtech on Prusa Mini](../../2021/09/10/no-more-difficulty-with-bondtech-on-prusa-mini/index.html "New Hardware Settings of Prusa Mini's firmware")When using previous versions check steps [**Thirty Nine** to **Forty One** on our Step By Step Guide](../../support/Guide/01.%20Feeder%20Upgrade%20Kit/59/index.html#s656 "Setting Up E-step Value For IFS Extruder").
 
 ---
 

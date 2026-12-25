@@ -326,7 +326,7 @@ On the factory setup there is a low height nut both over and under the coldblock
 
 ---
 
-## [– Installation guide –](https://support.bondtech.se/c/Makerbot.html)
+## [– Installation guide –](../../support/c/Makerbot/index.html)
 
 ---
 

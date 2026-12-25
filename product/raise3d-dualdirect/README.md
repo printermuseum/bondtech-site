@@ -367,7 +367,7 @@ It has come to our knowledge that if the ribbon cable to the break-out board get
 
 ---
 
-## [– Installation guide –](https://support.bondtech.se/c/Raise_3d.html)
+## [– Installation guide –](../../support/c/Raise_3d/index.html)
 
 ---
 

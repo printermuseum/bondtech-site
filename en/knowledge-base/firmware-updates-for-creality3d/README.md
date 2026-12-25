@@ -166,7 +166,7 @@ No BLtouch.
 **Click this image to visit our Creality CR-10S Firmware setup guide >**
 and check in the guide where to download the firmware from.
 
-[![](../../../wp-content/uploads/2019/11/Firmware-Marlin-119.jpg)](https://support.bondtech.se/Guide/03.+Direct+Drive+for+CR-10S+-+Firmware+Update/10)
+[![](../../../wp-content/uploads/2019/11/Firmware-Marlin-119.jpg)](../../../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/index.html)
 
 [For Creality CR-10S With BLtouch](#accordion-item-for-creality-cr-10s-with-bltouch)
 
@@ -178,7 +178,7 @@ BLtouch version 3.X
 **Click this image to visit our Creality CR-10S Firmware setup guide >**
 and check in the guide where to download the firmware from.
 
-[![](../../../wp-content/uploads/2019/11/Firmware-Marlin-119.jpg)](https://support.bondtech.se/Guide/03.+Direct+Drive+for+CR-10S+-+Firmware+Update/10)
+[![](../../../wp-content/uploads/2019/11/Firmware-Marlin-119.jpg)](../../../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/index.html)
 
 [For Creality CR-10S4](#accordion-item-for-creality-cr-10s4)
 
@@ -190,7 +190,7 @@ No BLtouch.
 **Click this image to visit our Creality CR-10S Firmware setup guide >**
 and check in the guide where to download the firmware from.
 
-[![](../../../wp-content/uploads/2019/11/Firmware-Marlin-119.jpg)](https://support.bondtech.se/Guide/03.+Direct+Drive+for+CR-10S+-+Firmware+Update/10)
+[![](../../../wp-content/uploads/2019/11/Firmware-Marlin-119.jpg)](../../../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/index.html)
 
 [For Creality CR-10S4 With BLtouch](#accordion-item-for-creality-cr-10s4-with-bltouch)
 
@@ -202,7 +202,7 @@ BLtouch version 3.X
 **Click this image to visit our Creality CR-10S Firmware setup guide >**
 and check in the guide where to download the firmware from.
 
-[![](../../../wp-content/uploads/2019/11/Firmware-Marlin-119.jpg)](https://support.bondtech.se/Guide/03.+Direct+Drive+for+CR-10S+-+Firmware+Update/10)
+[![](../../../wp-content/uploads/2019/11/Firmware-Marlin-119.jpg)](../../../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/index.html)
 
 [For Creality CR-10S5](#accordion-item-for-creality-cr-10s5)
 
@@ -214,7 +214,7 @@ No BLtouch.
 **Click this image to visit our Creality CR-10S Firmware setup guide >**
 and check in the guide where to download the firmware from.
 
-[![](../../../wp-content/uploads/2019/11/Firmware-Marlin-119.jpg)](https://support.bondtech.se/Guide/03.+Direct+Drive+for+CR-10S+-+Firmware+Update/10)
+[![](../../../wp-content/uploads/2019/11/Firmware-Marlin-119.jpg)](../../../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/index.html)
 
 [For Creality CR-10S5 With BLtouch](#accordion-item-for-creality-cr-10s5-with-bltouch)
 
@@ -226,7 +226,7 @@ BLtouch version 3.X
 **Click this image to visit our Creality CR-10S Firmware setup guide >**
 and check in the guide where to download the firmware from.
 
-[![](../../../wp-content/uploads/2019/11/Firmware-Marlin-119.jpg)](https://support.bondtech.se/Guide/03.+Direct+Drive+for+CR-10S+-+Firmware+Update/10)
+[![](../../../wp-content/uploads/2019/11/Firmware-Marlin-119.jpg)](../../../support/Guide/03.%20Direct%20Drive%20for%20CR-10S%20-%20Firmware%20Update/10/index.html)
 
 ![](../../../wp-content/uploads/2021/12/Firmware-for-Creality-and-DDX.jpg)
 
@@ -332,4 +332,4 @@ CR10-S / S4 / S5 and CR-10 V2/V3 don't need separate screen firmware.
 
 ###### [Visit the Bondtech DDX Direct Drive eXtruder Ecosystem landing page](../../bondtech-ddx-direct-drive-extruder-for-creality/index.html "Bondtech DDX Ecosystem")
 
-> **Find the DDX Step By Step Guides by [clicking here](https://support.bondtech.se/c/DDX_for_Creality "Step by step guides for DDX installation").**
+> **Find the DDX Step By Step Guides by [clicking here](../../../support/c/DDX_for_Creality/index.html "Step by step guides for DDX installation").**

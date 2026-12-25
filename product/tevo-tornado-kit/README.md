@@ -336,7 +336,7 @@ This extruder upgrade kit for the Tevo Tornado, Creality CR10, Ender, and other 
 
 ---
 
-## [– Installation Guide –](https://support.bondtech.se/c/Tevo.html)
+## [– Installation Guide –](../../support/c/Tevo/index.html)
 
 ---
 

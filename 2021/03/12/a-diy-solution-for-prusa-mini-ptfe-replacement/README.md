@@ -33,7 +33,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### How to install the PTFE tube
 
-[Heat-break Upgrade Kit Step by step setup guide](https://support.bondtech.se/Guide/0.1+Heat-break+Upgrade+Kit/60)
+[Heat-break Upgrade Kit Step by step setup guide](../../../../support/Guide/01.%20Heat-break%20Upgrade%20Kit/60/index.html)
 
 Learn below a better method to install the PTFE tube in the Bondtech Heat Break for Prusa Mini.
 

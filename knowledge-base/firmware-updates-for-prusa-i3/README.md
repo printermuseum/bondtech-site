@@ -1161,4 +1161,4 @@ Click the link below to visit our GitHub and browse to clone or download.
 
 ##### To learn how to install a firmware update on your Prusa i3
 
-[**Click here**](https://support.bondtech.se/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44.html "00. Bondtech Prusa i3 - Firmware Update Guide")
+[**Click here**](../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html "00. Bondtech Prusa i3 - Firmware Update Guide")

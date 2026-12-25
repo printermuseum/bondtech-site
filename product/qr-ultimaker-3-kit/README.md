@@ -348,7 +348,7 @@ For best performance also use PTFE tube 3.18/6.4 mm diameter as you can find bel
 
 ---
 
-## [– Installation guide –](https://support.bondtech.se/c/Ultimaker.html)
+## [– Installation guide –](../../support/c/Ultimaker/index.html)
 
 ---
 

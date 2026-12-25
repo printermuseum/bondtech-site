@@ -347,7 +347,7 @@ E-step value: 415 (Factory value 96)
 
 ---
 
-## [– Installation guide –](https://support.bondtech.se/c/Wanhao.html)
+## [– Installation guide –](../../support/c/Wanhao/index.html)
 
 ---
 

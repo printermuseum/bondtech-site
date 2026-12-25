@@ -634,4 +634,4 @@ Customize the M109 command to change the nozzle temperature
 
 ###### [Visit the Bondtech DDX Direct Drive eXtruder Ecosystem landing page](../../../../../en/bondtech-ddx-direct-drive-extruder-for-creality/index.html "Bondtech DDX Ecosystem")
 
-> **Find the DDX Step By Step Guides by [clicking here](https://support.bondtech.se/c/DDX_for_Creality "Step by step guides for DDX installation").**
+> **Find the DDX Step By Step Guides by [clicking here](../../../../../support/c/DDX_for_Creality/index.html "Step by step guides for DDX installation").**

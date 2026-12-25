@@ -358,7 +358,7 @@ This extruder is developed together with C.Matthes in Germany
 
 ---
 
-## [– Installation guide –](https://support.bondtech.se/c/Ultimaker.html)
+## [– Installation guide –](../../../support/c/Ultimaker/index.html)
 
 ---
 

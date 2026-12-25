@@ -333,7 +333,7 @@ This block has an 7.80 mm hole through the coldblock for the factory default hea
 
 ---
 
-## [– Installation guide –](https://support.bondtech.se/c/Flashforge.html)
+## [– Installation guide –](../../support/c/Flashforge/index.html)
 
 ---
 

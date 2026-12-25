@@ -365,8 +365,8 @@ Different Funmat-HT versions come from factory with different stepper driver set
 
 #### **These are the guides that apply to the Bondtech Upgrade Kit for Intamsys Funmat HT**
 
-[**01. BMG-HT for Funmat HT – Hardware Installation Guide**](https://support.bondtech.se/Guide/01.%20BMG-HT%20for%20Funmat%20HT%20-%20Hardware%20Installation%20Guide/37.html "Click to visit this Step By Step Guide")
- [**02. BMG-HT for Funmat HT – Firmware Update Guide**](https://support.bondtech.se/Guide/02.%20BMG-HT%20for%20Funmat%20HT%20-%20Firmware%20Update%20Guide/38.html "Click to visit this Step By Step Guide")
+[**01. BMG-HT for Funmat HT – Hardware Installation Guide**](../../support/Guide/01.%20BMG-HT%20for%20Funmat%20HT%20-%20Hardware%20Installation%20Guide/37/index.html "Click to visit this Step By Step Guide")
+ [**02. BMG-HT for Funmat HT – Firmware Update Guide**](../../support/Guide/02.%20BMG-HT%20for%20Funmat%20HT%20-%20Firmware%20Update%20Guide/38/index.html "Click to visit this Step By Step Guide")
 
 [Technical Specification](#accordion-item-technical-specification)
 

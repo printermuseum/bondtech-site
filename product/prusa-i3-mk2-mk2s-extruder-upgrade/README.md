@@ -377,7 +377,7 @@ All credits to Leon Van Roosmalen for his amazing design. Find more information 
 
 ---
 
-**[– Click here to access the Step By Step Guides –](https://support.bondtech.se/c/MK2_and_MK2S.html)**
+**[– Click here to access the Step By Step Guides –](../../support/c/MK2_and_MK2S/index.html)**
 
 ---
 
@@ -512,7 +512,7 @@ For older versions **[Click here](../../knowledge-base/firmware-updates-for-prus
 
 ##### To learn how to install a firmware update on your Prusa i3
 
-[**Click here**](https://support.bondtech.se/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44.html "00. Bondtech Prusa i3 - Firmware Update Guide")
+[**Click here**](../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html "00. Bondtech Prusa i3 - Firmware Update Guide")
 
 [Reviews (1)](#accordion-item-reviews)
 

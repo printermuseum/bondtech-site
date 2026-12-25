@@ -55,7 +55,7 @@ Because we are using a geared extruder we need to reverse the direction in which
 **Use Cura to install this Marlin based Custom Firmware**
 The update process is similar to the one we have in the Creality Firmware Update Guide. Click the image to read it.
 
-[![](../../../wp-content/uploads/2019/11/kRuHOGnMDZVIypON.jpg)](https://support.bondtech.se/Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21.html)
+[![](../../../wp-content/uploads/2019/11/kRuHOGnMDZVIypON.jpg)](../../../support/Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21/index.html)
 
 [For Wanhao D6](#accordion-item-for-wanhao-d6)
 
@@ -66,4 +66,4 @@ The update process is similar to the one we have in the Creality Firmware Update
 **Use Cura to install this Marlin based Custom Firmware**
 The update process is similar to the one we have in the Creality Firmware Update Guide. Click the image to read it.
 
-[![](../../../wp-content/uploads/2019/11/kRuHOGnMDZVIypON.jpg)](https://support.bondtech.se/Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21.html)
+[![](../../../wp-content/uploads/2019/11/kRuHOGnMDZVIypON.jpg)](../../../support/Guide/02.%20Wanhao%20D6%20-%20D6%20Plus/21/index.html)

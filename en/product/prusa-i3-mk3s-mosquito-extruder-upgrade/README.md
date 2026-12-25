@@ -443,9 +443,9 @@ This is a co-development work with awesome guys in the Prusa Community like Chri
 
 #### **These are the guides that apply to the Bondtech Upgrade Kit for Prusa i3 MK3S/MK2.5S With Mosquito Interface**
 
-[**00. Bondtech Prusa i3 – Firmware Update**](https://support.bondtech.se/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/57.html "Click to visit this Step By Step Guide")
- [**01. Prusa i3 MK2.5S / MK3S Upgrade Kit – Strip Reusable Parts**](https://support.bondtech.se/Guide/01.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20Mosquito%20-%20Strip%20Reusable%20Parts/56.html "Click to visit this Step By Step Guide")
- [**02. Prusa i3 MK2.5S / MK3S – Mosquito Upgrade Kit – Installation**](https://support.bondtech.se/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20-%20Mosquito%20Upgrade%20Kit%20-%20Installation/49.html "Click to visit this Step By Step Guide")
+[**00. Bondtech Prusa i3 – Firmware Update**](../../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/57/index.html "Click to visit this Step By Step Guide")
+ [**01. Prusa i3 MK2.5S / MK3S Upgrade Kit – Strip Reusable Parts**](../../../support/Guide/01.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20Upgrade%20Kit%20Mosquito%20-%20Strip%20Reusable%20Parts/56/index.html "Click to visit this Step By Step Guide")
+ [**02. Prusa i3 MK2.5S / MK3S – Mosquito Upgrade Kit – Installation**](../../../support/Guide/02.%20Prusa%20i3%20MK2.5S%20-%20MK3S%20-%20Mosquito%20Upgrade%20Kit%20-%20Installation/49/index.html "Click to visit this Step By Step Guide")
 
 [Technical Specification](#accordion-item-technical-specification)
 
@@ -611,7 +611,7 @@ For older versions **[Click here](../../../knowledge-base/firmware-updates-for-p
 
 ##### To learn how to install a firmware update on your Prusa i3
 
-[**Click here**](https://support.bondtech.se/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44.html "00. Bondtech Prusa i3 - Firmware Update Guide")
+[**Click here**](../../../support/Guide/00.%20Bondtech%20Prusa%20i3%20-%20Firmware%20Update/44/index.html "00. Bondtech Prusa i3 - Firmware Update Guide")
 
 [MMU2S Add-On files](#accordion-item-mmu2s-add-on-files)
 
