@@ -17,8 +17,8 @@ Upgrade Kits
 
 # Direct Extruder LGX Lite Arrow for Creality CR-6 SE/Max CR-10 Smart
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mounting-set-for-mosquito-on-ender-7/index.html "Mounting Set for LGX Lite and Mosquito on Ender-7")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html "LGX Lite Mosquito Magnum Upgrade kit for Ender-7")
+* [![](../../wp-content/uploads/2023/10/bondtech_15182_creality-ender-7-mosquito-accessories_3750x2500-scaled.jpg)](../mounting-set-for-mosquito-on-ender-7/index.html "Mounting Set for LGX Lite and Mosquito on Ender-7")
+* [![](../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-03_creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit_3750x2500-1-scaled.jpg)](../creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html "LGX Lite Mosquito Magnum Upgrade kit for Ender-7")
 
 ### Budget Set
 
@@ -38,11 +38,11 @@ Mounting Set for LGX Lite on Ender-7 quantity
 
 ### You may need
 
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![Mosquito® 24V Fan with XHP-2 Plug](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito® 24V Fan with XHP-2 Plug](../mosquito-24v-fan-with-xhp-2-plug/index.html "Mosquito® 24V Fan with XHP-2 Plug")
+* [![Mosquito® 24V Fan with XHP-2 Plug](../../wp-content/uploads/2021/03/MosquitoFan-forArtillery-5397-3750x2500-1-scaled.jpg) Mosquito® 24V Fan with XHP-2 Plug](../mosquito-24v-fan-with-xhp-2-plug/index.html "Mosquito® 24V Fan with XHP-2 Plug")
   ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -315,7 +315,7 @@ Manufacturing tolerances are tighter.
 
 Backlash was also lowered to improve pressure advance.
 
-![](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41008_LGX-Lite-V2-Large-Gears-eXtruder_no-motor_2924_3750x2500-scaled.jpg)
+![](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41008_LGX-Lite-V2-Large-Gears-eXtruder_no-motor_2924_3750x2500.jpg)
 
 [Additional information](#accordion-item-additional_information)
 
@@ -348,11 +348,11 @@ See how to use this item using the following guide:
 
 ### You may need
 
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![Mosquito® 24V Fan with XHP-2 Plug](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito® 24V Fan with XHP-2 Plug](../mosquito-24v-fan-with-xhp-2-plug/index.html "Mosquito® 24V Fan with XHP-2 Plug")
+* [![Mosquito® 24V Fan with XHP-2 Plug](../../wp-content/uploads/2021/03/MosquitoFan-forArtillery-5397-3750x2500-1-scaled.jpg) Mosquito® 24V Fan with XHP-2 Plug](../mosquito-24v-fan-with-xhp-2-plug/index.html "Mosquito® 24V Fan with XHP-2 Plug")
   ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
 
 ---

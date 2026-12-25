@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -544,7 +544,7 @@ Trash it or **Read** it ...
 
 Improve the extrusion capacity of your 3D printer with these upgrade kits from Bondtech.
 
-[![LGX PRO 2.85 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-pro-285-large-gears-extruder/index.html)
+[![LGX PRO 2.85 Large Gears eXtruder](../../../../wp-content/uploads/2023/05/LGX-PRO.jpg)](../../../../product/lgx-pro-285-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -552,7 +552,7 @@ Improve the extrusion capacity of your 3D printer with these upgrade kits from B
 
 $149.90
 
-[![LGX ACE for Elegoo Neptune 3 Pro Accessories Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-for-elegoo-neptune-3-pro-accessories-set/index.html)
+[![LGX ACE for Elegoo Neptune 3 Pro Accessories Set](../../../../wp-content/uploads/2024/01/Bondtech_ACC01LG41155_LGX-ACE-for-Elegoo-Neptune-3-Pro-Accessories-Set_3458-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-ace-for-elegoo-neptune-3-pro-accessories-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -560,7 +560,7 @@ $149.90
 
 $69.90
 
-[![LGX ACE Copperhead for Elegoo Neptune 3 Pro](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-copperhead-for-elegoo-neptune-3-pro/index.html)
+[![LGX ACE Copperhead for Elegoo Neptune 3 Pro](../../../../wp-content/uploads/2024/01/Bondtech_UPG01LG41163_LGX-ACE-Copperhead-for-Elegoo-Neptune-3-Pro_3455-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-ace-copperhead-for-elegoo-neptune-3-pro/index.html)
 
 [Quick View](#quick-view)
 
@@ -568,7 +568,7 @@ $69.90
 
 $229.90
 
-[![LGX ACE Mosquito for Elegoo Neptune 3 Pro](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-mosquito-for-elegoo-neptune-3-pro/index.html)
+[![LGX ACE Mosquito for Elegoo Neptune 3 Pro](../../../../wp-content/uploads/2024/01/Bondtech_UPG01LG41153_LGX-ACE-Mosquito-for-Elegoo-Neptune-3-Pro_3449-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-ace-mosquito-for-elegoo-neptune-3-pro/index.html)
 
 [Quick View](#quick-view)
 
@@ -595,4 +595,4 @@ Enter the LGX ACE hotend. Not only does it streamline the filament path, but it 
 **Hassle-free installation, guaranteed.**
 Our upgrade kits come with easy-to-follow instructions, ensuring a seamless installation process that takes less than half an hour. Spend less time tinkering and more time bringing your ideas to life!
 
-![](../../../../wp-content/uploads/2024/01/Bondtech_UPG01LG41153_LGX-ACE-Mosquito-for-Elegoo-Neptune-3-Pro_3552-HDR-scaled.jpg)
+![](../../../../wp-content/uploads/2024/01/Bondtech_UPG01LG41153_LGX-ACE-Mosquito-for-Elegoo-Neptune-3-Pro_3552-HDR.jpg)

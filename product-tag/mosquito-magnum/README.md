@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../product/bondtech-cht-coated-brass-nozzle/index.html)
 
 [**+**](../../product/bondtech-cht-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -544,7 +544,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $19.90
 
-[![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+[![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg)](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
 
 [**+**](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -554,7 +554,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $14.99
 
-[![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+[![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg)](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
 
 [**+**](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -564,7 +564,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $8.99
 
-[![DDX Thermistor Adapter 3.0 mm](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500.jpg)](../../product/thermistor-adapter-3-0-mm/index.html)
+[![DDX Thermistor Adapter 3.0 mm](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500-scaled.jpg)](../../product/thermistor-adapter-3-0-mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -572,7 +572,7 @@ $8.99
 
 $3.99
 
-[![DDX Adapter For Mosquito](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3753-W-2250x1500-1.jpg)](../../product/ddx-adapter-for-mosquito/index.html)
+[![DDX Adapter For Mosquito](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3753-W-2250x1500-1-scaled.jpg)](../../product/ddx-adapter-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -582,7 +582,7 @@ $9.00
 
 ON SALE
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -598,7 +598,7 @@ ON SALE
 
 $12.89
 
-[![LGX Lite ALU Mount Plate for Mosquito](../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px.jpg)](../../product/lgx-lite-alu-mount-plate-for-mosquito/index.html)
+[![LGX Lite ALU Mount Plate for Mosquito](../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px-scaled.jpg)](../../product/lgx-lite-alu-mount-plate-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -606,7 +606,7 @@ $12.89
 
 $14.90
 
-[![LGX X-carriage for MK3S & Mosquito](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px.jpg)](../../product/lgx-x-carriage-for-mk3s-mosquito/index.html)
+[![LGX X-carriage for MK3S & Mosquito](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px-scaled.jpg)](../../product/lgx-x-carriage-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -614,7 +614,7 @@ $14.90
 
 $38.00
 
-[![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px.jpg)](../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
+[![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -622,7 +622,7 @@ $38.00
 
 From: $178.00
 
-[![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1.jpg)](../../product/qr-m-extruder/index.html)
+[![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg)](../../product/qr-m-extruder/index.html)
 
 [**+**](../../product/qr-m-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -632,7 +632,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $155.00
 
-[![LGX Lite PA12 Mount Set for Copperhead (groove mount)](../../wp-content/uploads/2021/12/LGX-Lite-Copperhead-mount-6919-2500px.jpg)](../../product/lgx-lite-pa12-mount-set-for-copperhead/index.html)
+[![LGX Lite PA12 Mount Set for Copperhead (groove mount)](../../wp-content/uploads/2021/12/LGX-Lite-Copperhead-mount-6919-2500px-scaled.jpg)](../../product/lgx-lite-pa12-mount-set-for-copperhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -640,7 +640,7 @@ $155.00
 
 $14.90
 
-[![All items in the box](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
+[![All items in the box](../../wp-content/uploads/2023/01/LGX_Sidewinder_Accessories_15157_8992-Rectangle-scaled.jpg)](../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
 
 [Quick View](#quick-view)
 
@@ -648,7 +648,7 @@ $14.90
 
 $54.90
 
-[![LGX Lite for Vyper & Mosquito Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-vyper-mosquito-upgrade-kit/index.html)
+[![LGX Lite for Vyper & Mosquito Upgrade Kit](../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41035_LGX-Lite-for-Vyper-and-Mosquito-Upgrade-Kit-scaled.jpg)](../../product/lgx-lite-for-vyper-mosquito-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -658,7 +658,7 @@ $89.90
 
 ON SALE
 
-[![Bondtech Brass Nozzle M6 Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-brass-nozzle-m6-nozzle-4-pack-1-75/index.html)
+[![Bondtech Brass Nozzle M6 Nozzle 4 Pack 1.75](../../wp-content/uploads/2023/10/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-4-pack_3750x2500-scaled.jpg)](../../product/bondtech-brass-nozzle-m6-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 
@@ -668,7 +668,7 @@ ON SALE
 
 ON SALE
 
-[![Bondtech Coated Brass Nozzle M6 Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-coated-brass-nozzle-m6-nozzle-4-pack-1-75/index.html)
+[![Bondtech Coated Brass Nozzle M6 Nozzle 4 Pack 1.75](../../wp-content/uploads/2023/10/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-4-pack_3750x2500-scaled.jpg)](../../product/bondtech-coated-brass-nozzle-m6-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 
@@ -676,7 +676,7 @@ ON SALE
 
 ~~$59.96~~ Original price was: $59.96.$50.97Current price is: $50.97.
 
-[![LGX Lite for Voron V0.2 Mosquito Hotend Adapter](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-mosquito-hotend-adapter/index.html)
+[![LGX Lite for Voron V0.2 Mosquito Hotend Adapter](../../wp-content/uploads/2024/02/Bondtech_ACC01ADP41116_LGX-Lite-for-Voron-V02-Mosquito-Hotend-Adapter_3624-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-mosquito-hotend-adapter/index.html)
 
 [Quick View](#quick-view)
 
@@ -686,7 +686,7 @@ $13.90
 
 ON SALE
 
-[![LGX Lite Mosquito Magnum Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html)
+[![LGX Lite Mosquito Magnum Upgrade kit for Ender-7](../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-03_creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit_3750x2500-1-scaled.jpg)](../../product/creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -696,7 +696,7 @@ ON SALE
 
 ON SALE
 
-[![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/index.html)
+[![Fully assembled set](../../wp-content/uploads/2023/01/LGX-Sidewinder_Mosquito_Magnum_EXT-KIT-93-MM_9067-Rectangle-scaled.jpg)](../../product/upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/index.html)
 
 [Quick View](#quick-view)
 

@@ -19,8 +19,8 @@ Upgrade Kits
 
 # PA12 Z-Sensor Plate for Bondtech DDX and Creality CR-10 v2 and v3
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-adapter-set-for-cr-10-v2-v3/index.html "DDX V3 Adapter Set for CR-10 V2 or V3")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-mount-plate-cr-10-v2-v3/index.html "DDX Mount Plate CR-10 v2 & v3")
+* [![](../../wp-content/uploads/2021/04/DDX_V3_Adapter_Set_For_Creality_EXT-KIT-77-C-V3_0726-scaled.jpg)](../ddx-v3-adapter-set-for-cr-10-v2-v3/index.html "DDX V3 Adapter Set for CR-10 V2 or V3")
+* [![](../../wp-content/uploads/2021/02/DDX-CR-10v2-mount-plate-5265-3750x2500-1-scaled.jpg)](../ddx-mount-plate-cr-10-v2-v3/index.html "DDX Mount Plate CR-10 v2 & v3")
 
 * Spare part of the DDX Adapter sets for CR-10 v2 and v3
 * Made of PA12 (nylon);

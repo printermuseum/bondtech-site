@@ -19,7 +19,7 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # DDX PH4 300°C Thermistor 24V 50W Heater for Creality Ender 5 Models
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-ph4-300c-24v-50w-for-creality-cr-10s-pro-cr-10-max/index.html "DDX PH4 300°C 24v 50W for CR-10(S)Pro/Max")
+* [![](../../wp-content/uploads/2020/11/DDX-PH4-Pro-Max-4202-4211-W-2250x1500-1-scaled.jpg)](../ddx-ph4-300c-24v-50w-for-creality-cr-10s-pro-cr-10-max/index.html "DDX PH4 300°C 24v 50W for CR-10(S)Pro/Max")
 
 **Product reached EOL (End Of Life)**
 

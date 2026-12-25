@@ -16,7 +16,7 @@ Accessories
 
 # Mosquito® Extension Cable 1m
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../slice-hot-block-mounting-hardware/index.html "Hot Block Mounting Hardware")
+* [![](../../wp-content/uploads/2019/10/HotBlockMountingHardware1200x800px.jpg)](../slice-hot-block-mounting-hardware/index.html "Hot Block Mounting Hardware")
 * [![](../../wp-content/uploads/2019/05/Torquewrench_1.jpg)](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
 
 * For extension of the Thermistor or the cooling fan.

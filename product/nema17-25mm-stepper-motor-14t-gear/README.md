@@ -18,8 +18,8 @@ Upgrade Kits
 
 # Bondtech LGX™ Spare Part - Nema17 25mm Stepper Motor 14T Gear w/ Motor Gear
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-black-anodized-aluminum-heat-sink/index.html "LGX Air-Cooled Heat Sink")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-primary-gear/index.html "LGX Primary Double Gear")
+* [![](../../wp-content/uploads/2021/09/LGX-Air-Cold-Block-4640-3750x2500-1-scaled.jpg)](../lgx-black-anodized-aluminum-heat-sink/index.html "LGX Air-Cooled Heat Sink")
+* [![](../../wp-content/uploads/2021/01/LGX-primary-drive-gear-4831-3750x2500-1-scaled.jpg)](../lgx-primary-gear/index.html "LGX Primary Double Gear")
 
 Spare part to replace the pancake 25mm stepper motor and motor gear on a Bondtech LGX Large Gears eXtruder.
 

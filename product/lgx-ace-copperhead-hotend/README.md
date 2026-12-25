@@ -29,8 +29,8 @@ Hotends
 
 # Bondtech LGX ACE Copperhead Hotend with Short Filament Path
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-mosquito-hotend/index.html "LGX ACE Mosquito Hotend")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-shortcut-mosquito-accessories-for-mk3s/index.html "LGX Shortcut Mosquito Accessories For MK3S")
+* [![](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px-scaled.jpg)](../lgx-ace-mosquito-hotend/index.html "LGX ACE Mosquito Hotend")
+* [![](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Accessories-for-MK3S-6812-2500px-scaled.jpg)](../lgx-shortcut-mosquito-accessories-for-mk3s/index.html "LGX Shortcut Mosquito Accessories For MK3S")
 
 #### Designed for rigid and flexible materials…
 
@@ -57,7 +57,7 @@ LGX ACE Copperhead Hotend quantity
 
 ### You may need
 
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
@@ -67,7 +67,7 @@ LGX ACE Copperhead Hotend quantity
 
   [Select options](../gammamaster-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -415,7 +415,7 @@ The **LGX** ACE Copperhead Hotend is **not compatible** with the following items
 
 < Click the icon to open the Technical Drawing PDF file.
 
-[![](../../wp-content/uploads/2022/02/LGX_Ace_Copperhead_Technical_Drawing-scaled.png)
+[![](../../wp-content/uploads/2022/02/LGX_Ace_Copperhead_Technical_Drawing.png)
 
 LGX Ace Copperhead Technical Drawing](../../wp-content/uploads/2022/02/LGX_Ace_Copperhead_Technical_Drawing-scaled.png)
 
@@ -425,7 +425,7 @@ LGX Ace Copperhead Technical Drawing](../../wp-content/uploads/2022/02/LGX_Ace_C
 
 ## STEP Files To Download
 
-[![](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg)](../../downloads/STEP/LGX-ACE/LGX_Ace_Copperhead.STEP)
+[![](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px.jpg)](../../downloads/STEP/LGX-ACE/LGX_Ace_Copperhead.STEP)
 
 < Click the photo to download the dummy geometry STEP file.
 
@@ -450,12 +450,12 @@ Coming soon.
 
   [Select options](../gammamaster-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 
 ---

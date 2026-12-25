@@ -20,14 +20,14 @@ Spare Parts
 
 # Slice Engineering Replacement Heat Break for Mosquito Magnum Hotend
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../spare-mosquito-magnum-heat-break-1-75mm/index.html "Spare Mosquito Magnum Heat Break 1.75mm")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../slice-replacement-mosquito-heat-break/index.html "Replacement Mosquito® Heat Break (retired)")
+* [![](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Magnum.jpg)](../spare-mosquito-magnum-heat-break-1-75mm/index.html "Spare Mosquito Magnum Heat Break 1.75mm")
+* [![](../../wp-content/uploads/2019/10/MosquitoHeatBreak1200x800.jpg)](../slice-replacement-mosquito-heat-break/index.html "Replacement Mosquito® Heat Break (retired)")
 
 Replacement Heat Break for **Mosquito Magnum™** hotends from Slice Engineering.
 
 EAN : 0850005423065
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMTA1IiB2aWV3Qm94PSIwIDAgMzAwIDEwNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2019/01/sliceEngineeringLogo_Stacked_Master_GrayText.png)
 
 **Price:**
 
@@ -37,7 +37,7 @@ Out of stock
 
 ### You may need
 
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -321,7 +321,7 @@ The bimetallic heat break™ is the core of the technology behind the Mosquito�
 
 ### You may need
 
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
 
 ---

@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![PrintSmooth High-Performance Gearing Grease](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/printsmooth-high-performance-gearing-grease/index.html)
+[![PrintSmooth High-Performance Gearing Grease](../../wp-content/uploads/2023/11/bondtech_15189_print-smooth-fb-22-high-performance-gearing-grease_pp2_3750x2500-scaled.jpg)](../../product/printsmooth-high-performance-gearing-grease/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $3.90
 
-[![LGX Lite Pro Upgrade Kit for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html)
+[![LGX Lite Pro Upgrade Kit for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $3.90
 
 $269.00
 
-[![LGX Lite Pro Upgrade Kit for Creality K1 K1C](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html)
+[![LGX Lite Pro Upgrade Kit for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $269.00
 
 $249.00
 
-[![Nema14 22mm Round Stepper Motor 7T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/nema14-22mm-round-stepper-motor-7t-gear-ldo/index.html)
+[![Nema14 22mm Round Stepper Motor 7T Gear](../../wp-content/uploads/2024/06/bondtech_ACC01STM41280_Nema14-22mm-Round-Stepper-Motor-7T-Gear_001_3750x2500-scaled.jpg)](../../product/nema14-22mm-round-stepper-motor-7t-gear-ldo/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $249.00
 
 $29.00
 
-[![LGX Lite Pro Accessories for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-accessories-for-creality-k1-max/index.html)
+[![LGX Lite Pro Accessories for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-accessories-for-creality-k1-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ $29.00
 
 $159.00
 
-[![LGX Lite Pro Accessories for Creality K1 K1C](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-accessories-for-creality-k1-k1c/index.html)
+[![LGX Lite Pro Accessories for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-accessories-for-creality-k1-k1c/index.html)
 
 [Quick View](#quick-view)
 
@@ -582,7 +582,7 @@ $159.00
 
 $139.00
 
-[![LGX Lite PRO for Voron V0.2 Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-for-voron-v02-upgrade-kit/index.html)
+[![LGX Lite PRO for Voron V0.2 Upgrade Kit](../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41194_LGX-Lite-PRO-for-Voron-V02-Upgrade-Kit_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-for-voron-v02-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -592,7 +592,7 @@ $169.90
 
 ON SALE
 
-[![StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-lite-pro-magnum-plus-cpap-with-nozzle-cam/index.html)
+[![StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam](../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_5015_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../../product/stealthburner-lite-pro-magnum-plus-cpap-with-nozzle-cam/index.html)
 
 [Quick View](#quick-view)
 
@@ -600,7 +600,7 @@ ON SALE
 
 ~~$708.69~~ Original price was: $708.69.$579.79Current price is: $579.79.
 
-[![StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html)
+[![StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam](../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_CPAP_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../../product/stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html)
 
 [Quick View](#quick-view)
 

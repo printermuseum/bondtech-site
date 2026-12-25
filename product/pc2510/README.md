@@ -16,7 +16,7 @@ Accessories
 # PC2510
 
 * [![](../../wp-content/uploads/2018/08/Standard_Mount_web.jpg)](../fdm-standard-qr-mount/index.html "QR™ Standard Mount")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-alu-mount/index.html "BMG ALU-Mount")
+* [![](../../wp-content/uploads/2018/08/BMG_ALU_Mount_10115_0689-scaled.jpg)](../bmg-alu-mount/index.html "BMG ALU-Mount")
 
 700 mm, PC2510 4-pin connector to JST-XH6 6-pin connector.
 

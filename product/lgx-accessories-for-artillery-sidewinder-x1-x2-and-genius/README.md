@@ -25,8 +25,8 @@ Accessories
 
 # Set with LGX Accessories for Sidewinder X1, X2 and Genius
 
-* [![for Artillery Sidewinder X1, X2 and Genius](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-24v-50w-7cm-heater-for-artillery/index.html "Bondtech 24v 50W 7cm Heater for Artillery")
-* [![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../upgrade-kit-lgx-ace-magnum-plus-for-artillery-sw-x1-x2-genius/index.html "LGX ACE Magnum+ for SideWinder & Genius")
+* [![for Artillery Sidewinder X1, X2 and Genius](../../wp-content/uploads/2023/01/LGX_Sidewinder_24v_50w_Heater_14056-T_8997-Rectangle-scaled.jpg)](../bondtech-24v-50w-7cm-heater-for-artillery/index.html "Bondtech 24v 50W 7cm Heater for Artillery")
+* [![Fully assembled set](../../wp-content/uploads/2023/01/LGX_Sidewinder_ACE_Magnum_Plus_EXT-KIT-93-ACE-MMP_9070-Rectangle-scaled.jpg)](../upgrade-kit-lgx-ace-magnum-plus-for-artillery-sw-x1-x2-genius/index.html "LGX ACE Magnum+ for SideWinder & Genius")
 
 ### This set is compatible with…
 
@@ -53,15 +53,15 @@ LGX Accessories For Artillery Sidewinder and Genius quantity
 
 ### You may need
 
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![LGX ACE Magnum+ Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Magnum+ Hotend](../lgx-ace-magnum-plus-hotend/index.html "LGX ACE Magnum+ Hotend")
+* [![LGX ACE Magnum+ Hotend](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px-scaled.jpg) LGX ACE Magnum+ Hotend](../lgx-ace-magnum-plus-hotend/index.html "LGX ACE Magnum+ Hotend")
   $289.00
-* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
+* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
   $99.97
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -1245,15 +1245,15 @@ Continue with all 4 corners, repeat at least 1 time
 
 ### You may need
 
-* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
+* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
   $99.97
-* [![LGX ACE Magnum+ Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Magnum+ Hotend](../lgx-ace-magnum-plus-hotend/index.html "LGX ACE Magnum+ Hotend")
+* [![LGX ACE Magnum+ Hotend](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px-scaled.jpg) LGX ACE Magnum+ Hotend](../lgx-ace-magnum-plus-hotend/index.html "LGX ACE Magnum+ Hotend")
   $289.00
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 
 ---

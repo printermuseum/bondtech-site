@@ -3,7 +3,7 @@
 
 # Bondtech's Blog with News, Product launches, Tips and Tricks, and more
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjY4MCIgdmlld0JveD0iMCAwIDEwMjAgNjgwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../../wp-content/uploads/2023/08/LGX_PRO_0082.jpg)
 
 ### Get more from your extruder.
 
@@ -49,7 +49,7 @@ About Conection Cable
 
 A cable with a PHR-6 female connector is required.
 
-[![](../../../wp-content/uploads/2023/09/LGX-PRO-2.85-Recommended-Settings-scaled.jpg)](../../../wp-content/uploads/2023/09/LGX-PRO-2.85-Recommended-Settings-scaled.jpg)
+[![](../../../wp-content/uploads/2023/09/LGX-PRO-2.85-Recommended-Settings.jpg)](../../../wp-content/uploads/2023/09/LGX-PRO-2.85-Recommended-Settings-scaled.jpg)
 
 [![](../../../wp-content/uploads/2023/08/LGX_PRO_0067.jpg)
 
@@ -92,7 +92,7 @@ It ruggedizes the unit extending its application fields and lifetime.
 
 The interior full steel drive train of the LGX PRO eXtruder.](../../../product/lgx-pro-large-gears-extruder/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjY4MCIgdmlld0JveD0iMCAwIDEwMjAgNjgwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../../wp-content/uploads/2023/08/LGX_PRO_Detail_0001.jpg)
 
 ### **Aluminum Interface Plug**
 
@@ -102,7 +102,7 @@ Another component to upgrade the **LGX** eXtruder comes as a FREE add-on on both
 
 The metal interface plug supports higher torsion torque and allows longer industrial hotends like the Mosquito Magnum+ and Prime to be used with higher stability.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjY4MCIgdmlld0JveD0iMCAwIDEwMjAgNjgwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../../wp-content/uploads/2023/08/LGX_PRO_Detail_0001.jpg)
 
 ### **Aluminum Interface Plug**
 
@@ -112,7 +112,7 @@ Another component to upgrade the **LGX** eXtruder that comes as standard on both
 
 The metal interface plug supports higher torsion torque and allows longer industrial hotends like the Mosquito Magnum+ and Prime to be used.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjY4MCIgdmlld0JveD0iMCAwIDEwMjAgNjgwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../../wp-content/uploads/2023/08/LGX_PRO_Detail_0001.jpg)
 
 ### **Aluminum Interface Plug**
 
@@ -122,7 +122,7 @@ Another component to upgrade the **LGX** eXtruder that comes as standard on both
 
 The metal interface plug supports higher torsion torque and allows longer industrial hotends like the Mosquito Magnum+ and Prime to be used.
 
-[![LGX PRO Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -130,7 +130,7 @@ The metal interface plug supports higher torsion torque and allows longer indust
 
 $149.90
 
-[![LGX PRO 2.85 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-pro-285-large-gears-extruder/index.html)
+[![LGX PRO 2.85 Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX-PRO.jpg)](../../../product/lgx-pro-285-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -160,7 +160,7 @@ If you are going to participate, realize it’s everything but a flat walk in th
 
 [![](../../../wp-content/uploads/2023/04/IMG_20230422_130143.jpg)](../../../wp-content/uploads/2023/04/IMG_20230422_130143.jpg)
 
-[![](../../../wp-content/uploads/2023/04/342370398_1354347308683487_273313268852135073_n-scaled.jpg)](../../../wp-content/uploads/2023/04/342370398_1354347308683487_273313268852135073_n.jpg)
+[![](../../../wp-content/uploads/2023/04/342370398_1354347308683487_273313268852135073_n.jpg)](../../../wp-content/uploads/2023/04/342370398_1354347308683487_273313268852135073_n.jpg)
 
 Custom designed Bondtech Team t-shirts were made for the occasion, featuring all the team elements in the back and the Bondtech logo on the chest, Iron-man style.
 
@@ -210,7 +210,7 @@ This assembly replaces the following previous drive train items:
 
 #### Find the related products below:
 
-[![BMG Reverse Set for HextrudORT](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-reverse-set-for-hextrudort/index.html)
+[![BMG Reverse Set for HextrudORT](../../../wp-content/uploads/2023/02/Reverse_BMG_Set_for_HextrudORT_EXT-KIT-94_0407B-scaled.jpg)](../../../product/bmg-reverse-set-for-hextrudort/index.html)
 
 [Quick View](#quick-view)
 
@@ -367,7 +367,7 @@ At the moment we have 3 standards available: RepRap M6; MK8; and Volcano. Others
 
 ### The Bondtech CHT BiMetal nozzles and TCT Awards
 
-[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTM2IiB2aWV3Qm94PSIwIDAgMTIwIDEzNiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.tctawards.com/event/en/page/home)
+[![](../../../wp-content/uploads/2023/02/TCTawards-Ros-logo_Large.png)](https://www.tctawards.com/event/en/page/home)
 
 We trust the value and relevance of the **Bondtech CHT BiMetal ™** and for this reason we will apply it to the [TCT Hardware Award – Polymer Systems](https://www.tctawards.com/event/en/page/home)
 
@@ -379,23 +379,23 @@ Awards ceremony will be held at the beginning of June.
 
 ### Current Offer Of Bondtech CHT BiMetal ™Nozzles
 
-* [![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack")
+* [![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack")
   ~~$159.60~~ Original price was: $159.60.$143.64Current price is: $143.64.
-* [![Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-mk8-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack")
+* [![Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-mk8-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack")
   ~~$159.60~~ Original price was: $159.60.$143.64Current price is: $143.64.
-* [![Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack")
+* [![Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack")
   ~~$179.60~~ Original price was: $179.60.$161.64Current price is: $161.64.
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT BiMetal MK8 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal MK8 Coated Nozzle](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
+* [![Bondtech CHT BiMetal MK8 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT BiMetal MK8 Coated Nozzle](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
   $39.90
 
   [Select options](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT BiMetal VOL Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal VOL Coated Nozzle](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
+* [![Bondtech CHT BiMetal VOL Coated Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal VOL Coated Nozzle](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
   $44.90
 
   [Select options](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
@@ -472,15 +472,15 @@ After testing several prototypes, we chose a design that provided the perfect to
 
 By slicing, printing, and post-processing the parts, we created a torque wrench perfect for tightening BiMetal nozzles without breaking them – the optimal amount for proper tightening and longevity.
 
-[![](../../../wp-content/uploads/2023/01/IMG_9551-scaled.jpg)](../../../wp-content/uploads/2023/01/IMG_9551.jpg)
+[![](../../../wp-content/uploads/2023/01/IMG_9551.jpg)](../../../wp-content/uploads/2023/01/IMG_9551.jpg)
 
-[![](../../../wp-content/uploads/2023/01/IMG_9573-scaled.jpg)](../../../wp-content/uploads/2023/01/IMG_9573.jpg)
+[![](../../../wp-content/uploads/2023/01/IMG_9573.jpg)](../../../wp-content/uploads/2023/01/IMG_9573.jpg)
 
-[![](../../../wp-content/uploads/2023/01/IMG_9579-scaled.jpg)](../../../wp-content/uploads/2023/01/IMG_9579.jpg)
+[![](../../../wp-content/uploads/2023/01/IMG_9579.jpg)](../../../wp-content/uploads/2023/01/IMG_9579.jpg)
 
 #### The Good News
 
-[![](../../../wp-content/uploads/2023/01/IMG_9595-scaled.jpg)](../../../wp-content/uploads/2023/01/IMG_9595.jpg)
+[![](../../../wp-content/uploads/2023/01/IMG_9595.jpg)](../../../wp-content/uploads/2023/01/IMG_9595.jpg)
 
 We are sharing the 3D printable design file so you can FFF print it yourself. If you do not have access to a 3D printer, you will be able to purchase this wrench directly from us on our website (check the product link below).
 
@@ -490,7 +490,7 @@ We encourage everyone to take advantage of this offer and create the best 3D pri
 
 **Happy tightening!**
 
-[![Torque Wrench Handle for Bondtech CHT BiMetal Nozzles](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/torque-wrench-handle-for-bimetal-cht-nozzles/index.html)
+[![Torque Wrench Handle for Bondtech CHT BiMetal Nozzles](../../../wp-content/uploads/2023/02/Torque_Wrench_for_BiMetal_Nozzles_15161_9805-scaled.jpg)](../../../product/torque-wrench-handle-for-bimetal-cht-nozzles/index.html)
 
 [Quick View](#quick-view)
 
@@ -584,7 +584,7 @@ Three months later, we are thrilled to announce that we are launching an improve
 
 ![](../../../wp-content/uploads/2023/01/Shaft_Assemby_15149_9440-Rectangle.jpg)
 
-![](../../../wp-content/uploads/2018/08/Shaft_Assemby_15021_9439-Rectangle-scaled.jpg)
+![](../../../wp-content/uploads/2018/08/Shaft_Assemby_15021_9439-Rectangle.jpg)
 
 We want to continue taking the time to listen to customers’ feedback, positive and negative, and turn problems into success stories. It’s like turning lemons into lemonade! We are proud to be a brand committed to customer satisfaction and product improvement.
 
@@ -597,21 +597,21 @@ We invite you to share your stories with us. Remember, together, we find ways to
 * [Main Shaft Assembly](../../../product/shaft-assembly/index.html "Bondtech Main Shaft Assembly")* [Integrated Drive Gear Assembly](../../../product/integrated-drive-gear-assembly/index.html "Bondtech Integrated Drive Gear Assembly")* Reverse Integrated Drive Gear Assembly* **[BMG](../../../product/bmg-extruder/index.html "Bondtech BMG extruder")*** [BMG-M](../../../product/bmg-m-extruder/index.html "Bondtech BMG-M extruder")* [BMG-X2](../../../product/bmg-x2-extruder/index.html "Bondtech BMG-X2 extruder")* [BMG-X2-M](../../../product/bmg-x2-m-extruder-for-mosquito/index.html "Bondtech BMG-X2-M extruder")* **DDX*** **[IFS](../../../product/ifs-extruder-for-prusa-mini/index.html "Bondtech IFS extruder")*** + all Upgrade Kits including the **extruders** above
                     + for Prusa;+ for Creality;
 
-[![](../../../wp-content/uploads/2023/01/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)](../../../wp-content/uploads/2023/01/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)
+[![](../../../wp-content/uploads/2023/01/BMG_Extruder_EXT-BMG_9404-Rectangle.jpg)](../../../wp-content/uploads/2023/01/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)
 
 [![](../../../wp-content/uploads/2023/01/Shaft_Assemby_15021_9438-Rectangle-1.jpg)](../../../wp-content/uploads/2023/01/Shaft_Assemby_15021_9438-Rectangle-1.jpg)
 
-[![](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5852-2250x1500-1-scaled.jpg)](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5852-2250x1500-1-scaled.jpg)
+[![](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5852-2250x1500-1.jpg)](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5852-2250x1500-1-scaled.jpg)
 
-[![](../../../wp-content/uploads/2023/01/BMG_X2_Extruder_CC20.00_EXT-BMGX2-2_9317-Rectangle-scaled.jpg)](../../../wp-content/uploads/2023/01/BMG_X2_Extruder_CC20.00_EXT-BMGX2-2_9317-Rectangle-scaled.jpg)
+[![](../../../wp-content/uploads/2023/01/BMG_X2_Extruder_CC20.00_EXT-BMGX2-2_9317-Rectangle.jpg)](../../../wp-content/uploads/2023/01/BMG_X2_Extruder_CC20.00_EXT-BMGX2-2_9317-Rectangle-scaled.jpg)
 
-[![](../../../wp-content/uploads/2023/01/Shaft_Assemby_15119_9443-Rectangle-1-scaled.jpg)](../../../wp-content/uploads/2023/01/Shaft_Assemby_15119_9443-Rectangle-1-scaled.jpg)
+[![](../../../wp-content/uploads/2023/01/Shaft_Assemby_15119_9443-Rectangle-1.jpg)](../../../wp-content/uploads/2023/01/Shaft_Assemby_15119_9443-Rectangle-1-scaled.jpg)
 
-[![](../../../wp-content/uploads/2023/01/BMG_Mosquito_Extruder_Standard_EXT-BMG-M-SN_9371-Rectangle-scaled.jpg)](../../../wp-content/uploads/2023/01/BMG_Mosquito_Extruder_Standard_EXT-BMG-M-SN_9371-Rectangle-scaled.jpg)
+[![](../../../wp-content/uploads/2023/01/BMG_Mosquito_Extruder_Standard_EXT-BMG-M-SN_9371-Rectangle.jpg)](../../../wp-content/uploads/2023/01/BMG_Mosquito_Extruder_Standard_EXT-BMG-M-SN_9371-Rectangle-scaled.jpg)
 
-[![](../../../wp-content/uploads/2023/01/BMG_X2_Extruder_CC18.00_EXT-BMGX2-1_9305-Rectangle-scaled.jpg)](../../../wp-content/uploads/2023/01/BMG_X2_Extruder_CC18.00_EXT-BMGX2-1_9305-Rectangle-scaled.jpg)
+[![](../../../wp-content/uploads/2023/01/BMG_X2_Extruder_CC18.00_EXT-BMGX2-1_9305-Rectangle.jpg)](../../../wp-content/uploads/2023/01/BMG_X2_Extruder_CC18.00_EXT-BMGX2-1_9305-Rectangle-scaled.jpg)
 
-[![Bare DDX v3](../../../wp-content/uploads/2021/02/DDX-v3-bare-5116-3750x2500-2-scaled.jpg)](../../../wp-content/uploads/2021/02/DDX-v3-bare-5116-3750x2500-2-scaled.jpg)
+[![Bare DDX v3](../../../wp-content/uploads/2021/02/DDX-v3-bare-5116-3750x2500-2.jpg)](../../../wp-content/uploads/2021/02/DDX-v3-bare-5116-3750x2500-2-scaled.jpg)
 
 ##### Want to know more?
 
@@ -692,13 +692,13 @@ Click each image below to download its corresponding STL file.
 Zoom in the picture to learn how to install the Left and Right wings on the front housing.
 Use the MC6S screws and tap them together.
 
-[![Detail of how to install the Left and Right wings](../../../wp-content/uploads/2022/09/Arrow-Set-for-FDM-Left-Right-Wings-5000px-scaled.jpg)
+[![Detail of how to install the Left and Right wings](../../../wp-content/uploads/2022/09/Arrow-Set-for-FDM-Left-Right-Wings-5000px.jpg)
 
 Click the image to zoom in](../../../wp-content/uploads/2022/09/Arrow-Set-for-FDM-Left-Right-Wings-5000px-scaled.jpg)
 
 #### Choose, download and 3D print one of the g-code files we prepared
 
-[![g-code-preview](../../../wp-content/uploads/2022/09/g-code-preview-scaled.jpg)](../../../wp-content/uploads/2022/09/g-code-preview-scaled.jpg)
+[![g-code-preview](../../../wp-content/uploads/2022/09/g-code-preview.jpg)](../../../wp-content/uploads/2022/09/g-code-preview-scaled.jpg)
 
 Download this g-code file to 3D print the parts above with the stock bowden setup using PLA.
 
@@ -712,7 +712,7 @@ Download this g-code file to 3D print the parts above with the LGX Lite on a dir
 
 You can add to cart and order below, multiple original components of the Bondtech LGX Lite Arrow for Creality system, including the Arrow for Creality elements with plastic parts made of PA12 with SLS 3D printing.
 
-[![LGX Lite Arrow for Creality](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-arrow-for-creality/index.html)
+[![LGX Lite Arrow for Creality](../../../wp-content/uploads/2022/05/LGX_Lite_Arrow_For_Creality_EXT-KIT-90_9822-scaled.jpg)](../../../product/lgx-lite-arrow-for-creality/index.html)
 
 [Quick View](#quick-view)
 
@@ -720,7 +720,7 @@ You can add to cart and order below, multiple original components of the Bondtec
 
 $59.90
 
-[![Arrow Hotend Upgrade Adapter Set](../../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1.jpg)](../../../product/arrow-hotend-upgrade-adapter-set/index.html)
+[![Arrow Hotend Upgrade Adapter Set](../../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1-scaled.jpg)](../../../product/arrow-hotend-upgrade-adapter-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -736,7 +736,7 @@ $29.90
 
 $99.97
 
-[![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-hotend/index.html)
+[![Mosquito hotend](../../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg)](../../../product/mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -744,7 +744,7 @@ $99.97
 
 $149.99
 
-[![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-magnum-hotend/index.html)
+[![Mosquito Magnum Hotend](../../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg)](../../../product/mosquito-magnum-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -752,7 +752,7 @@ $149.99
 
 $174.99
 
-[![Mosquito Magnum+ Air-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
+[![Mosquito Magnum+ Air-cooled 1.75mm](../../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0502-scaled.jpg)](../../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -802,7 +802,7 @@ Use this g-code file to print a test file that will help you know if your setup 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
 
-[![](../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)](../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)
+[![](../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px.jpg)](../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)
 
 ##### Want to know more?
 
@@ -1148,7 +1148,7 @@ The **MK10** standard features the following MA1A2×B×C D dimensions : **M7×1�
 Bondtech CHT ® RepRap
 Nickel Coated Brass
 
-[![](../../../wp-content/uploads/2021/09/Bondstech-CHT-RepRap-6713-2500px-scaled.jpg)](../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html)
+[![](../../../wp-content/uploads/2021/09/Bondstech-CHT-RepRap-6713-2500px.jpg)](../../../product-category/nozzles/bondtech-nozzles/bondtech-cht/index.html)
 
 Bondtech CHT ® MK8
 Nickel Coated Brass
@@ -1176,7 +1176,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ON SALE
 
-[![Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-coated-brass-mk8-nozzle-4-pack-1-75/index.html)
+[![Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75](../../../wp-content/uploads/2023/10/bondtech_600-C-MK8-175-T_coated-brass-mk8-nozzles-4-pack_3750x2500-scaled.jpg)](../../../product/bondtech-coated-brass-mk8-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 
@@ -1184,7 +1184,7 @@ ON SALE
 
 ~~$59.97~~ Original price was: $59.97.$50.97Current price is: $50.97.
 
-[![Bondtech CHT ® VOL Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® VOL Coated Brass Nozzle](../../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
 
 [**+**](../../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -1194,7 +1194,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $24.90
 
-[![Bondtech CHT BiMetal MK8 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal MK8 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
 
 [**+**](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -1206,7 +1206,7 @@ $39.90
 
 ON SALE
 
-[![Bondtech Brass MK8 Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-brass-mk8-nozzle-4-pack-1-75/index.html)
+[![Bondtech Brass MK8 Nozzle 4 Pack 1.75](../../../wp-content/uploads/2020/04/bondtech_600-B-MK8-175-T_brass-mk8-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-brass-mk8-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 
@@ -1214,7 +1214,7 @@ ON SALE
 
 ~~$35.96~~ Original price was: $35.96.$30.57Current price is: $30.57.
 
-[![Bondtech CHT BiMetal VOL Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal VOL Coated Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
 
 [**+**](../../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -1226,7 +1226,7 @@ $44.90
 
 ON SALE
 
-[![Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/index.html)
+[![Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -1236,7 +1236,7 @@ ON SALE
 
 ON SALE
 
-[![Bondtech Brass Nozzle PRO Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-brass-nozzle-pro-nozzle-4-pack-1-75/index.html)
+[![Bondtech Brass Nozzle PRO Nozzle 4 Pack 1.75](../../../wp-content/uploads/2023/10/bondtech_600-B-PRO-175-T_brass-pro-nozzles-4-pack_3750x2500-scaled.jpg)](../../../product/bondtech-brass-nozzle-pro-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 
@@ -1244,7 +1244,7 @@ ON SALE
 
 ~~$35.96~~ Original price was: $35.96.$30.57Current price is: $30.57.
 
-[![Bondtech Brass Nozzle M6×0.75×5×13 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
+[![Bondtech Brass Nozzle M6×0.75×5×13 1.75](../../../wp-content/uploads/2020/04/bondtech_600-B-PRO-175-T_brass-pro-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
 
 [**+**](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -1281,7 +1281,7 @@ The sets are compatible with the previously mentioned Creality models and Bondte
 For requiring more information or sending us feedback comment below or contact our
 [Customer Support](../../../contact/index.html "Contact Customer Support").
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjU3NSIgdmlld0JveD0iMCAwIDEwMjAgNTc1Ij48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../../wp-content/uploads/2022/03/LGX-Lite-CR-6-SE-CR-10-Smart.jpg)
 
 #### Photos Gallery
 

@@ -25,8 +25,8 @@ Nozzles
 
 # Bondtech Brass Nozzle M6x1x5x13 1.75 for MK8 Compatible 3D Printers
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html "Bondtech Brass Nozzle M6×0.75×5×13 1.75")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
+* [![](../../../wp-content/uploads/2020/04/bondtech_600-B-PRO-175-T_brass-pro-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html "Bondtech Brass Nozzle M6×0.75×5×13 1.75")
+* [![](../../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
 
 This nozzle is **manufactured by Bondtech in-house**,
 and will fit the following 3D printers:

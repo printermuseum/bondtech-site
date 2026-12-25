@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX PRO Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../product/lgx-pro-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $149.90
 
-[![PrintSmooth High-Performance Gearing Grease](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/printsmooth-high-performance-gearing-grease/index.html)
+[![PrintSmooth High-Performance Gearing Grease](../../wp-content/uploads/2023/11/bondtech_15189_print-smooth-fb-22-high-performance-gearing-grease_pp2_3750x2500-scaled.jpg)](../../product/printsmooth-high-performance-gearing-grease/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $149.90
 
 $3.90
 
-[![LGX PRO 2.85 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-285-large-gears-extruder/index.html)
+[![LGX PRO 2.85 Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX-PRO.jpg)](../../product/lgx-pro-285-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $3.90
 
 $149.90
 
-[![LGX Pro Metal 1.75 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-metal-1-75-extruder/index.html)
+[![LGX Pro Metal 1.75 eXtruder](../../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../../product/lgx-pro-metal-1-75-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $149.90
 
 $249.90
 
-[![Nema17 30mm Stepper Motor 14T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/nema17-30mm-stepper-motor-14t-gear/index.html)
+[![Nema17 30mm Stepper Motor 14T Gear](../../wp-content/uploads/2023/06/Nema17_Pancake-Stepper_30mm_14T_13014_2447-scaled.jpg)](../../product/nema17-30mm-stepper-motor-14t-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ $249.90
 
 $32.00
 
-[![LGX Pro Metal HT 1.75 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-metal-ht-175-extruder/index.html)
+[![LGX Pro Metal HT 1.75 eXtruder](../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0262_3750x2500-scaled.jpg)](../../product/lgx-pro-metal-ht-175-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -582,7 +582,7 @@ $32.00
 
 $249.90
 
-[![LGX Pro Metal 2.85 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-metal-2-85-extruder/index.html)
+[![LGX Pro Metal 2.85 eXtruder](../../wp-content/uploads/2024/04/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder-285-3_3750x2500-1-scaled.jpg)](../../product/lgx-pro-metal-2-85-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -590,7 +590,7 @@ $249.90
 
 $249.90
 
-[![LGX Pro Metal HT 2.85 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-metal-ht-285-extruder/index.html)
+[![LGX Pro Metal HT 2.85 eXtruder](../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0261_3750x2500-scaled.jpg)](../../product/lgx-pro-metal-ht-285-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -598,7 +598,7 @@ $249.90
 
 $249.90
 
-[![Nema17 27mm Hybrid Stepper 14T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/nema17-27mm-hybrid-stepper-14t-gear/index.html)
+[![Nema17 27mm Hybrid Stepper 14T Gear](../../wp-content/uploads/2024/12/Bondtech_01LCT00STM00168_Nema17-30mm-Stepper-Motor-14T-Gear-Wire-Out-_0381_3750x3750-scaled.jpg)](../../product/nema17-27mm-hybrid-stepper-14t-gear/index.html)
 
 [Quick View](#quick-view)
 

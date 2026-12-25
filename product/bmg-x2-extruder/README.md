@@ -33,8 +33,8 @@ Extruders
 
 # Bondtech BMG-X2 Extruder for Dual Extrusion 3D Printers
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../v2-extruder/index.html "V2™ Extruder")
+* [![](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg)](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
+* [![](../../wp-content/uploads/2018/08/BondtechV2-0901.jpg)](../v2-extruder/index.html "V2™ Extruder")
 
 > ### New Version **WITH IDGA** Shipping Now!
 >
@@ -70,13 +70,13 @@ BMG-X2 Dual Extruder IDGA quantity
 
 ### You may need
 
-* [![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
+* [![BMG ALU-Mount](../../wp-content/uploads/2018/08/BMG_ALU_Mount_10115_0689-scaled.jpg) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
   $15.70
-* [![Bondtech HeatLink 24v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
+* [![Bondtech HeatLink 24v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px-scaled.jpg) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
   From: $12.90
-* [![Bondtech HeatLink 12v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
+* [![Bondtech HeatLink 12v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w12v-6182-2500px-scaled.jpg) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
   From: $12.90
-* [![Bondtech HeatLink 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
+* [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
   [Read more](../bondtech-heatlink-300c-thermistor/index.html)
@@ -453,15 +453,15 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![Bondtech HeatLink 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
+* [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
   [Read more](../bondtech-heatlink-300c-thermistor/index.html)
-* [![Bondtech HeatLink 24v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
+* [![Bondtech HeatLink 24v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px-scaled.jpg) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
   From: $12.90
-* [![Bondtech HeatLink 12v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
+* [![Bondtech HeatLink 12v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w12v-6182-2500px-scaled.jpg) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
   From: $12.90
-* [![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
+* [![BMG ALU-Mount](../../wp-content/uploads/2018/08/BMG_ALU_Mount_10115_0689-scaled.jpg) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
   $15.70
 
 ---

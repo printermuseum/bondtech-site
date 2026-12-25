@@ -25,8 +25,8 @@ Accessories
 
 # Convection Shield for Mosquito Magnum+ Air and Liquid Cooled
 
-* [![All items in the box](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-accessories-for-artillery-sidewinder-and-genius/index.html "LGX Accessories For Artillery Sidewinder and Genius")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-shortcut-accessories-set-for-anycubic/index.html "LGX Shortcut Accessories Set for Anycubic")
+* [![All items in the box](../../wp-content/uploads/2023/01/LGX_Sidewinder_Accessories_15157_8992-Rectangle-scaled.jpg)](../lgx-accessories-for-artillery-sidewinder-and-genius/index.html "LGX Accessories For Artillery Sidewinder and Genius")
+* [![](../../wp-content/uploads/2022/09/LGX-Shortcut-For-Anycubic-set-8771-2500px-scaled.jpg)](../lgx-shortcut-accessories-set-for-anycubic/index.html "LGX Shortcut Accessories Set for Anycubic")
 
 > This Convection Shield is only compatible with:
 >
@@ -45,13 +45,13 @@ Mosquito Magnum+ Convection Shield quantity
 
 ### You may need
 
-* [![Mosquito Magnum+ Air-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
+* [![Mosquito Magnum+ Air-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0501-scaled.jpg) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
   From: $289.99
-* [![Mosquito Magnum+ Liquid-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Liquid-cooled 1.75mm](../mosquito-magnum-plus-liquid-cooled-175mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 1.75mm")
+* [![Mosquito Magnum+ Liquid-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0508-scaled.jpg) Mosquito Magnum+ Liquid-cooled 1.75mm](../mosquito-magnum-plus-liquid-cooled-175mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 1.75mm")
   From: $374.99
-* [![Mosquito Magnum+ Air-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Air-cooled 1.75mm](../mosquito-magnum-plus-air-cooled-175mm-hotend/index.html "Mosquito Magnum+ Air-cooled 1.75mm")
+* [![Mosquito Magnum+ Air-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0502-scaled.jpg) Mosquito Magnum+ Air-cooled 1.75mm](../mosquito-magnum-plus-air-cooled-175mm-hotend/index.html "Mosquito Magnum+ Air-cooled 1.75mm")
   From: $289.99
-* [![Mosquito Magnum+ Liquid-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
+* [![Mosquito Magnum+ Liquid-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0509-scaled.jpg) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
   From: $374.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -336,13 +336,13 @@ Mosquito Magnum+ Convection Shield quantity
 
 ### You may need
 
-* [![Mosquito Magnum+ Liquid-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
+* [![Mosquito Magnum+ Liquid-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0509-scaled.jpg) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
   From: $374.99
-* [![Mosquito Magnum+ Air-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
+* [![Mosquito Magnum+ Air-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0501-scaled.jpg) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
   From: $289.99
-* [![Mosquito Magnum+ Liquid-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Liquid-cooled 1.75mm](../mosquito-magnum-plus-liquid-cooled-175mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 1.75mm")
+* [![Mosquito Magnum+ Liquid-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0508-scaled.jpg) Mosquito Magnum+ Liquid-cooled 1.75mm](../mosquito-magnum-plus-liquid-cooled-175mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 1.75mm")
   From: $374.99
-* [![Mosquito Magnum+ Air-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Air-cooled 1.75mm](../mosquito-magnum-plus-air-cooled-175mm-hotend/index.html "Mosquito Magnum+ Air-cooled 1.75mm")
+* [![Mosquito Magnum+ Air-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0502-scaled.jpg) Mosquito Magnum+ Air-cooled 1.75mm](../mosquito-magnum-plus-air-cooled-175mm-hotend/index.html "Mosquito Magnum+ Air-cooled 1.75mm")
   From: $289.99
 
 ---

@@ -29,8 +29,8 @@ Nozzles
 
 # Bondtech CHT® Coated Brass 4 Pack Nozzles for Creality Spider Hotends
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-coated-brass-mk8-nozzle-4-pack-1-75/index.html "Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-cht-spider-coated-brass-nozzle/index.html "Bondtech CHT® Spider Coated Brass Nozzle")
+* [![](../../wp-content/uploads/2023/10/bondtech_600-C-MK8-175-T_coated-brass-mk8-nozzles-4-pack_3750x2500-scaled.jpg)](../bondtech-coated-brass-mk8-nozzle-4-pack-1-75/index.html "Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75")
+* [![](../../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg)](../bondtech-cht-spider-coated-brass-nozzle/index.html "Bondtech CHT® Spider Coated Brass Nozzle")
 
 All nozzles in this Bondtech CHT® CSP (Creality Spider) nozzle **increase the melting capacity** of your hotend, to **build faster** and to **save your time**. They also **improve the layer adhesion** of your 3D prints to create **stronger parts**.
 Find the compatibility list and product alerts tabs below.
@@ -64,7 +64,7 @@ Bondtech CHT® CSP Spider Coated Brass Nozzle 4 pack quantity
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -447,7 +447,7 @@ The Creality Spider hotend may be used on the following Craslity 3D printer mode
 
   [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99

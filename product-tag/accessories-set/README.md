@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX Lite for Voron V0.2 Accessories Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-accessories-set/index.html)
+[![LGX Lite for Voron V0.2 Accessories Set](../../wp-content/uploads/2024/02/Bondtech_ACC01VRN41091_LGX-Lite-for-Voron-V02-Accessory-Set_3699-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-accessories-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $49.90
 
-[![LGX Shortcut Accessories Set for Anycubic](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-shortcut-accessories-set-for-anycubic/index.html)
+[![LGX Shortcut Accessories Set for Anycubic](../../wp-content/uploads/2022/09/LGX-Shortcut-For-Anycubic-set-8771-2500px-scaled.jpg)](../../product/lgx-shortcut-accessories-set-for-anycubic/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $49.90
 
 $56.90
 
-[![LGX SK Copperhead Accessories Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-sk-copperhead-accessories-set/index.html)
+[![LGX SK Copperhead Accessories Set](../../wp-content/uploads/2024/07/bondtech_ACCO1CRL41428_LGX-SK-Copperhead-Accessories_3928_3750x2500-scaled.jpg)](../../product/lgx-sk-copperhead-accessories-set/index.html)
 
 [Quick View](#quick-view)
 

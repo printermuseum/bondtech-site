@@ -21,8 +21,8 @@ Upgrade Kits
 
 # Nema17 25mm Stepper Motor 14T Gear by LDO for LGX eXtruders
 
-* [![](../../wp-content/uploads/2024/12/Bondtech_01LCT00STM00168_Nema17-30mm-Stepper-Motor-14T-Gear-Wire-Out-_0381_3750x3750.jpg)](../nema17-27mm-hybrid-stepper-14t-gear/index.html "Nema17 27mm Hybrid Stepper 14T Gear")
-* [![Bondtech solder sleeves Product photography](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../solder-sleeves-5-pack/index.html "Solder Sleeves 5-Pack")
+* [![](../../wp-content/uploads/2024/12/Bondtech_01LCT00STM00168_Nema17-30mm-Stepper-Motor-14T-Gear-Wire-Out-_0381_3750x3750-scaled.jpg)](../nema17-27mm-hybrid-stepper-14t-gear/index.html "Nema17 27mm Hybrid Stepper 14T Gear")
+* [![Bondtech solder sleeves Product photography](../../wp-content/uploads/2024/09/bondtech_XXXX_solder_sleeves_9645_3750x2500-scaled.jpg)](../solder-sleeves-5-pack/index.html "Solder Sleeves 5-Pack")
 
 Spare part to replace the pancake 25mm stepper motor and motor gear on a Bondtech LGX Large Gears eXtruder.
 

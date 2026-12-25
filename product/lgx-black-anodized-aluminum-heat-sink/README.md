@@ -17,8 +17,8 @@ Upgrade Kits
 
 # LGX™ Spare Part - Black Anodized Aluminum Air-Cooled Heat Sink
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-air-cooled-cold-block-shortcut-copperhead/index.html "LGX Air-Cooled Cold Block")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../nema17-25mm-stepper-motor-14t-gear/index.html "Nema17 25mm Stepper Motor 14T Gear")
+* [![](../../wp-content/uploads/2021/01/LGX-Air-Cold-Block-4637-3750x2500-2-scaled.jpg)](../lgx-air-cooled-cold-block-shortcut-copperhead/index.html "LGX Air-Cooled Cold Block")
+* [![](../../wp-content/uploads/2021/01/LGX-stepper-motor-4843-3750x2500-1-scaled.jpg)](../nema17-25mm-stepper-motor-14t-gear/index.html "Nema17 25mm Stepper Motor 14T Gear")
 
 Compatible with 4010 and 4020 axial fans.
 
@@ -37,11 +37,11 @@ LGX Air-Cooled Heat Sink quantity
 
 * [![LGX Air-Cooled Cold Block Mounting Hardware](../../wp-content/uploads/2021/01/LGX-air-cooled-cold-block-mounting-hardware-2264-2264px-scaled.jpg) LGX Air-Cooled Cold Block Mounting Hardware](../lgx-air-cooled-cold-block-mounting-hardware/index.html "LGX Air-Cooled Cold Block Mounting Hardware")
   $4.00
-* [![LGX Shortcut Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
+* [![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg) LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
   $79.00
-* [![LGX Air-Cooled Cold Block](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Air-Cooled Cold Block](../lgx-air-cooled-cold-block-shortcut-copperhead/index.html "LGX Air-Cooled Cold Block")
+* [![LGX Air-Cooled Cold Block](../../wp-content/uploads/2021/01/LGX-Air-Cold-Block-4637-3750x2500-2-scaled.jpg) LGX Air-Cooled Cold Block](../lgx-air-cooled-cold-block-shortcut-copperhead/index.html "LGX Air-Cooled Cold Block")
   ~~$15.00~~ Original price was: $15.00.$10.50Current price is: $10.50.
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -323,13 +323,13 @@ LGX Air-Cooled Heat Sink quantity
 
 ### You may need
 
-* [![LGX Air-Cooled Cold Block](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Air-Cooled Cold Block](../lgx-air-cooled-cold-block-shortcut-copperhead/index.html "LGX Air-Cooled Cold Block")
+* [![LGX Air-Cooled Cold Block](../../wp-content/uploads/2021/01/LGX-Air-Cold-Block-4637-3750x2500-2-scaled.jpg) LGX Air-Cooled Cold Block](../lgx-air-cooled-cold-block-shortcut-copperhead/index.html "LGX Air-Cooled Cold Block")
   ~~$15.00~~ Original price was: $15.00.$10.50Current price is: $10.50.
 * [![LGX Air-Cooled Cold Block Mounting Hardware](../../wp-content/uploads/2021/01/LGX-air-cooled-cold-block-mounting-hardware-2264-2264px-scaled.jpg) LGX Air-Cooled Cold Block Mounting Hardware](../lgx-air-cooled-cold-block-mounting-hardware/index.html "LGX Air-Cooled Cold Block Mounting Hardware")
   $4.00
-* [![LGX Shortcut Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
+* [![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg) LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
   $79.00
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 
 ---

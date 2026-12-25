@@ -22,7 +22,7 @@ Upgrade Kits
 
 # Bondtech Upgrade Kit for Wanhao D6 Based on BMG Extruder
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../creality-extruder-kit/index.html "Creality3D CR-10/Ender3 Kit Without Mount")
+* [![](../../wp-content/uploads/2018/08/Bondtech-for-CR-10-no-mount-0043-1200x800.jpg)](../creality-extruder-kit/index.html "Creality3D CR-10/Ender3 Kit Without Mount")
 * [![](../../wp-content/uploads/2018/08/UM2-QR-KIT_web.jpg)](../qr-ultimaker-2-kit/index.html "QR Ultimaker 2 Kit")
 
 **Bondtech upgrade kit for Wanhao D6/D6+**

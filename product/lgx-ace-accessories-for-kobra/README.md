@@ -17,8 +17,8 @@ Accessories
 
 # Set to Install a Bondtech LGX ACE Toolhead on Anycubic Kobra
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-accessories-for-vyper/index.html "LGX Lite Accessories for Vyper")
+* [![](../../wp-content/uploads/2023/12/Bondtech_ACC01CBL41043_DDG-V2-UM-Converter-Cable_3159-3750px-scaled.jpg)](../ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
+* [![](../../wp-content/uploads/2023/11/Bondtech_ACC01NYC41025_LGX-Lite-Accessories-for-Vyper_3000-HDR-scaled.jpg)](../lgx-lite-accessories-for-vyper/index.html "LGX Lite Accessories for Vyper")
 
 Use this set to install a Bondtech LGX ACE upgrade kit on the Anycubic Kobra.
 
@@ -36,18 +36,18 @@ LGX ACE Accessories for Kobra quantity
 
 ### You may need
 
-* [![LGX ACE Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Copperhead Hotend](../lgx-ace-copperhead-hotend/index.html "LGX ACE Copperhead Hotend")
+* [![LGX ACE Copperhead Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px-scaled.jpg) LGX ACE Copperhead Hotend](../lgx-ace-copperhead-hotend/index.html "LGX ACE Copperhead Hotend")
   $79.00
-* [![LGX ACE Mosquito Printhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mosquito Printhead](../lgx-ace-mosquito-printhead/index.html "LGX ACE Mosquito Printhead")
+* [![LGX ACE Mosquito Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px-scaled.jpg) LGX ACE Mosquito Printhead](../lgx-ace-mosquito-printhead/index.html "LGX ACE Mosquito Printhead")
   $248.00
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX ACE Copperhead Printhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Copperhead Printhead](../lgx-ace-copperhead-printhead/index.html "LGX ACE Copperhead Printhead")
+* [![LGX ACE Copperhead Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg) LGX ACE Copperhead Printhead](../lgx-ace-copperhead-printhead/index.html "LGX ACE Copperhead Printhead")
   $178.00
-* [![LGX ACE Mosquito Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mosquito Hotend](../lgx-ace-mosquito-hotend/index.html "LGX ACE Mosquito Hotend")
+* [![LGX ACE Mosquito Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px-scaled.jpg) LGX ACE Mosquito Hotend](../lgx-ace-mosquito-hotend/index.html "LGX ACE Mosquito Hotend")
   $149.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -352,18 +352,18 @@ Click one image below to open/download a PDF file with the step by step guide th
 
 ### You may need
 
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX ACE Copperhead Printhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Copperhead Printhead](../lgx-ace-copperhead-printhead/index.html "LGX ACE Copperhead Printhead")
+* [![LGX ACE Copperhead Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg) LGX ACE Copperhead Printhead](../lgx-ace-copperhead-printhead/index.html "LGX ACE Copperhead Printhead")
   $178.00
-* [![LGX ACE Mosquito Printhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mosquito Printhead](../lgx-ace-mosquito-printhead/index.html "LGX ACE Mosquito Printhead")
+* [![LGX ACE Mosquito Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px-scaled.jpg) LGX ACE Mosquito Printhead](../lgx-ace-mosquito-printhead/index.html "LGX ACE Mosquito Printhead")
   $248.00
-* [![LGX ACE Mosquito Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mosquito Hotend](../lgx-ace-mosquito-hotend/index.html "LGX ACE Mosquito Hotend")
+* [![LGX ACE Mosquito Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px-scaled.jpg) LGX ACE Mosquito Hotend](../lgx-ace-mosquito-hotend/index.html "LGX ACE Mosquito Hotend")
   $149.00
-* [![LGX ACE Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Copperhead Hotend](../lgx-ace-copperhead-hotend/index.html "LGX ACE Copperhead Hotend")
+* [![LGX ACE Copperhead Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px-scaled.jpg) LGX ACE Copperhead Hotend](../lgx-ace-copperhead-hotend/index.html "LGX ACE Copperhead Hotend")
   $79.00
 
 ---

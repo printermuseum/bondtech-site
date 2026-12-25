@@ -27,8 +27,8 @@ Upgrade Kits
 
 # Upgrade Kit for Voron V0 Based on the Bondtech Mini After LGX Lite
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../raise3d-pro2-upgrade-bundle/index.html "Raise3D Pro2 Upgrade Bundle")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../pa12-mini-after-lgx-lite-main-plastic-set/index.html "PA12 Mini After LGX Lite Main Plastic Set")
+* [![](../../wp-content/uploads/2022/05/Raise3D-Pro2-Slice-Copperhead-Hotend-Upgrade-Product.jpg)](../raise3d-pro2-upgrade-bundle/index.html "Raise3D Pro2 Upgrade Bundle")
+* [![](../../wp-content/uploads/2022/03/Mini_After_LGX_Lite_for_Voron_V0_Full_Set_15307_0979-scaled.jpg)](../pa12-mini-after-lgx-lite-main-plastic-set/index.html "PA12 Mini After LGX Lite Main Plastic Set")
 
 Upgrade based on Large Gears eXtruder **LGX Lite** to use on the Voron V0.1 (with bed offsets) and V0.2.
 
@@ -50,11 +50,11 @@ Out of stock
 
 ### You may need
 
-* [![Mosquito 3010 Adapter for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito 3010 Adapter for Mini After LGX Lite](../mosquito-3010-adapter-for-mini-after-lgx-lite/index.html "Mosquito 3010 Adapter for Mini After LGX Lite")
+* [![Mosquito 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-3-7042-2500px-scaled.jpg) Mosquito 3010 Adapter for Mini After LGX Lite](../mosquito-3010-adapter-for-mini-after-lgx-lite/index.html "Mosquito 3010 Adapter for Mini After LGX Lite")
   ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
-* [![Mosquito 3007 Adapter for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito 3007 Adapter for Mini After LGX Lite](../mosquito-3007-adapter-for-mini-after-lgx-lite/index.html "Mosquito 3007 Adapter for Mini After LGX Lite")
+* [![Mosquito 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-2-7044-2500px-scaled.jpg) Mosquito 3007 Adapter for Mini After LGX Lite](../mosquito-3007-adapter-for-mini-after-lgx-lite/index.html "Mosquito 3007 Adapter for Mini After LGX Lite")
   ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
-* [![PA12 Klicky Mount for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PA12 Klicky Mount for Mini After LGX Lite](../pa12-klicky-mount-for-mini-after-lgx-lite/index.html "PA12 Klicky Mount for Mini After LGX Lite")
+* [![PA12 Klicky Mount for Mini After LGX Lite](../../wp-content/uploads/2022/03/LGX-Lite-Mini-After-Clicky-7067-2500px-scaled.jpg) PA12 Klicky Mount for Mini After LGX Lite](../pa12-klicky-mount-for-mini-after-lgx-lite/index.html "PA12 Klicky Mount for Mini After LGX Lite")
   ~~$9.00~~ Original price was: $9.00.$6.30Current price is: $6.30.
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -333,7 +333,7 @@ Out of stock
 > and have access to STEP geometries and STL models,
 > check this post:
 > [LGX Lite Toolhead Setup For Voron V0.1](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/index.html "LGX Lite Toolhead Setup For Voron V0.1")
-> [![LGX Lite Setup for Voron V0.1](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9IjEwMzYiIHZpZXdCb3g9IjAgMCAxOTgwIDEwMzYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/index.html "LGX Lite Toolhead Setup For Voron V0.1")
+> [![LGX Lite Setup for Voron V0.1](../../wp-content/uploads/2021/12/mini-after-lgx-lite_header.jpg)](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/index.html "LGX Lite Toolhead Setup For Voron V0.1")
 
 [Additional information](#accordion-item-additional_information)
 
@@ -435,11 +435,11 @@ Your browser does not support the video tag.](https://www.bondtech.se/video/Mini
 
 ### You may need
 
-* [![Mosquito 3007 Adapter for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito 3007 Adapter for Mini After LGX Lite](../mosquito-3007-adapter-for-mini-after-lgx-lite/index.html "Mosquito 3007 Adapter for Mini After LGX Lite")
+* [![Mosquito 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-2-7044-2500px-scaled.jpg) Mosquito 3007 Adapter for Mini After LGX Lite](../mosquito-3007-adapter-for-mini-after-lgx-lite/index.html "Mosquito 3007 Adapter for Mini After LGX Lite")
   ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
-* [![Mosquito 3010 Adapter for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito 3010 Adapter for Mini After LGX Lite](../mosquito-3010-adapter-for-mini-after-lgx-lite/index.html "Mosquito 3010 Adapter for Mini After LGX Lite")
+* [![Mosquito 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-3-7042-2500px-scaled.jpg) Mosquito 3010 Adapter for Mini After LGX Lite](../mosquito-3010-adapter-for-mini-after-lgx-lite/index.html "Mosquito 3010 Adapter for Mini After LGX Lite")
   ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
-* [![PA12 Klicky Mount for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PA12 Klicky Mount for Mini After LGX Lite](../pa12-klicky-mount-for-mini-after-lgx-lite/index.html "PA12 Klicky Mount for Mini After LGX Lite")
+* [![PA12 Klicky Mount for Mini After LGX Lite](../../wp-content/uploads/2022/03/LGX-Lite-Mini-After-Clicky-7067-2500px-scaled.jpg) PA12 Klicky Mount for Mini After LGX Lite](../pa12-klicky-mount-for-mini-after-lgx-lite/index.html "PA12 Klicky Mount for Mini After LGX Lite")
   ~~$9.00~~ Original price was: $9.00.$6.30Current price is: $6.30.
 
 ---

@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -539,7 +539,7 @@ to use with LGX Lite extruders
 on desktop, professional and industrial 3D printers
 Tune, repair, maintain and improve your LGX Lite extruder from Bondtech.
 
-[![LGX Steel Drive Train Upgrade Set](../../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px.jpg)](../../../../product/lgx-steel-drive-train-upgrade-set/index.html)
+[![LGX Steel Drive Train Upgrade Set](../../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg)](../../../../product/lgx-steel-drive-train-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -547,7 +547,7 @@ Tune, repair, maintain and improve your LGX Lite extruder from Bondtech.
 
 $34.90
 
-[![PrintSmooth High-Performance Gearing Grease](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/printsmooth-high-performance-gearing-grease/index.html)
+[![PrintSmooth High-Performance Gearing Grease](../../../../wp-content/uploads/2023/11/bondtech_15189_print-smooth-fb-22-high-performance-gearing-grease_pp2_3750x2500-scaled.jpg)](../../../../product/printsmooth-high-performance-gearing-grease/index.html)
 
 [Quick View](#quick-view)
 
@@ -555,7 +555,7 @@ $34.90
 
 $3.90
 
-[![LGX Lite ALU Mount Plate for Mosquito](../../../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px.jpg)](../../../../product/lgx-lite-alu-mount-plate-for-mosquito/index.html)
+[![LGX Lite ALU Mount Plate for Mosquito](../../../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px-scaled.jpg)](../../../../product/lgx-lite-alu-mount-plate-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -563,7 +563,7 @@ $3.90
 
 $14.90
 
-[![Nema14 20mm Round Stepper Motor 10T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html)
+[![Nema14 20mm Round Stepper Motor 10T Gear](../../../../wp-content/uploads/2024/06/bondtech_ACC04STM41213_Nema14-20mm-Round-Stepper-Motor-10T-Gear_9618_3750x2500-scaled.jpg)](../../../../product/nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html)
 
 [Quick View](#quick-view)
 
@@ -573,7 +573,7 @@ $24.00
 
 ON SALE
 
-[![LGX Lite Front Plate Voron](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-front-plate-voron/index.html)
+[![LGX Lite Front Plate Voron](../../../../wp-content/uploads/2022/03/LGX_Lite_Front_Plate_for_Voron_10087-1E_0977-scaled.jpg)](../../../../product/lgx-lite-front-plate-voron/index.html)
 
 [Quick View](#quick-view)
 
@@ -581,7 +581,7 @@ ON SALE
 
 ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.
 
-[![LGX Lite to LGX Lite V2 Upgrade Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-to-lgx-lite-v2-upgrade-set/index.html)
+[![LGX Lite to LGX Lite V2 Upgrade Set](../../../../wp-content/uploads/2023/11/Bondtech_ACC01STS41013_LGXX-Lite-V1-to-V2-Upgrade-Set_2864_3750x2500-scaled.jpg)](../../../../product/lgx-lite-to-lgx-lite-v2-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -589,7 +589,7 @@ ON SALE
 
 $24.90
 
-[![LGX Lite Front Plate BeeHive](../../../../wp-content/uploads/2021/11/LGX-Lite-front-plate-BeeHive-6745-2500px.jpg)](../../../../product/lgx-lite-front-plate-beehive/index.html)
+[![LGX Lite Front Plate BeeHive](../../../../wp-content/uploads/2021/11/LGX-Lite-front-plate-BeeHive-6745-2500px-scaled.jpg)](../../../../product/lgx-lite-front-plate-beehive/index.html)
 
 [Quick View](#quick-view)
 
@@ -597,7 +597,7 @@ $24.90
 
 $5.90
 
-[![LGX Lite PA12 Mount Set for Copperhead (groove mount)](../../../../wp-content/uploads/2021/12/LGX-Lite-Copperhead-mount-6919-2500px.jpg)](../../../../product/lgx-lite-pa12-mount-set-for-copperhead/index.html)
+[![LGX Lite PA12 Mount Set for Copperhead (groove mount)](../../../../wp-content/uploads/2021/12/LGX-Lite-Copperhead-mount-6919-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-set-for-copperhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -607,7 +607,7 @@ $14.90
 
 ON SALE
 
-[![LGX Lite Front Plate Desert](../../../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Desert-6747-2500px.jpg)](../../../../product/lgx-lite-front-plate-desert/index.html)
+[![LGX Lite Front Plate Desert](../../../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Desert-6747-2500px-scaled.jpg)](../../../../product/lgx-lite-front-plate-desert/index.html)
 
 [Quick View](#quick-view)
 
@@ -617,7 +617,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Front Plate Cubes](../../../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px.jpg)](../../../../product/lgx-lite-front-plate-cubes/index.html)
+[![LGX Lite Front Plate Cubes](../../../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px-scaled.jpg)](../../../../product/lgx-lite-front-plate-cubes/index.html)
 
 [Quick View](#quick-view)
 
@@ -625,7 +625,7 @@ ON SALE
 
 ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.
 
-[![LGX Lite Accessories for Vyper](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-accessories-for-vyper/index.html)
+[![LGX Lite Accessories for Vyper](../../../../wp-content/uploads/2023/11/Bondtech_ACC01NYC41025_LGX-Lite-Accessories-for-Vyper_3000-HDR-scaled.jpg)](../../../../product/lgx-lite-accessories-for-vyper/index.html)
 
 [Quick View](#quick-view)
 
@@ -635,7 +635,7 @@ $29.90
 
 ON SALE
 
-[![LGX Lite Perch Set For Creality CR-6](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px.jpg)](../../../../product/lgx-lite-perch-set-for-creality-cr-6/index.html)
+[![LGX Lite Perch Set For Creality CR-6](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px-scaled.jpg)](../../../../product/lgx-lite-perch-set-for-creality-cr-6/index.html)
 
 [Quick View](#quick-view)
 
@@ -643,7 +643,7 @@ ON SALE
 
 ~~$24.90~~ Original price was: $24.90.$17.43Current price is: $17.43.
 
-[![LGX Lite Front Plate Annular](../../../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Annular-6749-2500px.jpg)](../../../../product/lgx-lite-front-plate-annular/index.html)
+[![LGX Lite Front Plate Annular](../../../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Annular-6749-2500px-scaled.jpg)](../../../../product/lgx-lite-front-plate-annular/index.html)
 
 [Quick View](#quick-view)
 
@@ -651,7 +651,7 @@ ON SALE
 
 $5.90
 
-[![LGX Lite PA12 Mount for MGN12 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN12 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -661,7 +661,7 @@ $9.90
 
 ON SALE
 
-[![LGX Lite PA12 Mount for MGN9 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN9 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -669,7 +669,7 @@ ON SALE
 
 ~~$9.90~~ Original price was: $9.90.$6.93Current price is: $6.93.
 
-[![LGX Lite PA12 Mount for MGN7 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN7 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -679,7 +679,7 @@ $9.90
 
 ON SALE
 
-[![LGX Lite Orbiter Style Mount](../../../../wp-content/uploads/2022/03/LGX-Lite-Orbiter-Style-Mount-7032-2500px.jpg)](../../../../product/lgx-lite-orbiter-style-mount/index.html)
+[![LGX Lite Orbiter Style Mount](../../../../wp-content/uploads/2022/03/LGX-Lite-Orbiter-Style-Mount-7032-2500px-scaled.jpg)](../../../../product/lgx-lite-orbiter-style-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -689,7 +689,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Perch Set For Creality CR-10 Smart](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-6-mount-7174-2500px-2.jpg)](../../../../product/lgx-lite-perch-set-for-creality-cr-10-smart/index.html)
+[![LGX Lite Perch Set For Creality CR-10 Smart](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-6-mount-7174-2500px-2-scaled.jpg)](../../../../product/lgx-lite-perch-set-for-creality-cr-10-smart/index.html)
 
 [Quick View](#quick-view)
 
@@ -697,7 +697,7 @@ ON SALE
 
 ~~$24.90~~ Original price was: $24.90.$17.43Current price is: $17.43.
 
-[![Bondtech solder sleeves Product photography](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/solder-sleeves-5-pack/index.html)
+[![Bondtech solder sleeves Product photography](../../../../wp-content/uploads/2024/09/bondtech_XXXX_solder_sleeves_9645_3750x2500-scaled.jpg)](../../../../product/solder-sleeves-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -705,7 +705,7 @@ ON SALE
 
 $4.90
 
-[![LGX Lite PRO Accessories for Elegoo Neptune 4](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html)
+[![LGX Lite PRO Accessories for Elegoo Neptune 4](../../../../wp-content/uploads/2025/06/bondtech_ACC01LG41738_LGX-Lite-PRO-Accessories-for-Elegoo-Neptune-4_DSC0403_3750x2500-scaled.jpg)](../../../../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html)
 
 [Quick View](#quick-view)
 

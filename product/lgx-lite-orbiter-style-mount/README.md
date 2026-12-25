@@ -25,8 +25,8 @@ Accessories
 
 # Mount Your LGX Lite Using the Same Hole Pattern as the Orbiter Extruder
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../pa12-mini-after-lgx-lite-main-plastic-set/index.html "PA12 Mini After LGX Lite Main Plastic Set")
+* [![](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg)](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
+* [![](../../wp-content/uploads/2022/03/Mini_After_LGX_Lite_for_Voron_V0_Full_Set_15307_0979-scaled.jpg)](../pa12-mini-after-lgx-lite-main-plastic-set/index.html "PA12 Mini After LGX Lite Main Plastic Set")
 
 Orbiter style mount to use with the **LGX Lite** extruder.
 
@@ -328,11 +328,11 @@ LGX Lite Orbiter Style Mount quantity
 
 Slide the photos step by step using the arrows, or click the images to magnify and follow the sequence.
 
-[![](../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px.jpg)
 
 Install 2 square nuts in the bottom front pockets. It is a hard fit. Press them down well.](../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px.jpg "Install 2 square nuts in the bottom front pockets. It is a hard fit. Press them down well.")
 
-[![](../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px.jpg)
 
 Install 2 square nuts in the bottom rear pockets. It is a hard fit. Press them down well.](../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px.jpg "Install 2 square nuts in the bottom rear pockets. It is a hard fit. Press them down well.")
 

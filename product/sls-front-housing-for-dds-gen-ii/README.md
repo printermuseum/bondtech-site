@@ -17,8 +17,8 @@ Spare Parts
 
 # Bondtech SLS 3D Printed Spare Part - Front Housing for DDS Gen II
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html "Prusa MK3S Mosquito Housing Kit")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-back-housing-for-dds-gen-ii/index.html "SLS Back Housing for DDS Gen II")
+* [![](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html "Prusa MK3S Mosquito Housing Kit")
+* [![](../../wp-content/uploads/2020/03/DDS-Housing-Back-Gen-II-0394-1200x800-1.jpg)](../sls-back-housing-for-dds-gen-ii/index.html "SLS Back Housing for DDS Gen II")
 
 ### Spare Part to use with:
 

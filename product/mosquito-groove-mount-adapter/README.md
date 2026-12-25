@@ -20,8 +20,8 @@ Accessories
 
 # Groove Mount Adapter for Mosquito and Mosquito Magnum Hotends
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-hot-end-mounting-kit/index.html "Mosquito® Hotend Mounting Kit")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html "Prusa MK3S Mosquito Housing Kit")
+* [![](../../wp-content/uploads/2020/05/SliceMountingKit-parts-1200x800-1.jpg)](../mosquito-hot-end-mounting-kit/index.html "Mosquito® Hotend Mounting Kit")
+* [![](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html "Prusa MK3S Mosquito Housing Kit")
 
 Product has reached end of life, is replaceable with the brass version [here](../mosquito-brass-groove-mount-adapter/index.html).
 
@@ -37,7 +37,7 @@ Mosquito® Groove Mount Adapter quantity
 
 ### You may need
 
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
   [Select options](../bmg-extruder/index.html)
@@ -326,7 +326,7 @@ Includes:
 
 ### You may need
 
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
   [Select options](../bmg-extruder/index.html)

@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-alu-mount/index.html)
+[![BMG ALU-Mount](../../../wp-content/uploads/2018/08/BMG_ALU_Mount_10115_0689-scaled.jpg)](../../../product/bmg-alu-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -552,7 +552,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $95.00
 
-[![OEM IDGA Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/oem-idga-set/index.html)
+[![OEM IDGA Set](../../../wp-content/uploads/2023/06/BMG_Drive_Gears_IDGA_ballbearings_15165_0603-scaled.jpg)](../../../product/oem-idga-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -560,7 +560,7 @@ From: $95.00
 
 $18.00
 
-[![INDX Link Cable XT30](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/indx-cable-harness-short/index.html)
+[![INDX Link Cable XT30](../../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg)](../../../product/indx-cable-harness-short/index.html)
 
 [**+**](../../../product/indx-cable-harness-short/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -586,7 +586,7 @@ $1.50
 
 $5.99
 
-[![LGX PRO Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -594,7 +594,7 @@ $5.99
 
 $149.90
 
-[![DDX v3 Adapter Set For Creality CR-10(S)Pro/Max](../../../wp-content/uploads/2021/04/DDXaccesories-CR-10SPro-MaxAdapterSet-5623-2250x1500-1.jpg)](../../../product/ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/index.html)
+[![DDX v3 Adapter Set For Creality CR-10(S)Pro/Max](../../../wp-content/uploads/2021/04/DDXaccesories-CR-10SPro-MaxAdapterSet-5623-2250x1500-1-scaled.jpg)](../../../product/ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -602,7 +602,7 @@ $149.90
 
 $43.00
 
-[![Copperhead Standard Heat Break G2](../../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px.jpg)](../../../product/copperhead-standard-heat-break-g2/index.html)
+[![Copperhead Standard Heat Break G2](../../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px-scaled.jpg)](../../../product/copperhead-standard-heat-break-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -618,7 +618,7 @@ $29.99
 
 $34.70
 
-[![Bondtech HeatLink JST XHP-2](../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)](../../../product/bondtech-heatlink-jst-xhp-2/index.html)
+[![Bondtech HeatLink JST XHP-2](../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px-scaled.jpg)](../../../product/bondtech-heatlink-jst-xhp-2/index.html)
 
 [Quick View](#quick-view)
 
@@ -634,7 +634,7 @@ $4.90
 
 $2.00
 
-[![Copperhead Silicone Boot](../../../wp-content/uploads/2022/03/Copperhead-SiliconeBooth-7190-2500px.jpg)](../../../product/copperhead-silicone-boot/index.html)
+[![Copperhead Silicone Boot](../../../wp-content/uploads/2022/03/Copperhead-SiliconeBooth-7190-2500px-scaled.jpg)](../../../product/copperhead-silicone-boot/index.html)
 
 [Quick View](#quick-view)
 
@@ -642,7 +642,7 @@ $2.00
 
 $9.99
 
-[![LGX Lite PRO eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../product/lgx-lite-pro-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -650,7 +650,7 @@ $9.99
 
 $119.90
 
-[![Bondtech INDX Toolhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-indx-toolhead/index.html)
+[![Bondtech INDX Toolhead](../../../wp-content/uploads/2025/12/Bondtech_THD01IDX41838_INDX_Toolhead_DSC0875_3750x2500.jpg)](../../../product/bondtech-indx-toolhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -680,7 +680,7 @@ ON SALE
 
 ON SALE
 
-[![Filament Drying Desiccant 2-pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/filament-drying-desiccant-2-pack/index.html)
+[![Filament Drying Desiccant 2-pack](../../../wp-content/uploads/2024/09/20240410-desiccant_packaging-single-SAMPLE_1-scaled.jpg)](../../../product/filament-drying-desiccant-2-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -688,7 +688,7 @@ ON SALE
 
 ~~$19.99~~ Original price was: $19.99.$12.80Current price is: $12.80.
 
-[![INDX Development kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/indx-development-kit/index.html)
+[![INDX Development kit](../../../wp-content/uploads/2025/12/ToolChanger-Dev-Kit_v02.jpg)](../../../product/indx-development-kit/index.html)
 
 [**+**](../../../product/indx-development-kit/index.html)
 
@@ -698,7 +698,7 @@ ON SALE
 
 From $410.90
 
-[![Nema17 22mm Stepper Motor 18mm D-Shaft](../../../wp-content/uploads/2018/08/StepperMotor-Pancake22mm-6643-2500px.jpg)](../../../product/nema17-22mm-stepper-motor-18mm-d-shaft/index.html)
+[![Nema17 22mm Stepper Motor 18mm D-Shaft](../../../wp-content/uploads/2018/08/StepperMotor-Pancake22mm-6643-2500px-scaled.jpg)](../../../product/nema17-22mm-stepper-motor-18mm-d-shaft/index.html)
 
 [Quick View](#quick-view)
 
@@ -716,7 +716,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $5.20
 
-[![Motor Cable JST XHP-6 - B6B-XH-A](../../../wp-content/uploads/2021/03/Cables-Stepper-Motor-5390-3750x2500-1.jpg)](../../../product/70cm-stepper-motor-cables/index.html)
+[![Motor Cable JST XHP-6 - B6B-XH-A](../../../wp-content/uploads/2021/03/Cables-Stepper-Motor-5390-3750x2500-1-scaled.jpg)](../../../product/70cm-stepper-motor-cables/index.html)
 
 [Quick View](#quick-view)
 
@@ -732,7 +732,7 @@ $4.50
 
 $3.75
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -740,7 +740,7 @@ $3.75
 
 $84.58
 
-[![INDX MGN-12 X-Carriage](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/indx-mgn-12-x-carriage/index.html)
+[![INDX MGN-12 X-Carriage](../../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg)](../../../product/indx-mgn-12-x-carriage/index.html)
 
 [Quick View](#quick-view)
 
@@ -760,7 +760,7 @@ Out of stock
 
 $29.99
 
-[![Bondtech Coated Brass MK8 Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-coated-nozzle-m6x1x5x13-1-75-mk8/index.html)
+[![Bondtech Coated Brass MK8 Nozzle](../../../wp-content/uploads/2020/04/bondtech_600-C-MK8-175-T_coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-coated-nozzle-m6x1x5x13-1-75-mk8/index.html)
 
 [**+**](../../../product/bondtech-coated-nozzle-m6x1x5x13-1-75-mk8/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -778,7 +778,7 @@ $14.99
 
 $4.99
 
-[![DDX™ Adapter For Copperhead™ Screw Mount](../../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3752-W-2250x1500-1.jpg)](../../../product/ddx-adapter-for-copperhead-screw-mount/index.html)
+[![DDX™ Adapter For Copperhead™ Screw Mount](../../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3752-W-2250x1500-1-scaled.jpg)](../../../product/ddx-adapter-for-copperhead-screw-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -786,7 +786,7 @@ $4.99
 
 $9.00
 
-[![DDX Adapter For Micro Swiss All-Metal](../../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1.jpg)](../../../product/ddx-adapter-for-micro-swiss-all-metal/index.html)
+[![DDX Adapter For Micro Swiss All-Metal](../../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg)](../../../product/ddx-adapter-for-micro-swiss-all-metal/index.html)
 
 [Quick View](#quick-view)
 
@@ -794,7 +794,7 @@ $9.00
 
 $9.00
 
-[![BMG IDGA Retro-fit Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-integrated-drive-gear-assembly-set/index.html)
+[![BMG IDGA Retro-fit Set](../../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_ballbearings_15165_0602-scaled.jpg)](../../../product/bmg-integrated-drive-gear-assembly-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -802,7 +802,7 @@ $9.00
 
 $18.00
 
-[![Bondtech HeatLink Ferrule](../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)](../../../product/bondtech-heatlink-ferrule/index.html)
+[![Bondtech HeatLink Ferrule](../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px-scaled.jpg)](../../../product/bondtech-heatlink-ferrule/index.html)
 
 [Quick View](#quick-view)
 
@@ -810,7 +810,7 @@ $18.00
 
 $4.90
 
-[![BMG Drive Gears IDGA Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-drive-gears-idga-kit/index.html)
+[![BMG Drive Gears IDGA Kit](../../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_Kit_EXT-KIT-96_0602-scaled.jpg)](../../../product/bmg-drive-gears-idga-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -818,7 +818,7 @@ $4.90
 
 $34.90
 
-[![Copperhead LGX Heat Break](../../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1.jpg)](../../../product/copperhead-lgx-heat-break/index.html)
+[![Copperhead LGX Heat Break](../../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1-scaled.jpg)](../../../product/copperhead-lgx-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -826,7 +826,7 @@ $34.90
 
 $29.99
 
-[![PrintSmooth High-Performance Gearing Grease](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/printsmooth-high-performance-gearing-grease/index.html)
+[![PrintSmooth High-Performance Gearing Grease](../../../wp-content/uploads/2023/11/bondtech_15189_print-smooth-fb-22-high-performance-gearing-grease_pp2_3750x2500-scaled.jpg)](../../../product/printsmooth-high-performance-gearing-grease/index.html)
 
 [Quick View](#quick-view)
 

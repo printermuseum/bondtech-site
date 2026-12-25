@@ -35,8 +35,8 @@ Upgrade Kits
 
 # LGX ACE Mosquito Toolhead Upgrade Kit for Anycubic Kobra
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html "LGX Lite Mosquito Magnum Upgrade kit for Ender-7")
+* [![](../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41016_DDG-V2-extruder-standard_3069-HDR_3750x2500-scaled.jpg)](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
+* [![](../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-03_creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit_3750x2500-1-scaled.jpg)](../creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html "LGX Lite Mosquito Magnum Upgrade kit for Ender-7")
 
 **Legacy Store Offer : Value of the Mounting Set**
 
@@ -56,16 +56,16 @@ LGX ACE Mosquito for Kobra Upgrade Kit quantity
 
 ### You may need
 
-* [![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack")
+* [![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack")
   ~~$159.60~~ Original price was: $159.60.$143.64Current price is: $143.64.
-* [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
   ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
@@ -390,16 +390,16 @@ Click one image below to open/download a PDF file with the step by step guide th
 
 ### You may need
 
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
   ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
-* [![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack")
+* [![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack")
   ~~$159.60~~ Original price was: $159.60.$143.64Current price is: $143.64.
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)

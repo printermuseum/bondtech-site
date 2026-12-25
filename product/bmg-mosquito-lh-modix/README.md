@@ -5,7 +5,7 @@
 
 [**Filter**](#product-sidebar)
 
-![Awaiting product image](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjEyMDAiIHZpZXdCb3g9IjAgMCAxMjAwIDEyMDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Awaiting product image](../../wp-content/uploads/woocommerce-placeholder.webp)
 
 SKU: EXT-BMG-M-LH-MODIX
 Category: [Uncategorized](../../product-category/uncategorized/index.html)

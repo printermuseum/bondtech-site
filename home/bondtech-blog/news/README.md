@@ -69,7 +69,7 @@
 
 Search for:
 
-[![](../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-2048x1366.jpg)](../../../2026/07/29/indx-hardened-nozzles-update/index.html)
+[![](../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-600x400.jpg)](../../../2026/07/29/indx-hardened-nozzles-update/index.html)
 
 Bondtech INDX NEWS
 
@@ -79,7 +79,7 @@ July 29, 2026
 
 Dear customers, You backed the INDX before anyone had one in their hands, and we deeply appreciate you putting your faith in our new product. This is why we take this matter very seriously. The INDX nozzles (both Founders Edition and the CORE One+ Conversion kits from Prusa) were sold [...]
 
-[![](../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-2048x1024.jpg)](../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
+[![](../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-400x200.jpg)](../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
 
 NEWS
 
@@ -89,7 +89,7 @@ January 23, 2026
 
 A smoother shopping experience for our customers in the US We’re happy to share an update that makes shopping with us even easier. To improve [...]
 
-[![](../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-2048x1144.jpg)](../../../2025/10/08/new-currency-exchange-policy/index.html)
+[![](../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-400x224.jpg)](../../../2025/10/08/new-currency-exchange-policy/index.html)
 
 NEWS
 
@@ -97,7 +97,7 @@ NEWS
 
 October 8, 2025
 
-[![](../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
+[![](../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-400x225.jpg)](../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
 Bondtech INDX LEARN NEWS
 
@@ -117,7 +117,7 @@ April 4, 2025
 
 Today we unveil a bit more about the Bondtech INDX. We explain what the DX means, and what is it all about.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 
@@ -125,7 +125,7 @@ Join this journey by subscribing to our newsletter and get the latest insights r
 
 Leave this field empty if you're human:
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 

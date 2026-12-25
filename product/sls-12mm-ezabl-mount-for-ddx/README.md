@@ -23,8 +23,8 @@ Upgrade Kits
 
 # SLS Made 12mm EZABL Mount for Bondtech DDX for Creality
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-18mm-ezabl-mount-for-ddx/index.html "SLS 18mm EZABL Mount For DDX")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-copperhead-bl-touch-mount-for-ddx/index.html "SLS Copperhead BL Touch Mount For DDX")
+* [![](../../wp-content/uploads/2020/10/DDX-EZABL18mmMount-3957-W-2250x1500-1-scaled.jpg)](../sls-18mm-ezabl-mount-for-ddx/index.html "SLS 18mm EZABL Mount For DDX")
+* [![](../../wp-content/uploads/2020/10/DDX-CopperheadBLtouchMount-3965-W-2250x1500-1-scaled.jpg)](../sls-copperhead-bl-touch-mount-for-ddx/index.html "SLS Copperhead BL Touch Mount For DDX")
 
 **This product reached EOL and will be discontinued after reaching end of stock.**
 

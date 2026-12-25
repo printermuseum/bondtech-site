@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../product/lgx-lite-v2-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $69.90
 
-[![LGX Lite PRO eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../product/lgx-lite-pro-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $69.90
 
 $119.90
 
-[![LGX Lite V2 Large Gears eXtruder (no motor)](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-large-gears-extruder-no-motor/index.html)
+[![LGX Lite V2 Large Gears eXtruder (no motor)](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41008_LGX-Lite-V2-Large-Gears-eXtruder_no-motor_2940_3750x2500-scaled.jpg)](../../product/lgx-lite-v2-large-gears-extruder-no-motor/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $119.90
 
 $57.90
 
-[![LGX Lite to LGX Lite V2 Upgrade Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-to-lgx-lite-v2-upgrade-set/index.html)
+[![LGX Lite to LGX Lite V2 Upgrade Set](../../wp-content/uploads/2023/11/Bondtech_ACC01STS41013_LGXX-Lite-V1-to-V2-Upgrade-Set_2864_3750x2500-scaled.jpg)](../../product/lgx-lite-to-lgx-lite-v2-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $57.90
 
 $24.90
 
-[![LGX Lite Accessories for Vyper](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-accessories-for-vyper/index.html)
+[![LGX Lite Accessories for Vyper](../../wp-content/uploads/2023/11/Bondtech_ACC01NYC41025_LGX-Lite-Accessories-for-Vyper_3000-HDR-scaled.jpg)](../../product/lgx-lite-accessories-for-vyper/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ $24.90
 
 $29.90
 
-[![LGX Lite V2 Mirrored Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-mirrored-with-motor/index.html)
+[![LGX Lite V2 Mirrored Large Gears eXtruder](../../wp-content/uploads/2024/01/bondtech_EXT01LGX41005_LGX-Lite-V2-Mirrored-Large-Gears-eXtruder_9073_3750x3750-scaled.jpg)](../../product/lgx-lite-v2-mirrored-with-motor/index.html)
 
 [Quick View](#quick-view)
 

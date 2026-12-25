@@ -17,8 +17,8 @@ Upgrade Kits
 
 # Bondtech LGX™ Spare Part - Primary Gear Made of High Temp Plastic
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../nema17-25mm-stepper-motor-14t-gear/index.html "Nema17 25mm Stepper Motor 14T Gear")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-secondary-gear/index.html "LGX Secondary Gear")
+* [![](../../wp-content/uploads/2021/01/LGX-stepper-motor-4843-3750x2500-1-scaled.jpg)](../nema17-25mm-stepper-motor-14t-gear/index.html "Nema17 25mm Stepper Motor 14T Gear")
+* [![](../../wp-content/uploads/2021/01/LGX-secondary-drive-gear-4832-3750x2500-1-scaled.jpg)](../lgx-secondary-gear/index.html "LGX Secondary Gear")
 
 Spare part made of a technical polymer called PBT GF20, with higher mechanical and working temperature resistance than POM, to replace a primary gear on Bondtech LGX™ Large Gears eXtruders.
 

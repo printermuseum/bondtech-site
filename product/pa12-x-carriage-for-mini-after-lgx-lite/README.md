@@ -21,8 +21,8 @@ Upgrade Kits
 
 # Spare X-Carriage to Use with the Bondtech Mini After LGX Lite for Voron V0
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../pa12-cowling-for-mini-after-lgx-lite/index.html "PA12 Cowling for Mini After LGX Lite")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-perch-set-for-creality-cr-6/index.html "LGX Lite Perch Set For Creality CR-6")
+* [![](../../wp-content/uploads/2022/03/PA12_Cowling_for_Mini_After_LGX_Lite_10090-1-T_0971-scaled.jpg)](../pa12-cowling-for-mini-after-lgx-lite/index.html "PA12 Cowling for Mini After LGX Lite")
+* [![](../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px-scaled.jpg)](../lgx-lite-perch-set-for-creality-cr-6/index.html "LGX Lite Perch Set For Creality CR-6")
 
 Spare X-carriage to use with the Mini After LGX Lite set.
 
@@ -309,7 +309,7 @@ PA12 X-Carriage for Mini After LGX Lite quantity
 > and have access to STEP geometries and STL models,
 > check this post:
 > [LGX Lite Toolhead Setup For Voron V0.1](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/index.html "LGX Lite Toolhead Setup For Voron V0.1")
-> [![LGX Lite Setup for Voron V0.1](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9IjEwMzYiIHZpZXdCb3g9IjAgMCAxOTgwIDEwMzYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/index.html "LGX Lite Toolhead Setup For Voron V0.1")
+> [![LGX Lite Setup for Voron V0.1](../../wp-content/uploads/2021/12/mini-after-lgx-lite_header.jpg)](../../2021/12/27/voron-v0-1-toolhead-setup-for-lgx-lite/index.html "LGX Lite Toolhead Setup For Voron V0.1")
 
 [Additional information](#accordion-item-additional_information)
 

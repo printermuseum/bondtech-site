@@ -529,14 +529,14 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
 ON SALE
 
-[![LGX Lite Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-upgrade-kit-for-ender-7/index.html)
+[![LGX Lite Upgrade kit for Ender-7](../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-01_creality-ender-7-lgx-lite-upgrade-kit_3750x2500-1-scaled.jpg)](../../product/lgx-lite-upgrade-kit-for-ender-7/index.html)
 
 [Quick View](#quick-view)
 
@@ -546,7 +546,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Mosquito Magnum Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html)
+[![LGX Lite Mosquito Magnum Upgrade kit for Ender-7](../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-03_creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit_3750x2500-1-scaled.jpg)](../../product/creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -556,7 +556,7 @@ ON SALE
 
 ON SALE
 
-[![Mounting Set for LGX Lite and Mosquito on Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mounting-set-for-mosquito-on-ender-7/index.html)
+[![Mounting Set for LGX Lite and Mosquito on Ender-7](../../wp-content/uploads/2023/10/bondtech_15182_creality-ender-7-mosquito-accessories_3750x2500-scaled.jpg)](../../product/mounting-set-for-mosquito-on-ender-7/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Mosquito Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-mosquito-upgrade-kit-for-ender-7/index.html)
+[![LGX Lite Mosquito Upgrade kit for Ender-7](../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-02_creality-ender-7-lgx-lite-mosquito-upgrade-kit_3750x2500-1-scaled.jpg)](../../product/lgx-lite-mosquito-upgrade-kit-for-ender-7/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ ON SALE
 
 ~~$259.90~~ Original price was: $259.90.$234.00Current price is: $234.00.
 
-[![Mounting Set for LGX Lite on Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mounting-set-for-lgx-lite-on-ender-7/index.html)
+[![Mounting Set for LGX Lite on Ender-7](../../wp-content/uploads/2023/09/bondtech_15181_creality-ender-7-stock-accessories_3750x2500-scaled.jpg)](../../product/mounting-set-for-lgx-lite-on-ender-7/index.html)
 
 [Quick View](#quick-view)
 

@@ -24,7 +24,7 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 # INDX Beanie
 
 * [![](../../wp-content/uploads/2025/12/ToolChanger-Dev-Kit_v02.jpg)](../indx-development-kit/index.html "INDX Development kit")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-mouse-pad-official-bondtech-merchandise/index.html "INDX Mouse Pad")
+* [![](../../wp-content/uploads/2026/06/INDX_Mousepad_LogoBack_Mockup.jpg)](../indx-mouse-pad-official-bondtech-merchandise/index.html "INDX Mouse Pad")
 
 A beanie for those who build the future.
 

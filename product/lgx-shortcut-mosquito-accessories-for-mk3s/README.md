@@ -18,8 +18,8 @@ Upgrade Kits
 
 # LGX Shortcut Mosquito Mounting Accessories Set for Prusa MK3S
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-copperhead-hotend/index.html "LGX ACE Copperhead Hotend")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-shortcut-copperhead-accessories-for-mk3s/index.html "LGX Shortcut Copperhead Accessories For MK3S")
+* [![](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px-scaled.jpg)](../lgx-ace-copperhead-hotend/index.html "LGX ACE Copperhead Hotend")
+* [![](../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Accessories-for-MK3S-6811-2500px-scaled.jpg)](../lgx-shortcut-copperhead-accessories-for-mk3s/index.html "LGX Shortcut Copperhead Accessories For MK3S")
 
 > This **LGX** Shortcut Mosquito Accessories for Prusa MK3S is supplied with:
 >

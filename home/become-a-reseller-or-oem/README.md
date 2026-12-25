@@ -39,7 +39,7 @@
 
 # Become a Bondtech Sales Partner or a OEM Partner
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjM4NSIgdmlld0JveD0iMCAwIDE5MjAgMzg1Ij48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2025/07/imgi_27_Image-Header-Partnerships.jpg)
 
 ## Partnerships
 
@@ -53,12 +53,12 @@ Would you like to join our journey and make more 3D printers better and get even
 
 ### Bondtech Partners
 
-Apply to become a Bondtech Sales or OEM Partner using the [**Reseller**](https://www.bondtech.se/home/xpanse/become-a-reseller-or-oem/reseller-application/ "Open the Sales Parnership Application form") or [**OEM**](https://www.bondtech.se/home/xpanse/become-a-reseller-or-oem/oem-application/ "Open the OEM Partnership Application form") Application pages
+Apply to become a Bondtech Sales or OEM Partner using the [**Reseller**](../xpanse/become-a-reseller-or-oem/reseller-application/index.html "Open the Sales Parnership Application form") or [**OEM**](../xpanse/become-a-reseller-or-oem/oem-application/index.html "Open the OEM Partnership Application form") Application pages
 Join our community and our common journey to optimize the 3D printing experience and provide excellent value to our customers.
 
-[Reseller Application](https://www.bondtech.se/home/xpanse/become-a-reseller-or-oem/reseller-application/)
+[Reseller Application](../xpanse/become-a-reseller-or-oem/reseller-application/index.html)
 
-[OEM Application](https://www.bondtech.se/home/xpanse/become-a-reseller-or-oem/oem-application/)
+[OEM Application](../xpanse/become-a-reseller-or-oem/oem-application/index.html)
 
 ![](../../wp-content/uploads/2019/08/logo_3djake.png)
 
@@ -78,7 +78,7 @@ Join our community and our common journey to optimize the 3D printing experience
 
 ![](../../wp-content/uploads/2023/08/Logo_500px_horizontal_negro.webp)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNDEiIGhlaWdodD0iMTQ4IiB2aWV3Qm94PSIwIDAgMzQxIDE0OCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2023/08/download-37-1.webp)
 
 ![](../../wp-content/uploads/2023/08/BigRep-Logo.webp)
 
@@ -90,4 +90,4 @@ Join our community and our common journey to optimize the 3D printing experience
 
 ![](../../wp-content/uploads/2023/08/Logo_500px_horizontal_negro.webp)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNDEiIGhlaWdodD0iMTQ4IiB2aWV3Qm94PSIwIDAgMzQxIDE0OCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2023/08/download-37-1.webp)

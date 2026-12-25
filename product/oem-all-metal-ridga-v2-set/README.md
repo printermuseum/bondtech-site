@@ -18,7 +18,7 @@ Accessories
 # Bondtech Original Set for Sherpa Extruders with All-Metal RIDGA
 
 * [![](../../wp-content/uploads/2021/10/QR-drivegears-6717-2500px.jpg)](../primary-drive-gear-1-75-8mm/index.html "Primary Drive Gear 1.75 Ø8.0mm")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../oem-all-metal-set-for-sherpa-ridga-v2/index.html "OEM All Metal Set for Sherpa RIDGA V2")
+* [![](../../wp-content/uploads/2024/12/bondtech_DGK01BMG41203_OEM-All-Metal-Set-for-Sherpa-RIDGA-V2_3750x2500-scaled.jpg)](../oem-all-metal-set-for-sherpa-ridga-v2/index.html "OEM All Metal Set for Sherpa RIDGA V2")
 
 **Reduce the runout of the main drive gear on your Dual Drive extruder.**
 
@@ -43,24 +43,24 @@ OEM All Metal RIDGA (V2) Set quantity
 
 ### You may need
 
-* [![Bondtech CHT ® VOL Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® VOL Coated Brass Nozzle](../bondtech-cht-volcano-coated-brass-nozzle/index.html "Bondtech CHT ® VOL Coated Brass Nozzle")
+* [![Bondtech CHT ® VOL Coated Brass Nozzle](../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® VOL Coated Brass Nozzle](../bondtech-cht-volcano-coated-brass-nozzle/index.html "Bondtech CHT ® VOL Coated Brass Nozzle")
   $24.90
 
   [Select options](../bondtech-cht-volcano-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Nema14 20mm Round Stepper Motor 10T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Nema14 20mm Round Stepper Motor 10T Gear](../nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html "Nema14 20mm Round Stepper Motor 10T Gear")
+* [![Nema14 20mm Round Stepper Motor 10T Gear](../../wp-content/uploads/2024/06/bondtech_ACC04STM41213_Nema14-20mm-Round-Stepper-Motor-10T-Gear_9618_3750x2500-scaled.jpg) Nema14 20mm Round Stepper Motor 10T Gear](../nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html "Nema14 20mm Round Stepper Motor 10T Gear")
   $24.00
-* [![Bondtech CHT BiMetal VOL Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal VOL Coated Nozzle](../bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
+* [![Bondtech CHT BiMetal VOL Coated Nozzle](../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal VOL Coated Nozzle](../bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
   $44.90
 
   [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
@@ -355,24 +355,24 @@ OEM All Metal RIDGA (V2) Set quantity
 
 ### You may need
 
-* [![Bondtech CHT ® VOL Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® VOL Coated Brass Nozzle](../bondtech-cht-volcano-coated-brass-nozzle/index.html "Bondtech CHT ® VOL Coated Brass Nozzle")
+* [![Bondtech CHT ® VOL Coated Brass Nozzle](../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT ® VOL Coated Brass Nozzle](../bondtech-cht-volcano-coated-brass-nozzle/index.html "Bondtech CHT ® VOL Coated Brass Nozzle")
   $24.90
 
   [Select options](../bondtech-cht-volcano-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Nema14 20mm Round Stepper Motor 10T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Nema14 20mm Round Stepper Motor 10T Gear](../nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html "Nema14 20mm Round Stepper Motor 10T Gear")
+* [![Nema14 20mm Round Stepper Motor 10T Gear](../../wp-content/uploads/2024/06/bondtech_ACC04STM41213_Nema14-20mm-Round-Stepper-Motor-10T-Gear_9618_3750x2500-scaled.jpg) Nema14 20mm Round Stepper Motor 10T Gear](../nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html "Nema14 20mm Round Stepper Motor 10T Gear")
   $24.00
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT BiMetal VOL Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal VOL Coated Nozzle](../bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
+* [![Bondtech CHT BiMetal VOL Coated Nozzle](../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal VOL Coated Nozzle](../bondtech-cht-bimetal-vol-coated-nozzle/index.html "Bondtech CHT BiMetal VOL Coated Nozzle")
   $44.90
 
   [Select options](../bondtech-cht-bimetal-vol-coated-nozzle/index.html)

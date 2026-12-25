@@ -3,7 +3,7 @@
 
 # Bondtech Firmware Updates For Bondtech Extruders
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjQ3NCIgdmlld0JveD0iMCAwIDEyMDAgNDc0Ij48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2019/11/Bondtech-Firmware-Updates.jpg)
 
 # **Bondtech Firmware Updates For Bondtech Extruders**
 

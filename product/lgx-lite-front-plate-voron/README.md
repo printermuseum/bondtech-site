@@ -19,8 +19,8 @@ Upgrade Kits
 
 # Bondtech LGX® Lite Voron Logo Front Plate Replacement Part
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-perch-set-for-creality-cr-6/index.html "LGX Lite Perch Set For Creality CR-6")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pa12-mount-for-mgn12-carriages/index.html "LGX Lite PA12 Mount for MGN12 Carriages")
+* [![](../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px-scaled.jpg)](../lgx-lite-perch-set-for-creality-cr-6/index.html "LGX Lite Perch Set For Creality CR-6")
+* [![](../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px-scaled.jpg)](../lgx-lite-pa12-mount-for-mgn12-carriages/index.html "LGX Lite PA12 Mount for MGN12 Carriages")
 
 **Spare part for the Bondtech LGX® Lite**
 ***Voron Logo Design***

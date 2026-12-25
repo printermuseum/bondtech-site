@@ -3,7 +3,7 @@
 
 # Bondtech Firmware Variation Updates For Prusa 3D Printers
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjQwMyIgdmlld0JveD0iMCAwIDEwMjAgNDAzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../../wp-content/uploads/2019/11/Prusa-Firmware-Updates-article-1.jpg)
 
 # **Bondtech Firmware Variation Updates For Prusa 3D Printers**
 
@@ -782,7 +782,7 @@ Click the link below to visit our GitHub and browse to clone or download.
 
 Applies to the following models:
 
-[![right view](../../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px.jpg)](../../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
+[![right view](../../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -909,7 +909,7 @@ Click the link below to visit our GitHub and browse to clone or download.
 
 Applies to the following models:
 
-[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -917,7 +917,7 @@ Applies to the following models:
 
 From: $229.00
 
-[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px.jpg)](../../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 

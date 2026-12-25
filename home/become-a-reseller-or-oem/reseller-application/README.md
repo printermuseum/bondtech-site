@@ -51,7 +51,7 @@
 
 # Sales Partner Application
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjM4NSIgdmlld0JveD0iMCAwIDE5MjAgMzg1Ij48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../../wp-content/uploads/2025/07/imgi_16_Image-Header-OEM.jpg)
 
 ## Becoming a Bondtech Sales Partner
 

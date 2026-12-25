@@ -23,8 +23,8 @@ Upgrade Kits
 
 # Mosquito Hotend Rear Mount for LGX Lite AfterBurner Upgrade Kit for Voron v2.4, SwitchWire and Trident
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-hotend-mount-mos-front-a-seo/index.html "StealthBurner Hotend Mount MOS Front")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-hotend-mount-mos-plus-front-a-seo/index.html "StealthBurner Hotend Mount MOS PLUS Front")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_Hotend_Mount_MOS_Front_10100-13-T_001-scaled.jpg)](../stealthburner-hotend-mount-mos-front-a-seo/index.html "StealthBurner Hotend Mount MOS Front")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_Hotend_Mount_MOS_PLUS_Front_10100-16-T_005-scaled.jpg)](../stealthburner-hotend-mount-mos-plus-front-a-seo/index.html "StealthBurner Hotend Mount MOS PLUS Front")
 
 Spare part for Bondtech LGX Lite for Voron AfterBurner upgrade kits.
 

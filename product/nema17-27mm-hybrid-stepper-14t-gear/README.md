@@ -23,7 +23,7 @@ Accessories
 
 # Nema17 27mm HT Stepper Motor 14T Gear for LGX PRO eXtruder
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../nema17-25mm-hybrid-stepper-14t-gear/index.html "Nema17 25mm Hybrid Stepper 14T Gear")
+* [![](../../wp-content/uploads/2024/12/Bondtech_ACC01STM41048_Nema17_25mm_Hybrid_Stepper_14T_Gear_0002_3750x2500.jpg)](../nema17-25mm-hybrid-stepper-14t-gear/index.html "Nema17 25mm Hybrid Stepper 14T Gear")
 
 Nema17 pancake 27mm stepper motor and 14T pressed motor gear to use with:
 
@@ -41,7 +41,7 @@ Nema17 27mm Hybrid Stepper 14T Gear quantity
 
 ### You may need
 
-* [![LGX Steel Drive Train Upgrade Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
+* [![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
   $34.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -329,7 +329,7 @@ This motor is only compatible with the LGX PRO Metal and LGX PRO eXtruders.
 
 ### You may need
 
-* [![LGX Steel Drive Train Upgrade Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
+* [![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
   $34.90
 
 ---

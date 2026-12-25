@@ -46,11 +46,11 @@ DDG™ for Ultimaker 2+ and 3 quantity
 
 ### You may need
 
-* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](../../../product/bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
+* [![Bondtech DDG V2 Extruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41041_DDG-V2-extruder-mirrored_3257-HDR_3750x2500-scaled.jpg) Bondtech DDG V2 Extruder](../../../product/bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
   $114.90
-* [![DDG V2 UM Converter Cable](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDG V2 UM Converter Cable](../../../product/ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
+* [![DDG V2 UM Converter Cable](../../../wp-content/uploads/2023/12/Bondtech_ACC01CBL41043_DDG-V2-UM-Converter-Cable_3159-3750px-scaled.jpg) DDG V2 UM Converter Cable](../../../product/ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
   $1.90
-* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](../../../product/bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
+* [![Bondtech DDG V2 Extruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41041_DDG-V2-extruder-mirrored_3066-HDR_3750x2500-scaled.jpg) Bondtech DDG V2 Extruder](../../../product/bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
   $114.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -350,7 +350,7 @@ This extruder is developed together with C.Matthes in Germany
 
 ## Datasheet
 
-[Download](../../../wp-content/uploads/2018/08/DDG.pdf)[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../wp-content/uploads/2018/08/DDG.pdf)
+[Download](../../../wp-content/uploads/2018/08/DDG.pdf)[![](../../../wp-content/uploads/2018/08/image_preview.png)](../../../wp-content/uploads/2018/08/DDG.pdf)
 
 [Installation Guide](#accordion-item-installation-guide)
 
@@ -366,11 +366,11 @@ This extruder is developed together with C.Matthes in Germany
 
 ### You may need
 
-* [![DDG V2 UM Converter Cable](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDG V2 UM Converter Cable](../../../product/ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
+* [![DDG V2 UM Converter Cable](../../../wp-content/uploads/2023/12/Bondtech_ACC01CBL41043_DDG-V2-UM-Converter-Cable_3159-3750px-scaled.jpg) DDG V2 UM Converter Cable](../../../product/ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
   $1.90
-* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](../../../product/bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
+* [![Bondtech DDG V2 Extruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41041_DDG-V2-extruder-mirrored_3257-HDR_3750x2500-scaled.jpg) Bondtech DDG V2 Extruder](../../../product/bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
   $114.90
-* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](../../../product/bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
+* [![Bondtech DDG V2 Extruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41041_DDG-V2-extruder-mirrored_3066-HDR_3750x2500-scaled.jpg) Bondtech DDG V2 Extruder](../../../product/bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
   $114.90
 
 ---

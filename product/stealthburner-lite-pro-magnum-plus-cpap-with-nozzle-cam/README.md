@@ -25,7 +25,7 @@ Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../br
 
 # Free Nozzle Camera Kit on StealthBurner PLUS CPAP Special with LGX Lite Pro
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html "StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam")
+* [![](../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_CPAP_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html "StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam")
 
 * Get reliable extrusion with LGX Lite PRO* Achieve Ultra High Flow rates with Magnum+* Cool down your layers fast with powerful remote cooling* Easily fix problems with your first layer and retractions.* Allows for integration with [Obico Nozzle Ninja](https://www.obico.io/nozzle-ninja-first-layer-ai.html) which unlocks AI functionality on your printer.
 
@@ -53,19 +53,19 @@ StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam quantity
 
 ### You may need
 
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![CPAP Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) CPAP Kit](../stealthburner-cpap-kit/index.html "CPAP Kit")
+* [![CPAP Kit](../../wp-content/uploads/2023/06/Stealthburner_CPAP_kit_15173-scaled.jpg) CPAP Kit](../stealthburner-cpap-kit/index.html "CPAP Kit")
   $74.90
-* [![StealthBurner EBB36 Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) StealthBurner EBB36 Kit](../stealthburner-ebb36-kit/index.html "StealthBurner EBB36 Kit")
+* [![StealthBurner EBB36 Kit](../../wp-content/uploads/2023/06/Stealthburner_EBB36_Kit_15171_0003-1-scaled.jpg) StealthBurner EBB36 Kit](../stealthburner-ebb36-kit/index.html "StealthBurner EBB36 Kit")
   $114.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -363,16 +363,16 @@ StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam quantity
 
 ### You may need
 
-* [![StealthBurner EBB36 Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) StealthBurner EBB36 Kit](../stealthburner-ebb36-kit/index.html "StealthBurner EBB36 Kit")
+* [![StealthBurner EBB36 Kit](../../wp-content/uploads/2023/06/Stealthburner_EBB36_Kit_15171_0003-1-scaled.jpg) StealthBurner EBB36 Kit](../stealthburner-ebb36-kit/index.html "StealthBurner EBB36 Kit")
   $114.90
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![CPAP Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) CPAP Kit](../stealthburner-cpap-kit/index.html "CPAP Kit")
+* [![CPAP Kit](../../wp-content/uploads/2023/06/Stealthburner_CPAP_kit_15173-scaled.jpg) CPAP Kit](../stealthburner-cpap-kit/index.html "CPAP Kit")
   $74.90
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)

@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -539,7 +539,7 @@ to complement hotends
 for desktop, professional and industrial 3D printers
 Tune and improve your hotend with original temperature sensors from Slice Engineering.
 
-[![RTD cartridge](../../../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px.jpg)](../../../../product/pt1000-rtd-temperature-sensor/index.html)
+[![RTD cartridge](../../../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px-scaled.jpg)](../../../../product/pt1000-rtd-temperature-sensor/index.html)
 
 [Quick View](#quick-view)
 
@@ -547,7 +547,7 @@ Tune and improve your hotend with original temperature sensors from Slice Engine
 
 $24.99
 
-[![Slice 300°C Thermistor](../../../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px.jpg)](../../../../product/slice-300c-thermistor-2m-bare-leads/index.html)
+[![Slice 300°C Thermistor](../../../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg)](../../../../product/slice-300c-thermistor-2m-bare-leads/index.html)
 
 [Quick View](#quick-view)
 

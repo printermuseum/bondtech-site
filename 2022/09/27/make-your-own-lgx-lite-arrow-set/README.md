@@ -74,13 +74,13 @@ Click each image below to download its corresponding STL file.
 Zoom in the picture to learn how to install the Left and Right wings on the front housing.
 Use the MC6S screws and tap them together.
 
-[![Detail of how to install the Left and Right wings](../../../../wp-content/uploads/2022/09/Arrow-Set-for-FDM-Left-Right-Wings-5000px-scaled.jpg)
+[![Detail of how to install the Left and Right wings](../../../../wp-content/uploads/2022/09/Arrow-Set-for-FDM-Left-Right-Wings-5000px.jpg)
 
 Click the image to zoom in](../../../../wp-content/uploads/2022/09/Arrow-Set-for-FDM-Left-Right-Wings-5000px-scaled.jpg)
 
 #### Choose, download and 3D print one of the g-code files we prepared
 
-[![g-code-preview](../../../../wp-content/uploads/2022/09/g-code-preview-scaled.jpg)](../../../../wp-content/uploads/2022/09/g-code-preview-scaled.jpg)
+[![g-code-preview](../../../../wp-content/uploads/2022/09/g-code-preview.jpg)](../../../../wp-content/uploads/2022/09/g-code-preview-scaled.jpg)
 
 Download this g-code file to 3D print the parts above with the stock bowden setup using PLA.
 
@@ -94,7 +94,7 @@ Download this g-code file to 3D print the parts above with the LGX Lite on a dir
 
 You can add to cart and order below, multiple original components of the Bondtech LGX Lite Arrow for Creality system, including the Arrow for Creality elements with plastic parts made of PA12 with SLS 3D printing.
 
-[![LGX Lite Arrow for Creality](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-arrow-for-creality/index.html)
+[![LGX Lite Arrow for Creality](../../../../wp-content/uploads/2022/05/LGX_Lite_Arrow_For_Creality_EXT-KIT-90_9822-scaled.jpg)](../../../../product/lgx-lite-arrow-for-creality/index.html)
 
 [Quick View](#quick-view)
 
@@ -102,7 +102,7 @@ You can add to cart and order below, multiple original components of the Bondtec
 
 $59.90
 
-[![Arrow Hotend Upgrade Adapter Set](../../../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1.jpg)](../../../../product/arrow-hotend-upgrade-adapter-set/index.html)
+[![Arrow Hotend Upgrade Adapter Set](../../../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1-scaled.jpg)](../../../../product/arrow-hotend-upgrade-adapter-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -118,7 +118,7 @@ $29.90
 
 $99.97
 
-[![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/mosquito-hotend/index.html)
+[![Mosquito hotend](../../../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg)](../../../../product/mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -126,7 +126,7 @@ $99.97
 
 $149.99
 
-[![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/mosquito-magnum-hotend/index.html)
+[![Mosquito Magnum Hotend](../../../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg)](../../../../product/mosquito-magnum-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -134,7 +134,7 @@ $149.99
 
 $174.99
 
-[![Mosquito Magnum+ Air-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
+[![Mosquito Magnum+ Air-cooled 1.75mm](../../../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0502-scaled.jpg)](../../../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -184,7 +184,7 @@ Use this g-code file to print a test file that will help you know if your setup 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
 
-[![](../../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)](../../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)
+[![](../../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px.jpg)](../../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)
 
 ##### Want to know more?
 
@@ -196,7 +196,7 @@ If you didn't already, you can also **[subscribe to our newsletter](../../../../
 
 ## Latest Bondtech Blog Posts
 
-[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-2048x1366.jpg)](../../../../2026/07/29/indx-hardened-nozzles-update/index.html)
+[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-600x400.jpg)](../../../../2026/07/29/indx-hardened-nozzles-update/index.html)
 
 Bondtech INDX NEWS
 
@@ -206,7 +206,7 @@ July 29, 2026
 
 Dear customers, You backed the INDX before anyone had one in their hands, and we deeply appreciate you putting your faith in our new product. [...]
 
-[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-2048x1024.jpg)](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
+[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-600x300.jpg)](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
 
 NEWS
 
@@ -216,7 +216,7 @@ January 23, 2026
 
 A smoother shopping experience for our customers in the US We’re happy to share an update that makes shopping with us even easier. To improve [...]
 
-[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-2048x1144.jpg)](../../../../2025/10/08/new-currency-exchange-policy/index.html)
+[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-600x335.jpg)](../../../../2025/10/08/new-currency-exchange-policy/index.html)
 
 NEWS
 
@@ -224,7 +224,7 @@ NEWS
 
 October 8, 2025
 
-[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-2048x1166.jpg)](../../../../2025/09/26/good-things-take-time/index.html)
+[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-600x342.jpg)](../../../../2025/09/26/good-things-take-time/index.html)
 
 Bondtech INDX
 
@@ -232,7 +232,7 @@ Bondtech INDX
 
 September 26, 2025
 
-[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04.jpg)](../../../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
+[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04-600x300.jpg)](../../../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
 
 LEARN
 
@@ -240,7 +240,7 @@ LEARN
 
 September 2, 2025
 
-[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](../../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
+[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-600x338.jpg)](../../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
 Bondtech INDX LEARN NEWS
 
@@ -250,7 +250,7 @@ April 25, 2025
 
 We unveil more about the Bondtech INDX. What IN means? It relates to a couple of technologies at the core of the INDX's multi-tool capacity.
 
-[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo.jpg)](../../../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
+[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
 
 Bondtech INDX LEARN NEWS
 
@@ -260,7 +260,7 @@ April 4, 2025
 
 Today we unveil a bit more about the Bondtech INDX. We explain what the DX means, and what is it all about.
 
-[![](../../../../wp-content/uploads/2024/03/spinningtop2.jpg)](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
+[![](../../../../wp-content/uploads/2024/03/spinningtop2-600x338.jpg)](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
 
 LEARN
 
@@ -268,7 +268,7 @@ LEARN
 
 October 1, 2024
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 
@@ -276,7 +276,7 @@ Join this journey by subscribing to our newsletter and get the latest insights r
 
 Leave this field empty if you're human:
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 

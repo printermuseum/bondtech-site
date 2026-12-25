@@ -27,8 +27,8 @@ Upgrade Kits
 
 # Bondtech DDX v3 Direct Drive eXtruder for CR-10 V2 or V3 Printers
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-arrow-upgrade-kit-for-creality/index.html "LGX Lite Arrow Upgrade Kit for Creality")
-* [![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../upgrade-kit-lgx-ace-magnum-plus-for-artillery-sw-x1-x2-genius/index.html "LGX ACE Magnum+ for SideWinder & Genius")
+* [![](../../wp-content/uploads/2023/03/LGX_Lite_Arrow_Upgrade_Kit_For_Creality_EXT-KIT-95_9815B-scaled.jpg)](../lgx-lite-arrow-upgrade-kit-for-creality/index.html "LGX Lite Arrow Upgrade Kit for Creality")
+* [![Fully assembled set](../../wp-content/uploads/2023/01/LGX_Sidewinder_ACE_Magnum_Plus_EXT-KIT-93-ACE-MMP_9070-Rectangle-scaled.jpg)](../upgrade-kit-lgx-ace-magnum-plus-for-artillery-sw-x1-x2-genius/index.html "LGX ACE Magnum+ for SideWinder & Genius")
 
 #### With new white plastic main gear and integrated drive gear for lower run-out
 
@@ -54,23 +54,23 @@ Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA quantity
 
 ### You may need
 
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![DDX PH3 Mosquito Magnum Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Magnum Upgrade](../ddx-ph3-mosquito-magnum-upgrade/index.html "DDX PH3 Mosquito Magnum Upgrade")
+* [![DDX PH3 Mosquito Magnum Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-MosquitoMagnum-3763-W-2250x1500-1-scaled.jpg) DDX PH3 Mosquito Magnum Upgrade](../ddx-ph3-mosquito-magnum-upgrade/index.html "DDX PH3 Mosquito Magnum Upgrade")
   $179.99
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![DDX Adapter For Micro Swiss All-Metal](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
+* [![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
   $9.00
-* [![DDX PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
+* [![DDX PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1-scaled.jpg) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
   $109.99
-* [![DDX PH3 Mosquito Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
+* [![DDX PH3 Mosquito Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1-scaled.jpg) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
   $159.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -346,7 +346,7 @@ With this integrated fan shroud and mount the DDX v3 is even easier to install.
 Snap the fan to the shroud without using screws.
 Adjust the height of the shroud with one front access screw.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9Ijc0MyIgdmlld0JveD0iMCAwIDE5ODAgNzQzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg== "DDX v3 fan shroud height adjustment")
+![](../../wp-content/uploads/2021/02/FanShroudSetup-scaled.jpg "DDX v3 fan shroud height adjustment")
 
 #### **Using a bed probe with DDX**
 
@@ -498,26 +498,26 @@ To find the stepper motor Technical Data Sheet [click here](../nema17-pancake-st
 
 ## The 4 PHases of DDX
 
-[![](../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4-scaled.jpg)](../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4-scaled.jpg)
+[![](../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4.jpg)](../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4-scaled.jpg)
 
 [Reviews (0)](#accordion-item-reviews)
 
 ### You may need
 
-* [![DDX PH3 Mosquito Magnum Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Magnum Upgrade](../ddx-ph3-mosquito-magnum-upgrade/index.html "DDX PH3 Mosquito Magnum Upgrade")
+* [![DDX PH3 Mosquito Magnum Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-MosquitoMagnum-3763-W-2250x1500-1-scaled.jpg) DDX PH3 Mosquito Magnum Upgrade](../ddx-ph3-mosquito-magnum-upgrade/index.html "DDX PH3 Mosquito Magnum Upgrade")
   $179.99
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![DDX PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
+* [![DDX PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1-scaled.jpg) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
   $109.99
-* [![DDX Adapter For Micro Swiss All-Metal](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
+* [![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
   $9.00
-* [![DDX PH3 Mosquito Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
+* [![DDX PH3 Mosquito Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1-scaled.jpg) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
   $159.99
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)

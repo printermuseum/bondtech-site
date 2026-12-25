@@ -31,8 +31,8 @@ Upgrade Kits
 
 # Direct Extruder LGX Lite Arrow for Creality CR-6 SE/Max CR-10 Smart
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../arrow-hotend-upgrade-adapter-set/index.html "Arrow Hotend Upgrade Adapter Set")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-perch-set-for-creality-cr-10-smart/index.html "LGX Lite Perch Set For Creality CR-10 Smart")
+* [![](../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1-scaled.jpg)](../arrow-hotend-upgrade-adapter-set/index.html "Arrow Hotend Upgrade Adapter Set")
+* [![](../../wp-content/uploads/2022/03/LGX-Lite-CR-6-mount-7174-2500px-2-scaled.jpg)](../lgx-lite-perch-set-for-creality-cr-10-smart/index.html "LGX Lite Perch Set For Creality CR-10 Smart")
 
 Upgrade kit compatible with **LGX Lite** series only to use on:
 
@@ -57,15 +57,15 @@ LGX Lite Arrow for Creality quantity
 
 ### You may need
 
-* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
+* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
   $99.97
-* [![Arrow Hotend Upgrade Adapter Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Arrow Hotend Upgrade Adapter Set](../arrow-hotend-upgrade-adapter-set/index.html "Arrow Hotend Upgrade Adapter Set")
+* [![Arrow Hotend Upgrade Adapter Set](../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1-scaled.jpg) Arrow Hotend Upgrade Adapter Set](../arrow-hotend-upgrade-adapter-set/index.html "Arrow Hotend Upgrade Adapter Set")
   $29.90
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
+* [![LGX Lite V2 Large Gears eXtruder](../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
   $69.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -427,15 +427,15 @@ The profile above can also be used on the CR-6 Max and CR-10 Smart, just by addi
 
 ### You may need
 
-* [![Arrow Hotend Upgrade Adapter Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Arrow Hotend Upgrade Adapter Set](../arrow-hotend-upgrade-adapter-set/index.html "Arrow Hotend Upgrade Adapter Set")
+* [![Arrow Hotend Upgrade Adapter Set](../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1-scaled.jpg) Arrow Hotend Upgrade Adapter Set](../arrow-hotend-upgrade-adapter-set/index.html "Arrow Hotend Upgrade Adapter Set")
   $29.90
-* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
+* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
   $99.97
-* [![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
+* [![LGX Lite V2 Large Gears eXtruder](../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
   $69.90
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
 
 ---

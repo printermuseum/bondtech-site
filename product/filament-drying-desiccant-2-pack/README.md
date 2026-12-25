@@ -28,7 +28,7 @@ Accessories
 # Activated Alumina Desiccant by Slice Engineering to Keep Your Filament Dry
 
 * [![](../../wp-content/uploads/2025/03/IndustrialHeater-50W24V_SliceEngineering_JPEG-scaled.webp)](../industrial-heater-50w-24v/index.html "Industrial heater 50W 24v")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-magnum-hotend-bare-bones/index.html "Mosquito® Magnum Hotend – Bare Bones")
+* [![](../../wp-content/uploads/2024/03/HOT02MSQ41206_MOsquito-Magnum-hotend-barebones_3873-HDR_3750x2500-scaled.jpg)](../mosquito-magnum-hotend-bare-bones/index.html "Mosquito® Magnum Hotend – Bare Bones")
 
 * Activated alumina desiccant is 10x more powerful than comparable silica gel, and is non-toxic!
 * Creates enough of a relative humidity (Rh) gradient to absorb both surface moisture and water particles captured inside the filament;
@@ -73,9 +73,9 @@ Filament Drying Desiccant 2-pack quantity
 
 ### You may need
 
-* [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
   ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
@@ -368,9 +368,9 @@ Want to see testing to verify our Filament Drying Desiccant is as amazing as Sli
 
 ### You may need
 
-* [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../bondtech-cht-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® M6 Coated Brass Nozzle 5 pack")
   ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)

@@ -17,8 +17,8 @@ Spare Parts
 
 # SLS Filament Sensor Parts Set for Bondtech Prusa MK3S Upgrade Kits
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-x-carriage-for-mk3s-mosquito/index.html "LGX X-carriage for MK3S & Mosquito")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html "Prusa MK3S Mosquito Housing Kit")
+* [![](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px-scaled.jpg)](../lgx-x-carriage-for-mk3s-mosquito/index.html "LGX X-carriage for MK3S & Mosquito")
+* [![](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html "Prusa MK3S Mosquito Housing Kit")
 
 > ### Parts set to use with:
 >
@@ -41,7 +41,7 @@ SLS Filament Sensor Parts for Prusa MK3S quantity
 
 ### You may need
 
-* [![SLS X-Carriage kit for Prusa i3 MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) SLS X-Carriage kit for Prusa i3 MK3S](../sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage kit for Prusa i3 MK3S")
+* [![SLS X-Carriage kit for Prusa i3 MK3S](../../wp-content/uploads/2019/12/X_Carriage_Prusa_i3_MK3S_SLS_15058_0984-scaled.jpg) SLS X-Carriage kit for Prusa i3 MK3S](../sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage kit for Prusa i3 MK3S")
   $38.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -327,7 +327,7 @@ SLS Filament Sensor Parts for Prusa MK3S quantity
 
 ### You may need
 
-* [![SLS X-Carriage kit for Prusa i3 MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) SLS X-Carriage kit for Prusa i3 MK3S](../sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage kit for Prusa i3 MK3S")
+* [![SLS X-Carriage kit for Prusa i3 MK3S](../../wp-content/uploads/2019/12/X_Carriage_Prusa_i3_MK3S_SLS_15058_0984-scaled.jpg) SLS X-Carriage kit for Prusa i3 MK3S](../sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage kit for Prusa i3 MK3S")
   $38.00
 
 ---

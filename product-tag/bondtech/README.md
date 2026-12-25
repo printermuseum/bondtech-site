@@ -219,8 +219,8 @@ Product categories
     - [For UltiMaker 3 Extended](../../product-category/nozzles/3d-solex-nozzles/for-um3-extended/index.html)
     - [For V3 Matchless Block](../../product-category/nozzles/3d-solex-nozzles/for-v3-matchless-block/index.html)
 * [Printheads](../../product-category/printheads/index.html)
-  + [LGX ACE](../../product-category/printheads/lgx-ace-printheads/index.html)
   + [LGX Shortcut](../../product-category/printheads/lgx-shortcut-printheads/index.html)
+  + [LGX ACE](../../product-category/printheads/lgx-ace-printheads/index.html)
   + [Spare Parts](../../product-category/printheads/spare-parts-printheads/index.html)
 * [Accessories](../../product-category/accessories/index.html)
   + [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../product/bondtech-cht-coated-brass-nozzle/index.html)
 
 [**+**](../../product/bondtech-cht-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -544,7 +544,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $19.90
 
-[![Bondtech CHT ® MK8 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-mk8-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® MK8 Coated Brass Nozzle](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../product/bondtech-cht-mk8-coated-brass-nozzle/index.html)
 
 [**+**](../../product/bondtech-cht-mk8-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -554,7 +554,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $19.90
 
-[![Bondtech CHT ® VOL Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® VOL Coated Brass Nozzle](../../wp-content/uploads/2022/06/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
 
 [**+**](../../product/bondtech-cht-volcano-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -564,7 +564,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $24.90
 
-[![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
 
 [**+**](../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -574,7 +574,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $39.90
 
-[![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+[![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg)](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
 
 [**+**](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -584,7 +584,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $14.99
 
-[![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+[![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg)](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
 
 [**+**](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -594,7 +594,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $8.99
 
-[![Bondtech CHT BiMetal VOL Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal VOL Coated Nozzle](../../wp-content/uploads/2021/09/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
 
 [**+**](../../product/bondtech-cht-bimetal-vol-coated-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -604,7 +604,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $44.90
 
-[![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-ddx-v3-for-creality/index.html)
+[![SKU : EXT-KIT-77](../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg)](../../product/bondtech-ddx-v3-for-creality/index.html)
 
 [Quick View](#quick-view)
 
@@ -612,7 +612,7 @@ $44.90
 
 $99.00
 
-[![Bondtech Brass MK8 Nozzle 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html)
+[![Bondtech Brass MK8 Nozzle 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MK8-175-T_brass-mk8-nozzles-triad_3750x2500-scaled.jpg)](../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html)
 
 [**+**](../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -622,7 +622,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $8.99
 
-[![DDX Thermistor Adapter 3.0 mm](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500.jpg)](../../product/thermistor-adapter-3-0-mm/index.html)
+[![DDX Thermistor Adapter 3.0 mm](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500-scaled.jpg)](../../product/thermistor-adapter-3-0-mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -630,7 +630,7 @@ $8.99
 
 $3.99
 
-[![Bondtech CHT BiMetal MK8 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal MK8 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
 
 [**+**](../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -640,7 +640,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $39.90
 
-[![DDX Adapter For Mosquito](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3753-W-2250x1500-1.jpg)](../../product/ddx-adapter-for-mosquito/index.html)
+[![DDX Adapter For Mosquito](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3753-W-2250x1500-1-scaled.jpg)](../../product/ddx-adapter-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -648,7 +648,7 @@ $39.90
 
 $9.00
 
-[![SKU : EXT-KIT-85](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bmg-internals-set-for-hextrudort/index.html)
+[![SKU : EXT-KIT-85](../../wp-content/uploads/2021/09/BMG_Internals_Set_HextrudORT_EXT-KIT-85_9662-Rectangle-scaled.jpg)](../../product/bmg-internals-set-for-hextrudort/index.html)
 
 [Quick View](#quick-view)
 
@@ -656,7 +656,7 @@ $9.00
 
 $34.90
 
-[![Bondtech Coated Copper CHT Nozzle FIN](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-coated-copper-cht-nozzle-fin/index.html)
+[![Bondtech Coated Copper CHT Nozzle FIN](../../wp-content/uploads/2024/10/bondtech_NOZ01CHT41462_CHT-Nozzle-FIN-Coated-Copper-04mm_4215_3750x2500-scaled.jpg)](../../product/bondtech-coated-copper-cht-nozzle-fin/index.html)
 
 [**+**](../../product/bondtech-coated-copper-cht-nozzle-fin/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -666,7 +666,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $24.90
 
-[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1.jpg)](../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
+[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg)](../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
 
 [Quick View](#quick-view)
 
@@ -674,7 +674,7 @@ $24.90
 
 $137.00
 
-[![PTFE Fittings Set for Prusa Mini](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pipe-fittings-set-for-prusa-mini/index.html)
+[![PTFE Fittings Set for Prusa Mini](../../wp-content/uploads/2022/12/Prusa-Mini-Set-8764-2500px-scaled.jpg)](../../product/pipe-fittings-set-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -682,7 +682,7 @@ $137.00
 
 $14.90
 
-[![Bondtech Brass Nozzle M6×0.75×5×13 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
+[![Bondtech Brass Nozzle M6×0.75×5×13 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-PRO-175-T_brass-pro-nozzles-triad_3750x2500-scaled.jpg)](../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
 
 [**+**](../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -692,7 +692,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $8.99
 
-[![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1.jpg)](../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
+[![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -702,7 +702,7 @@ $79.00
 
 ON SALE
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -710,7 +710,7 @@ ON SALE
 
 ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
 
-[![Bondtech Coated Brass MK8 Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-coated-nozzle-m6x1x5x13-1-75-mk8/index.html)
+[![Bondtech Coated Brass MK8 Nozzle](../../wp-content/uploads/2020/04/bondtech_600-C-MK8-175-T_coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg)](../../product/bondtech-coated-nozzle-m6x1x5x13-1-75-mk8/index.html)
 
 [**+**](../../product/bondtech-coated-nozzle-m6x1x5x13-1-75-mk8/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -720,7 +720,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $14.99
 
-[![DDX™ Adapter For Copperhead™ Screw Mount](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3752-W-2250x1500-1.jpg)](../../product/ddx-adapter-for-copperhead-screw-mount/index.html)
+[![DDX™ Adapter For Copperhead™ Screw Mount](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3752-W-2250x1500-1-scaled.jpg)](../../product/ddx-adapter-for-copperhead-screw-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -728,7 +728,7 @@ $14.99
 
 $9.00
 
-[![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1.jpg)](../../product/ddx-adapter-for-micro-swiss-all-metal/index.html)
+[![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg)](../../product/ddx-adapter-for-micro-swiss-all-metal/index.html)
 
 [Quick View](#quick-view)
 
@@ -744,7 +744,7 @@ $9.00
 
 $12.89
 
-[![OEM Set for Sherpa Mini RIDGA V2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/oem-set-for-sherpa-mini-ridga/index.html)
+[![OEM Set for Sherpa Mini RIDGA V2](../../wp-content/uploads/2023/09/bondtech_EXT-KIT-100_oem-set-for-sherpa-mini-ridga_pp1_3750x2500-1-scaled.jpg)](../../product/oem-set-for-sherpa-mini-ridga/index.html)
 
 [Quick View](#quick-view)
 
@@ -752,7 +752,7 @@ $12.89
 
 $34.90
 
-[![Bondtech Coated Nozzle M6×0.75×5×13 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-coated-nozzle-m6x0-75x5x13-1-75-creality-cr10s-pro/index.html)
+[![Bondtech Coated Nozzle M6×0.75×5×13 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-PRO-175-T_coated-brass-pro-nozzles-triad_3750x2500-scaled.jpg)](../../product/bondtech-coated-nozzle-m6x0-75x5x13-1-75-creality-cr10s-pro/index.html)
 
 [**+**](../../product/bondtech-coated-nozzle-m6x0-75x5x13-1-75-creality-cr10s-pro/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -762,7 +762,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $14.99
 
-[![LGX Lite ALU Mount Plate for Mosquito](../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px.jpg)](../../product/lgx-lite-alu-mount-plate-for-mosquito/index.html)
+[![LGX Lite ALU Mount Plate for Mosquito](../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px-scaled.jpg)](../../product/lgx-lite-alu-mount-plate-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -770,7 +770,7 @@ $14.99
 
 $14.90
 
-[![Bondtech CHT® Spider Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-spider-coated-brass-nozzle/index.html)
+[![Bondtech CHT® Spider Coated Brass Nozzle](../../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg)](../../product/bondtech-cht-spider-coated-brass-nozzle/index.html)
 
 [**+**](../../product/bondtech-cht-spider-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -780,7 +780,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $22.90
 
-[![Nema14 20mm Round Stepper Motor 10T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html)
+[![Nema14 20mm Round Stepper Motor 10T Gear](../../wp-content/uploads/2024/06/bondtech_ACC04STM41213_Nema14-20mm-Round-Stepper-Motor-10T-Gear_9618_3750x2500-scaled.jpg)](../../product/nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html)
 
 [Quick View](#quick-view)
 
@@ -788,7 +788,7 @@ $22.90
 
 $24.00
 
-[![BMG Reverse Set for HextrudORT](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bmg-reverse-set-for-hextrudort/index.html)
+[![BMG Reverse Set for HextrudORT](../../wp-content/uploads/2023/02/Reverse_BMG_Set_for_HextrudORT_EXT-KIT-94_0407B-scaled.jpg)](../../product/bmg-reverse-set-for-hextrudort/index.html)
 
 [Quick View](#quick-view)
 
@@ -806,7 +806,7 @@ $11.99
 
 ON SALE
 
-[![LGX Lite Front Plate Voron](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-front-plate-voron/index.html)
+[![LGX Lite Front Plate Voron](../../wp-content/uploads/2022/03/LGX_Lite_Front_Plate_for_Voron_10087-1E_0977-scaled.jpg)](../../product/lgx-lite-front-plate-voron/index.html)
 
 [Quick View](#quick-view)
 
@@ -822,7 +822,7 @@ ON SALE
 
 $99.97
 
-[![LGX Lite Arrow for Creality](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-arrow-for-creality/index.html)
+[![LGX Lite Arrow for Creality](../../wp-content/uploads/2022/05/LGX_Lite_Arrow_For_Creality_EXT-KIT-90_9822-scaled.jpg)](../../product/lgx-lite-arrow-for-creality/index.html)
 
 [Quick View](#quick-view)
 
@@ -830,7 +830,7 @@ $99.97
 
 $59.90
 
-[![DDX PH3 Mosquito Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1.jpg)](../../product/ddx-ph3-mosquito-upgrade/index.html)
+[![DDX PH3 Mosquito Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph3-mosquito-upgrade/index.html)
 
 [Quick View](#quick-view)
 
@@ -838,7 +838,7 @@ $59.90
 
 $159.99
 
-[![Copperhead™ Heat Sink (screw mount) G2](../../wp-content/uploads/2021/10/Copperhead-HeatSinkScrewMount-3540-2500px.jpg)](../../product/copperhead-heat-sink-screw-mount-g2/index.html)
+[![Copperhead™ Heat Sink (screw mount) G2](../../wp-content/uploads/2021/10/Copperhead-HeatSinkScrewMount-3540-2500px-scaled.jpg)](../../product/copperhead-heat-sink-screw-mount-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -846,7 +846,7 @@ $159.99
 
 $44.99
 
-[![OEM All Metal RIDGA (V2) Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/oem-all-metal-ridga-v2-set/index.html)
+[![OEM All Metal RIDGA (V2) Set](../../wp-content/uploads/2025/01/bondtech_-DGK01BMG41668_OEM-All-Metal-RIDGA-V2-Set_3750x2500-scaled.jpg)](../../product/oem-all-metal-ridga-v2-set/index.html)
 
 [Quick View](#quick-view)
 

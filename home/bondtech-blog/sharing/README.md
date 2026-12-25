@@ -119,7 +119,7 @@ March 16, 2021
 
 Bondtech is making available a STL model and a STEP geometry of a 40x40x10 snap-in fan shroud to use with the LGX For Flexibles Set.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 
@@ -127,7 +127,7 @@ Join this journey by subscribing to our newsletter and get the latest insights r
 
 Leave this field empty if you're human:
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 

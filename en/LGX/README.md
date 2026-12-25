@@ -35,7 +35,7 @@
 > We truly believe the Dual Drive Technology featured in the **LGX™** is a huge leap forward in filament feeding technology.
 > Below follow the seven improvements we made and what added value for the users we created with them.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjY4MCIgdmlld0JveD0iMCAwIDEwMjAgNjgwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2021/01/LGX-details-4415-2250x1500-1.jpg)
 
 ### **Larger Drive Wheels**
 
@@ -44,7 +44,7 @@
 With the large drive wheels of the **LGX™**, more teeth engage the filament at the same time to increase the grip and eliminate the risk of grinding the filament.
 This feature, along the custom stepper motor, also prevents damages from force feeding filament to clogged or jammed hotends.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjY4MCIgdmlld0JveD0iMCAwIDEwMjAgNjgwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2021/01/LGX-details-4431-2250x1500-1.jpg)
 
 ### **Filament Pre-tension Lever**
 
@@ -55,7 +55,7 @@ The first position of the lever, all to the left, releases the engagement of the
 5 more positions, to the right, give repeatable setups to achieve repeatable results.
 The whole solution is compatible with abrasive, rigid, semi-flexible, flexible and soft filaments.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjY4MCIgdmlld0JveD0iMCAwIDEwMjAgNjgwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2021/01/LGX-extruder-4510B-2250x1500-1.jpg)
 
 ### **Multi-function Interface Socket**
 
@@ -68,7 +68,7 @@ The interface socket allows to connect, or swap interface plugs that serve diffe
 
 It is also an open door for Future Bondtech or third party plugs to expand the realm of solutions currently available.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjY4MCIgdmlld0JveD0iMCAwIDEwMjAgNjgwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2021/01/LGX-DirectDriveTopView-4652C-3750x2500-1.jpg)
 
 ### **Drive Wheels’ Maintenance Windows**
 
@@ -78,7 +78,7 @@ The extruder looks amazing with the partial reveal of its drive wheels but… mo
 The teeth can be brushed; air can be blow through; dirt can be vacuum cleaned from the inside.
 No need to disassemble the extruder to keep it clean.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjY4MCIgdmlld0JveD0iMCAwIDEwMjAgNjgwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2021/01/LGX-Extruder-WhiteBG-4402B-2250x1500-1.jpg)
 
 ### **Compact, light & symmetric design**
 
@@ -92,7 +92,7 @@ Symmetric for compatibility.
 No more doubts and questions about, what to choose? standard or mirrored?
 Simple. There is only one, and it will become a standard.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjY4MCIgdmlld0JveD0iMCAwIDEwMjAgNjgwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2021/01/LGX-details-4433B-2250x1500-1.jpg)
 
 ### **Multiple mounting points**
 
@@ -104,7 +104,7 @@ Bottom, front, back, left and right. There are so many ways to grab it, and to g
 
 It is very flexible and will be easy to attach to most frame styles or carriage plates.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjY4MCIgdmlld0JveD0iMCAwIDEwMjAgNjgwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2021/01/LGX-Packaging-4472-2250x1500-1.jpg)
 
 ### **A small step for a greener Future**
 
@@ -120,7 +120,7 @@ Install the included **Bowden Interface Plug** on the Multi-function Interface S
 
 ![](../../wp-content/uploads/2021/01/LGX-bowden-plug-4738-3750x2500-1.jpg)
 
-![](../../wp-content/uploads/2021/01/LGX-extruder-bowden-4408-3750x2500-1-scaled.jpg)
+![](../../wp-content/uploads/2021/01/LGX-extruder-bowden-4408-3750x2500-1.jpg)
 
 ### Currently available Upgrade Kits for Bowden Setups
 
@@ -136,7 +136,7 @@ Install the included **Direct Drive Interface Plug** on the Multi-function Inter
 
 This Interface Plug is compatible with the Slice Engineering mounting pattern of the Copperhead™ and Mosquito™ hotends.
 
-![](../../wp-content/uploads/2021/01/LGX-direct-drive-plug-4743B-2250x1500-1-scaled.jpg)
+![](../../wp-content/uploads/2021/01/LGX-direct-drive-plug-4743B-2250x1500-1.jpg)
 
 [![](../../wp-content/uploads/2021/01/LGX-Extruder-WhiteBG-4402B-2250x1500-1.jpg)](../../product/lgx-large-gears-extruder/index.html)
 
@@ -146,19 +146,19 @@ Find below the Upgrade Kits currently available to use the **LGX™** as a direc
 
 ### The **LGX™** can be used as a direct drive extruder with the following hotends:
 
-![](../../wp-content/uploads/2021/01/LGX-DirectDrive-CopperheadScrewMount-4578-1500x2250-1-scaled.jpg)
+![](../../wp-content/uploads/2021/01/LGX-DirectDrive-CopperheadScrewMount-4578-1500x2250-1.jpg)
 
 #### **LGX™** & Copperhead™
 
 For hobby users
 
-![](../../wp-content/uploads/2021/01/LGX-DirectDrive-Mosquito-4474-1500x2250-1-scaled.jpg)
+![](../../wp-content/uploads/2021/01/LGX-DirectDrive-Mosquito-4474-1500x2250-1.jpg)
 
 #### **LGX™** & Mosquito™
 
 For professional users
 
-![](../../wp-content/uploads/2021/01/LGX-DirectDrive-MosquitoMagnum-4489-1500x2250-1-scaled.jpg)
+![](../../wp-content/uploads/2021/01/LGX-DirectDrive-MosquitoMagnum-4489-1500x2250-1.jpg)
 
 #### **LGX™** & Mosquito™ Magnum
 
@@ -182,11 +182,11 @@ Install the **Air Cooled Cold Block Interface Plug** on the Multi-function Inter
 
 The set is completed with a Copperhead™ Hot Block, a Copperhead™ **LGX™** Heat Break and a Bondtech Coated Brass Nozzle.
 
-![](../../wp-content/uploads/2021/01/LGX-AirCooledColdBlock-4543-2250x1500-1-scaled.jpg)
+![](../../wp-content/uploads/2021/01/LGX-AirCooledColdBlock-4543-2250x1500-1.jpg)
 
 ![](../../wp-content/uploads/2021/01/LGX-AirCooledColdBlock-4540-2250x1500-1.jpg)
 
-[![](../../wp-content/uploads/2021/01/LGX-AirCooledColdBlock-4563-2250x1500-1-scaled.jpg)](../../product-category/printheads/index.html)
+[![](../../wp-content/uploads/2021/01/LGX-AirCooledColdBlock-4563-2250x1500-1.jpg)](../../product-category/printheads/index.html)
 
 The goal for creating this first special setup was to supply a compact and short filament path solution to better handle flexible filaments.
 
@@ -196,7 +196,7 @@ The **LGX™** For Flexibles handles any kind of material, but especially well t
 
 Find below the **LGX** based printheads currently available.
 
-[![LGX Shortcut Copperhead Printhead](../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
+[![LGX Shortcut Copperhead Printhead](../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1.jpg)](../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
 
 [LGX Shortcut Copperhead Printhead](../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
 
@@ -204,7 +204,7 @@ $178.00
 
 [Quick View](#quick-view)
 
-[![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg)](../../product/lgx-shortcut-mosquito-printhead/index.html)
+[![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px.jpg)](../../product/lgx-shortcut-mosquito-printhead/index.html)
 
 [LGX Shortcut Mosquito Printhead](../../product/lgx-shortcut-mosquito-printhead/index.html)
 
@@ -212,7 +212,7 @@ $248.00
 
 [Quick View](#quick-view)
 
-[![LGX ACE Copperhead Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg)](../../product/lgx-ace-copperhead-printhead/index.html)
+[![LGX ACE Copperhead Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px.jpg)](../../product/lgx-ace-copperhead-printhead/index.html)
 
 [LGX ACE Copperhead Printhead](../../product/lgx-ace-copperhead-printhead/index.html)
 
@@ -220,7 +220,7 @@ $178.00
 
 [Quick View](#quick-view)
 
-[![LGX ACE Mosquito Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-printhead/index.html)
+[![LGX ACE Mosquito Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px.jpg)](../../product/lgx-ace-mosquito-printhead/index.html)
 
 [LGX ACE Mosquito Printhead](../../product/lgx-ace-mosquito-printhead/index.html)
 
@@ -228,7 +228,7 @@ $248.00
 
 [Quick View](#quick-view)
 
-[![LGX ACE Magnum+ Printhead](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px-scaled.jpg)](../../product/lgx-ace-magnum-plus-printhead/index.html)
+[![LGX ACE Magnum+ Printhead](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px.jpg)](../../product/lgx-ace-magnum-plus-printhead/index.html)
 
 [LGX ACE Magnum+ Printhead](../../product/lgx-ace-magnum-plus-printhead/index.html)
 
@@ -278,4 +278,4 @@ Here is what they told us.
 >
 > “It’s the best extruder I have ever seen… It’s beautiful … I’m also quite stunned about how fast it can print flex.”
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjUxMCIgdmlld0JveD0iMCAwIDEwMjAgNTEwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2021/01/LGX-Overview.jpg)

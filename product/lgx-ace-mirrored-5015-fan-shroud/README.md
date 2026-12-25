@@ -23,8 +23,8 @@ Upgrade Kits
 
 # PA12 GF 5015 Radial Fan Shroud for Bondtech LGX ACE Toolheads
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../24v-4010-axial-fan-phr-2/index.html "24V 4010 Axial Fan PHR-2")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-mirrored-fan-shroud-mount/index.html "LGX ACE Mirrored Fan Shroud Mount")
+* [![](../../wp-content/uploads/2024/01/bondtech_ACC01FAN41187_24V-4010-Axial-Fan-PHR-2_DSC0597_3750x2500.jpg)](../24v-4010-axial-fan-phr-2/index.html "24V 4010 Axial Fan PHR-2")
+* [![](../../wp-content/uploads/2024/01/Bondtech_SPR01MT41185_LGX-ACE-Mirrored-Fan-Shroud-Mount_3461-HDR_3750x2500-scaled.jpg)](../lgx-ace-mirrored-fan-shroud-mount/index.html "LGX ACE Mirrored Fan Shroud Mount")
 
 * Made of PA12 (nylon);
 * Easy to install;
@@ -44,9 +44,9 @@ LGX ACE Mirrored 5015 Fan Shroud quantity
 
 ### You may need
 
-* [![24V 5015 Radial Fan PHR-2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) 24V 5015 Radial Fan PHR-2](../24v-5015-radial-fan-phr-2/index.html "24V 5015 Radial Fan PHR-2")
+* [![24V 5015 Radial Fan PHR-2](../../wp-content/uploads/2024/01/Bondtech_ACC01FAN41188_24V-5015-Radial-Fan-PHR-2_3482-HDR_3750x2500-scaled.jpg) 24V 5015 Radial Fan PHR-2](../24v-5015-radial-fan-phr-2/index.html "24V 5015 Radial Fan PHR-2")
   $22.90
-* [![LGX ACE Mirrored Fan Shroud Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mirrored Fan Shroud Mount](../lgx-ace-mirrored-fan-shroud-mount/index.html "LGX ACE Mirrored Fan Shroud Mount")
+* [![LGX ACE Mirrored Fan Shroud Mount](../../wp-content/uploads/2024/01/Bondtech_SPR01MT41185_LGX-ACE-Mirrored-Fan-Shroud-Mount_3461-HDR_3750x2500-scaled.jpg) LGX ACE Mirrored Fan Shroud Mount](../lgx-ace-mirrored-fan-shroud-mount/index.html "LGX ACE Mirrored Fan Shroud Mount")
   $29.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -326,9 +326,9 @@ Can be used on the LGX ACE for Elegoo setup but also on any other where a 5015 r
 
 ### You may need
 
-* [![24V 5015 Radial Fan PHR-2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) 24V 5015 Radial Fan PHR-2](../24v-5015-radial-fan-phr-2/index.html "24V 5015 Radial Fan PHR-2")
+* [![24V 5015 Radial Fan PHR-2](../../wp-content/uploads/2024/01/Bondtech_ACC01FAN41188_24V-5015-Radial-Fan-PHR-2_3482-HDR_3750x2500-scaled.jpg) 24V 5015 Radial Fan PHR-2](../24v-5015-radial-fan-phr-2/index.html "24V 5015 Radial Fan PHR-2")
   $22.90
-* [![LGX ACE Mirrored Fan Shroud Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mirrored Fan Shroud Mount](../lgx-ace-mirrored-fan-shroud-mount/index.html "LGX ACE Mirrored Fan Shroud Mount")
+* [![LGX ACE Mirrored Fan Shroud Mount](../../wp-content/uploads/2024/01/Bondtech_SPR01MT41185_LGX-ACE-Mirrored-Fan-Shroud-Mount_3461-HDR_3750x2500-scaled.jpg) LGX ACE Mirrored Fan Shroud Mount](../lgx-ace-mirrored-fan-shroud-mount/index.html "LGX ACE Mirrored Fan Shroud Mount")
   $29.00
 
 ---

@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../product/bondtech-cht-coated-brass-nozzle/index.html)
 
 [**+**](../../product/bondtech-cht-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -544,7 +544,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $19.90
 
-[![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+[![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg)](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
 
 [**+**](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -554,7 +554,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $14.99
 
-[![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+[![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg)](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
 
 [**+**](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -564,7 +564,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $8.99
 
-[![DDX Thermistor Adapter 3.0 mm](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500.jpg)](../../product/thermistor-adapter-3-0-mm/index.html)
+[![DDX Thermistor Adapter 3.0 mm](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500-scaled.jpg)](../../product/thermistor-adapter-3-0-mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -572,7 +572,7 @@ $8.99
 
 $3.99
 
-[![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-E-Heat-Break-4072-W-2250x1500-1.jpg)](../../product/copperhead-c-e-heat-break/index.html)
+[![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-E-Heat-Break-4072-W-2250x1500-1-scaled.jpg)](../../product/copperhead-c-e-heat-break/index.html)
 
 [**+**](../../product/copperhead-c-e-heat-break/index.html)
 
@@ -584,7 +584,7 @@ Out of stock
 
 $31.99
 
-[![Copperhead Hot Block](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/copperhead-hot-block/index.html)
+[![Copperhead Hot Block](../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg)](../../product/copperhead-hot-block/index.html)
 
 [Quick View](#quick-view)
 
@@ -592,7 +592,7 @@ $31.99
 
 $24.99
 
-[![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1.jpg)](../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
+[![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -600,7 +600,7 @@ $24.99
 
 $79.00
 
-[![Copperhead Standard Heat Break G2](../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px.jpg)](../../product/copperhead-standard-heat-break-g2/index.html)
+[![Copperhead Standard Heat Break G2](../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px-scaled.jpg)](../../product/copperhead-standard-heat-break-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -610,7 +610,7 @@ $29.99
 
 ON SALE
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -630,7 +630,7 @@ Out of stock
 
 $29.99
 
-[![DDX™ Adapter For Copperhead™ Screw Mount](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3752-W-2250x1500-1.jpg)](../../product/ddx-adapter-for-copperhead-screw-mount/index.html)
+[![DDX™ Adapter For Copperhead™ Screw Mount](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3752-W-2250x1500-1-scaled.jpg)](../../product/ddx-adapter-for-copperhead-screw-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -638,7 +638,7 @@ $29.99
 
 $9.00
 
-[![Copperhead LGX Heat Break](../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1.jpg)](../../product/copperhead-lgx-heat-break/index.html)
+[![Copperhead LGX Heat Break](../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1-scaled.jpg)](../../product/copperhead-lgx-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -646,7 +646,7 @@ $9.00
 
 $29.99
 
-[![Bondtech Hotend Fix for Raise3D Pro2](../../wp-content/uploads/2022/06/Raise3D-Pro2-hotend-fix-7379-2500px.jpg)](../../product/raise3d-pro2-hotend-fix-set/index.html)
+[![Bondtech Hotend Fix for Raise3D Pro2](../../wp-content/uploads/2022/06/Raise3D-Pro2-hotend-fix-7379-2500px-scaled.jpg)](../../product/raise3d-pro2-hotend-fix-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -662,7 +662,7 @@ $139.90
 
 $11.99
 
-[![LGX Shortcut Copperhead Printhead](../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1.jpg)](../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
+[![LGX Shortcut Copperhead Printhead](../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -678,7 +678,7 @@ $178.00
 
 $99.97
 
-[![DDX PH3 Mosquito Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1.jpg)](../../product/ddx-ph3-mosquito-upgrade/index.html)
+[![DDX PH3 Mosquito Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph3-mosquito-upgrade/index.html)
 
 [Quick View](#quick-view)
 
@@ -686,7 +686,7 @@ $99.97
 
 $159.99
 
-[![Copperhead™ Heat Sink (screw mount) G2](../../wp-content/uploads/2021/10/Copperhead-HeatSinkScrewMount-3540-2500px.jpg)](../../product/copperhead-heat-sink-screw-mount-g2/index.html)
+[![Copperhead™ Heat Sink (screw mount) G2](../../wp-content/uploads/2021/10/Copperhead-HeatSinkScrewMount-3540-2500px-scaled.jpg)](../../product/copperhead-heat-sink-screw-mount-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -694,7 +694,7 @@ $159.99
 
 $44.99
 
-[![DDX PH3 Mosquito Magnum Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-MosquitoMagnum-3763-W-2250x1500-1.jpg)](../../product/ddx-ph3-mosquito-magnum-upgrade/index.html)
+[![DDX PH3 Mosquito Magnum Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-MosquitoMagnum-3763-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph3-mosquito-magnum-upgrade/index.html)
 
 [Quick View](#quick-view)
 
@@ -702,7 +702,7 @@ $44.99
 
 $179.99
 
-[![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-Heat-Break-4073-W-2250x1500-1.jpg)](../../product/copperhead-c-pro-max-heat-break/index.html)
+[![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-Heat-Break-4073-W-2250x1500-1-scaled.jpg)](../../product/copperhead-c-pro-max-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -710,7 +710,7 @@ $179.99
 
 $31.99
 
-[![Prusa Mini Copperhead Hotend Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
+[![Prusa Mini Copperhead Hotend Upgrade Kit](../../wp-content/uploads/2024/06/bondtech_14310_Prusa-Mini-Copperhead-Hotend-Upgrade-Kit_004_3750x2500-scaled.jpg)](../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -746,7 +746,7 @@ Out of stock
 
 $27.99
 
-[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px.jpg)](../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -754,7 +754,7 @@ $27.99
 
 From: $229.00
 
-[![LGX ACE Mosquito Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px.jpg)](../../product/lgx-ace-mosquito-printhead/index.html)
+[![LGX ACE Mosquito Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -762,7 +762,7 @@ From: $229.00
 
 $248.00
 
-[![LGX ACE Magnum+ Hotend](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px.jpg)](../../product/lgx-ace-magnum-plus-hotend/index.html)
+[![LGX ACE Magnum+ Hotend](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px-scaled.jpg)](../../product/lgx-ace-magnum-plus-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -770,7 +770,7 @@ $248.00
 
 $289.00
 
-[![DDX PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1.jpg)](../../product/ddx-ph3-copperhead-upgrade/index.html)
+[![DDX PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph3-copperhead-upgrade/index.html)
 
 [Quick View](#quick-view)
 
@@ -778,7 +778,7 @@ $289.00
 
 $109.99
 
-[![LGX Filament Sensor Housing V2 For MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-filament-sensor-housing-v2-for-mk3s/index.html)
+[![LGX Filament Sensor Housing V2 For MK3S](../../wp-content/uploads/2022/12/Filament-Sensor-Box-for-Prusa-8889-2500px-scaled.jpg)](../../product/lgx-filament-sensor-housing-v2-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -786,7 +786,7 @@ $109.99
 
 $12.90
 
-[![LGX ACE Mosquito Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px.jpg)](../../product/lgx-ace-mosquito-hotend/index.html)
+[![LGX ACE Mosquito Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -804,7 +804,7 @@ ON SALE
 
 ~~$29.99~~ Original price was: $29.99.$20.99Current price is: $20.99.
 
-[![LGX ACE Magnum+ Printhead](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px.jpg)](../../product/lgx-ace-magnum-plus-printhead/index.html)
+[![LGX ACE Magnum+ Printhead](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px-scaled.jpg)](../../product/lgx-ace-magnum-plus-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -812,7 +812,7 @@ ON SALE
 
 $388.00
 
-[![All items in the box](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
+[![All items in the box](../../wp-content/uploads/2023/01/LGX_Sidewinder_Accessories_15157_8992-Rectangle-scaled.jpg)](../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
 
 [Quick View](#quick-view)
 
@@ -820,7 +820,7 @@ $388.00
 
 $54.90
 
-[![Copperhead for CR-10(S) Pro/Max DDX PH2](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-3723-W-2250x1500-1.jpg)](../../product/copperhead-for-cr-10s-pro-max-on-ddx-ph2/index.html)
+[![Copperhead for CR-10(S) Pro/Max DDX PH2](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-3723-W-2250x1500-1-scaled.jpg)](../../product/copperhead-for-cr-10s-pro-max-on-ddx-ph2/index.html)
 
 [Quick View](#quick-view)
 

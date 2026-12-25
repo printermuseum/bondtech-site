@@ -29,8 +29,8 @@ Extruders
 
 # Bondtech Mini Geared X2 Mosquito Interface - Dual Extrusion 3D Printers
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-ht-for-funmat-ht/index.html "BMG-HT for Funmat HT IDGA")
+* [![](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![](../../wp-content/uploads/2019/06/BMG-HT-4516-2250x1500-1-scaled.jpg)](../bmg-ht-for-funmat-ht/index.html "BMG-HT for Funmat HT IDGA")
 
 > ### New Version **WITH IDGA** Shipping Now!
 >
@@ -61,17 +61,17 @@ BMG-X2-M Dual Extruder For Mosquito IDGA quantity
 
 ### You may need
 
-* [![Thermistor cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito® HT Thermistor 450°C](../mosquito-thermistor/index.html "Mosquito® HT Thermistor 450°C")
+* [![Thermistor cartridge](../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6269-2500px-scaled.jpg) Mosquito® HT Thermistor 450°C](../mosquito-thermistor/index.html "Mosquito® HT Thermistor 450°C")
   $69.99
 
   [Read more](../mosquito-thermistor/index.html)
-* [![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
+* [![BMG ALU-Mount](../../wp-content/uploads/2018/08/BMG_ALU_Mount_10115_0689-scaled.jpg) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
   $15.70
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
@@ -454,49 +454,49 @@ The value for the e-steps we present in the description tab is the most common s
 
 ## Mounting Guide
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/10/BMGx2-Mosquito-Fit-0085-1200x800-380x253.jpg?lossy=0&strip=1&webp=1)
+![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2019/10/BMGx2-Mosquito-Fit-0085-1200x800.jpg?lossy=0&strip=1&webp=1)
 
 #### BMG-X2-M
 
 The BMG-X2-M is a dual BMG extruder compatible with Slice Engineering Mosquito hotends.
 
-![](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7313-2500px.jpg)
+![](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7313-2500px-scaled.jpg)
 
 #### 2 Mount Placeholders
 
 The BMG-X2-M is supplied with 2 placeholders that must be removed and replaced with mount plates.
 
-![Front holding screws of the BMG-X2-M extruder](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7316-2500px.jpg)
+![Front holding screws of the BMG-X2-M extruder](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7316-2500px-scaled.jpg)
 
 #### 4 Front Holding Screws
 
 Unscrew these 4 screws at the front to release the stepper motors and remove the placeholders. Use a 2.5mm Hex Key.
 
-![Rear holding screws on theBMG-X2-M extruder](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7315-2500px.jpg)
+![Rear holding screws on theBMG-X2-M extruder](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7315-2500px-scaled.jpg)
 
 #### 2 Rear Holding Screws
 
 Unscrew these 2 screws at the rear to release the stepper motors and remove the placeholders. Use a 2.5mm Hex Key.
 
-![Accessing the BMG-X2-M extruder's holding screws.](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7318-2500px.jpg)
+![Accessing the BMG-X2-M extruder's holding screws.](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7318-2500px-scaled.jpg)
 
 #### Ball Point Hex Keys
 
 Access to all extruder and hotend holding screws on the assembly of the BMG-X2-M require Ball Point Hex Keys to engage the screws at an angle.
 
-![BMG-X2-M extruder and its mount placeholders](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7319-2500px.jpg)
+![BMG-X2-M extruder and its mount placeholders](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7319-2500px-scaled.jpg)
 
 #### Placeholders Removed
 
 By relaxing the holding screws, placeholders can be removed.
 
-![BMG-X2-M extruder and BMG ALU mount plates.](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7320-2500px.jpg)
+![BMG-X2-M extruder and BMG ALU mount plates.](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7320-2500px-scaled.jpg)
 
 #### BMG ALU Mount Plates
 
 Custom or pre-made mount plates can be used. The BMG ALU Mount Plate is the one we recommend to use.
 
-![BMG-X2-M extruder and BMG ALU mount plates.](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7321-2500px.jpg)
+![BMG-X2-M extruder and BMG ALU mount plates.](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7321-2500px-scaled.jpg)
 
 #### Release Stepper Motors
 
@@ -504,19 +504,19 @@ Before installing the BMG ALU Mount Plates, release the stepper motors from the 
 
 Keep the BMG-X2-M together while releasing the stepper motors.
 
-![](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7323-2500px.jpg)
+![](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7323-2500px-scaled.jpg)
 
 #### Installing The Mount Plates
 
 Align the square face of the mount plate with the stepper motor, align the motor gear with the extruder gears and tighten them together with the holding screws.
 
-![](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7327-2500px.jpg)
+![](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7327-2500px-scaled.jpg)
 
 #### Mount Plates In Place
 
 After installing the mount plates they should look like this, with the holding flanges turned towards the middle.
 
-![BMG-X2-M extruder with BMG Alu Mount Plates](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7329-2500px-1.jpg)
+![BMG-X2-M extruder with BMG Alu Mount Plates](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7329-2500px-1-scaled.jpg)
 
 #### Top Carriage Mounting Holes
 
@@ -524,7 +524,7 @@ These 4 top holes will be used to mount the set onto a carriage plate.
 15mm CC between inner holes. / 18mm CC between outter holes.
 50mm CC from top to bottom.
 
-![BMG-X2-M extruder with BMG Alu Mount Plates](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7328-2500px-1.jpg)
+![BMG-X2-M extruder with BMG Alu Mount Plates](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7328-2500px-1-scaled.jpg)
 
 #### Bottom Carriage Mounting Holes
 
@@ -532,7 +532,7 @@ These 4 bottom holes will be used to mount the set onto a carriage plate.
 15mm CC between inner holes. / 18mm CC between outter holes.
 50mm CC from top to bottom.
 
-![BMG-X2-M extruder and Mosquito hotend](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7330-2500px.jpg)
+![BMG-X2-M extruder and Mosquito hotend](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7330-2500px-scaled.jpg)
 
 #### Installing the Mosquito hotends
 
@@ -540,37 +540,37 @@ The BMG-X2-M was designed to hold 2 Mosquito or Mosquito Magnum hotends.
 
 More recent models, like the Mosquito Magnum+ Air, can also be installed in similar way.
 
-![BMG-X2-M extruder and Mosquito hotend holding hole patterns](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7331-2500px.jpg)
+![BMG-X2-M extruder and Mosquito hotend holding hole patterns](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7331-2500px-scaled.jpg)
 
 #### Mosquito Holding Pattern
 
 The Mounting hole pattern of the Mosquito is replicated at the bottom of the BMG-X2-M
 
-![](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7342-2500px.jpg)
+![](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7342-2500px-scaled.jpg)
 
 #### Short PTFE Tube Insert
 
 Press a piece of 2/4mm PTFE tube into the top filament hole of the Mosquito hotend.
 
-![Trimming the PTFE tube for the Mosquito on the BMG-X2-M extruder](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7344-2500px.jpg)
+![Trimming the PTFE tube for the Mosquito on the BMG-X2-M extruder](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7344-2500px-scaled.jpg)
 
 #### Trimming The 2mm PTFE Tube
 
 Trimm the PTFE tube so it gets flush with the Mosquito's top face. About 2mm of PTFE tube are required.
 
-![BMG-X2-M extruder, Mosquito hotend, and mounting screws](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7345-2500px.jpg)
+![BMG-X2-M extruder, Mosquito hotend, and mounting screws](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7345-2500px-scaled.jpg)
 
 #### 2x M2.5x6mm Screws
 
 To attach the Mosquito hotend to the BMG-X2-M use 2 M2.5x6mm screws from the Mounting Kit
 
-![Holding screws on the BMG-X2-M extruder with Mosquito hotend](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7334-2500px.jpg)
+![Holding screws on the BMG-X2-M extruder with Mosquito hotend](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7334-2500px-scaled.jpg)
 
 #### Holding From The Bottom
 
 The M2.5x6mm screws grab the Mosquito hotend from the bottom and inside the Mosquito cage.
 
-![](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7339-2500px.jpg)
+![](../../wp-content/uploads/2022/06/BMG-X2-M-SetupoGuide-7339-2500px-scaled.jpg)
 
 #### Back To Back
 
@@ -586,20 +586,20 @@ A full assembly will include a couple of Mosquito fans, thermistors and heaters
 
 ### You may need
 
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
+* [![BMG ALU-Mount](../../wp-content/uploads/2018/08/BMG_ALU_Mount_10115_0689-scaled.jpg) BMG ALU-Mount](../bmg-alu-mount/index.html "BMG ALU-Mount")
   $15.70
-* [![Thermistor cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito® HT Thermistor 450°C](../mosquito-thermistor/index.html "Mosquito® HT Thermistor 450°C")
+* [![Thermistor cartridge](../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6269-2500px-scaled.jpg) Mosquito® HT Thermistor 450°C](../mosquito-thermistor/index.html "Mosquito® HT Thermistor 450°C")
   $69.99
 
   [Read more](../mosquito-thermistor/index.html)
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
 
 ---

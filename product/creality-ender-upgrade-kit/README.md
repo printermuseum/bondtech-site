@@ -27,8 +27,8 @@ Hotends
 
 # New Creality Ender Upgrade Kit from Slice Engineering
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-magnum-2-85-hotend/index.html "LGX ACE Magnum+ 2.85 Hotend")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-magnum-plus-hotend/index.html "LGX ACE Magnum+ Hotend")
+* [![](../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-MMP-2.85_LGX-ACE-Magnum-Plus-285-Hotend_3846-HDR_3750x2500-scaled.jpg)](../lgx-ace-magnum-2-85-hotend/index.html "LGX ACE Magnum+ 2.85 Hotend")
+* [![](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px-scaled.jpg)](../lgx-ace-magnum-plus-hotend/index.html "LGX ACE Magnum+ Hotend")
 
 The Creality Ender Upgrade Kit is the perfect solution for common problems faced by Ender users and is the next step in your 3D printing journey. Simply install this hotend upgrade kit and get back to printing your dreams into reality.
 
@@ -40,7 +40,7 @@ Compatible with the following 3D printers:
 
 From: $106.95
 
-[![Slice Engineeering Heater 12v 50w](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../wp-content/uploads/2019/01/Slice-Engineering-heater-50w-12v-8899-2500px.jpg)
+[![Slice Engineeering Heater 12v 50w](../../wp-content/uploads/2019/01/Slice-Engineering-heater-50w-12v-8899-2500px.jpg)](../../wp-content/uploads/2019/01/Slice-Engineering-heater-50w-12v-8899-2500px.jpg)
 
 #### Mosquito® 12V 50W heater
 
@@ -57,7 +57,7 @@ From: $106.95
 padding-top: 30px;
 }
 
-[![Slice Engineeering Heater 24v 50w](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../wp-content/uploads/2019/01/Slice-Engineering-heater-50w-24v-8895-2500px.jpg)
+[![Slice Engineeering Heater 24v 50w](../../wp-content/uploads/2019/01/Slice-Engineering-heater-50w-24v-8895-2500px.jpg)](../../wp-content/uploads/2019/01/Slice-Engineering-heater-50w-24v-8895-2500px.jpg)
 
 #### Mosquito® 24V 50W heater
 
@@ -73,7 +73,7 @@ Ships with 2.0m long leads.
 padding-top: 30px;
 }
 
-[![Slice Engineeering 300C Thermistor](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px.jpg)](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg)
+[![Slice Engineeering 300C Thermistor](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg)](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg)
 
 #### Slice 300°C Thermistor
 
@@ -88,12 +88,12 @@ padding-top: 30px;
 
 ### You may need
 
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT BiMetal MK8 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
+* [![Bondtech CHT BiMetal MK8 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
@@ -423,12 +423,12 @@ Downloads:
 
 ### You may need
 
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT BiMetal MK8 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
+* [![Bondtech CHT BiMetal MK8 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT BiMetal MK8 Coated Nozzle](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html "Bondtech CHT BiMetal MK8 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-mk8-coated-nozzle/index.html)

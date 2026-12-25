@@ -23,8 +23,8 @@ Accessories
 
 # Bondtech JST-XH4 to JST-XH6 Sleeved Stepper Motor Cable
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../motor-cable-jst-xhp-6-b6b-xh-a-sleeved/index.html "Motor Cable JST XHP-6 – B6B-XH-A Sleeved")
-* [![Bondtech solder sleeves Product photography](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../solder-sleeves-5-pack/index.html "Solder Sleeves 5-Pack")
+* [![](../../wp-content/uploads/2024/10/bondtech_14082_Motor-Cable-JST-XHP-6-B6B-XH-A-Sleeved_9665_3750x2500-scaled.jpg)](../motor-cable-jst-xhp-6-b6b-xh-a-sleeved/index.html "Motor Cable JST XHP-6 – B6B-XH-A Sleeved")
+* [![Bondtech solder sleeves Product photography](../../wp-content/uploads/2024/09/bondtech_XXXX_solder_sleeves_9645_3750x2500-scaled.jpg)](../solder-sleeves-5-pack/index.html "Solder Sleeves 5-Pack")
 
 700 mm, JST XHP-6 6-pin connector to PC2510 4-pin connector.
 

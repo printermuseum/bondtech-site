@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX Lite PA12 Mount for MGN12 Carriages](../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px.jpg)](../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN12 Carriages](../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px-scaled.jpg)](../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -544,7 +544,7 @@ $9.90
 
 ON SALE
 
-[![LGX Lite PA12 Mount for MGN9 Carriages](../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px.jpg)](../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN9 Carriages](../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px-scaled.jpg)](../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -552,7 +552,7 @@ ON SALE
 
 ~~$9.90~~ Original price was: $9.90.$6.93Current price is: $6.93.
 
-[![LGX Lite PA12 Mount for MGN7 Carriages](../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px.jpg)](../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN7 Carriages](../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px-scaled.jpg)](../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
 
 [Quick View](#quick-view)
 

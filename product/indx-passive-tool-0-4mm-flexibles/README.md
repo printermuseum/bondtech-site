@@ -17,8 +17,8 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # INDX Passive Tool 0.4mm Standard Flow – Made for Flexibles.
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-nozzle-silicone-sock-5-pack/index.html "INDX Nozzle Silicone Sock – 5 Pack")
-* [![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-indx-fine-nozzle/index.html "INDX Passive Tool – 0.25mm Precision")
+* [![](../../wp-content/uploads/2026/09/SPR01PRT41847_INDX-Nozzle-Silicone-Sock-5-pack_DSC0863_3750x2500.jpg)](../indx-nozzle-silicone-sock-5-pack/index.html "INDX Nozzle Silicone Sock – 5 Pack")
+* [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)](../bondtech-indx-fine-nozzle/index.html "INDX Passive Tool – 0.25mm Precision")
 
 #### The perfect partner for flexibles
 
@@ -38,25 +38,25 @@ INDX Passive Tool – 0.4mm Standard Flow quantity
 
 ### You may need
 
-* [![INDX MGN-12 X-Carriage](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
+* [![INDX MGN-12 X-Carriage](../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
   $9.90
-* [![INDX Tool Dock 1515](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
+* [![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
   $14.90
 * [![INDX Tool Dock Hardware Accessories](../../wp-content/uploads/2025/12/bondtech_ACC01STS41817_INDX-Tool-Holder-Hardware-Accessories_0002_3750x3750.jpg) INDX Tool Dock Hardware Accessories](../indx-tool-dock-hardware-accessories/index.html "INDX Tool Dock Hardware Accessories")
   $4.90
-* [![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
+* [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
   $45.00
 
   [Select options](../bondtech-indx-cht-tool/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![INDX Link Cable XT30](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
+* [![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
   From: $20.90
 
   [Select options](../indx-cable-harness-short/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech INDX Toolhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech INDX Toolhead](../bondtech-indx-toolhead/index.html "Bondtech INDX Toolhead")
+* [![Bondtech INDX Toolhead](../../wp-content/uploads/2025/12/Bondtech_THD01IDX41838_INDX_Toolhead_DSC0875_3750x2500.jpg) Bondtech INDX Toolhead](../bondtech-indx-toolhead/index.html "Bondtech INDX Toolhead")
   $390.00
-* [![Eddy Current Scanner Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Eddy Current Scanner Mount](../eddy-scanner-mount/index.html "Eddy Current Scanner Mount")
+* [![Eddy Current Scanner Mount](../../wp-content/uploads/2025/12/bondtech_ACC01MT41784_Scanner-Mount_DSC0540_3750x2500.jpg) Eddy Current Scanner Mount](../eddy-scanner-mount/index.html "Eddy Current Scanner Mount")
   $7.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -353,25 +353,25 @@ Designed for the INDX ecosystem, the tool features high-precision kinematic coup
 
 ### You may need
 
-* [![INDX Tool Dock 1515](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
+* [![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
   $14.90
-* [![Eddy Current Scanner Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Eddy Current Scanner Mount](../eddy-scanner-mount/index.html "Eddy Current Scanner Mount")
+* [![Eddy Current Scanner Mount](../../wp-content/uploads/2025/12/bondtech_ACC01MT41784_Scanner-Mount_DSC0540_3750x2500.jpg) Eddy Current Scanner Mount](../eddy-scanner-mount/index.html "Eddy Current Scanner Mount")
   $7.90
-* [![INDX Link Cable XT30](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
+* [![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
   From: $20.90
 
   [Select options](../indx-cable-harness-short/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech INDX Toolhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech INDX Toolhead](../bondtech-indx-toolhead/index.html "Bondtech INDX Toolhead")
+* [![Bondtech INDX Toolhead](../../wp-content/uploads/2025/12/Bondtech_THD01IDX41838_INDX_Toolhead_DSC0875_3750x2500.jpg) Bondtech INDX Toolhead](../bondtech-indx-toolhead/index.html "Bondtech INDX Toolhead")
   $390.00
-* [![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
+* [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
   $45.00
 
   [Select options](../bondtech-indx-cht-tool/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![INDX Tool Dock Hardware Accessories](../../wp-content/uploads/2025/12/bondtech_ACC01STS41817_INDX-Tool-Holder-Hardware-Accessories_0002_3750x3750.jpg) INDX Tool Dock Hardware Accessories](../indx-tool-dock-hardware-accessories/index.html "INDX Tool Dock Hardware Accessories")
   $4.90
-* [![INDX MGN-12 X-Carriage](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
+* [![INDX MGN-12 X-Carriage](../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
   $9.90
 
 ---

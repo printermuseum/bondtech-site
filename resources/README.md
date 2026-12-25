@@ -3,7 +3,7 @@
 
 # Resources - Bondtech
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9IjEzMjAiIHZpZXdCb3g9IjAgMCAxOTgwIDEzMjAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![](../wp-content/uploads/2025/07/imgi_24_DSCF0869-scaled-1.jpg)
 
 # **Bondtech Customer Support Resources**
 
@@ -21,7 +21,7 @@ STL 3D Models
 
 [Open Resource](../customer-support/resources/stl-models/index.html)
 
-[![](../wp-content/uploads/2023/03/10083-5-LGX-Shortcut-Copperhead-Fan-Shroud-for-Prusa-scaled.jpg)](../customer-support/resources/step-models/index.html)
+[![](../wp-content/uploads/2023/03/10083-5-LGX-Shortcut-Copperhead-Fan-Shroud-for-Prusa.jpg)](../customer-support/resources/step-models/index.html)
 
 STEP Geometries
 

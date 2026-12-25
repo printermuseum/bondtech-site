@@ -27,8 +27,8 @@ INDX
 
 # Build the Future with the INDX Development Kit.
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-eddy-scanner/index.html "INDX Eddy Current Scanner")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-beanie-official-bondtech-merchandise/index.html "INDX Beanie")
+* [![](../../wp-content/uploads/2026/07/bondtech_ACC01SEN41842_INDX-Current-Scanner_20260702_164409_3750x2500.jpg)](../indx-eddy-scanner/index.html "INDX Eddy Current Scanner")
+* [![](../../wp-content/uploads/2026/06/bondtech_MRC01WRB41831_INDX-beanie_DSC0594_3750x2500.jpg)](../indx-beanie-official-bondtech-merchandise/index.html "INDX Beanie")
 
 **Build the future of toolchanging.**
 The INDX Development Kit is the exclusive platform for architects of the 3D printing community. Designed for custom integrations (Voron, Sovol, and many more), this kit provides the cutting-edge hardware needed to pioneer the shift to induction-heated toolchanging.
@@ -47,7 +47,7 @@ From $410.90
 
 Bondtech INDX Toolhead
 
-![Bondtech INDX Toolhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![Bondtech INDX Toolhead](../../wp-content/uploads/2025/12/Bondtech_THD01IDX41838_INDX_Toolhead_DSC0875_3750x2500.jpg)
 
 1 × Bondtech INDX Toolhead
 
@@ -59,7 +59,7 @@ INDX CHT Tool
 
 CHT Tool to be used with INDX Smart Toolhead
 
-![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)
 
 Bondtech INDX Passive Tool (Steel CHT) - Nozzle size: 0.40
 
@@ -69,7 +69,7 @@ In stock (can be backordered)
 
 Bondtech INDX Passive Tool (Steel CHT) quantity
 
-![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)
 
 Bondtech INDX Passive Tool (Steel CHT) - Nozzle size: 0.50
 
@@ -79,7 +79,7 @@ In stock (can be backordered)
 
 Bondtech INDX Passive Tool (Steel CHT) quantity
 
-![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)
 
 Bondtech INDX Passive Tool (Steel CHT) - Nozzle size: 0.60
 
@@ -89,7 +89,7 @@ Only 9 left in stock (can be backordered)
 
 Bondtech INDX Passive Tool (Steel CHT) quantity
 
-![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)
 
 Bondtech INDX Passive Tool (Steel CHT) - Nozzle size: 0.80
 
@@ -99,7 +99,7 @@ In stock (can be backordered)
 
 Bondtech INDX Passive Tool (Steel CHT) quantity
 
-![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)
 
 Bondtech INDX Passive Tool (Steel CHT) - Nozzle size: 1.00
 
@@ -113,7 +113,7 @@ INDX Tool
 
 Standard Tool to be used with INDX Smart Toolhead
 
-![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)
 
 INDX Passive Tool – 0.4mm Standard Flow
 
@@ -123,7 +123,7 @@ Available on backorder
 
 INDX Passive Tool – 0.4mm Standard Flow quantity
 
-![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)
 
 INDX Passive Tool – 0.25mm Precision
 
@@ -135,13 +135,13 @@ INDX Passive Tool – 0.25mm Precision quantity
 
 INDX Link Cable XT30
 
-![INDX Link Cable XT30](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41814_INDX-Link-Cable-XT30-100cm_DSC0766_3750x2500.jpg)
 
 1 × INDX Link Cable XT30 - Length: 100 cm
 
 $20.90
 
-![INDX Link Cable XT30](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg)
 
 1 × INDX Link Cable XT30 - Length: 178 cm
 
@@ -151,7 +151,7 @@ INDX Part Cooling
 
 Already own the fans? Ducts only kits are available under accessories.
 
-![Bondtech INDX Radial Part Cooling](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![Bondtech INDX Radial Part Cooling](../../wp-content/uploads/2025/12/bondtech_ACC01PC41785_INDX-Part-cooling_DSC0642_3750x2500.jpg)
 
 1 × Bondtech INDX Radial Part Cooling
 
@@ -159,7 +159,7 @@ $28.90
 
 In stock (can be backordered)
 
-![Bondtech INDX CPAP Part Cooling](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![Bondtech INDX CPAP Part Cooling](../../wp-content/uploads/2025/12/bondtech_ACC01PC41786_INDX-CPAP-Part-Cooling_DSC0523_Comp_3750x2500.jpg)
 
 1 × Bondtech INDX CPAP Part Cooling
 
@@ -171,7 +171,7 @@ INDX Dev kit tool docks
 
 Note: Choose one. Printing your own tool docks? Get the dock hardware only. Tool Dock 1515 already comes with the required hardware.
 
-![INDX Tool Dock 1515](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg)
 
 INDX Tool Dock 1515
 
@@ -181,7 +181,7 @@ In stock (can be backordered)
 
 INDX Tool Dock 1515 quantity
 
-![INDX Tool Dock Hardware Accessories](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![INDX Tool Dock Hardware Accessories](../../wp-content/uploads/2025/12/bondtech_ACC01STS41817_INDX-Tool-Holder-Hardware-Accessories_0002_3750x3750.jpg)
 
 INDX Tool Dock Hardware Accessories
 
@@ -193,7 +193,7 @@ INDX Tool Dock Hardware Accessories quantity
 
 INDX X-Carriage MGN12
 
-![INDX MGN-12 X-Carriage](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![INDX MGN-12 X-Carriage](../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg)
 
 1 × INDX MGN-12 X-Carriage
 
@@ -207,14 +207,14 @@ INDX Development kit quantity
 
 ### You may need
 
-* [![INDX Tool Dock 1515](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
+* [![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
   $14.90
-* [![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
+* [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
   $45.00
 
   [Select options](../bondtech-indx-cht-tool/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![INDX MGN-12 X-Carriage](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
+* [![INDX MGN-12 X-Carriage](../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
   $9.90
 * [![INDX Tool Dock Hardware Accessories](../../wp-content/uploads/2025/12/bondtech_ACC01STS41817_INDX-Tool-Holder-Hardware-Accessories_0002_3750x3750.jpg) INDX Tool Dock Hardware Accessories](../indx-tool-dock-hardware-accessories/index.html "INDX Tool Dock Hardware Accessories")
   $4.90
@@ -564,7 +564,7 @@ What You Can Make
 
 INDX gives you access to a wide range of material combinations, nozzle sizes, and colours in a single print. Here's what that looks like.
 
-![Rocket colour print](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE3MTAiIHZpZXdCb3g9IjAgMCAyNTYwIDE3MTAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Rocket colour print](../../wp-content/uploads/2026/07/DSC00183_Rocket-scaled.jpg)
 
 PLA · 5 colours
 
@@ -574,7 +574,7 @@ Five distinct colors printed cleanly in a single run with no pile of purged plas
 
 5 tools
 
-![INDX colour print](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE3MTAiIHZpZXdCb3g9IjAgMCAyNTYwIDE3MTAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![INDX colour print](../../wp-content/uploads/2026/07/DSC00185_INDX-scaled.jpg)
 
 PLA · 8 colours
 
@@ -584,7 +584,7 @@ Colour-coded functional prints that are as useful to read as they are to use wit
 
 8 tools
 
-![Chameleon colour print](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE3MTAiIHZpZXdCb3g9IjAgMCAyNTYwIDE3MTAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Chameleon colour print](../../wp-content/uploads/2026/07/DSC00190_chameleon-scaled.jpg)
 
 PLA · 4 colours
 
@@ -606,7 +606,7 @@ Community Builds
 
 Real printers. Real makers. Real builds. These are the machines running INDX in the community.
 
-![Steve's Voron INDX build](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE0NDAiIHZpZXdCb3g9IjAgMCAyNTYwIDE0NDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Steve's Voron INDX build](../../wp-content/uploads/2026/07/STEVE_INDX_Voron_FullSizeRender-scaled.jpeg)
 
 Voron Trident · 6 Tools
 
@@ -616,7 +616,7 @@ Steve is the designer of the Voron Trident. Here, his own integration of INDX is
 
 [Integration guide on Printables →](https://www.printables.com/model/1761163-trident-r2-bondtech-indx-mods)
 
-![Sovol SVO8 INDX build by 3DPrintDemon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE3NjYiIHZpZXdCb3g9IjAgMCAyNTYwIDE3NjYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Sovol SVO8 INDX build by 3DPrintDemon](../../wp-content/uploads/2026/06/3DPrintDemon_SV08-INDX-scaled.jpg)
 
 Sovol SVO8 (OG & MAX) · 8 tools+
 
@@ -626,7 +626,7 @@ Sovol SVO8 (OG & MAX) · 8 tools+
 
 [3DPrintDemon's integration guide →](https://www.printables.com/model/1771164-official-indx-sovol-sv08-og-sv08-max-integrations)
 
-![Hartk's Voron v2.4 INDX build](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTAwIiBoZWlnaHQ9IjE0MDYiIHZpZXdCb3g9IjAgMCAyNTAwIDE0MDYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Hartk's Voron v2.4 INDX build](../../wp-content/uploads/2026/07/Hartk_Voron2_20260702_164819.jpg)
 
 Voron v2.4 · 6 Tools
 
@@ -642,16 +642,16 @@ Want to be featured? Share your build in our [Discord community](https://discord
 
 ### You may need
 
-* [![INDX MGN-12 X-Carriage](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
+* [![INDX MGN-12 X-Carriage](../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
   $9.90
-* [![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
+* [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg) Bondtech INDX Passive Tool (Steel CHT)](../bondtech-indx-cht-tool/index.html "Bondtech INDX Passive Tool (Steel CHT)")
   $45.00
 
   [Select options](../bondtech-indx-cht-tool/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![INDX Tool Dock Hardware Accessories](../../wp-content/uploads/2025/12/bondtech_ACC01STS41817_INDX-Tool-Holder-Hardware-Accessories_0002_3750x3750.jpg) INDX Tool Dock Hardware Accessories](../indx-tool-dock-hardware-accessories/index.html "INDX Tool Dock Hardware Accessories")
   $4.90
-* [![INDX Tool Dock 1515](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
+* [![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
   $14.90
 
 ---

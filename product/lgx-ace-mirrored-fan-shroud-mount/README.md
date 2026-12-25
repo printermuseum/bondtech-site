@@ -19,8 +19,8 @@ Spare Parts
 
 # PA12 GF 5015 Radial Fan Shroud Mount for Bondtech LGX ACE Toolheads
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-mirrored-5015-fan-shroud/index.html "LGX ACE Mirrored 5015 Fan Shroud")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../custom-thermocouple-type-k-285-mm/index.html "Custom Thermocouple – Type K / 285 mm")
+* [![](../../wp-content/uploads/2024/01/Bondtech_SPR01FSD41177_LGX-ACE-Mirrored-5015-Fan-Shroud_3473-HDR_3750x2500-scaled.jpg)](../lgx-ace-mirrored-5015-fan-shroud/index.html "LGX ACE Mirrored 5015 Fan Shroud")
+* [![](../../wp-content/uploads/2023/01/CustomThermocouple-TypeK-scaled.jpg)](../custom-thermocouple-type-k-285-mm/index.html "Custom Thermocouple – Type K / 285 mm")
 
 * Made of PA12 (nylon);
 * Easy to install;
@@ -40,9 +40,9 @@ LGX ACE Mirrored Fan Shroud Mount quantity
 
 ### You may need
 
-* [![LGX ACE Mirrored 5015 Fan Shroud](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mirrored 5015 Fan Shroud](../lgx-ace-mirrored-5015-fan-shroud/index.html "LGX ACE Mirrored 5015 Fan Shroud")
+* [![LGX ACE Mirrored 5015 Fan Shroud](../../wp-content/uploads/2024/01/Bondtech_SPR01FSD41177_LGX-ACE-Mirrored-5015-Fan-Shroud_3473-HDR_3750x2500-scaled.jpg) LGX ACE Mirrored 5015 Fan Shroud](../lgx-ace-mirrored-5015-fan-shroud/index.html "LGX ACE Mirrored 5015 Fan Shroud")
   ~~$29.00~~ Original price was: $29.00.$20.30Current price is: $20.30.
-* [![24V 5015 Radial Fan PHR-2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) 24V 5015 Radial Fan PHR-2](../24v-5015-radial-fan-phr-2/index.html "24V 5015 Radial Fan PHR-2")
+* [![24V 5015 Radial Fan PHR-2](../../wp-content/uploads/2024/01/Bondtech_ACC01FAN41188_24V-5015-Radial-Fan-PHR-2_3482-HDR_3750x2500-scaled.jpg) 24V 5015 Radial Fan PHR-2](../24v-5015-radial-fan-phr-2/index.html "24V 5015 Radial Fan PHR-2")
   $22.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -355,9 +355,9 @@ Use the link below to download a FDM friendly STL model .
 
 ### You may need
 
-* [![24V 5015 Radial Fan PHR-2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) 24V 5015 Radial Fan PHR-2](../24v-5015-radial-fan-phr-2/index.html "24V 5015 Radial Fan PHR-2")
+* [![24V 5015 Radial Fan PHR-2](../../wp-content/uploads/2024/01/Bondtech_ACC01FAN41188_24V-5015-Radial-Fan-PHR-2_3482-HDR_3750x2500-scaled.jpg) 24V 5015 Radial Fan PHR-2](../24v-5015-radial-fan-phr-2/index.html "24V 5015 Radial Fan PHR-2")
   $22.90
-* [![LGX ACE Mirrored 5015 Fan Shroud](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mirrored 5015 Fan Shroud](../lgx-ace-mirrored-5015-fan-shroud/index.html "LGX ACE Mirrored 5015 Fan Shroud")
+* [![LGX ACE Mirrored 5015 Fan Shroud](../../wp-content/uploads/2024/01/Bondtech_SPR01FSD41177_LGX-ACE-Mirrored-5015-Fan-Shroud_3473-HDR_3750x2500-scaled.jpg) LGX ACE Mirrored 5015 Fan Shroud](../lgx-ace-mirrored-5015-fan-shroud/index.html "LGX ACE Mirrored 5015 Fan Shroud")
   ~~$29.00~~ Original price was: $29.00.$20.30Current price is: $20.30.
 
 ---

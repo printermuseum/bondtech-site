@@ -23,8 +23,8 @@ Upgrade Kits
 
 # Spare Part for LGX Lite AfterBurner 5015 PLUS Upgrade Kit for Voron v2.4, SwitchWire and Trident
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-mirrored-5015-fan-shroud/index.html "LGX ACE Mirrored 5015 Fan Shroud")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-front-cpap/index.html "StealthBurner Front CPAP")
+* [![](../../wp-content/uploads/2024/01/Bondtech_SPR01FSD41177_LGX-ACE-Mirrored-5015-Fan-Shroud_3473-HDR_3750x2500-scaled.jpg)](../lgx-ace-mirrored-5015-fan-shroud/index.html "LGX ACE Mirrored 5015 Fan Shroud")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_Front_5015_CPAP_10100-03-T_2489-scaled.jpg)](../stealthburner-front-cpap/index.html "StealthBurner Front CPAP")
 
 Spare part for Bondtech LGX Lite for Voron AfterBurner upgrade kits.
 

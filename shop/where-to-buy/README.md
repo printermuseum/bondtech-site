@@ -73,7 +73,7 @@ Germany](https://shop.3d-puccio.de/Hersteller-Bondtech#new_tab)
 
 Denmark](https://3do.dk/#new_tab)
 
-[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMzciIGhlaWdodD0iMTgxIiB2aWV3Qm94PSIwIDAgMzM3IDE4MSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+[![](../../wp-content/uploads/2022/05/3dzone.png)
 
 ###### 3DZONE
 
@@ -127,7 +127,7 @@ USA](https://hartsmartproducts.com/collections/vendors?q=Bondtech#new_tab)
 
 USA](https://kb-3d.com/store/en/19-bondtech#new_tab)
 
-[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjEwMjAiIHZpZXdCb3g9IjAgMCAxMDIwIDEwMjAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+[![](../../wp-content/uploads/2026/01/Lukes_Lab_Logo-6.png)
 
 ###### Lukes Laboratory (WI)
 
@@ -181,7 +181,7 @@ Pakistan](https://www.remas3d.com/product-category/bondtech/#new_tab)
 
 Australia](https://sayercnc.com.au/collections/bondtech#new_tab)
 
-[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyODkiIGhlaWdodD0iMjE0IiB2aWV3Qm94PSIwIDAgMjg5IDIxNCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+[![](../../wp-content/uploads/2022/08/Sharplayers.png)
 
 ###### Sharplayers
 

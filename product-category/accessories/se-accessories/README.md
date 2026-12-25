@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -543,7 +543,7 @@ Trash it or **Read** it ...
 Tune and improve your hotend with original accessories from Slice Engineering.
 
 **Latest Entry**
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjY2IiB2aWV3Qm94PSIwIDAgMTIwMCA2NiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/20240608-mako-a_plus-thermal_iso-1200x800-1.jpg)
 
 Silicone Boot for Mako hotends
 
@@ -565,7 +565,7 @@ From: $4.99
 
 $29.99
 
-[![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-hotend/index.html)
+[![Mosquito hotend](../../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg)](../../../product/mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -573,7 +573,7 @@ $29.99
 
 $149.99
 
-[![Mosquito Silicone Boot](../../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px.jpg)](../../../product/mosquito-silicone-boot/index.html)
+[![Mosquito Silicone Boot](../../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px-scaled.jpg)](../../../product/mosquito-silicone-boot/index.html)
 
 [Quick View](#quick-view)
 
@@ -597,7 +597,7 @@ $14.99
 
 $6.99
 
-[![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-magnum-hotend/index.html)
+[![Mosquito Magnum Hotend](../../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg)](../../../product/mosquito-magnum-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -605,7 +605,7 @@ $6.99
 
 $174.99
 
-[![RTD cartridge](../../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px.jpg)](../../../product/pt1000-rtd-temperature-sensor/index.html)
+[![RTD cartridge](../../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px-scaled.jpg)](../../../product/pt1000-rtd-temperature-sensor/index.html)
 
 [Quick View](#quick-view)
 
@@ -613,7 +613,7 @@ $174.99
 
 $24.99
 
-[![Slice 300°C Thermistor](../../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px.jpg)](../../../product/slice-300c-thermistor-2m-bare-leads/index.html)
+[![Slice 300°C Thermistor](../../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg)](../../../product/slice-300c-thermistor-2m-bare-leads/index.html)
 
 [Quick View](#quick-view)
 
@@ -621,7 +621,7 @@ $24.99
 
 $24.99
 
-[![Thermistor cartridge](../../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6269-2500px.jpg)](../../../product/mosquito-thermistor/index.html)
+[![Thermistor cartridge](../../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6269-2500px-scaled.jpg)](../../../product/mosquito-thermistor/index.html)
 
 [**+**](../../../product/mosquito-thermistor/index.html)
 
@@ -641,7 +641,7 @@ $69.99
 
 $5.99
 
-[![Copperhead Standard Heat Break G2](../../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px.jpg)](../../../product/copperhead-standard-heat-break-g2/index.html)
+[![Copperhead Standard Heat Break G2](../../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px-scaled.jpg)](../../../product/copperhead-standard-heat-break-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -649,7 +649,7 @@ $5.99
 
 $29.99
 
-[![Copperhead Silicone Boot](../../../wp-content/uploads/2022/03/Copperhead-SiliconeBooth-7190-2500px.jpg)](../../../product/copperhead-silicone-boot/index.html)
+[![Copperhead Silicone Boot](../../../wp-content/uploads/2022/03/Copperhead-SiliconeBooth-7190-2500px-scaled.jpg)](../../../product/copperhead-silicone-boot/index.html)
 
 [Quick View](#quick-view)
 
@@ -659,7 +659,7 @@ $9.99
 
 ON SALE
 
-[![Filament Drying Desiccant 2-pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/filament-drying-desiccant-2-pack/index.html)
+[![Filament Drying Desiccant 2-pack](../../../wp-content/uploads/2024/09/20240410-desiccant_packaging-single-SAMPLE_1-scaled.jpg)](../../../product/filament-drying-desiccant-2-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -683,7 +683,7 @@ $3.75
 
 $4.99
 
-[![Copperhead Heat-break for Prusa Mini](../../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C.jpg)](../../../product/copperhead-heat-break-for-prusa-mini/index.html)
+[![Copperhead Heat-break for Prusa Mini](../../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C-scaled.jpg)](../../../product/copperhead-heat-break-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -691,7 +691,7 @@ $4.99
 
 $34.90
 
-[![Industrial heater 50W 24v](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/industrial-heater-50w-24v/index.html)
+[![Industrial heater 50W 24v](../../../wp-content/uploads/2025/03/IndustrialHeater-50W24V_SliceEngineering_JPEG-scaled.webp)](../../../product/industrial-heater-50w-24v/index.html)
 
 [Quick View](#quick-view)
 
@@ -699,7 +699,7 @@ $34.90
 
 $19.99
 
-[![Copperhead™ Heat Sink (screw mount) G2](../../../wp-content/uploads/2021/10/Copperhead-HeatSinkScrewMount-3540-2500px.jpg)](../../../product/copperhead-heat-sink-screw-mount-g2/index.html)
+[![Copperhead™ Heat Sink (screw mount) G2](../../../wp-content/uploads/2021/10/Copperhead-HeatSinkScrewMount-3540-2500px-scaled.jpg)](../../../product/copperhead-heat-sink-screw-mount-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -707,7 +707,7 @@ $19.99
 
 $44.99
 
-[![High Performance Fan for Bambu Lab](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/high-performance-fan-for-bambu-lab/index.html)
+[![High Performance Fan for Bambu Lab](../../../wp-content/uploads/2026/01/bondtech_SE_BL_FAN_Parent_BambuLabFan_3750x2500.jpg)](../../../product/high-performance-fan-for-bambu-lab/index.html)
 
 [**+**](../../../product/high-performance-fan-for-bambu-lab/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -717,7 +717,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $19.99
 
-[![Mosquito Magnum+ Convection Shield](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-magnum-convection-shield/index.html)
+[![Mosquito Magnum+ Convection Shield](../../../wp-content/uploads/2022/09/convectionshield_2_1000x1000.jpg)](../../../product/mosquito-magnum-convection-shield/index.html)
 
 [Quick View](#quick-view)
 
@@ -745,7 +745,7 @@ Out of stock
 
 $34.99
 
-[![Eisele Elbow fitting 2pc 6mm OD (pair)](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/eisele-elbow-fitting-2pc-6mm-od/index.html)
+[![Eisele Elbow fitting 2pc 6mm OD (pair)](../../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14216_0517-scaled.jpg)](../../../product/eisele-elbow-fitting-2pc-6mm-od/index.html)
 
 [Quick View](#quick-view)
 
@@ -763,7 +763,7 @@ ON SALE
 
 ~~$12.99~~ Original price was: $12.99.$9.09Current price is: $9.09.
 
-[![Mosquito® Hotend - Bare Bones](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-hotend-bare-bones/index.html)
+[![Mosquito® Hotend - Bare Bones](../../../wp-content/uploads/2024/03/HOT02MSQ41203_Mosquito-hotend-barebones_3879-HDR_3750x2500-1-scaled.jpg)](../../../product/mosquito-hotend-bare-bones/index.html)
 
 [Quick View](#quick-view)
 
@@ -771,7 +771,7 @@ ON SALE
 
 $104.99
 
-[![Mosquito® Magnum Hotend - Bare Bones](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-magnum-hotend-bare-bones/index.html)
+[![Mosquito® Magnum Hotend - Bare Bones](../../../wp-content/uploads/2024/03/HOT02MSQ41206_MOsquito-Magnum-hotend-barebones_3873-HDR_3750x2500-scaled.jpg)](../../../product/mosquito-magnum-hotend-bare-bones/index.html)
 
 [Quick View](#quick-view)
 
@@ -781,7 +781,7 @@ $129.99
 
 ON SALE
 
-[![Mosquito® Brass Groove Mount Adapter](../../../wp-content/uploads/2021/06/SliceEngineering-GrooveMountAdapter-5980-2250x1500-1.jpg)](../../../product/mosquito-brass-groove-mount-adapter/index.html)
+[![Mosquito® Brass Groove Mount Adapter](../../../wp-content/uploads/2021/06/SliceEngineering-GrooveMountAdapter-5980-2250x1500-1-scaled.jpg)](../../../product/mosquito-brass-groove-mount-adapter/index.html)
 
 [**+**](../../../product/mosquito-brass-groove-mount-adapter/index.html)
 
@@ -793,7 +793,7 @@ Out of stock
 
 ~~$12.99~~ Original price was: $12.99.$9.09Current price is: $9.09.
 
-[![Copperhead Heat Sink (groove mount) G2](../../../wp-content/uploads/2021/10/Copperhead-Heat-Sink-groove-mount-3544-2500px.jpg)](../../../product/copperhead-heat-sink-groove-mount-g2/index.html)
+[![Copperhead Heat Sink (groove mount) G2](../../../wp-content/uploads/2021/10/Copperhead-Heat-Sink-groove-mount-3544-2500px-scaled.jpg)](../../../product/copperhead-heat-sink-groove-mount-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -801,7 +801,7 @@ Out of stock
 
 $44.99
 
-[![Industrial heater 30W 24v](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/industrial-heater-30w-24v/index.html)
+[![Industrial heater 30W 24v](../../../wp-content/uploads/2025/03/IndustrialHeater-30W24V_SliceEngineering_JPEG-scaled.webp)](../../../product/industrial-heater-30w-24v/index.html)
 
 [Quick View](#quick-view)
 
@@ -809,7 +809,7 @@ $44.99
 
 $19.99
 
-[![Mako™ Silicone Boot - 1 Pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mako-silicone-boot/index.html)
+[![Mako™ Silicone Boot - 1 Pack](../../../wp-content/uploads/2025/05/Mako-Silicone-Boot-scaled.jpg)](../../../product/mako-silicone-boot/index.html)
 
 [Quick View](#quick-view)
 

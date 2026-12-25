@@ -33,8 +33,8 @@ Upgrade Kits
 
 # Bondtech DDX v3 Direct Drive eXtruder for CR-10 Max/Pro Printers
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../prusa-mini-extruder-upgrade-to-ifs/index.html "Prusa Mini Extruder Upgrade To IFS™")
-* [![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
+* [![](../../wp-content/uploads/2021/06/IFS-Extruder-Upgrade-for-Prusa-Mini-5863-2250x1500-1-scaled.jpg)](../prusa-mini-extruder-upgrade-to-ifs/index.html "Prusa Mini Extruder Upgrade To IFS™")
+* [![SKU : EXT-KIT-77](../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg)](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
 
 > ### New Version **WITH IDGA** Shipping Now!
 >
@@ -58,18 +58,18 @@ Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA quantity
 
 ### You may need
 
-* [![DDX PH3 Mosquito Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
+* [![DDX PH3 Mosquito Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1-scaled.jpg) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
   $159.99
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![DDX Adapter For Micro Swiss All-Metal](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
+* [![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
   $9.00
-* [![DDX PH3 Mosquito Magnum Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Magnum Upgrade](../ddx-ph3-mosquito-magnum-upgrade/index.html "DDX PH3 Mosquito Magnum Upgrade")
+* [![DDX PH3 Mosquito Magnum Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-MosquitoMagnum-3763-W-2250x1500-1-scaled.jpg) DDX PH3 Mosquito Magnum Upgrade](../ddx-ph3-mosquito-magnum-upgrade/index.html "DDX PH3 Mosquito Magnum Upgrade")
   $179.99
-* [![DDX PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
+* [![DDX PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1-scaled.jpg) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
   $109.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -345,7 +345,7 @@ With this integrated fan shroud and mount the DDX v3 is even easier to install.
 Snap the fan to the shroud without using screws.
 Adjust the height of the shroud with one front access screw.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9Ijc0MyIgdmlld0JveD0iMCAwIDE5ODAgNzQzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg== "DDX v3 fan shroud height adjustment")
+![](../../wp-content/uploads/2021/02/FanShroudSetup-scaled.jpg "DDX v3 fan shroud height adjustment")
 
 #### **Using a bed probe with **DDX v3****
 
@@ -431,9 +431,9 @@ The black plastic injected molded hinge holds the following parts:
 
 * 1x 3x32mm shaft* 1x 3x20mm shaft* 2x needle bearings* 1x Secondary drive gear
 
-[![](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7182-2500px-scaled.jpg)](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7182-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7182-2500px.jpg)](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7182-2500px-scaled.jpg)
 
-[![](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7181-2500px-scaled.jpg)](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7181-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7181-2500px.jpg)](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7181-2500px-scaled.jpg)
 
 ### Main Shaft Assembly
 
@@ -509,24 +509,24 @@ To find the stepper motor Technical Data Sheet [click here](../nema17-pancake-st
 
 ## The 4 PHases of DDX
 
-[![](../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4-scaled.jpg)](../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4-scaled.jpg)
+[![](../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4.jpg)](../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4-scaled.jpg)
 
 [Reviews (0)](#accordion-item-reviews)
 
 ### You may need
 
-* [![DDX PH3 Mosquito Magnum Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Magnum Upgrade](../ddx-ph3-mosquito-magnum-upgrade/index.html "DDX PH3 Mosquito Magnum Upgrade")
+* [![DDX PH3 Mosquito Magnum Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-MosquitoMagnum-3763-W-2250x1500-1-scaled.jpg) DDX PH3 Mosquito Magnum Upgrade](../ddx-ph3-mosquito-magnum-upgrade/index.html "DDX PH3 Mosquito Magnum Upgrade")
   $179.99
-* [![DDX PH3 Mosquito Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
+* [![DDX PH3 Mosquito Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1-scaled.jpg) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
   $159.99
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![DDX PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
+* [![DDX PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1-scaled.jpg) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
   $109.99
-* [![DDX Adapter For Micro Swiss All-Metal](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
+* [![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
   $9.00
 
 ---

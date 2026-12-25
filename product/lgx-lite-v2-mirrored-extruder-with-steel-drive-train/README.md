@@ -22,7 +22,7 @@ Extruders
 # LGX Lite V2 Mirrored eXtruder with Steel Drive Train
 
 * [![](../../wp-content/uploads/2024/01/bondtech_EXT01LGX41005_LGX-Lite-V2-Mirrored-Large-Gears-eXtruder_9073_3750x3750-scaled.jpg)](../lgx-lite-v2-mirrored-with-motor/index.html "LGX Lite V2 Mirrored Large Gears eXtruder")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddg-v2-upgrade-kit-for-um-s3-s5-s7/index.html "DDG V2 Upgrade Kit for UM S3 S5 S7")
+* [![](../../wp-content/uploads/2023/11/Bondtech_UPG01LTM41042_DDG-V2-for-UM-S3-S5-S7-Upgrade-Kit_3078-3750px-scaled.jpg)](../ddg-v2-upgrade-kit-for-um-s3-s5-s7/index.html "DDG V2 Upgrade Kit for UM S3 S5 S7")
 
 > * Tighter **tolerances**;
 > * improved **build quality**:

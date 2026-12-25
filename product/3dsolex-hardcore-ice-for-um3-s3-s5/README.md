@@ -21,8 +21,8 @@ Nozzles
 
 # 3DSolex Hardcore ICE Nozzle for Ultimaker 3, S3 and S5
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../3dsolex-matchless-everlast-285-mm-nozzle/index.html "3DSolex Matchless Everlast 2.85mm Nozzle")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../3dsolex-hardcore-2-85-brass-nozzle/index.html "3DSolex Hardcore Everlast Nozzle")
+* [![](../../wp-content/uploads/2020/02/Brass-CHT-Coated-E3D-Everlast-M6x1x7.5-Ruby-UM2-0862.jpg)](../3dsolex-matchless-everlast-285-mm-nozzle/index.html "3DSolex Matchless Everlast 2.85mm Nozzle")
+* [![](../../wp-content/uploads/2020/02/Brass-CHT-Hardcore-M6x0.75x4.5-Ruby-UM3-0859-1.jpg)](../3dsolex-hardcore-2-85-brass-nozzle/index.html "3DSolex Hardcore Everlast Nozzle")
 
 ### Core Heating Technology
 

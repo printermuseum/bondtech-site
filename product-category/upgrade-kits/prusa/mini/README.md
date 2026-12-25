@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -539,7 +539,7 @@ Trash it or **Read** it ...
 >
 > The original Upgrade Kit for Prusa Mini will remain available to order.
 
-[![IFS Extruder for Prusa Mini(+) IDGA](../../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1.jpg)](../../../../product/ifs-extruder-for-prusa-mini/index.html)
+[![IFS Extruder for Prusa Mini(+) IDGA](../../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1-scaled.jpg)](../../../../product/ifs-extruder-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -547,7 +547,7 @@ Trash it or **Read** it ...
 
 $75.00
 
-[![PTFE Fittings Set for Prusa Mini](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/pipe-fittings-set-for-prusa-mini/index.html)
+[![PTFE Fittings Set for Prusa Mini](../../../../wp-content/uploads/2022/12/Prusa-Mini-Set-8764-2500px-scaled.jpg)](../../../../product/pipe-fittings-set-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -555,7 +555,7 @@ $75.00
 
 $14.90
 
-[![Copperhead Heat-break for Prusa Mini](../../../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C.jpg)](../../../../product/copperhead-heat-break-for-prusa-mini/index.html)
+[![Copperhead Heat-break for Prusa Mini](../../../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C-scaled.jpg)](../../../../product/copperhead-heat-break-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -563,7 +563,7 @@ $14.90
 
 $34.90
 
-[![Prusa Mini Extruder Upgrade To IFS™](../../../../wp-content/uploads/2021/06/IFS-Extruder-Upgrade-for-Prusa-Mini-5863-2250x1500-1.jpg)](../../../../product/prusa-mini-extruder-upgrade-to-ifs/index.html)
+[![Prusa Mini Extruder Upgrade To IFS™](../../../../wp-content/uploads/2021/06/IFS-Extruder-Upgrade-for-Prusa-Mini-5863-2250x1500-1-scaled.jpg)](../../../../product/prusa-mini-extruder-upgrade-to-ifs/index.html)
 
 [Quick View](#quick-view)
 
@@ -571,7 +571,7 @@ $34.90
 
 $34.00
 
-[![Prusa Mini Copperhead Hotend Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
+[![Prusa Mini Copperhead Hotend Upgrade Kit](../../../../wp-content/uploads/2024/06/bondtech_14310_Prusa-Mini-Copperhead-Hotend-Upgrade-Kit_004_3750x2500-scaled.jpg)](../../../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 

@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX ACE Magnum+ 2.85 Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-ace-magnum-2-85-hotend/index.html)
+[![LGX ACE Magnum+ 2.85 Hotend](../../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-MMP-2.85_LGX-ACE-Magnum-Plus-285-Hotend_3846-HDR_3750x2500-scaled.jpg)](../../../product/lgx-ace-magnum-2-85-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -544,7 +544,7 @@ $289.00
 
 ON SALE
 
-[![LGX Air-Cooled Cold Block](../../../wp-content/uploads/2021/01/LGX-Air-Cold-Block-4637-3750x2500-2.jpg)](../../../product/lgx-air-cooled-cold-block-shortcut-copperhead/index.html)
+[![LGX Air-Cooled Cold Block](../../../wp-content/uploads/2021/01/LGX-Air-Cold-Block-4637-3750x2500-2-scaled.jpg)](../../../product/lgx-air-cooled-cold-block-shortcut-copperhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -552,7 +552,7 @@ ON SALE
 
 ~~$15.00~~ Original price was: $15.00.$10.50Current price is: $10.50.
 
-[![LGX Lite PRO for Voron V0.2 Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-pro-for-voron-v02-upgrade-kit/index.html)
+[![LGX Lite PRO for Voron V0.2 Upgrade Kit](../../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41194_LGX-Lite-PRO-for-Voron-V02-Upgrade-Kit_3750x2500-scaled.jpg)](../../../product/lgx-lite-pro-for-voron-v02-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -560,7 +560,7 @@ ON SALE
 
 $169.90
 
-[![Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/index.html)
+[![Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](../../../wp-content/uploads/2021/04/DDX_V3_Adapter_Set_For_Creality_EXT-KIT-77-C-V3_0728B-scaled.jpg)](../../../product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/index.html)
 
 [Quick View](#quick-view)
 
@@ -568,7 +568,7 @@ $169.90
 
 $159.00
 
-[![Bondtech Housing Set StealthBurner 5015 PLUS](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)
+[![Bondtech Housing Set StealthBurner 5015 PLUS](../../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_PLUS_EXT-KIT-97-02_2475-scaled.jpg)](../../../product/lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)
 
 [**+**](../../../product/lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -580,7 +580,7 @@ $169.90
 
 ON SALE
 
-[![Bondtech CHT ® MK8 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-mk8-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® MK8 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2022/12/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-mk8-coated-brass-nozzle-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -588,7 +588,7 @@ ON SALE
 
 ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
 
-[![Bondtech INDX Radial Part Cooling - Ducts only](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-indx-radial-part-cooling-ducts-only/index.html)
+[![Bondtech INDX Radial Part Cooling - Ducts only](../../../wp-content/uploads/2025/12/bondtech_ACC01PC41785_INDX-Part-cooling_DSC0640_3750x2500.jpg)](../../../product/bondtech-indx-radial-part-cooling-ducts-only/index.html)
 
 [Quick View](#quick-view)
 
@@ -598,7 +598,7 @@ $16.90
 
 ON SALE
 
-[![Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-coated-brass-mk8-nozzle-4-pack-1-75/index.html)
+[![Bondtech Coated Brass MK8 Nozzle 4 Pack 1.75](../../../wp-content/uploads/2023/10/bondtech_600-C-MK8-175-T_coated-brass-mk8-nozzles-4-pack_3750x2500-scaled.jpg)](../../../product/bondtech-coated-brass-mk8-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 
@@ -606,7 +606,7 @@ ON SALE
 
 ~~$59.97~~ Original price was: $59.97.$50.97Current price is: $50.97.
 
-[![Bondtech INDX for the Prusa CORE One+ cover set, injection-molded front covers, back cover and PCB cover](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/indx-core-one-cover-set/index.html)
+[![Bondtech INDX for the Prusa CORE One+ cover set, injection-molded front covers, back cover and PCB cover](../../../wp-content/uploads/2026/10/bondtech_SPR01HSP41854_INDX-CORE-One-Cover-Set_DSC0980_3750x2500.jpg)](../../../product/indx-core-one-cover-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -614,7 +614,7 @@ ON SALE
 
 $12.90
 
-[![LGX Lite PRO Accessories for Elegoo Neptune 4](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html)
+[![LGX Lite PRO Accessories for Elegoo Neptune 4](../../../wp-content/uploads/2025/06/bondtech_ACC01LG41738_LGX-Lite-PRO-Accessories-for-Elegoo-Neptune-4_DSC0403_3750x2500-scaled.jpg)](../../../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html)
 
 [Quick View](#quick-view)
 
@@ -622,7 +622,7 @@ $12.90
 
 $24.90
 
-[![LGX ACE for Elegoo Neptune 3 Pro Accessories Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-ace-for-elegoo-neptune-3-pro-accessories-set/index.html)
+[![LGX ACE for Elegoo Neptune 3 Pro Accessories Set](../../../wp-content/uploads/2024/01/Bondtech_ACC01LG41155_LGX-ACE-for-Elegoo-Neptune-3-Pro-Accessories-Set_3458-HDR_3750x2500-scaled.jpg)](../../../product/lgx-ace-for-elegoo-neptune-3-pro-accessories-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -632,7 +632,7 @@ $69.90
 
 ON SALE
 
-[![StealthBurner Front 5015](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/stealthburner-front-5015/index.html)
+[![StealthBurner Front 5015](../../../wp-content/uploads/2023/06/StealthBurner_Front_5015_10100-01-T_2481-scaled.jpg)](../../../product/stealthburner-front-5015/index.html)
 
 [Quick View](#quick-view)
 
@@ -662,7 +662,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 ~~$67.85~~ $47.50
 
-[![LGX Lite for Voron V0.2 Mosquito Hotend Adapter](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-for-voron-v0-2-mosquito-hotend-adapter/index.html)
+[![LGX Lite for Voron V0.2 Mosquito Hotend Adapter](../../../wp-content/uploads/2024/02/Bondtech_ACC01ADP41116_LGX-Lite-for-Voron-V02-Mosquito-Hotend-Adapter_3624-HDR_3750x2500-scaled.jpg)](../../../product/lgx-lite-for-voron-v0-2-mosquito-hotend-adapter/index.html)
 
 [Quick View](#quick-view)
 
@@ -672,7 +672,7 @@ $13.90
 
 ON SALE
 
-[![LGX Lite Mosquito Magnum Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html)
+[![LGX Lite Mosquito Magnum Upgrade kit for Ender-7](../../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-03_creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit_3750x2500-1-scaled.jpg)](../../../product/creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -682,7 +682,7 @@ ON SALE
 
 ON SALE
 
-[![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/upgrade-kit-lgx-ace-magnum-plus-for-artillery-sw-x1-x2-genius/index.html)
+[![Fully assembled set](../../../wp-content/uploads/2023/01/LGX_Sidewinder_ACE_Magnum_Plus_EXT-KIT-93-ACE-MMP_9070-Rectangle-scaled.jpg)](../../../product/upgrade-kit-lgx-ace-magnum-plus-for-artillery-sw-x1-x2-genius/index.html)
 
 [Quick View](#quick-view)
 
@@ -702,7 +702,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Front CPAP](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/stealthburner-front-cpap/index.html)
+[![StealthBurner Front CPAP](../../../wp-content/uploads/2023/06/StealthBurner_Front_5015_CPAP_10100-03-T_2489-scaled.jpg)](../../../product/stealthburner-front-cpap/index.html)
 
 [Quick View](#quick-view)
 
@@ -710,7 +710,7 @@ ON SALE
 
 ~~$49.90~~ Original price was: $49.90.$34.93Current price is: $34.93.
 
-[![LGX Shortcut Copperhead Fan Shroud for Prusa](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-prusa-fan-shroud/index.html)
+[![LGX Shortcut Copperhead Fan Shroud for Prusa](../../../wp-content/uploads/2023/03/LGX-Shortcut-Mosquito-Fan-Sroud-for-MK3S-10083-5-2500px-scaled.jpg)](../../../product/lgx-prusa-fan-shroud/index.html)
 
 [Quick View](#quick-view)
 
@@ -718,7 +718,7 @@ ON SALE
 
 $9.00
 
-[![Spare Mosquito Magnum+ Conduction Heat-break 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/spare-mosquito-magnum-conduction-heat-break-2-85mm/index.html)
+[![Spare Mosquito Magnum+ Conduction Heat-break 2.85mm](../../../wp-content/uploads/2020/05/MosquitoHeatBreak285MagnumConduct.jpg)](../../../product/spare-mosquito-magnum-conduction-heat-break-2-85mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -726,7 +726,7 @@ $9.00
 
 $39.99
 
-[![LGX Lite PRO for Vyper & Magnum+ Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-pro-for-vyper-magnum-upgrade-kit/index.html)
+[![LGX Lite PRO for Vyper & Magnum+ Upgrade Kit](../../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41021_LGX-Lite-PRO-for-Vyper-and-Magnum-Plus-Upgrade-Kit-scaled.jpg)](../../../product/lgx-lite-pro-for-vyper-magnum-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -734,7 +734,7 @@ $39.99
 
 $144.90
 
-[![StealthBurner PCB Cover](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/stealthburner-pcb-cover/index.html)
+[![StealthBurner PCB Cover](../../../wp-content/uploads/2023/06/StealthBurner_PCB_Cover_10100-06-T_002-scaled.jpg)](../../../product/stealthburner-pcb-cover/index.html)
 
 [Quick View](#quick-view)
 
@@ -742,7 +742,7 @@ $144.90
 
 $18.90
 
-[![StealthBurner EBB36 PG7 Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/stealthburner-ebb36-pg7-mount/index.html)
+[![StealthBurner EBB36 PG7 Mount](../../../wp-content/uploads/2023/06/StealthBurner_EBB36_PG7_Mount_10100-07-T_001-scaled.jpg)](../../../product/stealthburner-ebb36-pg7-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -750,7 +750,7 @@ $18.90
 
 $13.90
 
-[![StealthBurner Hotend Mount MOS Front](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/stealthburner-hotend-mount-mos-front-a-seo/index.html)
+[![StealthBurner Hotend Mount MOS Front](../../../wp-content/uploads/2023/06/StealthBurner_Hotend_Mount_MOS_Front_10100-13-T_001-scaled.jpg)](../../../product/stealthburner-hotend-mount-mos-front-a-seo/index.html)
 
 [Quick View](#quick-view)
 
@@ -758,7 +758,7 @@ $13.90
 
 $49.90
 
-[![StealthBurner CPAP Hose Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/stealthburner-cpap-hose-mount/index.html)
+[![StealthBurner CPAP Hose Mount](../../../wp-content/uploads/2023/06/StealthBurner_CPAP_Hose_Mount_10100-21-T_002-scaled.jpg)](../../../product/stealthburner-cpap-hose-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -768,7 +768,7 @@ $5.90
 
 ON SALE
 
-[![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/index.html)
+[![Fully assembled set](../../../wp-content/uploads/2023/01/LGX-Sidewinder_Mosquito_Magnum_EXT-KIT-93-MM_9067-Rectangle-scaled.jpg)](../../../product/upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/index.html)
 
 [Quick View](#quick-view)
 
@@ -776,7 +776,7 @@ ON SALE
 
 ~~$329.00~~ Original price was: $329.00.$274.00Current price is: $274.00.
 
-[![LGX Lite V2 for Voron V0.2 Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-v2-for-voron-v02-upgrade-kit/index.html)
+[![LGX Lite V2 for Voron V0.2 Upgrade Kit](../../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41090_LGX-Lite-for-Voron-V02-Upgrade-Kit_3606-HDR_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-for-voron-v02-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -786,7 +786,7 @@ $119.90
 
 ON SALE
 
-[![DDX PH2 to PH3 Copperhead Upgrade](../../../wp-content/uploads/2020/09/DDX-PH2-PH3-3744-W-2250x1500-1.jpg)](../../../product/ddx-ph2-to-ph3-copperhead-upgrade/index.html)
+[![DDX PH2 to PH3 Copperhead Upgrade](../../../wp-content/uploads/2020/09/DDX-PH2-PH3-3744-W-2250x1500-1-scaled.jpg)](../../../product/ddx-ph2-to-ph3-copperhead-upgrade/index.html)
 
 [Quick View](#quick-view)
 
@@ -794,7 +794,7 @@ ON SALE
 
 ~~$74.98~~ Original price was: $74.98.$52.49Current price is: $52.49.
 
-[![Mako™ Silicone Boot - 1 Pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mako-silicone-boot/index.html)
+[![Mako™ Silicone Boot - 1 Pack](../../../wp-content/uploads/2025/05/Mako-Silicone-Boot-scaled.jpg)](../../../product/mako-silicone-boot/index.html)
 
 [Quick View](#quick-view)
 
@@ -802,7 +802,7 @@ ON SALE
 
 $4.99
 
-[![StealthBurner Hotend Mount MOS Rear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/stealthburner-hotend-mount-mos-rear/index.html)
+[![StealthBurner Hotend Mount MOS Rear](../../../wp-content/uploads/2023/06/StealthBurner_Hotend_Mount_MOS_Rear_10100-15-T_001-scaled.jpg)](../../../product/stealthburner-hotend-mount-mos-rear/index.html)
 
 [Quick View](#quick-view)
 
@@ -810,7 +810,7 @@ $4.99
 
 $13.23
 
-[![LGX ACE Mirrored Fan Shroud Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-ace-mirrored-fan-shroud-mount/index.html)
+[![LGX ACE Mirrored Fan Shroud Mount](../../../wp-content/uploads/2024/01/Bondtech_SPR01MT41185_LGX-ACE-Mirrored-Fan-Shroud-Mount_3461-HDR_3750x2500-scaled.jpg)](../../../product/lgx-ace-mirrored-fan-shroud-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -820,7 +820,7 @@ $29.00
 
 ON SALE
 
-[![Bondtech Brass Nozzle PRO Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-brass-nozzle-pro-nozzle-4-pack-1-75/index.html)
+[![Bondtech Brass Nozzle PRO Nozzle 4 Pack 1.75](../../../wp-content/uploads/2023/10/bondtech_600-B-PRO-175-T_brass-pro-nozzles-4-pack_3750x2500-scaled.jpg)](../../../product/bondtech-brass-nozzle-pro-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 
@@ -828,7 +828,7 @@ ON SALE
 
 ~~$35.96~~ Original price was: $35.96.$30.57Current price is: $30.57.
 
-[![Creality Ender Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/creality-ender-upgrade-kit/index.html)
+[![Creality Ender Upgrade Kit](../../../wp-content/uploads/2023/02/CrealityE-nderUpgradeKit-01-scaled.jpg)](../../../product/creality-ender-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 

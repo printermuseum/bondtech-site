@@ -17,8 +17,8 @@ Accessories
 
 # Bondtech Secondary Mini Drive Gear Set to Use with IDGA or RIDGA
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../oem-reverse-set-for-hextrudort/index.html "OEM Reverse Set for HextrudORT")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html "OEM RIDGA (V2) Set")
+* [![](../../wp-content/uploads/2023/02/Reverse_BMG_Set_for_HextrudORT_EXT-KIT-94_0407-scaled.jpg)](../oem-reverse-set-for-hextrudort/index.html "OEM Reverse Set for HextrudORT")
+* [![](../../wp-content/uploads/2023/06/OEM_RIDGA_V2_15167-scaled.jpg)](../oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html "OEM RIDGA (V2) Set")
 
 #### Complementary to IDGA and RIDGA sets
 
@@ -40,13 +40,13 @@ Secondary Drive Gear 1.75/5mm set quantity
 
 ### You may need
 
-* [![OEM RIDGA (V2) Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) OEM RIDGA (V2) Set](../oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html "OEM RIDGA (V2) Set")
+* [![OEM RIDGA (V2) Set](../../wp-content/uploads/2023/06/OEM_RIDGA_V2_15167-scaled.jpg) OEM RIDGA (V2) Set](../oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html "OEM RIDGA (V2) Set")
   $18.00
-* [![DDX Integrated Drive Gear Assembly](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Integrated Drive Gear Assembly](../ddx-integrated-drive-gear-assembly/index.html "DDX Integrated Drive Gear Assembly")
+* [![DDX Integrated Drive Gear Assembly](../../wp-content/uploads/2021/11/Shaft_Assemby_15119_9443-scaled.jpg) DDX Integrated Drive Gear Assembly](../ddx-integrated-drive-gear-assembly/index.html "DDX Integrated Drive Gear Assembly")
   $16.00
-* [![BMG IDGA Retro-fit Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG IDGA Retro-fit Set](../bmg-integrated-drive-gear-assembly-set/index.html "BMG IDGA Retro-fit Set")
+* [![BMG IDGA Retro-fit Set](../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_ballbearings_15165_0602-scaled.jpg) BMG IDGA Retro-fit Set](../bmg-integrated-drive-gear-assembly-set/index.html "BMG IDGA Retro-fit Set")
   $18.00
-* [![OEM IDGA Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) OEM IDGA Set](../oem-idga-set/index.html "OEM IDGA Set")
+* [![OEM IDGA Set](../../wp-content/uploads/2023/06/BMG_Drive_Gears_IDGA_ballbearings_15165_0603-scaled.jpg) OEM IDGA Set](../oem-idga-set/index.html "OEM IDGA Set")
   $18.00
 * [![Shafts](../../wp-content/uploads/2018/08/Stift_4x25_web.jpg) Shafts](../shafts/index.html "Shafts")
   From: $1.20
@@ -500,18 +500,18 @@ Rotate the phone 90 degrees to update the chart.
 
 ### You may need
 
-* [![OEM RIDGA (V2) Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) OEM RIDGA (V2) Set](../oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html "OEM RIDGA (V2) Set")
+* [![OEM RIDGA (V2) Set](../../wp-content/uploads/2023/06/OEM_RIDGA_V2_15167-scaled.jpg) OEM RIDGA (V2) Set](../oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html "OEM RIDGA (V2) Set")
   $18.00
-* [![DDX Integrated Drive Gear Assembly](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Integrated Drive Gear Assembly](../ddx-integrated-drive-gear-assembly/index.html "DDX Integrated Drive Gear Assembly")
+* [![DDX Integrated Drive Gear Assembly](../../wp-content/uploads/2021/11/Shaft_Assemby_15119_9443-scaled.jpg) DDX Integrated Drive Gear Assembly](../ddx-integrated-drive-gear-assembly/index.html "DDX Integrated Drive Gear Assembly")
   $16.00
 * [![Shafts](../../wp-content/uploads/2018/08/Stift_4x25_web.jpg) Shafts](../shafts/index.html "Shafts")
   From: $1.20
 
   [Select options](../shafts/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![BMG IDGA Retro-fit Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG IDGA Retro-fit Set](../bmg-integrated-drive-gear-assembly-set/index.html "BMG IDGA Retro-fit Set")
+* [![BMG IDGA Retro-fit Set](../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_ballbearings_15165_0602-scaled.jpg) BMG IDGA Retro-fit Set](../bmg-integrated-drive-gear-assembly-set/index.html "BMG IDGA Retro-fit Set")
   $18.00
-* [![OEM IDGA Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) OEM IDGA Set](../oem-idga-set/index.html "OEM IDGA Set")
+* [![OEM IDGA Set](../../wp-content/uploads/2023/06/BMG_Drive_Gears_IDGA_ballbearings_15165_0603-scaled.jpg) OEM IDGA Set](../oem-idga-set/index.html "OEM IDGA Set")
   $18.00
 
 ---

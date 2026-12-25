@@ -3,7 +3,7 @@
 
 # We've been innovating in the 3D printing industry from the start
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjU5NiIgdmlld0JveD0iMCAwIDE5MjAgNTk2Ij48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2024/03/imgi_31_InnovationTimeline_Header.webp)
 
 # We've been innovating in the 3D printing industry from the start
 
@@ -11,7 +11,7 @@ Experience the forefront of filament 3D printing innovation. Our leading-edge te
 
 [![](../../wp-content/uploads/2024/03/imgi_43_INDX_Timeline_v06-1.webp)](induction-dynamic-extruder-automatic-tool-changer/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMjAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2025/05/timeline-bullet-200px.png)
 
 March
 **2025**
@@ -27,7 +27,7 @@ April
 
 [Read more about it](full-steel-drive-train/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMjAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2025/05/timeline-bullet-200px-mirrored.png)
 
 [![](../../wp-content/uploads/2025/05/imgi_49_2022.08_Steel-Drive-Train_15147_03_Composite_v02.png)](full-steel-drive-train/index.html)
 
@@ -47,7 +47,7 @@ April
 
 [![](../../wp-content/uploads/2024/03/imgi_50_2021.09_CHT-Nozzle_600-A_01_Composite_8bit-1.png)](bondtech-cht-bimetal/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMjAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2025/05/timeline-bullet-200px.png)
 
 March
 **2022**
@@ -61,15 +61,15 @@ December
 
 **Compressed LGX achieves record weight & size to filament grip ratio.**
 
-[Read more about it](https://www.bondtech.se/home/tech/lgx-lite/)
+[Read more about it](lgx-lite/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMjAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2025/05/timeline-bullet-200px-mirrored.png)
 
-[![](../../wp-content/uploads/2025/05/imgi_55_2021.12_EXT-LGX-LITE_02_Composite_8bit.png)](https://www.bondtech.se/home/tech/lgx-lite/)
+[![](../../wp-content/uploads/2025/05/imgi_55_2021.12_EXT-LGX-LITE_02_Composite_8bit.png)](lgx-lite/index.html)
 
 [![](../../wp-content/uploads/2024/03/imgi_56_2022.03_CHT-Nozzle_600-C_01_Composite_8bit.png)](bondtech-cht/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMjAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2025/05/timeline-bullet-200px.png)
 
 September
 **2021**
@@ -85,13 +85,13 @@ February
 
 [Read more about it](shortcut-toolheads/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMjAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2025/05/timeline-bullet-200px-mirrored.png)
 
-[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMTAiIGhlaWdodD0iNDAwIiB2aWV3Qm94PSIwIDAgMzEwIDQwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](shortcut-toolheads/index.html)
+[![](../../wp-content/uploads/2024/03/imgi_61_2021.02_EXT-LGX-PH_04_Composite_8bit-310x400-1.png)](shortcut-toolheads/index.html)
 
 [![](../../wp-content/uploads/2025/05/imgi_65_2021.01_Dual_Drive_Gears_01_Composite_8bit.png)](dual-drive-technology-gen3/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMjAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2025/05/timeline-bullet-200px.png)
 
 January
 **2021**
@@ -107,13 +107,13 @@ May
 
 [Read more about it](integrated-drive-gear-assembly/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMjAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2025/05/timeline-bullet-200px-mirrored.png)
 
 [![](../../wp-content/uploads/2024/03/imgi_67_2020.05_DDX_IDGA_15119_02_Composite_8bit-400x323-1.png)](integrated-drive-gear-assembly/index.html)
 
 [![](../../wp-content/uploads/2024/03/imgi_69_2019.09_EXT-LGX-PH_PreTensionLever_02_Composite_v02_8bit-400x667-1.png)](pre-tension-lever/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMjAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2025/05/timeline-bullet-200px.png)
 
 September
 **2019**
@@ -129,13 +129,13 @@ March
 
 [Read more about it](dual-drive-technology-gen2/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMjAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2025/05/timeline-bullet-200px-mirrored.png)
 
 [![](../../wp-content/uploads/2024/03/2017.03_Drivegear-1.75-5.0_02_Composite_8bit.webp)](dual-drive-technology-gen2/index.html)
 
 [![](../../wp-content/uploads/2024/03/2016.04_QR-Hinge_Composite_v04_8bit.webp)](quick-release/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMjAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2025/05/timeline-bullet-200px.png)
 
 April
 **2016**
@@ -151,7 +151,7 @@ February
 
 [Read more about it](dual-drive-technology/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMjAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2025/05/timeline-bullet-200px-mirrored.png)
 
 [![](../../wp-content/uploads/2025/05/imgi_79_2015.02_DriveGear3.0-8_04_Composite_8bit.png)](dual-drive-technology/index.html)
 

@@ -19,8 +19,8 @@ Hotends
 
 # LGX ACE Magnum+ Black Anodized Aluminum Cold Block & Heatsink
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-mosquito-cold-block-heatsink/index.html "LGX Ace Coldblock Mosquito")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-copperhead-cold-block-heatsink/index.html "LGX ACE Copperhead Cold Block & Heatsink")
+* [![](../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px-scaled.jpg)](../lgx-ace-mosquito-cold-block-heatsink/index.html "LGX Ace Coldblock Mosquito")
+* [![](../../wp-content/uploads/2022/05/LGX-ACE-Copperhead-7292-2500px-scaled.jpg)](../lgx-ace-copperhead-cold-block-heatsink/index.html "LGX ACE Copperhead Cold Block & Heatsink")
 
 Spare / replacement / service part.
 
@@ -42,11 +42,11 @@ LGX ACE Magnum+ Cold Block & Heatsink quantity
 
 ### You may need
 
-* [![LGX ACE Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Copperhead Hotend](../lgx-ace-copperhead-hotend/index.html "LGX ACE Copperhead Hotend")
+* [![LGX ACE Copperhead Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px-scaled.jpg) LGX ACE Copperhead Hotend](../lgx-ace-copperhead-hotend/index.html "LGX ACE Copperhead Hotend")
   $79.00
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
-* [![LGX ACE Copperhead Printhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Copperhead Printhead](../lgx-ace-copperhead-printhead/index.html "LGX ACE Copperhead Printhead")
+* [![LGX ACE Copperhead Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg) LGX ACE Copperhead Printhead](../lgx-ace-copperhead-printhead/index.html "LGX ACE Copperhead Printhead")
   $178.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -328,11 +328,11 @@ LGX ACE Magnum+ Cold Block & Heatsink quantity
 
 ### You may need
 
-* [![LGX ACE Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Copperhead Hotend](../lgx-ace-copperhead-hotend/index.html "LGX ACE Copperhead Hotend")
+* [![LGX ACE Copperhead Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px-scaled.jpg) LGX ACE Copperhead Hotend](../lgx-ace-copperhead-hotend/index.html "LGX ACE Copperhead Hotend")
   $79.00
-* [![LGX ACE Copperhead Printhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Copperhead Printhead](../lgx-ace-copperhead-printhead/index.html "LGX ACE Copperhead Printhead")
+* [![LGX ACE Copperhead Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg) LGX ACE Copperhead Printhead](../lgx-ace-copperhead-printhead/index.html "LGX ACE Copperhead Printhead")
   $178.00
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 
 ---

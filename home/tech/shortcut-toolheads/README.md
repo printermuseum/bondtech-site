@@ -3,7 +3,7 @@
 
 # Shortcut Toolheads - Short Filament Path - Bondtech
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE0NDAiIHZpZXdCb3g9IjAgMCAyNTYwIDE0NDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![](../../../wp-content/uploads/2024/12/Bondtech_TECH_Photos_0107-scaled.jpg)
 
 # **Shortcut Toolheads – Short Filament Path**
 
@@ -75,39 +75,39 @@ An unexpected result is the increase of Volumetric Capacity.
 
 **Find this tech in these products**
 
-[![LGX Shortcut Mosquito Printhead](../../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px.jpg)](../../../product/lgx-shortcut-mosquito-printhead/index.html)
+[![LGX Shortcut Mosquito Printhead](../../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg)](../../../product/lgx-shortcut-mosquito-printhead/index.html)
 
 [LGX Shortcut Mosquito Printhead](../../../product/lgx-shortcut-mosquito-printhead/index.html)
 
-[![LGX Shortcut Copperhead Printhead](../../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
+[![LGX Shortcut Copperhead Printhead](../../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
 
 [LGX Shortcut Copperhead Printhead](../../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
 
-[![LGX ACE Mosquito Printhead](../../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px.jpg)](../../../product/lgx-ace-mosquito-printhead/index.html)
+[![LGX ACE Mosquito Printhead](../../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px-scaled.jpg)](../../../product/lgx-ace-mosquito-printhead/index.html)
 
 [LGX ACE Mosquito Printhead](../../../product/lgx-ace-mosquito-printhead/index.html)
 
-[![LGX ACE Copperhead Hotend](../../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px.jpg)](../../../product/lgx-ace-copperhead-hotend/index.html)
+[![LGX ACE Copperhead Hotend](../../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px-scaled.jpg)](../../../product/lgx-ace-copperhead-hotend/index.html)
 
 [LGX ACE Copperhead Hotend](../../../product/lgx-ace-copperhead-hotend/index.html)
 
-[![LGX ACE Magnum+ Printhead](../../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px.jpg)](../../../product/lgx-ace-magnum-plus-printhead/index.html)
+[![LGX ACE Magnum+ Printhead](../../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px-scaled.jpg)](../../../product/lgx-ace-magnum-plus-printhead/index.html)
 
 [LGX ACE Magnum+ Printhead](../../../product/lgx-ace-magnum-plus-printhead/index.html)
 
-[![LGX Shortcut Copperhead Hotend](../../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
+[![LGX Shortcut Copperhead Hotend](../../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
 
 [LGX Shortcut Copperhead Hotend](../../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
 
-[![LGX ACE Mosquito Hotend](../../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px.jpg)](../../../product/lgx-ace-mosquito-hotend/index.html)
+[![LGX ACE Mosquito Hotend](../../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px-scaled.jpg)](../../../product/lgx-ace-mosquito-hotend/index.html)
 
 [LGX ACE Mosquito Hotend](../../../product/lgx-ace-mosquito-hotend/index.html)
 
-[![LGX ACE Copperhead Printhead](../../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px.jpg)](../../../product/lgx-ace-copperhead-printhead/index.html)
+[![LGX ACE Copperhead Printhead](../../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg)](../../../product/lgx-ace-copperhead-printhead/index.html)
 
 [LGX ACE Copperhead Printhead](../../../product/lgx-ace-copperhead-printhead/index.html)
 
-[![LGX ACE Magnum+ Hotend](../../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px.jpg)](../../../product/lgx-ace-magnum-plus-hotend/index.html)
+[![LGX ACE Magnum+ Hotend](../../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px-scaled.jpg)](../../../product/lgx-ace-magnum-plus-hotend/index.html)
 
 [LGX ACE Magnum+ Hotend](../../../product/lgx-ace-magnum-plus-hotend/index.html)
 
@@ -117,7 +117,7 @@ A big „thank you“! Your support is outstanding and I had never expected to g
 
 [Click here to open the Short Filament Path toolheads' Comparison Chart](#accordion-item-click-here-to-open-the-short-filament-path-toolheads'-comparison-chart)
 
-[![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -133,7 +133,7 @@ $69.90
 
 $99.00
 
-[![LGX Lite PRO eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../product/lgx-lite-pro-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -141,7 +141,7 @@ $99.00
 
 $119.90
 
-[![LGX PRO Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../../product/lgx-pro-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -149,7 +149,7 @@ $119.90
 
 $149.90
 
-[![LGX Pro Metal 1.75 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-pro-metal-1-75-extruder/index.html)
+[![LGX Pro Metal 1.75 eXtruder](../../../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../../../product/lgx-pro-metal-1-75-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -529,7 +529,7 @@ Visit Product Page
 
 **Learn about other Bondtech technologies**
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_37_Bontech_TECH_Photos_0126-768x432-1.jpg)
 
 ##### DUAL DRIVE TECHNOLOGY ( GEN1 )
 
@@ -538,7 +538,7 @@ More precision, less filament slipping, tearing and shredding:
 
 [CLICK TO LEARN MORE](../dual-drive-technology/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_38_Bontech_TECH_Photos_0102-768x432-1.jpg)
 
 ##### PRE-TENSION QUICK RELEASE
 
@@ -547,7 +547,7 @@ No need for tools, just two fingers to setup or release:
 
 [CLICK TO LEARN MORE](../quick-release/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_39_Bontech_TECH_Photos_0130-768x432-1.jpg)
 
 ##### MINI DUAL DRIVE TECHNOLOGY ( GEN2 )
 
@@ -556,7 +556,7 @@ Smaller drive gears; great grip & control; room for a gearbox:
 
 [CLICK TO LEARN MORE](../dual-drive-technology-gen2/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_40_Bontech_TECH_Photos_0098-768x432-1.jpg)
 
 ##### PRE-TENSION LEVER
 
@@ -565,7 +565,7 @@ CAM mechanism that adjusts the distance between drive gears:
 
 [CLICK TO LEARN MORE](../pre-tension-lever/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_41_Bontech_TECH_Photos_0147-768x432-1.jpg)
 
 ##### INtegrated Drive Gear Assembly ( IDGA )
 
@@ -574,7 +574,7 @@ Monolithic construction; less run-out:
 
 [CLICK TO LEARN MORE](../integrated-drive-gear-assembly/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_42_Bontech_TECH_Photos_0140-768x432-1.jpg)
 
 ##### LARGE DUAL DRIVE TECHNOLOGY ( GEN3 )
 
@@ -583,7 +583,7 @@ Largest drive gears; leading grip & control:
 
 [CLICK TO LEARN MORE](../dual-drive-technology-gen3/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_43_Bontech_TECH_Photos_0107-768x432-1.jpg)
 
 ##### SHORT FILAMENT PATH TOOLHEADS
 
@@ -592,7 +592,7 @@ Our solution to print faster with rigid and flexible materials:
 
 [CLICK TO LEARN MORE](index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_44_Bontech_TECH_Photos_0162-768x432-1.jpg)
 
 ##### CORE HEATING TECHNOLOGY ( CHT )
 
@@ -601,7 +601,7 @@ Our solution to print faster with rigid and flexible materials:
 
 [CLICK TO LEARN MORE](../bondtech-cht/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_45_Bontech_TECH_Photos_0144-768x432-1.jpg)
 
 ##### LGX FULL STEEL DRIVE TRAIN
 
@@ -610,7 +610,7 @@ Steel gears and drive wheels; metal sliding bearings:
 
 [CLICK TO LEARN MORE](../full-steel-drive-train/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNzY4IDUxMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_46_BiMetal_CHT_Environment_0328-768x512-1.jpg)
 
 ##### BI-METAL CHT ( Core Heating Technology )
 

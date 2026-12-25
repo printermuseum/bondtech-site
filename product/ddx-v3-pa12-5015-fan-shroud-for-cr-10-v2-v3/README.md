@@ -25,8 +25,8 @@ Upgrade Kits
 
 # PA12 5015 Radial Fan Shroud for Bondtech DDX v3 for Creality
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-adapter-for-cr-10-ender-hotend/index.html "DDX Adapter For CR-10/Ender Hotend")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-adapter-set-for-cr-10-v2-v3/index.html "DDX V3 Adapter Set for CR-10 V2 or V3")
+* [![](../../wp-content/uploads/2021/02/DDX-v3-5100-3750x2500-1-scaled.jpg)](../ddx-adapter-for-cr-10-ender-hotend/index.html "DDX Adapter For CR-10/Ender Hotend")
+* [![](../../wp-content/uploads/2021/04/DDX_V3_Adapter_Set_For_Creality_EXT-KIT-77-C-V3_0726-scaled.jpg)](../ddx-v3-adapter-set-for-cr-10-v2-v3/index.html "DDX V3 Adapter Set for CR-10 V2 or V3")
 
 * Made of PA12 (nylon);
 * Easier to install;
@@ -310,7 +310,7 @@ With this integrated fan shroud and mount the DDX v3 is even easier to install.
 Mount the fan to the shroud using one single screw.
 Adjust the height of the shroud with one front access screw.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9Ijc0MyIgdmlld0JveD0iMCAwIDE5ODAgNzQzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg== "DDX v3 fan shroud height adjustment")
+![](../../wp-content/uploads/2021/02/FanShroudSetup-scaled.jpg "DDX v3 fan shroud height adjustment")
 
 #### Included in this product
 

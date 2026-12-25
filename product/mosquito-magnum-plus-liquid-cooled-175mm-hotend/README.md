@@ -27,8 +27,8 @@ Hotends
 
 # Mosquito Magnum+ Liquid-Cooled Hotend for 1.75mm Filament
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
+* [![](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg)](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
+* [![](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0509-scaled.jpg)](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
 
 The Mosquito Magnum+ Liquid is the High Flow Mosquito hotend for industrial and high temperature applications.
 
@@ -57,7 +57,7 @@ Add for $34.99 each
 
 Out of stock
 
-[![Bondtech](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14216_0517-scaled.jpg)
+[![Bondtech](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14216_0517-scaled.jpg)](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14216_0517-scaled.jpg)
 
 #### Eisele Elbow fitting 2pc 6mm OD (pair)
 
@@ -71,7 +71,7 @@ These Eisele Elbow Fittings are compatible with:
 
 Add for $30.00 each
 
-[![Slice Engineeering Heater 24v 50w](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../wp-content/uploads/2019/01/Slice-Engineering-heater-50w-24v-8895-2500px.jpg)
+[![Slice Engineeering Heater 24v 50w](../../wp-content/uploads/2019/01/Slice-Engineering-heater-50w-24v-8895-2500px.jpg)](../../wp-content/uploads/2019/01/Slice-Engineering-heater-50w-24v-8895-2500px.jpg)
 
 #### Mosquito® 24V 50W heater
 
@@ -87,7 +87,7 @@ Ships with 2.0m long leads.
 padding-top: 30px;
 }
 
-[![Slice Engineeering Heater 12v 50w](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../wp-content/uploads/2019/01/Slice-Engineering-heater-50w-12v-8899-2500px.jpg)
+[![Slice Engineeering Heater 12v 50w](../../wp-content/uploads/2019/01/Slice-Engineering-heater-50w-12v-8899-2500px.jpg)](../../wp-content/uploads/2019/01/Slice-Engineering-heater-50w-12v-8899-2500px.jpg)
 
 #### Mosquito® 12V 50W heater
 
@@ -104,7 +104,7 @@ padding-top: 30px;
 padding-top: 30px;
 }
 
-[![RTD cartridge](../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px.jpg)](../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px-scaled.jpg)
+[![RTD cartridge](../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px-scaled.jpg)
 
 #### PT1000 RTD 500°C Temperature Sensor
 
@@ -124,7 +124,7 @@ None of the above is a Bondtech product. Please do your due diligence and verify
 
 Add for $24.99 each
 
-[![Slice Engineeering 300C Thermistor](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px.jpg)](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg)
+[![Slice Engineeering 300C Thermistor](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg)](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg)
 
 #### Slice 300°C Thermistor
 
@@ -141,17 +141,17 @@ Add for $24.99 each
 
 ### You may need
 
-* [![BMG-M Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG-M Extruder IDGA](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
+* [![BMG-M Extruder IDGA](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg) BMG-M Extruder IDGA](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
   $80.00
 
   [Select options](../bmg-m-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![QR-M™ Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) QR-M™ Extruder](../qr-m-extruder/index.html "QR-M™ Extruder")
+* [![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg) QR-M™ Extruder](../qr-m-extruder/index.html "QR-M™ Extruder")
   $155.00
 
   [Select options](../qr-m-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -513,14 +513,14 @@ Includes all of the industry-leading benefits of the Mosquito® product line, su
 
 ### You may need
 
-* [![BMG-M Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG-M Extruder IDGA](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
+* [![BMG-M Extruder IDGA](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg) BMG-M Extruder IDGA](../bmg-m-extruder/index.html "BMG-M Extruder IDGA")
   $80.00
 
   [Select options](../bmg-m-extruder/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
-* [![QR-M™ Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) QR-M™ Extruder](../qr-m-extruder/index.html "QR-M™ Extruder")
+* [![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg) QR-M™ Extruder](../qr-m-extruder/index.html "QR-M™ Extruder")
   $155.00
 
   [Select options](../qr-m-extruder/index.html)

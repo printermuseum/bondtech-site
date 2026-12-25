@@ -3,7 +3,7 @@
 
 # INtroducing the INDX, INduction Dynamic eXtruder & Automatic Tool Changer
 
-![Rendered INDX toolhead in a row of passive tools](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjEwODAiIHZpZXdCb3g9IjAgMCAxOTIwIDEwODAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Rendered INDX toolhead in a row of passive tools](../../../wp-content/uploads/2026/10/indx-prev-hero-bg-v11sq.jpg)
 
 Bondtech / Home / Tech / **INDX**
 
@@ -59,7 +59,7 @@ How it works
 
 The toolhead carries everything active: motor, electronics, induction coil and sensors. A single motor both feeds the filament and engages the tools. The tools wait in their Tool Docks, each loaded with its own filament. Because the coil is open at the front, the head can pick a tool straight off its Tool Dock.
 
-![Line drawing of the INDX toolhead, opened, with a passive tool beside it](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjAiIGhlaWdodD0iNjQ4IiB2aWV3Qm94PSIwIDAgNzYwIDY0OCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)ABCDE
+![Line drawing of the INDX toolhead, opened, with a passive tool beside it](../../../wp-content/uploads/2026/10/indx-prev-indx-devkit-v04.jpg)ABCDE
 
 1. A**Motor and electronics** Everything active stays in the head.
 2. B**Drivegears on pivoting arms** They grip the filament and move apart when the head opens.
@@ -170,7 +170,7 @@ Tested by printing different materials at different speeds, from rigid filaments
 
 ## The Same Position at Every Pickup
 
-![CAD view of the tool seated in the toolhead coupling, with the head shown see-through around the heatsink and nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjIzIiBoZWlnaHQ9IjEyMzEiIHZpZXdCb3g9IjAgMCAxMjIzIDEyMzEiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![CAD view of the tool seated in the toolhead coupling, with the head shown see-through around the heatsink and nozzle](../../../wp-content/uploads/2026/10/indx-prev-d-locating.jpg)
 
 The challenge
 
@@ -200,42 +200,42 @@ The INDX concept, including front tool pickup, is documented in a patent applica
 
    A hand-wound coil heats a passive nozzle, with no wires or contacts to the tool.
 
-   ![Hand-wound copper coils around a threaded nozzle, with test probes attached](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDU4IiB2aWV3Qm94PSIwIDAgNjQwIDQ1OCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+   ![Hand-wound copper coils around a threaded nozzle, with test probes attached](../../../wp-content/uploads/2026/10/indx-prev-t-p001.jpg)
 2. Jul 2020
 
    ### The Idea Is Filed
 
    On 9 July 2020, a patent application describes passive nozzles waiting on a rack, picked up by one head, heated by induction and measured without contact. The drawings already show the open coil and front pickup.
 
-   ![Patent drawing: a passive nozzle moving sideways into an open coil](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDc4IiB2aWV3Qm94PSIwIDAgNjQwIDQ3OCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+   ![Patent drawing: a passive nozzle moving sideways into an open coil](../../../wp-content/uploads/2026/10/indx-prev-t-fig5.jpg)
 3. 2023
 
    ### A Prototype Comes to Bondtech
 
    A first prototype prints in several colours and is shown at Bondtech, where induction was already on the table as a way to speed up printing. The work continues together.
 
-   ![The first multicolour prints from the prototype](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDQ4IiB2aWV3Qm94PSIwIDAgNjQwIDQ0OCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+   ![The first multicolour prints from the prototype](../../../wp-content/uploads/2026/10/indx-prev-t-p005.jpg)
 4. 2024
 
    ### From Manual to Automatic
 
    The first Bondtech designs changed tools by hand. The team moved to an automatic tool changer and designed an extruder that opens, with a grip that tightens itself. Filed 18 November 2024: Open Front-Load and the Dynamic eXtruder (DX) grip.
 
-   ![The working setup with the opening slot and the coil around the nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MjAiIGhlaWdodD0iNjg0IiB2aWV3Qm94PSIwIDAgNTIwIDY4NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+   ![The working setup with the opening slot and the coil around the nozzle](../../../wp-content/uploads/2026/10/indx-prev-t-p072.jpg)
 5. 2025
 
    ### Revealed, Rebuilt, Launched
 
    INDX is publicly revealed in March, then redesigned from the inside, endurance-tested and launched as the Founders Edition at Formnext in November. The shape and function of the INDX tools were developed inside Bondtech and seen outside it for the first time at that reveal.
 
-   ![Four INDX tools on the rack under the printhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDI4IiB2aWV3Qm94PSIwIDAgNjQwIDQyOCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+   ![Four INDX tools on the rack under the printhead](../../../wp-content/uploads/2026/10/indx-prev-t-p087.jpg)
 6. 2026
 
    ### Recognised
 
    TCT Hardware Award, Polymer Systems category, Boston, April 2026.
 
-   ![TCT Awards 2026 winner card: Bondtech, Hardware Award, Polymer Systems](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MjAiIGhlaWdodD0iMzc3IiB2aWV3Qm94PSIwIDAgNzIwIDM3NyI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+   ![TCT Awards 2026 winner card: Bondtech, Hardware Award, Polymer Systems](../../../wp-content/uploads/2026/10/indx-prev-t-tct.jpg)
 7. Next
 
    ### Still Developing
@@ -256,22 +256,22 @@ Built on ten years of Bondtech tech
 
 INDX carries forward Dual Drive grip from 2015, the pre-tension work from 2019 and Core Heating Technology from 2021.
 
-[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iNDgwIiB2aWV3Qm94PSIwIDAgNDgwIDQ4MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2015**Dual Drive**Grip from both sides of the filament](../dual-drive-technology/index.html)+[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iNDgwIiB2aWV3Qm94PSIwIDAgNDgwIDQ4MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2019**Pre-tension Lever**Grip that is set for the filament](../pre-tension-lever/index.html)+[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iNDgwIiB2aWV3Qm94PSIwIDAgNDgwIDQ4MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2021**CHT**Melts from within, inside every passive tool](../bondtech-cht/index.html)=[![The INDX toolhead in the same line-art style](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MjAiIGhlaWdodD0iNzIwIiB2aWV3Qm94PSIwIDAgNzIwIDcyMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+[![](../../../wp-content/uploads/2026/10/indx-prev-l2015.jpg)2015**Dual Drive**Grip from both sides of the filament](../dual-drive-technology/index.html)+[![](../../../wp-content/uploads/2026/10/indx-prev-l2019.jpg)2019**Pre-tension Lever**Grip that is set for the filament](../pre-tension-lever/index.html)+[![](../../../wp-content/uploads/2026/10/indx-prev-l2021c.jpg)2021**CHT**Melts from within, inside every passive tool](../bondtech-cht/index.html)=[![The INDX toolhead in the same line-art style](../../../wp-content/uploads/2026/10/indx-prev-lindx.jpg)
 
 2025**INDX**All three, in a toolhead that changes tools](#how)
 
 The full line, 2015 to 2025
 
-1. [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMjQwIDI0MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2015Dual Drive](../dual-drive-technology/index.html)
-2. [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMjQwIDI0MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2016Quick Release](../quick-release/index.html)
-3. [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMjQwIDI0MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2017Mini Dual Drive](../dual-drive-technology-gen2/index.html)
-4. [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMjQwIDI0MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2019Pre-tension Lever](../pre-tension-lever/index.html)
-5. [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMjQwIDI0MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2020IDGA](../integrated-drive-gear-assembly/index.html)
-6. [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMjQwIDI0MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2021Large Dual Drive](../dual-drive-technology-gen3/index.html)
-7. [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMjQwIDI0MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2021Short Filament Path](../shortcut-toolheads/index.html)
-8. [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMjQwIDI0MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2021CHT](../bondtech-cht/index.html)
-9. [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMjQwIDI0MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2022Full Steel Drive Train](../full-steel-drive-train/index.html)
-10. [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMjQwIDI0MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)2025INDX](#how)
+1. [![](../../../wp-content/uploads/2026/10/indx-prev-l2015-2.jpg)2015Dual Drive](../dual-drive-technology/index.html)
+2. [![](../../../wp-content/uploads/2026/10/indx-prev-l2016.jpg)2016Quick Release](../quick-release/index.html)
+3. [![](../../../wp-content/uploads/2026/10/indx-prev-l2017.jpg)2017Mini Dual Drive](../dual-drive-technology-gen2/index.html)
+4. [![](../../../wp-content/uploads/2026/10/indx-prev-l2019-2.jpg)2019Pre-tension Lever](../pre-tension-lever/index.html)
+5. [![](../../../wp-content/uploads/2026/10/indx-prev-l2020.jpg)2020IDGA](../integrated-drive-gear-assembly/index.html)
+6. [![](../../../wp-content/uploads/2026/10/indx-prev-l2021a.jpg)2021Large Dual Drive](../dual-drive-technology-gen3/index.html)
+7. [![](../../../wp-content/uploads/2026/10/indx-prev-l2021b.jpg)2021Short Filament Path](../shortcut-toolheads/index.html)
+8. [![](../../../wp-content/uploads/2026/10/indx-prev-l2021c-2.jpg)2021CHT](../bondtech-cht/index.html)
+9. [![](../../../wp-content/uploads/2026/10/indx-prev-l2022.jpg)2022Full Steel Drive Train](../full-steel-drive-train/index.html)
+10. [![](../../../wp-content/uploads/2026/10/indx-prev-lindx-2.jpg)2025INDX](#how)
 
 Ready to build with it?
 

@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -570,7 +570,7 @@ $29.99
 
 $22.99
 
-[![Spare Mosquito Heat-break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/spare-mosquito-heat-break-1-75mm-standard/index.html)
+[![Spare Mosquito Heat-break 1.75mm](../../../wp-content/uploads/2020/05/MosquitoHeatBreak175Standard.jpg)](../../../product/spare-mosquito-heat-break-1-75mm-standard/index.html)
 
 [Quick View](#quick-view)
 
@@ -578,7 +578,7 @@ $22.99
 
 $29.99
 
-[![Spare Mosquito Magnum Heat Break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/spare-mosquito-magnum-heat-break-1-75mm/index.html)
+[![Spare Mosquito Magnum Heat Break 1.75mm](../../../wp-content/uploads/2020/05/MosquitoHeatBreak175Magnum.jpg)](../../../product/spare-mosquito-magnum-heat-break-1-75mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -618,7 +618,7 @@ $29.99
 
 $7.99
 
-[![Eisele Elbow fitting 2pc 6mm OD (pair)](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/eisele-elbow-fitting-2pc-6mm-od/index.html)
+[![Eisele Elbow fitting 2pc 6mm OD (pair)](../../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14216_0517-scaled.jpg)](../../../product/eisele-elbow-fitting-2pc-6mm-od/index.html)
 
 [Quick View](#quick-view)
 
@@ -626,7 +626,7 @@ $7.99
 
 $30.00
 
-[![Spare Mosquito Conduction Heat-break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
+[![Spare Mosquito Conduction Heat-break 1.75mm](../../../wp-content/uploads/2020/05/MosquitoHeatBreak175Conduct.jpg)](../../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -658,7 +658,7 @@ Out of stock
 
 $44.99
 
-[![Thermocouple – Type K](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/thermocouple-type-k-2m-leads/index.html)
+[![Thermocouple – Type K](../../../wp-content/uploads/2025/04/thermocouple_typektc-scaled.jpg)](../../../product/thermocouple-type-k-2m-leads/index.html)
 
 [Quick View](#quick-view)
 
@@ -666,7 +666,7 @@ $44.99
 
 $19.99
 
-[![Custom Thermocouple – Type K / 285 mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/custom-thermocouple-type-k-285-mm/index.html)
+[![Custom Thermocouple – Type K / 285 mm](../../../wp-content/uploads/2023/01/CustomThermocouple-TypeK-scaled.jpg)](../../../product/custom-thermocouple-type-k-285-mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -684,7 +684,7 @@ ON SALE
 
 ~~$34.99~~ Original price was: $34.99.$24.49Current price is: $24.49.
 
-[![Spare Mosquito Magnum+ Conduction Heat-break 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/spare-mosquito-magnum-conduction-heat-break-2-85mm/index.html)
+[![Spare Mosquito Magnum+ Conduction Heat-break 2.85mm](../../../wp-content/uploads/2020/05/MosquitoHeatBreak285MagnumConduct.jpg)](../../../product/spare-mosquito-magnum-conduction-heat-break-2-85mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -692,7 +692,7 @@ ON SALE
 
 $39.99
 
-[![Spare Mosquito Magnum+ Heat-break 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/spare-mosquito-magnum-heat-break-2-85mm/index.html)
+[![Spare Mosquito Magnum+ Heat-break 2.85mm](../../../wp-content/uploads/2020/05/MosquitoHeatBreak285Magnum.jpg)](../../../product/spare-mosquito-magnum-heat-break-2-85mm/index.html)
 
 [Quick View](#quick-view)
 

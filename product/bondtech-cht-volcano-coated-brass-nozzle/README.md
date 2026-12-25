@@ -27,8 +27,8 @@ Nozzles
 
 # Bondtech CHT® Coated Brass Nozzle for Volcano Type Heat Blocks
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-cht-vol-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® VOL Coated Brass Nozzle 5 pack")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
+* [![](../../wp-content/uploads/2022/07/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../bondtech-cht-vol-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® VOL Coated Brass Nozzle 5 pack")
+* [![](../../wp-content/uploads/2021/10/bondtech_600-C-CHT-MK8-175-T_cht-coated-brass-mk8-nozzles-triad_3750x2500-scaled.jpg)](../bondtech-cht-mk8-coated-brass-nozzle/index.html "Bondtech CHT ® MK8 Coated Brass Nozzle")
 
 This Bondtech CHT ® VOLcano nozzle **increases the melting capacity** of your hotend, to **build faster** and to **save your time**. It also **improves the layer adhesion** of your 3D prints to create **stronger parts**.
 Find the *Compatibility List* and *Product ALERTS* tabs below.
@@ -55,11 +55,11 @@ Bondtech CHT ® VOL Coated Brass Nozzle quantity
 
 ### You may need
 
-* [![Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](../bondtech-cht-vol-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® VOL Coated Brass Nozzle 5 pack")
+* [![Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](../../wp-content/uploads/2022/07/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](../bondtech-cht-vol-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® VOL Coated Brass Nozzle 5 pack")
   ~~$124.50~~ Original price was: $124.50.$105.83Current price is: $105.83.
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
@@ -527,9 +527,9 @@ add:north recommended temperature for HT-PLA: 200 - 230 °C
 
 ### You may need
 
-* [![Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](../bondtech-cht-vol-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® VOL Coated Brass Nozzle 5 pack")
+* [![Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](../../wp-content/uploads/2022/07/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg) Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](../bondtech-cht-vol-coated-brass-nozzle-5-pack/index.html "Bondtech CHT ® VOL Coated Brass Nozzle 5 pack")
   ~~$124.50~~ Original price was: $124.50.$105.83Current price is: $105.83.
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99

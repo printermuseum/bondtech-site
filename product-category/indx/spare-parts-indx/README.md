@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![INDX Nozzle Silicone Sock - 5 Pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/indx-nozzle-silicone-sock-5-pack/index.html)
+[![INDX Nozzle Silicone Sock - 5 Pack](../../../wp-content/uploads/2026/09/SPR01PRT41847_INDX-Nozzle-Silicone-Sock-5-pack_DSC0863_3750x2500.jpg)](../../../product/indx-nozzle-silicone-sock-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $4.90
 
-[![Bondtech INDX Passive Tool front, injection-molded](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/indx-passive-tool-front/index.html)
+[![Bondtech INDX Passive Tool front, injection-molded](../../../wp-content/uploads/2026/10/bondtech_SPR01TOL41855_INDX-Passive-Tool-Front_DSC0973_3750x2500.jpg)](../../../product/indx-passive-tool-front/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $4.90
 
 $6.90
 
-[![Bondtech INDX for the Prusa CORE One+ cover set, injection-molded front covers, back cover and PCB cover](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/indx-core-one-cover-set/index.html)
+[![Bondtech INDX for the Prusa CORE One+ cover set, injection-molded front covers, back cover and PCB cover](../../../wp-content/uploads/2026/10/bondtech_SPR01HSP41854_INDX-CORE-One-Cover-Set_DSC0980_3750x2500.jpg)](../../../product/indx-core-one-cover-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $6.90
 
 $12.90
 
-[![Bondtech INDX Development Kit cover set, injection-molded left and right front covers and back cover](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/indx-development-kit-cover-set/index.html)
+[![Bondtech INDX Development Kit cover set, injection-molded left and right front covers and back cover](../../../wp-content/uploads/2026/10/bondtech_SPR01HSP41853_INDX-Dev-Kit-Cover-Set_DSC0979_3750x2500.jpg)](../../../product/indx-development-kit-cover-set/index.html)
 
 [Quick View](#quick-view)
 

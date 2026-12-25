@@ -3,7 +3,7 @@
 
 # IN - Bondtech
 
-[![](../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
+[![](../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-600x338.jpg)](../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
 ##### [What IN means, in Bondtech INDX](../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 

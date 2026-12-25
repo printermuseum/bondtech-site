@@ -17,8 +17,8 @@ Upgrade Kits
 
 # Bondtech LGX™ Spare Part - Lever Grip Made of TPE
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-hardened-steel-drive-wheel/index.html "LGX Hardened Steel Drive Wheel")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-bowden-interface-plug/index.html "LGX Bowden Interface Plug")
+* [![](../../wp-content/uploads/2021/01/LGX-hardened-steel-drive-wheel-4837-3750x2500-1-scaled.jpg)](../lgx-hardened-steel-drive-wheel/index.html "LGX Hardened Steel Drive Wheel")
+* [![](../../wp-content/uploads/2021/01/LGX-bowden-interface-plug-4845-3750x2500-1-scaled.jpg)](../lgx-bowden-interface-plug/index.html "LGX Bowden Interface Plug")
 
 Spare part made of TPE to replace the Lever Grip on a Bondtech LGX™ Large Gears eXtruder.
 

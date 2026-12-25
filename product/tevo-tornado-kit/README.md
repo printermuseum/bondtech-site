@@ -19,7 +19,7 @@ Upgrade Kits
 # Bondtech Upgrade Kit for Tevo Tornado with BMG Extruder
 
 * [![](../../wp-content/uploads/2018/11/Wanhao_D9_9_web.jpg)](../v1-7-rebuild-kit-for-wanhao-d9/index.html "V1.7 Rebuild Kit for Wanhao D9")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../creality-cr-10s-kit/index.html "Creality3D CR-10S Kit")
+* [![](../../wp-content/uploads/2018/10/Bondtech-for-CR-10S-0035-1200x800.jpg)](../creality-cr-10s-kit/index.html "Creality3D CR-10S Kit")
 
 #### Updated Version
 
@@ -344,7 +344,7 @@ This extruder upgrade kit for the Tevo Tornado, Creality CR10, Ender, and other 
 
 ## Datasheet
 
-[Download](../../wp-content/uploads/2018/08/BMG.pdf)[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../wp-content/uploads/2018/08/BMG.pdf)
+[Download](../../wp-content/uploads/2018/08/BMG.pdf)[![](../../wp-content/uploads/2018/08/image_preview.png)](../../wp-content/uploads/2018/08/BMG.pdf)
 
 [Reviews (0)](#accordion-item-reviews)
 

@@ -25,8 +25,8 @@ Upgrade Kits
 
 # Spare Part for EBB36 Accessory Kit to Use with LGX Lite AfterBurner Upgrade Kit for Voron v2.4, SwitchWire and Trident
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-pcb-cover/index.html "StealthBurner PCB Cover")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-ebb36-pcb-cover/index.html "StealthBurner EBB36 PCB Cover")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_PCB_Cover_10100-06-T_002-scaled.jpg)](../stealthburner-pcb-cover/index.html "StealthBurner PCB Cover")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_EBB36_PCB_Cover_10100-08-T_001-scaled.jpg)](../stealthburner-ebb36-pcb-cover/index.html "StealthBurner EBB36 PCB Cover")
 
 Spare part for Bondtech LGX Lite for Voron AfterBurner upgrade kits.
 

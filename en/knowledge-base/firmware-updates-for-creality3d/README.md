@@ -3,7 +3,7 @@
 
 # Bondtech Firmware Updates For Creality 3D Printers
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjQwMyIgdmlld0JveD0iMCAwIDEwMjAgNDAzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../../wp-content/uploads/2019/11/Creality-Firmware-Updates-article.jpg)
 
 # **Bondtech Firmware Updates For Creality 3D Printers**
 

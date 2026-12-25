@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX Air-Cooled Cold Block M](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-ColdBlock-6940-2500px.jpg)](../../product/lgx-air-cooled-cold-block-shortcut-mosquito/index.html)
+[![LGX Air-Cooled Cold Block M](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-ColdBlock-6940-2500px-scaled.jpg)](../../product/lgx-air-cooled-cold-block-shortcut-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -544,7 +544,7 @@ $19.00
 
 ON SALE
 
-[![LGX Air-Cooled Cold Block](../../wp-content/uploads/2021/01/LGX-Air-Cold-Block-4637-3750x2500-2.jpg)](../../product/lgx-air-cooled-cold-block-shortcut-copperhead/index.html)
+[![LGX Air-Cooled Cold Block](../../wp-content/uploads/2021/01/LGX-Air-Cold-Block-4637-3750x2500-2-scaled.jpg)](../../product/lgx-air-cooled-cold-block-shortcut-copperhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -552,7 +552,7 @@ ON SALE
 
 ~~$15.00~~ Original price was: $15.00.$10.50Current price is: $10.50.
 
-[![Spread of items included in the set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-shortcut-mosquito-for-anycubic-mega/index.html)
+[![Spread of items included in the set](../../wp-content/uploads/2023/08/bondtech_EXT-KIT-101-02_lgx-shortcut-mosquito-for-anycubic-mega_3750x2500-scaled.jpg)](../../product/lgx-shortcut-mosquito-for-anycubic-mega/index.html)
 
 [Quick View](#quick-view)
 
@@ -560,7 +560,7 @@ ON SALE
 
 $299.90
 
-[![Spread of the parts in the set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-shortcut-copperhead-for-anycubic-mega/index.html)
+[![Spread of the parts in the set](../../wp-content/uploads/2023/08/bondtech_EXT-KIT-101-01_lgx-shortcut-copperhead-for-anycubic-mega_3750x2500-scaled.jpg)](../../product/lgx-shortcut-copperhead-for-anycubic-mega/index.html)
 
 [Quick View](#quick-view)
 

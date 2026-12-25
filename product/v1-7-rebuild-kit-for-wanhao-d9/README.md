@@ -21,7 +21,7 @@ Accessories
 # V1.7 Rebuild Kit for Wanhao D9
 
 * [![](../../wp-content/uploads/2018/12/Prusa-MKX-1_web.jpg)](../prusa-i3-mk2-5-mk3-extruder-upgrade/index.html "Prusa I3 MK2.5-MK3 Extruder upgrade")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../tevo-tornado-kit/index.html "TEVO Tornado Upgrade Kit")
+* [![](../../wp-content/uploads/2018/10/Bondtech-for-TCR-10-and-evo-Tornado-0043-1200x800.jpg)](../tevo-tornado-kit/index.html "TEVO Tornado Upgrade Kit")
 
 This rebuild Kit for Wanhao D9 Extruder will make it possible to use the latest revision of the new breakout board that have a wider clip than before. The older existing breakout board was marked with V1.5, the new board is marked with V1.7 as you can see on the product photos.
 The rebuild is easy and will take approximate 20 min to rebuild. This will also make the Wanhao D9 extruder kit to be compatible with the new MK2 upgrade kit that has just been released by Wanhao.

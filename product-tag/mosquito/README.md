@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../product/bondtech-cht-coated-brass-nozzle/index.html)
 
 [**+**](../../product/bondtech-cht-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -544,7 +544,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $19.90
 
-[![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled-380x285.jpg)](../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
 
 [**+**](../../product/bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -554,7 +554,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $39.90
 
-[![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+[![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg)](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
 
 [**+**](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -564,7 +564,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $14.99
 
-[![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+[![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg)](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
 
 [**+**](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -574,7 +574,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $8.99
 
-[![DDX Thermistor Adapter 3.0 mm](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500.jpg)](../../product/thermistor-adapter-3-0-mm/index.html)
+[![DDX Thermistor Adapter 3.0 mm](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500-scaled.jpg)](../../product/thermistor-adapter-3-0-mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -582,7 +582,7 @@ $8.99
 
 $3.99
 
-[![DDX Adapter For Mosquito](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3753-W-2250x1500-1.jpg)](../../product/ddx-adapter-for-mosquito/index.html)
+[![DDX Adapter For Mosquito](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3753-W-2250x1500-1-scaled.jpg)](../../product/ddx-adapter-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -590,7 +590,7 @@ $3.99
 
 $9.00
 
-[![BMG-M Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bmg-m-extruder/index.html)
+[![BMG-M Extruder IDGA](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg)](../../product/bmg-m-extruder/index.html)
 
 [**+**](../../product/bmg-m-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -602,7 +602,7 @@ $80.00
 
 ON SALE
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -618,7 +618,7 @@ ON SALE
 
 $12.89
 
-[![LGX Lite ALU Mount Plate for Mosquito](../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px.jpg)](../../product/lgx-lite-alu-mount-plate-for-mosquito/index.html)
+[![LGX Lite ALU Mount Plate for Mosquito](../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px-scaled.jpg)](../../product/lgx-lite-alu-mount-plate-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -626,7 +626,7 @@ $12.89
 
 $14.90
 
-[![SLS Pro/Mosquito BL Touch Mount For DDX](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/sls-pro-mosquito-bl-touch-mount-for-ddx/index.html)
+[![SLS Pro/Mosquito BL Touch Mount For DDX](../../wp-content/uploads/2021/10/SLS_PROMosquito_BL_Touch_Mount_DDX_10079-61_0991-scaled.jpg)](../../product/sls-pro-mosquito-bl-touch-mount-for-ddx/index.html)
 
 [Quick View](#quick-view)
 
@@ -634,7 +634,7 @@ $14.90
 
 $11.90
 
-[![LGX X-carriage for MK3S & Mosquito](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px.jpg)](../../product/lgx-x-carriage-for-mk3s-mosquito/index.html)
+[![LGX X-carriage for MK3S & Mosquito](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px-scaled.jpg)](../../product/lgx-x-carriage-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -642,7 +642,7 @@ $11.90
 
 $38.00
 
-[![LGX ACE Magnum+ Cold Block & Heatsink](../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px.jpg)](../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ Cold Block & Heatsink](../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px-scaled.jpg)](../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -650,7 +650,7 @@ $38.00
 
 $39.00
 
-[![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px.jpg)](../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
+[![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -658,7 +658,7 @@ $39.00
 
 From: $178.00
 
-[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px.jpg)](../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -666,7 +666,7 @@ From: $178.00
 
 From: $290.00
 
-[![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px.jpg)](../../product/lgx-shortcut-mosquito-hotend/index.html)
+[![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg)](../../product/lgx-shortcut-mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -674,17 +674,15 @@ From: $290.00
 
 $149.00
 
-ON SALE
-
-[![Prusa MK3S Mosquito Housing Kit](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971.jpg)](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
+[![Prusa MK3S Mosquito Housing Kit](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
 [Prusa MK3S Mosquito Housing Kit](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
-~~$54.90~~ Original price was: $54.90.$38.43Current price is: $38.43.
+$38.43
 
-[![Mosquito Magnum+ Air-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
+[![Mosquito Magnum+ Air-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0502-scaled.jpg)](../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -694,7 +692,7 @@ From: $289.99
 
 ON SALE
 
-[![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html)
+[![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -704,7 +702,7 @@ ON SALE
 
 New
 
-[![BMG-X2-M Dual Extruder For Mosquito IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bmg-x2-m-extruder-for-mosquito/index.html)
+[![BMG-X2-M Dual Extruder For Mosquito IDGA](../../wp-content/uploads/2019/10/BMG_X2_Mosquito_EXT-BMGX2-M_9323-Rectangle-scaled.jpg)](../../product/bmg-x2-m-extruder-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -712,7 +710,7 @@ New
 
 $135.00
 
-[![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1.jpg)](../../product/qr-m-extruder/index.html)
+[![QR-M™ Extruder](../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg)](../../product/qr-m-extruder/index.html)
 
 [**+**](../../product/qr-m-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -724,7 +722,7 @@ $155.00
 
 ON SALE
 
-[![Dragon 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-6-7040-2500px.jpg)](../../product/dragon-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragon 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-6-7040-2500px-scaled.jpg)](../../product/dragon-3007-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -732,7 +730,7 @@ ON SALE
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
-[![LGX Ace Coldblock Mosquito](../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px.jpg)](../../product/lgx-ace-mosquito-cold-block-heatsink/index.html)
+[![LGX Ace Coldblock Mosquito](../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -742,7 +740,7 @@ $42.50
 
 ON SALE
 
-[![SLS Copperhead BL Touch Mount For DDX](../../wp-content/uploads/2020/10/DDX-CopperheadBLtouchMount-3965-W-2250x1500-1.jpg)](../../product/sls-copperhead-bl-touch-mount-for-ddx/index.html)
+[![SLS Copperhead BL Touch Mount For DDX](../../wp-content/uploads/2020/10/DDX-CopperheadBLtouchMount-3965-W-2250x1500-1-scaled.jpg)](../../product/sls-copperhead-bl-touch-mount-for-ddx/index.html)
 
 [Quick View](#quick-view)
 
@@ -750,7 +748,7 @@ ON SALE
 
 ~~$11.90~~ Original price was: $11.90.$8.33Current price is: $8.33.
 
-[![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px.jpg)](../../product/lgx-shortcut-mosquito-printhead/index.html)
+[![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg)](../../product/lgx-shortcut-mosquito-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -758,7 +756,7 @@ ON SALE
 
 $248.00
 
-[![LGX Filament Sensor Housing V2 For MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-filament-sensor-housing-v2-for-mk3s/index.html)
+[![LGX Filament Sensor Housing V2 For MK3S](../../wp-content/uploads/2022/12/Filament-Sensor-Box-for-Prusa-8889-2500px-scaled.jpg)](../../product/lgx-filament-sensor-housing-v2-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -766,7 +764,7 @@ $248.00
 
 $12.90
 
-[![Arrow Hotend Upgrade Adapter Set](../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1.jpg)](../../product/arrow-hotend-upgrade-adapter-set/index.html)
+[![Arrow Hotend Upgrade Adapter Set](../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1-scaled.jpg)](../../product/arrow-hotend-upgrade-adapter-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -776,7 +774,7 @@ $29.90
 
 ON SALE
 
-[![Dragonfly 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-8-7039-2500px.jpg)](../../product/dragonfly-3010-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragonfly 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-8-7039-2500px-scaled.jpg)](../../product/dragonfly-3010-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -784,7 +782,7 @@ ON SALE
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
-[![LGX Lite PA12 Mount Set for Copperhead (groove mount)](../../wp-content/uploads/2021/12/LGX-Lite-Copperhead-mount-6919-2500px.jpg)](../../product/lgx-lite-pa12-mount-set-for-copperhead/index.html)
+[![LGX Lite PA12 Mount Set for Copperhead (groove mount)](../../wp-content/uploads/2021/12/LGX-Lite-Copperhead-mount-6919-2500px-scaled.jpg)](../../product/lgx-lite-pa12-mount-set-for-copperhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -794,7 +792,7 @@ $14.90
 
 ON SALE
 
-[![Dragonfly 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-7-7041-2500px.jpg)](../../product/dragonfly-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragonfly 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-7-7041-2500px-scaled.jpg)](../../product/dragonfly-3007-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -802,7 +800,7 @@ ON SALE
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
-[![Spare Mosquito Conduction Heat-break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
+[![Spare Mosquito Conduction Heat-break 1.75mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Conduct.jpg)](../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -810,7 +808,7 @@ ON SALE
 
 $39.99
 
-[![LGX ACE Magnum+ 2.85 Cold Block & Heatsink](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjczIiB2aWV3Qm94PSIwIDAgMzgwIDI3MyI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-magnum-2-85-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ 2.85 Cold Block & Heatsink](../../wp-content/uploads/2026/01/15089-LGX-Ace-Coldblock-Magnum-2.85.jpg)](../../product/lgx-ace-magnum-2-85-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -818,7 +816,7 @@ $39.99
 
 $39.00
 
-[![Mosquito® Hotend - Bare Bones](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-hotend-bare-bones/index.html)
+[![Mosquito® Hotend - Bare Bones](../../wp-content/uploads/2024/03/HOT02MSQ41203_Mosquito-hotend-barebones_3879-HDR_3750x2500-1-scaled.jpg)](../../product/mosquito-hotend-bare-bones/index.html)
 
 [Quick View](#quick-view)
 
@@ -828,7 +826,7 @@ $104.99
 
 ON SALE
 
-[![Mosquito 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-3-7042-2500px.jpg)](../../product/mosquito-3010-adapter-for-mini-after-lgx-lite/index.html)
+[![Mosquito 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-3-7042-2500px-scaled.jpg)](../../product/mosquito-3010-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -836,7 +834,7 @@ ON SALE
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
-[![Mosquito® Magnum Hotend - Bare Bones](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-magnum-hotend-bare-bones/index.html)
+[![Mosquito® Magnum Hotend - Bare Bones](../../wp-content/uploads/2024/03/HOT02MSQ41206_MOsquito-Magnum-hotend-barebones_3873-HDR_3750x2500-scaled.jpg)](../../product/mosquito-magnum-hotend-bare-bones/index.html)
 
 [Quick View](#quick-view)
 

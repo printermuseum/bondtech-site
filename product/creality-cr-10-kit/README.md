@@ -22,7 +22,7 @@ Upgrade Kits
 
 # Bondtech Upgrade Kit for Creality CR-10, CR-10S, Ender 3, Tevo Tornado
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../creality-cr-10s-kit/index.html "Creality3D CR-10S Kit")
+* [![](../../wp-content/uploads/2018/10/Bondtech-for-CR-10S-0035-1200x800.jpg)](../creality-cr-10s-kit/index.html "Creality3D CR-10S Kit")
 * [![](../../wp-content/uploads/2018/09/Wanhao_D9_2_Web.jpg)](../wanhao-d9-kit/index.html "Wanhao D9 Kit")
 
 ### Upgrade Kit For Multiple Models
@@ -381,7 +381,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ## Datasheet
 
-[Download](../../wp-content/uploads/2018/08/BMG.pdf)[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../wp-content/uploads/2018/08/BMG.pdf)
+[Download](../../wp-content/uploads/2018/08/BMG.pdf)[![](../../wp-content/uploads/2018/08/image_preview.png)](../../wp-content/uploads/2018/08/BMG.pdf)
 
 [Reviews (0)](#accordion-item-reviews)
 

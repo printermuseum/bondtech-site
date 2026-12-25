@@ -24,8 +24,8 @@ Accessories
 
 # Copperhead Silicone Boot for Protection from Cooling Air & Plastic Adhesion
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-heat-break-for-prusa-mini/index.html "Copperhead Heat-break for Prusa Mini")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-heat-sink-screw-mount-g2/index.html "Copperhead™ Heat Sink (screw mount) G2")
+* [![](../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C-scaled.jpg)](../copperhead-heat-break-for-prusa-mini/index.html "Copperhead Heat-break for Prusa Mini")
+* [![](../../wp-content/uploads/2021/10/Copperhead-HeatSinkScrewMount-3540-2500px-scaled.jpg)](../copperhead-heat-sink-screw-mount-g2/index.html "Copperhead™ Heat Sink (screw mount) G2")
 
 > The Copperhead Silicone Boot is:
 >
@@ -47,9 +47,9 @@ Copperhead Silicone Boot quantity
 
 ### You may need
 
-* [![DDX PH2 to PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH2 to PH3 Copperhead Upgrade](../ddx-ph2-to-ph3-copperhead-upgrade/index.html "DDX PH2 to PH3 Copperhead Upgrade")
+* [![DDX PH2 to PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH2-PH3-3744-W-2250x1500-1-scaled.jpg) DDX PH2 to PH3 Copperhead Upgrade](../ddx-ph2-to-ph3-copperhead-upgrade/index.html "DDX PH2 to PH3 Copperhead Upgrade")
   ~~$74.98~~ Original price was: $74.98.$52.49Current price is: $52.49.
-* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
+* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
   $99.97
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -328,9 +328,9 @@ Copperhead Silicone Boot quantity
 
 ### You may need
 
-* [![DDX PH2 to PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH2 to PH3 Copperhead Upgrade](../ddx-ph2-to-ph3-copperhead-upgrade/index.html "DDX PH2 to PH3 Copperhead Upgrade")
+* [![DDX PH2 to PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH2-PH3-3744-W-2250x1500-1-scaled.jpg) DDX PH2 to PH3 Copperhead Upgrade](../ddx-ph2-to-ph3-copperhead-upgrade/index.html "DDX PH2 to PH3 Copperhead Upgrade")
   ~~$74.98~~ Original price was: $74.98.$52.49Current price is: $52.49.
-* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
+* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
   $99.97
 
 ---

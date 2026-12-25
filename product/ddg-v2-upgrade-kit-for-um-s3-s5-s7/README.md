@@ -33,8 +33,8 @@ Extruders
 
 # Dual Drive Bondtech DDG V2 Upgrade Kit for UltiMaker S3 S5 S7
 
-* [![](../../wp-content/uploads/2023/12/bondtech_EXT01LGX41011_LGX-Lite-V2-Mirrored-w-Steel-Drive-Train_9070_3750x3750.jpg)](../lgx-lite-v2-mirrored-extruder-with-steel-drive-train/index.html "LGX Lite V2 Mirrored w/ Steel Drive Train")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
+* [![](../../wp-content/uploads/2023/12/bondtech_EXT01LGX41011_LGX-Lite-V2-Mirrored-w-Steel-Drive-Train_9070_3750x3750-scaled.jpg)](../lgx-lite-v2-mirrored-extruder-with-steel-drive-train/index.html "LGX Lite V2 Mirrored w/ Steel Drive Train")
+* [![](../../wp-content/uploads/2023/12/Bondtech_ACC01CBL41043_DDG-V2-UM-Converter-Cable_3159-3750px-scaled.jpg)](../ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
 
 A new and enhanced Bondtech DDG Extruder for Ultimaker 3D printers.
 
@@ -55,7 +55,7 @@ DDG V2 Upgrade Kit for UM S3 S5 S7 quantity
 
 ### You may need
 
-* [![DDG V2 UM Converter Cable](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDG V2 UM Converter Cable](../ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
+* [![DDG V2 UM Converter Cable](../../wp-content/uploads/2023/12/Bondtech_ACC01CBL41043_DDG-V2-UM-Converter-Cable_3159-3750px-scaled.jpg) DDG V2 UM Converter Cable](../ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
   $1.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -411,7 +411,7 @@ Click one image below to open/download a PDF file with the step by step guide th
 
 ### You may need
 
-* [![DDG V2 UM Converter Cable](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDG V2 UM Converter Cable](../ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
+* [![DDG V2 UM Converter Cable](../../wp-content/uploads/2023/12/Bondtech_ACC01CBL41043_DDG-V2-UM-Converter-Cable_3159-3750px-scaled.jpg) DDG V2 UM Converter Cable](../ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
   $1.90
 
 ---

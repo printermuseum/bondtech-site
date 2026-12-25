@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX Steel Drive Train Upgrade Set](../../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px.jpg)](../../../../product/lgx-steel-drive-train-upgrade-set/index.html)
+[![LGX Steel Drive Train Upgrade Set](../../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg)](../../../../product/lgx-steel-drive-train-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $34.90
 
-[![LGX ACE Magnum+ Cold Block & Heatsink](../../../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px.jpg)](../../../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ Cold Block & Heatsink](../../../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px-scaled.jpg)](../../../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $34.90
 
 $39.00
 
-[![24V 5015 Radial Fan PHR-2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/24v-5015-radial-fan-phr-2/index.html)
+[![24V 5015 Radial Fan PHR-2](../../../../wp-content/uploads/2024/01/Bondtech_ACC01FAN41188_24V-5015-Radial-Fan-PHR-2_3482-HDR_3750x2500-scaled.jpg)](../../../../product/24v-5015-radial-fan-phr-2/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $39.00
 
 $22.90
 
-[![LGX Ace Coldblock Mosquito](../../../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px.jpg)](../../../../product/lgx-ace-mosquito-cold-block-heatsink/index.html)
+[![LGX Ace Coldblock Mosquito](../../../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px-scaled.jpg)](../../../../product/lgx-ace-mosquito-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $22.90
 
 $42.50
 
-[![LGX Ace 2.85 Metal Sleeve](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjM1IiB2aWV3Qm94PSIwIDAgMzgwIDIzNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-2-85-metal-sleeve/index.html)
+[![LGX Ace 2.85 Metal Sleeve](../../../../wp-content/uploads/2026/01/11069-LGX-Ace-2.85-Metal-Sleeve.jpg)](../../../../product/lgx-ace-2-85-metal-sleeve/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ $42.50
 
 $2.50
 
-[![24V 4010 Axial Fan PHR-2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/24v-4010-axial-fan-phr-2/index.html)
+[![24V 4010 Axial Fan PHR-2](../../../../wp-content/uploads/2024/01/bondtech_ACC01FAN41187_24V-4010-Axial-Fan-PHR-2_DSC0597_3750x2500.jpg)](../../../../product/24v-4010-axial-fan-phr-2/index.html)
 
 [Quick View](#quick-view)
 
@@ -582,7 +582,7 @@ $2.50
 
 $12.90
 
-[![LGX ACE Magnum+ 2.85 Cold Block & Heatsink](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjczIiB2aWV3Qm94PSIwIDAgMzgwIDI3MyI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-magnum-2-85-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ 2.85 Cold Block & Heatsink](../../../../wp-content/uploads/2026/01/15089-LGX-Ace-Coldblock-Magnum-2.85.jpg)](../../../../product/lgx-ace-magnum-2-85-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -590,7 +590,7 @@ $12.90
 
 $39.00
 
-[![LGX ACE Copperhead Cold Block & Heatsink](../../../../wp-content/uploads/2022/05/LGX-ACE-Copperhead-7292-2500px.jpg)](../../../../product/lgx-ace-copperhead-cold-block-heatsink/index.html)
+[![LGX ACE Copperhead Cold Block & Heatsink](../../../../wp-content/uploads/2022/05/LGX-ACE-Copperhead-7292-2500px-scaled.jpg)](../../../../product/lgx-ace-copperhead-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -598,7 +598,7 @@ $39.00
 
 $29.00
 
-[![LGX ACE Mirrored Fan Shroud Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-mirrored-fan-shroud-mount/index.html)
+[![LGX ACE Mirrored Fan Shroud Mount](../../../../wp-content/uploads/2024/01/Bondtech_SPR01MT41185_LGX-ACE-Mirrored-Fan-Shroud-Mount_3461-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-ace-mirrored-fan-shroud-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -608,7 +608,7 @@ $29.00
 
 ON SALE
 
-[![LGX ACE Mirrored 5015 Fan Shroud](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-mirrored-5015-fan-shroud/index.html)
+[![LGX ACE Mirrored 5015 Fan Shroud](../../../../wp-content/uploads/2024/01/Bondtech_SPR01FSD41177_LGX-ACE-Mirrored-5015-Fan-Shroud_3473-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-ace-mirrored-5015-fan-shroud/index.html)
 
 [Quick View](#quick-view)
 
@@ -616,7 +616,7 @@ ON SALE
 
 ~~$29.00~~ Original price was: $29.00.$20.30Current price is: $20.30.
 
-[![LGX Ace Coldblock Mosquito 2.85](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-coldblock-mosquito-2-85/index.html)
+[![LGX Ace Coldblock Mosquito 2.85](../../../../wp-content/uploads/2026/01/15090-LGX-Ace-Coldblock-Mosquito-2.85.jpg)](../../../../product/lgx-ace-coldblock-mosquito-2-85/index.html)
 
 [Quick View](#quick-view)
 
@@ -624,7 +624,7 @@ ON SALE
 
 $42.50
 
-[![LGX ACE Neptune 3 Pro PCB Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-neptune-3-pro-pcb-mount/index.html)
+[![LGX ACE Neptune 3 Pro PCB Mount](../../../../wp-content/uploads/2024/01/Bondtech_SPR01MT41190_LGX-ACE-Neptune-3-Pro-PCB-Mount_3467-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-ace-neptune-3-pro-pcb-mount/index.html)
 
 [Quick View](#quick-view)
 

@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -554,7 +554,7 @@ ON SALE
 
 ON SALE
 
-[![assembled](../../../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-Accessories-6297-2500px.jpg)](../../../../product/lgx-accessories-for-mk3s-mosquito/index.html)
+[![assembled](../../../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-Accessories-6297-2500px-scaled.jpg)](../../../../product/lgx-accessories-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -564,7 +564,7 @@ ON SALE
 
 ON SALE
 
-[![Prusa MK3S Mosquito Housing Kit](../../../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971.jpg)](../../../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
+[![Prusa MK3S Mosquito Housing Kit](../../../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../../../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ ON SALE
 
 ON SALE
 
-[![Bondtech HeatLink™ Molex MX-50-57-9002](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px.jpg)](../../../../product/bondtech-heatlink-molex-mx-50-57-9002/index.html)
+[![Bondtech HeatLink™ Molex MX-50-57-9002](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px-scaled.jpg)](../../../../product/bondtech-heatlink-molex-mx-50-57-9002/index.html)
 
 [Quick View](#quick-view)
 
@@ -584,7 +584,7 @@ ON SALE
 
 ON SALE
 
-[![DDX Adapter Set for 5015 Radial Fan](../../../../wp-content/uploads/2020/08/DDX-5015FanSet-3783-W-2250x1500-1.jpg)](../../../../product/5015-radial-fan-adapter-set-for-ddx/index.html)
+[![DDX Adapter Set for 5015 Radial Fan](../../../../wp-content/uploads/2020/08/DDX-5015FanSet-3783-W-2250x1500-1-scaled.jpg)](../../../../product/5015-radial-fan-adapter-set-for-ddx/index.html)
 
 [Quick View](#quick-view)
 
@@ -594,7 +594,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Shortcut Mosquito Accessories For MK3S](../../../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Accessories-for-MK3S-6812-2500px.jpg)](../../../../product/lgx-shortcut-mosquito-accessories-for-mk3s/index.html)
+[![LGX Shortcut Mosquito Accessories For MK3S](../../../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Accessories-for-MK3S-6812-2500px-scaled.jpg)](../../../../product/lgx-shortcut-mosquito-accessories-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -616,7 +616,7 @@ From: ~~$13.80~~ $9.66
 
 ON SALE
 
-[![PA12 X-Carriage for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/pa12-x-carriage-for-mini-after-lgx-lite/index.html)
+[![PA12 X-Carriage for Mini After LGX Lite](../../../../wp-content/uploads/2022/03/PA12_XCarriage_for_Mini_After_LGX_Lite_10090-10-T_0972-scaled.jpg)](../../../../product/pa12-x-carriage-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -626,7 +626,7 @@ ON SALE
 
 ON SALE
 
-[![PA12 Mini After LGX Lite Main Plastic Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/pa12-mini-after-lgx-lite-main-plastic-set/index.html)
+[![PA12 Mini After LGX Lite Main Plastic Set](../../../../wp-content/uploads/2022/03/Mini_After_LGX_Lite_for_Voron_V0_Full_Set_15307_0979-scaled.jpg)](../../../../product/pa12-mini-after-lgx-lite-main-plastic-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -670,7 +670,7 @@ Out of stock
 
 ON SALE
 
-[![LGX Lite Perch Set For Creality CR-6](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px.jpg)](../../../../product/lgx-lite-perch-set-for-creality-cr-6/index.html)
+[![LGX Lite Perch Set For Creality CR-6](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px-scaled.jpg)](../../../../product/lgx-lite-perch-set-for-creality-cr-6/index.html)
 
 [Quick View](#quick-view)
 
@@ -678,7 +678,7 @@ ON SALE
 
 ~~$24.90~~ Original price was: $24.90.$17.43Current price is: $17.43.
 
-[![LGX Shortcut Copperhead Accessories For MK3S](../../../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Accessories-for-MK3S-6811-2500px.jpg)](../../../../product/lgx-shortcut-copperhead-accessories-for-mk3s/index.html)
+[![LGX Shortcut Copperhead Accessories For MK3S](../../../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Accessories-for-MK3S-6811-2500px-scaled.jpg)](../../../../product/lgx-shortcut-copperhead-accessories-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -698,7 +698,7 @@ ON SALE
 
 ON SALE
 
-[![Mosquito® Brass Groove Mount Adapter](../../../../wp-content/uploads/2021/06/SliceEngineering-GrooveMountAdapter-5980-2250x1500-1.jpg)](../../../../product/mosquito-brass-groove-mount-adapter/index.html)
+[![Mosquito® Brass Groove Mount Adapter](../../../../wp-content/uploads/2021/06/SliceEngineering-GrooveMountAdapter-5980-2250x1500-1-scaled.jpg)](../../../../product/mosquito-brass-groove-mount-adapter/index.html)
 
 [**+**](../../../../product/mosquito-brass-groove-mount-adapter/index.html)
 
@@ -722,7 +722,7 @@ From: ~~$23.00~~ $16.10
 
 ON SALE
 
-[![Motor Cable JST XHP-6 - Dupont-4p Sleeved](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html)
+[![Motor Cable JST XHP-6 - Dupont-4p Sleeved](../../../../wp-content/uploads/2024/10/bondtech_14081_Motor-Cable-JST-XHP-6-Dupont-4p-Sleeved_9683_3750x2500-scaled.jpg)](../../../../product/motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html)
 
 [Quick View](#quick-view)
 
@@ -752,7 +752,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Orbiter Style Mount](../../../../wp-content/uploads/2022/03/LGX-Lite-Orbiter-Style-Mount-7032-2500px.jpg)](../../../../product/lgx-lite-orbiter-style-mount/index.html)
+[![LGX Lite Orbiter Style Mount](../../../../wp-content/uploads/2022/03/LGX-Lite-Orbiter-Style-Mount-7032-2500px-scaled.jpg)](../../../../product/lgx-lite-orbiter-style-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -772,7 +772,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 ON SALE
 
-[![Mounting Set for LGX Lite and Mosquito on Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/mounting-set-for-mosquito-on-ender-7/index.html)
+[![Mounting Set for LGX Lite and Mosquito on Ender-7](../../../../wp-content/uploads/2023/10/bondtech_15182_creality-ender-7-mosquito-accessories_3750x2500-scaled.jpg)](../../../../product/mounting-set-for-mosquito-on-ender-7/index.html)
 
 [Quick View](#quick-view)
 

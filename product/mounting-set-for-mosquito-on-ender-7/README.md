@@ -19,8 +19,8 @@ Upgrade Kits
 
 # Direct Extruder LGX Lite Arrow for Creality CR-6 SE/Max CR-10 Smart
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html "Motor Cable JST XHP-6 – Dupont-4p Sleeved")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mounting-set-for-lgx-lite-on-ender-7/index.html "Mounting Set for LGX Lite on Ender-7")
+* [![](../../wp-content/uploads/2024/10/bondtech_14081_Motor-Cable-JST-XHP-6-Dupont-4p-Sleeved_9683_3750x2500-scaled.jpg)](../motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html "Motor Cable JST XHP-6 – Dupont-4p Sleeved")
+* [![](../../wp-content/uploads/2023/09/bondtech_15181_creality-ender-7-stock-accessories_3750x2500-scaled.jpg)](../mounting-set-for-lgx-lite-on-ender-7/index.html "Mounting Set for LGX Lite on Ender-7")
 
 #### Use a LGX Lite and Mosquito hotend on your Creality Ender-7
 
@@ -42,11 +42,11 @@ Mounting Set for LGX Lite and Mosquito on Ender-7 quantity
 
 ### You may need
 
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![Mounting Set for LGX Lite on Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mounting Set for LGX Lite on Ender-7](../mounting-set-for-lgx-lite-on-ender-7/index.html "Mounting Set for LGX Lite on Ender-7")
+* [![Mounting Set for LGX Lite on Ender-7](../../wp-content/uploads/2023/09/bondtech_15181_creality-ender-7-stock-accessories_3750x2500-scaled.jpg) Mounting Set for LGX Lite on Ender-7](../mounting-set-for-lgx-lite-on-ender-7/index.html "Mounting Set for LGX Lite on Ender-7")
   $24.90
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -319,7 +319,7 @@ Manufacturing tolerances are tighter.
 
 Backlash was also lowered to improve pressure advance.
 
-![](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41008_LGX-Lite-V2-Large-Gears-eXtruder_no-motor_2924_3750x2500-scaled.jpg)
+![](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41008_LGX-Lite-V2-Large-Gears-eXtruder_no-motor_2924_3750x2500.jpg)
 
 [Additional information](#accordion-item-additional_information)
 
@@ -352,11 +352,11 @@ See how to use install this item using the following guide:
 
 ### You may need
 
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![Mounting Set for LGX Lite on Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mounting Set for LGX Lite on Ender-7](../mounting-set-for-lgx-lite-on-ender-7/index.html "Mounting Set for LGX Lite on Ender-7")
+* [![Mounting Set for LGX Lite on Ender-7](../../wp-content/uploads/2023/09/bondtech_15181_creality-ender-7-stock-accessories_3750x2500-scaled.jpg) Mounting Set for LGX Lite on Ender-7](../mounting-set-for-lgx-lite-on-ender-7/index.html "Mounting Set for LGX Lite on Ender-7")
   $24.90
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
 
 ---

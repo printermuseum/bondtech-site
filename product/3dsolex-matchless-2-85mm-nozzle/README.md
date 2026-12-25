@@ -21,7 +21,7 @@ Nozzles
 
 # 3DSolex Matchless Coated Brass Nozzle for 2.85mm Filament
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../3dsolex-hardcore-2-85-brass-nozzle/index.html "3DSolex Hardcore Everlast Nozzle")
+* [![](../../wp-content/uploads/2020/02/Brass-CHT-Hardcore-M6x0.75x4.5-Ruby-UM3-0859-1.jpg)](../3dsolex-hardcore-2-85-brass-nozzle/index.html "3DSolex Hardcore Everlast Nozzle")
 * [![](../../wp-content/uploads/2020/02/Brass-Coated2-M6x1x5.5-Pro2-Raise3D-0839-1200x1200-1.jpg)](../3dsolex-nozzle-for-raise3d-pro2/index.html "3DSolex Nozzle for Raise3D PRO2")
 
 ### Core Heating Technology

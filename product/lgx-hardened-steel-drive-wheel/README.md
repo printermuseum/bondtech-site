@@ -17,8 +17,8 @@ Upgrade Kits
 
 # Bondtech LGX™ Spare Part - Drive Wheel Made of Hardened Steel
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-secondary-gear/index.html "LGX Secondary Gear")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-tpe-lever-grip/index.html "LGX TPE Lever Grip")
+* [![](../../wp-content/uploads/2021/01/LGX-secondary-drive-gear-4832-3750x2500-1-scaled.jpg)](../lgx-secondary-gear/index.html "LGX Secondary Gear")
+* [![](../../wp-content/uploads/2021/01/LGX-TPE-lever-grip-4830-3750x2500-1-scaled.jpg)](../lgx-tpe-lever-grip/index.html "LGX TPE Lever Grip")
 
 Spare part made of Hardened Steel to replace a Drive Wheel on a Bondtech LGX™ Large Gears eXtruder.
 

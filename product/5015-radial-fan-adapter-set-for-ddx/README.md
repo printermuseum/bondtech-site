@@ -25,8 +25,8 @@ Upgrade Kits
 
 # SLS Made 5015 Radial Fan Adapter Set for Bondtech DDX for Creality
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-groove-mount-adapter/index.html "Mosquito® Groove Mount Adapter")
+* [![](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg)](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
+* [![](../../wp-content/uploads/2020/04/MosquitoGrooveMountAdapter-1576-1200x800-1.jpg)](../mosquito-groove-mount-adapter/index.html "Mosquito® Groove Mount Adapter")
 
 * Enables using a 5015 radial fan on your DDX V1 or V2.
 * Parts made of PA12 (Nylon) with the SLS 3D printing process.

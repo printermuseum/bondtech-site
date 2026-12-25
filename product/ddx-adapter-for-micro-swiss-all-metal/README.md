@@ -19,8 +19,8 @@ Upgrade Kits
 
 # Bondtech SLS DDX Adapter for Micro Swiss All Metal Hotends
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-pro-mosquito-bl-touch-mount-for-ddx/index.html "SLS Pro/Mosquito BL Touch Mount For DDX")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../5015-radial-fan-adapter-set-for-ddx/index.html "DDX Adapter Set for 5015 Radial Fan")
+* [![](../../wp-content/uploads/2021/10/SLS_PROMosquito_BL_Touch_Mount_DDX_10079-61_0991-scaled.jpg)](../sls-pro-mosquito-bl-touch-mount-for-ddx/index.html "SLS Pro/Mosquito BL Touch Mount For DDX")
+* [![](../../wp-content/uploads/2020/08/DDX-5015FanSet-3783-W-2250x1500-1-scaled.jpg)](../5015-radial-fan-adapter-set-for-ddx/index.html "DDX Adapter Set for 5015 Radial Fan")
 
 * Use a Micro Swiss All Metal hotend with the Bondtech DDX.
 * Part made of PA12 (Nylon) with the SLS 3D printing process.

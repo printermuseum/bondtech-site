@@ -23,8 +23,8 @@ Upgrade Kits
 
 # SLS Made Bed Rod Holder Set for Bondtech DDX on Creality Ender-5 Plus
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-rear-housing-pa12/index.html "DDX v3 Rear Housing PA12")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-18mm-ezabl-mount-for-ddx/index.html "SLS 18mm EZABL Mount For DDX")
+* [![](../../wp-content/uploads/2021/02/DDX-v3-rear-housing-5152-3750x2500-1-scaled.jpg)](../ddx-v3-rear-housing-pa12/index.html "DDX v3 Rear Housing PA12")
+* [![](../../wp-content/uploads/2020/10/DDX-EZABL18mmMount-3957-W-2250x1500-1-scaled.jpg)](../sls-18mm-ezabl-mount-for-ddx/index.html "SLS 18mm EZABL Mount For DDX")
 
 * Use the whole print surface of the Ender-5 Plus with this accessory.
 * Strong Plastic Parts made of PA12 (Nylon) with the SLS 3D printing process.
@@ -41,9 +41,9 @@ DDX Bed Rod Holder Set for Ender-5 Plus quantity
 
 ### You may need
 
-* [![DDX PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
+* [![DDX PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1-scaled.jpg) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
   $109.99
-* [![DDX PH3 Mosquito Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
+* [![DDX PH3 Mosquito Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1-scaled.jpg) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
   $159.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -344,9 +344,9 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![DDX PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
+* [![DDX PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1-scaled.jpg) DDX PH3 Copperhead Upgrade](../ddx-ph3-copperhead-upgrade/index.html "DDX PH3 Copperhead Upgrade")
   $109.99
-* [![DDX PH3 Mosquito Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
+* [![DDX PH3 Mosquito Upgrade](../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1-scaled.jpg) DDX PH3 Mosquito Upgrade](../ddx-ph3-mosquito-upgrade/index.html "DDX PH3 Mosquito Upgrade")
   $159.99
 
 ---

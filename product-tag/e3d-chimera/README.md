@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../product/bondtech-cht-coated-brass-nozzle/index.html)
 
 [**+**](../../product/bondtech-cht-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -544,7 +544,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $19.90
 
-[![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
+[![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg)](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
 
 [**+**](../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -554,7 +554,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $14.99
 
-[![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+[![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg)](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
 
 [**+**](../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -566,7 +566,7 @@ $8.99
 
 ON SALE
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ ON SALE
 
 ~~$99.50~~ Original price was: $99.50.$84.58Current price is: $84.58.
 
-[![BMG-X2 Dual Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bmg-x2-extruder/index.html)
+[![BMG-X2 Dual Extruder IDGA](../../wp-content/uploads/2018/09/BMG_X2_Extruder_CC18.00_EXT-BMGX2-1_9306-Rectangle-scaled.jpg)](../../product/bmg-x2-extruder/index.html)
 
 [**+**](../../product/bmg-x2-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -586,7 +586,7 @@ $135.00
 
 ON SALE
 
-[![Bondtech Brass Nozzle M6 Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-brass-nozzle-m6-nozzle-4-pack-1-75/index.html)
+[![Bondtech Brass Nozzle M6 Nozzle 4 Pack 1.75](../../wp-content/uploads/2023/10/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-4-pack_3750x2500-scaled.jpg)](../../product/bondtech-brass-nozzle-m6-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 
@@ -596,7 +596,7 @@ ON SALE
 
 ON SALE
 
-[![Bondtech Coated Brass Nozzle M6 Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-coated-brass-nozzle-m6-nozzle-4-pack-1-75/index.html)
+[![Bondtech Coated Brass Nozzle M6 Nozzle 4 Pack 1.75](../../wp-content/uploads/2023/10/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-4-pack_3750x2500-scaled.jpg)](../../product/bondtech-coated-brass-nozzle-m6-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 

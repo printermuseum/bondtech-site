@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -544,7 +544,7 @@ Find here Bondtech Legacy Spare Parts to repare or replace the Bondtech Upgrade 
 
 ON SALE
 
-[![LGX Lite Front Plate Voron](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-front-plate-voron/index.html)
+[![LGX Lite Front Plate Voron](../../../../wp-content/uploads/2022/03/LGX_Lite_Front_Plate_for_Voron_10087-1E_0977-scaled.jpg)](../../../../product/lgx-lite-front-plate-voron/index.html)
 
 [Quick View](#quick-view)
 
@@ -554,7 +554,7 @@ ON SALE
 
 ON SALE
 
-[![Mosquito® 24V Fan with XHP-2 Plug](../../../../wp-content/uploads/2021/03/MosquitoFan-forArtillery-5397-3750x2500-1.jpg)](../../../../product/mosquito-24v-fan-with-xhp-2-plug/index.html)
+[![Mosquito® 24V Fan with XHP-2 Plug](../../../../wp-content/uploads/2021/03/MosquitoFan-forArtillery-5397-3750x2500-1-scaled.jpg)](../../../../product/mosquito-24v-fan-with-xhp-2-plug/index.html)
 
 [Quick View](#quick-view)
 
@@ -564,7 +564,7 @@ ON SALE
 
 ON SALE
 
-[![Dragon 3007 Adapter for Mini After LGX Lite](../../../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-6-7040-2500px.jpg)](../../../../product/dragon-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragon 3007 Adapter for Mini After LGX Lite](../../../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-6-7040-2500px-scaled.jpg)](../../../../product/dragon-3007-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ ON SALE
 
 ON SALE
 
-[![SLS Copperhead BL Touch Mount For DDX](../../../../wp-content/uploads/2020/10/DDX-CopperheadBLtouchMount-3965-W-2250x1500-1.jpg)](../../../../product/sls-copperhead-bl-touch-mount-for-ddx/index.html)
+[![SLS Copperhead BL Touch Mount For DDX](../../../../wp-content/uploads/2020/10/DDX-CopperheadBLtouchMount-3965-W-2250x1500-1-scaled.jpg)](../../../../product/sls-copperhead-bl-touch-mount-for-ddx/index.html)
 
 [Quick View](#quick-view)
 
@@ -584,7 +584,7 @@ ON SALE
 
 ON SALE
 
-[![PA12 Klicky Mount for Mini After LGX Lite](../../../../wp-content/uploads/2022/03/LGX-Lite-Mini-After-Clicky-7067-2500px.jpg)](../../../../product/pa12-klicky-mount-for-mini-after-lgx-lite/index.html)
+[![PA12 Klicky Mount for Mini After LGX Lite](../../../../wp-content/uploads/2022/03/LGX-Lite-Mini-After-Clicky-7067-2500px-scaled.jpg)](../../../../product/pa12-klicky-mount-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -594,7 +594,7 @@ ON SALE
 
 ON SALE
 
-[![DDX v3 PA12 Fan Shroud for Ender/CR-10(S)](../../../../wp-content/uploads/2021/02/DDXaccesories-40x40x10FanShroud-5616-2250x1500-1.jpg)](../../../../product/ddx-v3-pa12-fan-shroud-for-ender-cr-10s/index.html)
+[![DDX v3 PA12 Fan Shroud for Ender/CR-10(S)](../../../../wp-content/uploads/2021/02/DDXaccesories-40x40x10FanShroud-5616-2250x1500-1-scaled.jpg)](../../../../product/ddx-v3-pa12-fan-shroud-for-ender-cr-10s/index.html)
 
 [Quick View](#quick-view)
 
@@ -604,7 +604,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Front Plate Cubes](../../../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px.jpg)](../../../../product/lgx-lite-front-plate-cubes/index.html)
+[![LGX Lite Front Plate Cubes](../../../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px-scaled.jpg)](../../../../product/lgx-lite-front-plate-cubes/index.html)
 
 [Quick View](#quick-view)
 
@@ -614,7 +614,7 @@ ON SALE
 
 ON SALE
 
-[![PA12 Cowling for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/pa12-cowling-for-mini-after-lgx-lite/index.html)
+[![PA12 Cowling for Mini After LGX Lite](../../../../wp-content/uploads/2022/03/PA12_Cowling_for_Mini_After_LGX_Lite_10090-1-T_0971-scaled.jpg)](../../../../product/pa12-cowling-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -624,7 +624,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite PA12 Mount for MGN9 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN9 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -634,7 +634,7 @@ ON SALE
 
 ON SALE
 
-[![Mosquito 3007 Adapter for Mini After LGX Lite](../../../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-2-7044-2500px.jpg)](../../../../product/mosquito-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Mosquito 3007 Adapter for Mini After LGX Lite](../../../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-2-7044-2500px-scaled.jpg)](../../../../product/mosquito-3007-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -644,7 +644,7 @@ ON SALE
 
 ON SALE
 
-[![SLS 18mm EZABL Mount For DDX](../../../../wp-content/uploads/2020/10/DDX-EZABL18mmMount-3957-W-2250x1500-1.jpg)](../../../../product/sls-18mm-ezabl-mount-for-ddx/index.html)
+[![SLS 18mm EZABL Mount For DDX](../../../../wp-content/uploads/2020/10/DDX-EZABL18mmMount-3957-W-2250x1500-1-scaled.jpg)](../../../../product/sls-18mm-ezabl-mount-for-ddx/index.html)
 
 [Quick View](#quick-view)
 
@@ -654,7 +654,7 @@ ON SALE
 
 ON SALE
 
-[![Motor Cable JST XHP-6 - Dupont-4p Sleeved](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html)
+[![Motor Cable JST XHP-6 - Dupont-4p Sleeved](../../../../wp-content/uploads/2024/10/bondtech_14081_Motor-Cable-JST-XHP-6-Dupont-4p-Sleeved_9683_3750x2500-scaled.jpg)](../../../../product/motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html)
 
 [Quick View](#quick-view)
 
@@ -664,7 +664,7 @@ ON SALE
 
 ON SALE
 
-[![DDX Adapter For CR-10/Ender Hotend](../../../../wp-content/uploads/2021/02/DDX-v3-5100-3750x2500-1.jpg)](../../../../product/ddx-adapter-for-cr-10-ender-hotend/index.html)
+[![DDX Adapter For CR-10/Ender Hotend](../../../../wp-content/uploads/2021/02/DDX-v3-5100-3750x2500-1-scaled.jpg)](../../../../product/ddx-adapter-for-cr-10-ender-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -674,7 +674,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Main Body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/stealthburner-main-body/index.html)
+[![StealthBurner Main Body](../../../../wp-content/uploads/2023/06/StealthBurner_Main_Body_10100-05-T_004-scaled.jpg)](../../../../product/stealthburner-main-body/index.html)
 
 [Quick View](#quick-view)
 
@@ -684,7 +684,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Nozzle Cam Holder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/stealthburner-cam-holder/index.html)
+[![StealthBurner Nozzle Cam Holder](../../../../wp-content/uploads/2023/06/StealthBurner_Cam_Holder_10100-20-T_001-1-scaled.jpg)](../../../../product/stealthburner-cam-holder/index.html)
 
 [Quick View](#quick-view)
 
@@ -694,7 +694,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Air-Cooled Cold Block](../../../../wp-content/uploads/2021/01/LGX-Air-Cold-Block-4637-3750x2500-2.jpg)](../../../../product/lgx-air-cooled-cold-block-shortcut-copperhead/index.html)
+[![LGX Air-Cooled Cold Block](../../../../wp-content/uploads/2021/01/LGX-Air-Cold-Block-4637-3750x2500-2-scaled.jpg)](../../../../product/lgx-air-cooled-cold-block-shortcut-copperhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -704,7 +704,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Front 5015](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/stealthburner-front-5015/index.html)
+[![StealthBurner Front 5015](../../../../wp-content/uploads/2023/06/StealthBurner_Front_5015_10100-01-T_2481-scaled.jpg)](../../../../product/stealthburner-front-5015/index.html)
 
 [Quick View](#quick-view)
 
@@ -734,7 +734,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Front CPAP](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/stealthburner-front-cpap/index.html)
+[![StealthBurner Front CPAP](../../../../wp-content/uploads/2023/06/StealthBurner_Front_5015_CPAP_10100-03-T_2489-scaled.jpg)](../../../../product/stealthburner-front-cpap/index.html)
 
 [Quick View](#quick-view)
 
@@ -744,7 +744,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Hotend Mount MOS Rear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/stealthburner-hotend-mount-mos-rear/index.html)
+[![StealthBurner Hotend Mount MOS Rear](../../../../wp-content/uploads/2023/06/StealthBurner_Hotend_Mount_MOS_Rear_10100-15-T_001-scaled.jpg)](../../../../product/stealthburner-hotend-mount-mos-rear/index.html)
 
 [Quick View](#quick-view)
 
@@ -754,7 +754,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Shortcut Mosquito Fan Shroud for Prusa](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-shortcut-mosquito-fan-shroud-for-prusa/index.html)
+[![LGX Shortcut Mosquito Fan Shroud for Prusa](../../../../wp-content/uploads/2023/03/LGX-Shortcut-Mosquito-Fan-Sroud-for-MK3S-10083-5-2500px-scaled.jpg)](../../../../product/lgx-shortcut-mosquito-fan-shroud-for-prusa/index.html)
 
 [Quick View](#quick-view)
 
@@ -762,7 +762,7 @@ ON SALE
 
 ~~$9.00~~ Original price was: $9.00.$6.30Current price is: $6.30.
 
-[![StealthBurner CPAP PCB Cover](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/stealthburner-cpap-pcb-cover/index.html)
+[![StealthBurner CPAP PCB Cover](../../../../wp-content/uploads/2023/06/StealthBurner_CPAP_PCB_Cover_10100-22-T_003-scaled.jpg)](../../../../product/stealthburner-cpap-pcb-cover/index.html)
 
 [Quick View](#quick-view)
 
@@ -772,7 +772,7 @@ $4.13
 
 ON SALE
 
-[![DDX Tube Mount for CR-10(S) Pro/Max](../../../../wp-content/uploads/2021/02/DDX-v3-CR-10-Pro-Max-bowden-mount-5104-3750x2500-1.jpg)](../../../../product/ddx-v3-tube-mount-for-cr-10s-pro-max/index.html)
+[![DDX Tube Mount for CR-10(S) Pro/Max](../../../../wp-content/uploads/2021/02/DDX-v3-CR-10-Pro-Max-bowden-mount-5104-3750x2500-1-scaled.jpg)](../../../../product/ddx-v3-tube-mount-for-cr-10s-pro-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -782,7 +782,7 @@ ON SALE
 
 ON SALE
 
-[![LGX ACE Mirrored 5015 Fan Shroud](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-mirrored-5015-fan-shroud/index.html)
+[![LGX ACE Mirrored 5015 Fan Shroud](../../../../wp-content/uploads/2024/01/Bondtech_SPR01FSD41177_LGX-ACE-Mirrored-5015-Fan-Shroud_3473-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-ace-mirrored-5015-fan-shroud/index.html)
 
 [Quick View](#quick-view)
 
@@ -792,7 +792,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner EBB36 PCB Cover Back](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/stealthburner-ebb36-pcb-cover-back/index.html)
+[![StealthBurner EBB36 PCB Cover Back](../../../../wp-content/uploads/2023/06/StealthBurner_EBB36_PCB_Cover_BACK_10100-09-T_002-scaled.jpg)](../../../../product/stealthburner-ebb36-pcb-cover-back/index.html)
 
 [Quick View](#quick-view)
 
@@ -802,7 +802,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner EBB36 PCB Cover](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/stealthburner-ebb36-pcb-cover/index.html)
+[![StealthBurner EBB36 PCB Cover](../../../../wp-content/uploads/2023/06/StealthBurner_EBB36_PCB_Cover_10100-08-T_001-scaled.jpg)](../../../../product/stealthburner-ebb36-pcb-cover/index.html)
 
 [Quick View](#quick-view)
 
@@ -812,7 +812,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Hotend Mount MOS PLUS Front](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/stealthburner-hotend-mount-mos-plus-front-a-seo/index.html)
+[![StealthBurner Hotend Mount MOS PLUS Front](../../../../wp-content/uploads/2023/06/StealthBurner_Hotend_Mount_MOS_PLUS_Front_10100-16-T_005-scaled.jpg)](../../../../product/stealthburner-hotend-mount-mos-plus-front-a-seo/index.html)
 
 [Quick View](#quick-view)
 
@@ -822,7 +822,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite for Voron V0.2 eXtruder Plate](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-for-voron-v0-2-extruder-plate/index.html)
+[![LGX Lite for Voron V0.2 eXtruder Plate](../../../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41104_LGX-Lite-for-Voron-V02-eXtruder-Plate_3639-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-lite-for-voron-v0-2-extruder-plate/index.html)
 
 [Quick View](#quick-view)
 
@@ -832,7 +832,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Front CPAP MOS PLUS](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/stealthburner-front-cpap-mos-plus/index.html)
+[![StealthBurner Front CPAP MOS PLUS](../../../../wp-content/uploads/2023/06/StealthBurner_Front_5015_CPAP_MOS_PLUS_10100-04-T_2493-scaled.jpg)](../../../../product/stealthburner-front-cpap-mos-plus/index.html)
 
 [Quick View](#quick-view)
 
@@ -842,7 +842,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Hotend Mount MOS PLUS Rear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/stealthburner-hotend-mount-mos-plus-rear-seo/index.html)
+[![StealthBurner Hotend Mount MOS PLUS Rear](../../../../wp-content/uploads/2023/06/StealthBurner_Hotend_Mount_MOS_PLUS_Rear_10100-18-T_001-scaled.jpg)](../../../../product/stealthburner-hotend-mount-mos-plus-rear-seo/index.html)
 
 [Quick View](#quick-view)
 
@@ -852,7 +852,7 @@ ON SALE
 
 ON SALE
 
-[![LGX ACE Neptune 3 Pro PCB Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-neptune-3-pro-pcb-mount/index.html)
+[![LGX ACE Neptune 3 Pro PCB Mount](../../../../wp-content/uploads/2024/01/Bondtech_SPR01MT41190_LGX-ACE-Neptune-3-Pro-PCB-Mount_3467-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-ace-neptune-3-pro-pcb-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -862,7 +862,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Front 5015 MOS PLUS](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/stealthburner-front-5015-mos-plus/index.html)
+[![StealthBurner Front 5015 MOS PLUS](../../../../wp-content/uploads/2023/06/StealthBurner_Front_5015_MOS_PLUS_10100-02-T_2485-scaled.jpg)](../../../../product/stealthburner-front-5015-mos-plus/index.html)
 
 [Quick View](#quick-view)
 
@@ -870,7 +870,7 @@ ON SALE
 
 ~~$62.90~~ Original price was: $62.90.$44.03Current price is: $44.03.
 
-[![LGX Lite for Voron V0.2 Cowling](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-for-voron-v0-2-cowling/index.html)
+[![LGX Lite for Voron V0.2 Cowling](../../../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41092_LGX-Lite-for-Voron-V02-Cowling_3645-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-lite-for-voron-v0-2-cowling/index.html)
 
 [Quick View](#quick-view)
 
@@ -880,7 +880,7 @@ $20.93
 
 ON SALE
 
-[![LGX Lite for Voron V0.2 Back Stabilizer](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-for-voron-v0-2-back-stabilizer/index.html)
+[![LGX Lite for Voron V0.2 Back Stabilizer](../../../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41115_LGX-Lite-for-Voron-V02-Back-Stabilizer_3633-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-lite-for-voron-v0-2-back-stabilizer/index.html)
 
 [Quick View](#quick-view)
 

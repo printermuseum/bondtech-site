@@ -21,7 +21,7 @@ Upgrade Kits
 # Bondtech Extruder Kit for Creality CR-10, CR-10S, Ender 3, Tevo Tornado
 
 * [![](../../../wp-content/uploads/2018/08/SingleDirect_web-1.jpg)](../../../product/raise3d-singledirect/index.html "Singledirect Extruder for Raise3D N Series")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/wanhao-d6-kit/index.html "Wanhao D6 / D6 Plus Kit")
+* [![](../../../wp-content/uploads/2018/08/WanhaoD6UpgradeKit-0313-B.jpg)](../../../product/wanhao-d6-kit/index.html "Wanhao D6 / D6 Plus Kit")
 
 ### Upgrade Kit For Multiple Models
 

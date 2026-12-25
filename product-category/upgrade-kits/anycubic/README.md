@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -548,7 +548,7 @@ Improve the extrusion capacity of your 3D printer with these upgrade kits from B
 
 Learn about our solutions down below this page.
 
-[![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-extruder/index.html)
+[![BMG Extruder IDGA](../../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)](../../../product/bmg-extruder/index.html)
 
 [**+**](../../../product/bmg-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -566,7 +566,7 @@ $80.00
 
 $99.00
 
-[![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-hotend/index.html)
+[![Mosquito hotend](../../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg)](../../../product/mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ $99.00
 
 $149.99
 
-[![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-magnum-hotend/index.html)
+[![Mosquito Magnum Hotend](../../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg)](../../../product/mosquito-magnum-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -582,7 +582,7 @@ $149.99
 
 $174.99
 
-[![LGX Shortcut Copperhead Hotend](../../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
+[![LGX Shortcut Copperhead Hotend](../../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -590,7 +590,7 @@ $174.99
 
 $79.00
 
-[![LGX Shortcut Copperhead Printhead](../../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
+[![LGX Shortcut Copperhead Printhead](../../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -598,7 +598,7 @@ $79.00
 
 $178.00
 
-[![LGX Shortcut Mosquito Hotend](../../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px.jpg)](../../../product/lgx-shortcut-mosquito-hotend/index.html)
+[![LGX Shortcut Mosquito Hotend](../../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg)](../../../product/lgx-shortcut-mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -606,7 +606,7 @@ $178.00
 
 $149.00
 
-[![Mosquito Magnum+ Air-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
+[![Mosquito Magnum+ Air-cooled 1.75mm](../../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0502-scaled.jpg)](../../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -614,7 +614,7 @@ $149.00
 
 From: $289.99
 
-[![LGX Shortcut Mosquito Printhead](../../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px.jpg)](../../../product/lgx-shortcut-mosquito-printhead/index.html)
+[![LGX Shortcut Mosquito Printhead](../../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg)](../../../product/lgx-shortcut-mosquito-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -622,7 +622,7 @@ From: $289.99
 
 $248.00
 
-[![LGX Lite for Vyper Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-for-vyper-upgrade-kit/index.html)
+[![LGX Lite for Vyper Upgrade Kit](../../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41017_LGX-Lite-for-Vyper-Upgrade-Kit-scaled.jpg)](../../../product/lgx-lite-for-vyper-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -630,7 +630,7 @@ $248.00
 
 $89.90
 
-[![LGX Lite Accessories for Vyper](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-accessories-for-vyper/index.html)
+[![LGX Lite Accessories for Vyper](../../../wp-content/uploads/2023/11/Bondtech_ACC01NYC41025_LGX-Lite-Accessories-for-Vyper_3000-HDR-scaled.jpg)](../../../product/lgx-lite-accessories-for-vyper/index.html)
 
 [Quick View](#quick-view)
 
@@ -638,7 +638,7 @@ $89.90
 
 $29.90
 
-[![Mosquito® Hotend - Bare Bones](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-hotend-bare-bones/index.html)
+[![Mosquito® Hotend - Bare Bones](../../../wp-content/uploads/2024/03/HOT02MSQ41203_Mosquito-hotend-barebones_3879-HDR_3750x2500-1-scaled.jpg)](../../../product/mosquito-hotend-bare-bones/index.html)
 
 [Quick View](#quick-view)
 
@@ -646,7 +646,7 @@ $29.90
 
 $104.99
 
-[![Mosquito® Magnum Hotend - Bare Bones](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-magnum-hotend-bare-bones/index.html)
+[![Mosquito® Magnum Hotend - Bare Bones](../../../wp-content/uploads/2024/03/HOT02MSQ41206_MOsquito-Magnum-hotend-barebones_3873-HDR_3750x2500-scaled.jpg)](../../../product/mosquito-magnum-hotend-bare-bones/index.html)
 
 [Quick View](#quick-view)
 
@@ -654,7 +654,7 @@ $104.99
 
 $129.99
 
-[![LGX Stepper Motor Back Plate](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-stepper-motor-back-plate/index.html)
+[![LGX Stepper Motor Back Plate](../../../wp-content/uploads/2022/10/LGX-Stepper-Motor-Back-Plate-8760-2500px-scaled.jpg)](../../../product/lgx-stepper-motor-back-plate/index.html)
 
 [Quick View](#quick-view)
 
@@ -662,7 +662,7 @@ $129.99
 
 $5.90
 
-[![LGX Lite for Vyper & Mosquito Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-for-vyper-mosquito-upgrade-kit/index.html)
+[![LGX Lite for Vyper & Mosquito Upgrade Kit](../../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41035_LGX-Lite-for-Vyper-and-Mosquito-Upgrade-Kit-scaled.jpg)](../../../product/lgx-lite-for-vyper-mosquito-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -670,7 +670,7 @@ $5.90
 
 $89.90
 
-[![LGX Shortcut Accessories Set for Anycubic](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-shortcut-accessories-set-for-anycubic/index.html)
+[![LGX Shortcut Accessories Set for Anycubic](../../../wp-content/uploads/2022/09/LGX-Shortcut-For-Anycubic-set-8771-2500px-scaled.jpg)](../../../product/lgx-shortcut-accessories-set-for-anycubic/index.html)
 
 [Quick View](#quick-view)
 
@@ -678,7 +678,7 @@ $89.90
 
 $56.90
 
-[![LGX ACE Accessories for Kobra](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-ace-accessories-for-kobra/index.html)
+[![LGX ACE Accessories for Kobra](../../../wp-content/uploads/2023/09/Bondtech_ACC01NYC41031_LGX-ACE-Accessories-for-Anycubic-Kobra_3051-HDR-scaled.jpg)](../../../product/lgx-ace-accessories-for-kobra/index.html)
 
 [Quick View](#quick-view)
 
@@ -686,7 +686,7 @@ $56.90
 
 $49.90
 
-[![LGX Lite PRO for Vyper & Magnum+ Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-pro-for-vyper-magnum-upgrade-kit/index.html)
+[![LGX Lite PRO for Vyper & Magnum+ Upgrade Kit](../../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41021_LGX-Lite-PRO-for-Vyper-and-Magnum-Plus-Upgrade-Kit-scaled.jpg)](../../../product/lgx-lite-pro-for-vyper-magnum-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -696,7 +696,7 @@ $144.90
 
 ON SALE
 
-[![LGX ACE Mosquito for Kobra Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-ace-mosquito-for-kobra-upgrade-kit/index.html)
+[![LGX ACE Mosquito for Kobra Upgrade Kit](../../../wp-content/uploads/2023/09/Bondtech_UPG01NYC41029_LGX-ACE-Mosquito-for-Anycubic-Kobra-Upgrade-Kit_3043_3750x2500-scaled.jpg)](../../../product/lgx-ace-mosquito-for-kobra-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -704,7 +704,7 @@ ON SALE
 
 ~~$284.90~~ Original price was: $284.90.$239.00Current price is: $239.00.
 
-[![Spread of items included in the set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-shortcut-mosquito-for-anycubic-mega/index.html)
+[![Spread of items included in the set](../../../wp-content/uploads/2023/08/bondtech_EXT-KIT-101-02_lgx-shortcut-mosquito-for-anycubic-mega_3750x2500-scaled.jpg)](../../../product/lgx-shortcut-mosquito-for-anycubic-mega/index.html)
 
 [Quick View](#quick-view)
 
@@ -712,7 +712,7 @@ ON SALE
 
 $299.90
 
-[![Spread of the parts in the set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-shortcut-copperhead-for-anycubic-mega/index.html)
+[![Spread of the parts in the set](../../../wp-content/uploads/2023/08/bondtech_EXT-KIT-101-01_lgx-shortcut-copperhead-for-anycubic-mega_3750x2500-scaled.jpg)](../../../product/lgx-shortcut-copperhead-for-anycubic-mega/index.html)
 
 [Quick View](#quick-view)
 
@@ -745,9 +745,9 @@ The **LGX** eXtruders are a drop-in replacement of the stock bowden extruder. It
 
 The **LGX** and **LGX PRO** are Bondtech's eXtruders with the highest filament grip due to its leading large drive wheels Dual Drive Technology that puts more teeth engaging the filament.
 
-[![](../../../wp-content/uploads/2023/01/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)](../../../product/bmg-extruder/index.html)
+[![](../../../wp-content/uploads/2023/01/BMG_Extruder_EXT-BMG_9404-Rectangle.jpg)](../../../product/bmg-extruder/index.html)
 
-![](../../../wp-content/uploads/2022/06/LGX_SteelDriveTrain_Upgrade_Set_15147_0953-scaled.jpg)
+![](../../../wp-content/uploads/2022/06/LGX_SteelDriveTrain_Upgrade_Set_15147_0953.jpg)
 
 ![](../../../wp-content/uploads/2023/05/LGX-PRO.jpg)
 
@@ -831,7 +831,7 @@ none
 
 Check Bensound at https://www.bensound.com/
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjU1OCIgdmlld0JveD0iMCAwIDEwMjAgNTU4Ij48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../../wp-content/uploads/2023/09/First-Screen-Template.jpg)
 
 [LGX on Anycubic Vyper](#accordion-item-lgx-on-anycubic-%20vyper)
 

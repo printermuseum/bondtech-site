@@ -19,8 +19,8 @@ Spare Parts
 
 # Mosquito Hotend Adapter for Bondtech LGX Lite for Voron V0.2 Upgrade Kit
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-for-voron-v0-2-stock-hotend-adapter/index.html "LGX Lite for Voron V0.2 (Stock) Hotend Adapter")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-for-voron-v0-2-back-stabilizer/index.html "LGX Lite for Voron V0.2 Back Stabilizer")
+* [![](../../wp-content/uploads/2024/02/Bondtech_ACC01ADP41149_LGX-Lite-for-Voron-V02-Voron-Revo-Hotend-Adapter_3615-HDR_3750x2500-scaled.jpg)](../lgx-lite-for-voron-v0-2-stock-hotend-adapter/index.html "LGX Lite for Voron V0.2 (Stock) Hotend Adapter")
+* [![](../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41115_LGX-Lite-for-Voron-V02-Back-Stabilizer_3633-HDR_3750x2500-scaled.jpg)](../lgx-lite-for-voron-v0-2-back-stabilizer/index.html "LGX Lite for Voron V0.2 Back Stabilizer")
 
 **Mosquito** and **Mosquito Magnum** hotend adapter for the [Bondtech LGX Lite for Voron V0.2 Upgrade Kit](../lgx-lite-for-voron-v0-2-upgrade-kit/index.html "Bondtech LGX Lite for Voron V0.2 Upgrade Kit").
 
@@ -34,13 +34,13 @@ LGX Lite for Voron V0.2 Mosquito Hotend Adapter quantity
 
 ### You may need
 
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![LGX Lite PRO eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
+* [![LGX Lite PRO eXtruder](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
   $119.90
-* [![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
+* [![LGX Lite V2 Large Gears eXtruder](../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
   $69.90
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -320,13 +320,13 @@ LGX Lite for Voron V0.2 Mosquito Hotend Adapter quantity
 
 ### You may need
 
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![LGX Lite PRO eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
+* [![LGX Lite PRO eXtruder](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
   $119.90
-* [![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
+* [![LGX Lite V2 Large Gears eXtruder](../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
   $69.90
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
 
 ---

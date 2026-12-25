@@ -25,8 +25,8 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # Bondtech LGX Bowden eXtruder Upgrade Kit for Anycubic Mega-X
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-24v-fan-with-xhp-2-plug/index.html "Mosquito® 24V Fan with XHP-2 Plug")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-ph4-300c-24v-50w-for-creality-cr-10s-pro-cr-10-max/index.html "DDX PH4 300°C 24v 50W for CR-10(S)Pro/Max")
+* [![](../../wp-content/uploads/2021/03/MosquitoFan-forArtillery-5397-3750x2500-1-scaled.jpg)](../mosquito-24v-fan-with-xhp-2-plug/index.html "Mosquito® 24V Fan with XHP-2 Plug")
+* [![](../../wp-content/uploads/2020/11/DDX-PH4-Pro-Max-4202-4211-W-2250x1500-1-scaled.jpg)](../ddx-ph4-300c-24v-50w-for-creality-cr-10s-pro-cr-10-max/index.html "DDX PH4 300°C 24v 50W for CR-10(S)Pro/Max")
 
 Buy a bowden extruder that you can easily convert to a Direct Drive extruder later.
 The required accessory to attach a Slice Engineering hotend is included.
@@ -394,7 +394,7 @@ Different 3D printer mainboards use different stepper motor drivers. Each type o
   The formula for these drivers is Vref = ( I \* 2.5 ) / Imax
   Where I is the target current value measured in A; and Imax is 1.77 on regular mode and 1.2 on SilentStepSticks mode.* **Pololu A4998**.
     The formula for these drivers is Vref = I \* 8 \* R
-    Where I is the target current value measured in A; and R is the Sense Resistor value, that depends on what board are you using. Melzis use 0.1. The Creality Silent boards use 0.15, ...![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5MDAiIGhlaWdodD0iOTAwIiB2aWV3Qm94PSIwIDAgOTAwIDkwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4= "LGX Technical Drawings with basic dimensions")
+    Where I is the target current value measured in A; and R is the Sense Resistor value, that depends on what board are you using. Melzis use 0.1. The Creality Silent boards use 0.15, ...![](../../wp-content/uploads/2021/01/LGX-bowden-technical-designs-1400x1400-1.png "LGX Technical Drawings with basic dimensions")
 
 [Video Guides](#accordion-item-video-guides)
 

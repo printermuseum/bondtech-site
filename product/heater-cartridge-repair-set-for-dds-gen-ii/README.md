@@ -17,7 +17,7 @@ Spare Parts
 
 # Bondtech Heater Cartridge for DDS Gen II
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../dds-main-cable-120cm/index.html "DDS Main Cable Assembly")
+* [![](../../wp-content/uploads/2020/03/DDS-Main-Cable-0880-1200x800-1.jpg)](../dds-main-cable-120cm/index.html "DDS Main Cable Assembly")
 * [![](../../wp-content/uploads/2019/09/PushFitECAS-6643.jpg)](../push-fit-ecas-4mm/index.html "Push-Fit ECAS 4mm")
 
 ### Spare Part to use with:

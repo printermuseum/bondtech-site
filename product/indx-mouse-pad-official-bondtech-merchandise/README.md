@@ -15,8 +15,8 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # INDX Mouse Pad
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-beanie-official-bondtech-merchandise/index.html "INDX Beanie")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-multiscarf-official-bondtech-merchandise/index.html "INDX Scarf")
+* [![](../../wp-content/uploads/2026/06/bondtech_MRC01WRB41831_INDX-beanie_DSC0594_3750x2500.jpg)](../indx-beanie-official-bondtech-merchandise/index.html "INDX Beanie")
+* [![](../../wp-content/uploads/2026/05/bondtech_MRC01WRB41830_indx-scarf_DSC0590_3750x2500.jpg)](../indx-multiscarf-official-bondtech-merchandise/index.html "INDX Scarf")
 
 Bring INDX to your workspace.
 This premium mouse pad features the distinctive INDX design and provides a smooth, comfortable surface for everyday work, design, and engineering. Perfect for makers, creators, and tool-changing enthusiasts.

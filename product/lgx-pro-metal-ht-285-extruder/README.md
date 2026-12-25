@@ -25,7 +25,7 @@ Extruders
 
 # Bondtech LGX Pro Metal HT 2.85 eXtruder for High Temperature Applications
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-pro-metal-ht-175-extruder/index.html "LGX Pro Metal HT 1.75 eXtruder")
+* [![](../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0262_3750x2500-scaled.jpg)](../lgx-pro-metal-ht-175-extruder/index.html "LGX Pro Metal HT 1.75 eXtruder")
 
 A **full metal** stronger and more robust LGX Large Gears eXtruder for industrial and high temperature applications with **2.85mm filaments**.
 
@@ -47,21 +47,21 @@ LGX Pro Metal HT 2.85 eXtruder quantity
 
 ### You may need
 
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Mosquito Magnum+ Air-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
+* [![Mosquito Magnum+ Air-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0501-scaled.jpg) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
   From: $289.99
-* [![Mosquito Magnum+ Liquid-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
+* [![Mosquito Magnum+ Liquid-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0509-scaled.jpg) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
   From: $374.99
-* [![PrintSmooth High-Performance Gearing Grease](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PrintSmooth High-Performance Gearing Grease](../printsmooth-high-performance-gearing-grease/index.html "PrintSmooth High-Performance Gearing Grease")
+* [![PrintSmooth High-Performance Gearing Grease](../../wp-content/uploads/2023/11/bondtech_15189_print-smooth-fb-22-high-performance-gearing-grease_pp2_3750x2500-scaled.jpg) PrintSmooth High-Performance Gearing Grease](../printsmooth-high-performance-gearing-grease/index.html "PrintSmooth High-Performance Gearing Grease")
   $3.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -343,7 +343,7 @@ LGX Pro Metal HT 2.85 eXtruder quantity
 
 LGX Pro Metal HT 2.85 and its packaging
 
-![](../../wp-content/uploads/2024/04/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder-285-4_3750x2500-scaled.jpg)
+![](../../wp-content/uploads/2024/04/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder-285-4_3750x2500.jpg)
 
 The **LGX® Pro Metal HT eXtruder** uses **Bondtech’s new Dual Drive Technology** based on **large drive gears**.
 
@@ -408,21 +408,21 @@ Click the links below to download STEP files with simplified geometries of each 
 
 ### You may need
 
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Mosquito Magnum+ Air-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
+* [![Mosquito Magnum+ Air-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0501-scaled.jpg) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
   From: $289.99
-* [![PrintSmooth High-Performance Gearing Grease](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PrintSmooth High-Performance Gearing Grease](../printsmooth-high-performance-gearing-grease/index.html "PrintSmooth High-Performance Gearing Grease")
+* [![PrintSmooth High-Performance Gearing Grease](../../wp-content/uploads/2023/11/bondtech_15189_print-smooth-fb-22-high-performance-gearing-grease_pp2_3750x2500-scaled.jpg) PrintSmooth High-Performance Gearing Grease](../printsmooth-high-performance-gearing-grease/index.html "PrintSmooth High-Performance Gearing Grease")
   $3.90
-* [![Mosquito Magnum+ Liquid-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
+* [![Mosquito Magnum+ Liquid-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0509-scaled.jpg) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
   From: $374.99
 
 ---

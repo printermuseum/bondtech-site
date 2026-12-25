@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX Lite for Voron V0.2 Accessories Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-accessories-set/index.html)
+[![LGX Lite for Voron V0.2 Accessories Set](../../wp-content/uploads/2024/02/Bondtech_ACC01VRN41091_LGX-Lite-for-Voron-V02-Accessory-Set_3699-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-accessories-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $49.90
 
-[![LGX Lite PRO for Voron V0.2 Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-for-voron-v02-upgrade-kit/index.html)
+[![LGX Lite PRO for Voron V0.2 Upgrade Kit](../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41194_LGX-Lite-PRO-for-Voron-V02-Upgrade-Kit_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-for-voron-v02-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $49.90
 
 $169.90
 
-[![LGX Lite for Voron V0.2 Mosquito Hotend Adapter](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-mosquito-hotend-adapter/index.html)
+[![LGX Lite for Voron V0.2 Mosquito Hotend Adapter](../../wp-content/uploads/2024/02/Bondtech_ACC01ADP41116_LGX-Lite-for-Voron-V02-Mosquito-Hotend-Adapter_3624-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-mosquito-hotend-adapter/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $169.90
 
 $13.90
 
-[![LGX Lite V2 for Voron V0.2 Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-for-voron-v02-upgrade-kit/index.html)
+[![LGX Lite V2 for Voron V0.2 Upgrade Kit](../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41090_LGX-Lite-for-Voron-V02-Upgrade-Kit_3606-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-v2-for-voron-v02-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -568,7 +568,7 @@ $119.90
 
 ON SALE
 
-[![LGX Lite for Voron V0.2 eXtruder Plate](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-extruder-plate/index.html)
+[![LGX Lite for Voron V0.2 eXtruder Plate](../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41104_LGX-Lite-for-Voron-V02-eXtruder-Plate_3639-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-extruder-plate/index.html)
 
 [Quick View](#quick-view)
 
@@ -576,7 +576,7 @@ ON SALE
 
 ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.
 
-[![LGX Lite for Voron V0.2 (Stock) Hotend Adapter](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-stock-hotend-adapter/index.html)
+[![LGX Lite for Voron V0.2 (Stock) Hotend Adapter](../../wp-content/uploads/2024/02/Bondtech_ACC01ADP41149_LGX-Lite-for-Voron-V02-Voron-Revo-Hotend-Adapter_3615-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-stock-hotend-adapter/index.html)
 
 [Quick View](#quick-view)
 
@@ -586,7 +586,7 @@ $13.90
 
 ON SALE
 
-[![LGX Lite for Voron V0.2 Cowling](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-cowling/index.html)
+[![LGX Lite for Voron V0.2 Cowling](../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41092_LGX-Lite-for-Voron-V02-Cowling_3645-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-cowling/index.html)
 
 [Quick View](#quick-view)
 
@@ -596,7 +596,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite for Voron V0.2 Back Stabilizer](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-back-stabilizer/index.html)
+[![LGX Lite for Voron V0.2 Back Stabilizer](../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41115_LGX-Lite-for-Voron-V02-Back-Stabilizer_3633-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-back-stabilizer/index.html)
 
 [Quick View](#quick-view)
 

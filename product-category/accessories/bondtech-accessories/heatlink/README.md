@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -542,7 +542,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this video.
 
-[![Bondtech HeatLink 24v 50W Heater](../../../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px.jpg)](../../../../product/bondtech-heatlink-24v-50w-heater/index.html)
+[![Bondtech HeatLink 24v 50W Heater](../../../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px-scaled.jpg)](../../../../product/bondtech-heatlink-24v-50w-heater/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 From: $12.90
 
-[![Bondtech HeatLink 300°C Thermistor](../../../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px.jpg)](../../../../product/bondtech-heatlink-300c-thermistor/index.html)
+[![Bondtech HeatLink 300°C Thermistor](../../../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg)](../../../../product/bondtech-heatlink-300c-thermistor/index.html)
 
 [**+**](../../../../product/bondtech-heatlink-300c-thermistor/index.html)
 
@@ -562,7 +562,7 @@ Out of stock
 
 From: $14.90
 
-[![Bondtech HeatLink JST XHP-2](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)](../../../../product/bondtech-heatlink-jst-xhp-2/index.html)
+[![Bondtech HeatLink JST XHP-2](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px-scaled.jpg)](../../../../product/bondtech-heatlink-jst-xhp-2/index.html)
 
 [Quick View](#quick-view)
 
@@ -570,7 +570,7 @@ From: $14.90
 
 $4.90
 
-[![Bondtech HeatLink Ferrule](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)](../../../../product/bondtech-heatlink-ferrule/index.html)
+[![Bondtech HeatLink Ferrule](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px-scaled.jpg)](../../../../product/bondtech-heatlink-ferrule/index.html)
 
 [Quick View](#quick-view)
 
@@ -578,7 +578,7 @@ $4.90
 
 $4.90
 
-[![Bondtech HeatLink JST SMP-02V-BC](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)](../../../../product/bondtech-heatlink-jst-smp-02v-bc/index.html)
+[![Bondtech HeatLink JST SMP-02V-BC](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px-scaled.jpg)](../../../../product/bondtech-heatlink-jst-smp-02v-bc/index.html)
 
 [Quick View](#quick-view)
 
@@ -586,7 +586,7 @@ $4.90
 
 $4.90
 
-[![Bondtech HeatLink 12v 50W Heater](../../../../wp-content/uploads/2021/07/BondtechHeater-50w12v-6182-2500px.jpg)](../../../../product/bondtech-heatlink-12v-50w-heater/index.html)
+[![Bondtech HeatLink 12v 50W Heater](../../../../wp-content/uploads/2021/07/BondtechHeater-50w12v-6182-2500px-scaled.jpg)](../../../../product/bondtech-heatlink-12v-50w-heater/index.html)
 
 [Quick View](#quick-view)
 
@@ -594,7 +594,7 @@ $4.90
 
 From: $12.90
 
-[![Bondtech HeatLink JST VHR-2N](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)](../../../../product/bondtech-heatlink-jst-vhr-2n/index.html)
+[![Bondtech HeatLink JST VHR-2N](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px-scaled.jpg)](../../../../product/bondtech-heatlink-jst-vhr-2n/index.html)
 
 [Quick View](#quick-view)
 
@@ -602,7 +602,7 @@ From: $12.90
 
 $4.90
 
-[![Bondtech HeatLink JST XH-2 With Lock](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)](../../../../product/bondtech-heatlink-jst-xh-2-with-lock/index.html)
+[![Bondtech HeatLink JST XH-2 With Lock](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px-scaled.jpg)](../../../../product/bondtech-heatlink-jst-xh-2-with-lock/index.html)
 
 [Quick View](#quick-view)
 
@@ -612,7 +612,7 @@ $4.90
 
 ON SALE
 
-[![Bondtech HeatLink™ Molex MX-50-57-9002](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px.jpg)](../../../../product/bondtech-heatlink-molex-mx-50-57-9002/index.html)
+[![Bondtech HeatLink™ Molex MX-50-57-9002](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px-scaled.jpg)](../../../../product/bondtech-heatlink-molex-mx-50-57-9002/index.html)
 
 [Quick View](#quick-view)
 
@@ -628,17 +628,17 @@ The **HeatLink** range is an alternative group of thermistors and heater cables 
 
 #### Bondtech **HeatLink**
 
-[![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px-scaled.jpg)](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)
+[![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)
 
-[![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px-scaled.jpg)](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)
+[![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)
 
-[![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px-scaled.jpg)](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)
+[![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)
 
-[![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px-scaled.jpg)](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)
+[![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)
 
 [![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px.jpg)](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px.jpg)
 
-[![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px-scaled.jpg)](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)
+[![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)
 
 ![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6166-2500px.jpg)
 
@@ -664,39 +664,39 @@ The **HeatLink** range is an alternative group of thermistors and heater cables 
 JST
 XH-2 W/ LOCK
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6162-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6162-2500px.jpg)
 
 **HeatLink**
 JST
 XHP-2
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6161-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6161-2500px.jpg)
 
 **HeatLink**
 JST
 VHR-2N
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6158-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6158-2500px.jpg)
 
 **HeatLink**
 JST
 SMP-02V-BC
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6159-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6159-2500px.jpg)
 
 **HeatLink**
 Molex
 MX-50-57-9002
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6160-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6160-2500px.jpg)
 
 **HeatLink**
  
 Ferrule
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6157-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6157-2500px.jpg)
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6162-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6162-2500px.jpg)
 
 **HeatLink**
 JST
@@ -709,7 +709,7 @@ CR-10 Max
 CR-10 V2
 CR-10 V3
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6161-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6161-2500px.jpg)
 
 **HeatLink**
 JST
@@ -728,14 +728,14 @@ CR-5 Pro
 CR-X
 Ender-6
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6158-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6158-2500px.jpg)
 
 **HeatLink**
 JST
 VHR-2N
 compatible with:
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6159-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6159-2500px.jpg)
 
 **HeatLink**
 JST
@@ -746,7 +746,7 @@ Ender-5
 Ender-5 Pro
 Ender-5 Plus
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6160-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6160-2500px.jpg)
 
 **HeatLink**
 MOLEX
@@ -757,7 +757,7 @@ i3 MK3 / S / +
 i3 MK2.5 / S
 i3 MK2 / S
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6157-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6157-2500px.jpg)
 
 **HeatLink**
  
@@ -766,14 +766,14 @@ compatible with:
 
 The table **above** refers to connecting **Bondtech HeatLink Thermistors** only.
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6162-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6162-2500px.jpg)
 
 **HeatLink**
 JST
 XH-2 W/ LOCK
 compatible with:
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6161-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6161-2500px.jpg)
 
 **HeatLink**
 JST
@@ -782,7 +782,7 @@ compatible with:
 
 Ender-6
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6158-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6158-2500px.jpg)
 
 **HeatLink**
 JST
@@ -795,7 +795,7 @@ CR-10 Max
 CR-10 V2
 CR-10 V3
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6159-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6159-2500px.jpg)
 
 **HeatLink**
 JST
@@ -806,14 +806,14 @@ Ender-5
 Ender-5 Pro
 Ender-5 Plus
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6160-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6160-2500px.jpg)
 
 **HeatLink**
 MOLEX
 MX-50-57-9002
 compatible with:
 
-![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6157-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6157-2500px.jpg)
 
 **HeatLink**
  

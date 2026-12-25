@@ -23,8 +23,8 @@ Upgrade Kits
 
 # Aesthetic & Functional Add-On for LGX Shortcut Upgrade Kits
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-filament-sensor-housing-v2-for-mk3s/index.html "LGX Filament Sensor Housing V2 For MK3S")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-shortcut-accessories-set-for-anycubic/index.html "LGX Shortcut Accessories Set for Anycubic")
+* [![](../../wp-content/uploads/2022/12/Filament-Sensor-Box-for-Prusa-8889-2500px-scaled.jpg)](../lgx-filament-sensor-housing-v2-for-mk3s/index.html "LGX Filament Sensor Housing V2 For MK3S")
+* [![](../../wp-content/uploads/2022/09/LGX-Shortcut-For-Anycubic-set-8771-2500px-scaled.jpg)](../lgx-shortcut-accessories-set-for-anycubic/index.html "LGX Shortcut Accessories Set for Anycubic")
 
 > #### Main Advantages
 >
@@ -42,11 +42,11 @@ LGX Stepper Motor Back Plate quantity
 
 ### You may need
 
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
-* [![LGX Shortcut Copperhead Printhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Copperhead Printhead](../bondtech-lgx-shortcut-copperhead-printhead/index.html "LGX Shortcut Copperhead Printhead")
+* [![LGX Shortcut Copperhead Printhead](../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg) LGX Shortcut Copperhead Printhead](../bondtech-lgx-shortcut-copperhead-printhead/index.html "LGX Shortcut Copperhead Printhead")
   $178.00
-* [![LGX Shortcut Mosquito Printhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Mosquito Printhead](../lgx-shortcut-mosquito-printhead/index.html "LGX Shortcut Mosquito Printhead")
+* [![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg) LGX Shortcut Mosquito Printhead](../lgx-shortcut-mosquito-printhead/index.html "LGX Shortcut Mosquito Printhead")
   $248.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -346,11 +346,11 @@ LGX Stepper Motor Back Plate quantity
 
 ### You may need
 
-* [![LGX Shortcut Mosquito Printhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Mosquito Printhead](../lgx-shortcut-mosquito-printhead/index.html "LGX Shortcut Mosquito Printhead")
+* [![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg) LGX Shortcut Mosquito Printhead](../lgx-shortcut-mosquito-printhead/index.html "LGX Shortcut Mosquito Printhead")
   $248.00
-* [![LGX Shortcut Copperhead Printhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Copperhead Printhead](../bondtech-lgx-shortcut-copperhead-printhead/index.html "LGX Shortcut Copperhead Printhead")
+* [![LGX Shortcut Copperhead Printhead](../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg) LGX Shortcut Copperhead Printhead](../bondtech-lgx-shortcut-copperhead-printhead/index.html "LGX Shortcut Copperhead Printhead")
   $178.00
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
 
 ---

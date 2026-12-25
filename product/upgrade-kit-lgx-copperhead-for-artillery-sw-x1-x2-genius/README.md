@@ -41,8 +41,8 @@ Upgrade Kits
 
 # LGX Copperhead Upgrade Kit for Artillery Sidewinder X1/X2 Genius
 
-* [![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/index.html "LGX Mosquito for SideWinder & Genius")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../raise3d-pro2-hotend-fix-set/index.html "Bondtech Hotend Fix for Raise3D Pro2")
+* [![Fully assembled set](../../wp-content/uploads/2023/01/LGX-Sidewinder-Mosquito-EXT-KIT-93-M_9065-Rectangle-scaled.jpg)](../upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/index.html "LGX Mosquito for SideWinder & Genius")
+* [![](../../wp-content/uploads/2022/06/Raise3D-Pro2-hotend-fix-7379-2500px-scaled.jpg)](../raise3d-pro2-hotend-fix-set/index.html "Bondtech Hotend Fix for Raise3D Pro2")
 
 **Legacy Store Offer : Value of the Mounting Set**
 
@@ -75,16 +75,16 @@ LGX Copperhead for SideWinder & Genius quantity
 
   [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
-* [![Copperhead Silicone Boot](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead Silicone Boot](../copperhead-silicone-boot/index.html "Copperhead Silicone Boot")
+* [![Copperhead Silicone Boot](../../wp-content/uploads/2022/03/Copperhead-SiliconeBooth-7190-2500px-scaled.jpg) Copperhead Silicone Boot](../copperhead-silicone-boot/index.html "Copperhead Silicone Boot")
   $9.99
-* [![3 views of the Vanadium Nozzles](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
+* [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
   [Select options](../vanadium-nozzle/index.html)
@@ -1478,21 +1478,21 @@ Continue with all 4 corners, repeat at least 1 time
 
 ### You may need
 
-* [![Copperhead Silicone Boot](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead Silicone Boot](../copperhead-silicone-boot/index.html "Copperhead Silicone Boot")
+* [![Copperhead Silicone Boot](../../wp-content/uploads/2022/03/Copperhead-SiliconeBooth-7190-2500px-scaled.jpg) Copperhead Silicone Boot](../copperhead-silicone-boot/index.html "Copperhead Silicone Boot")
   $9.99
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
   [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
-* [![3 views of the Vanadium Nozzles](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
+* [![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg) Vanadium Nozzle](../vanadium-nozzle/index.html "Vanadium Nozzle")
   ~~$34.99~~ $24.49
 
   [Select options](../vanadium-nozzle/index.html)

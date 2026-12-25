@@ -30,8 +30,8 @@ Rated **5** out of 5 based on 2 customer ratings
 
 [(2 customer reviews)](#reviews)
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../tevo-tornado-kit/index.html "TEVO Tornado Upgrade Kit")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../creality-cr-10-kit/index.html "Creality3D CR-10/Ender3 Upgrade Kit")
+* [![](../../wp-content/uploads/2018/10/Bondtech-for-TCR-10-and-evo-Tornado-0043-1200x800.jpg)](../tevo-tornado-kit/index.html "TEVO Tornado Upgrade Kit")
+* [![](../../wp-content/uploads/2018/10/Bondtech-for-TCR-10-and-evo-Tornado-0043-1200x800.jpg)](../creality-cr-10-kit/index.html "Creality3D CR-10/Ender3 Upgrade Kit")
 
 **Legacy Store Offer : Value of the Mounting Set**
 
@@ -363,7 +363,7 @@ Check the graph above to assure the proper orientation and placement of the moto
 
 ## Datasheet
 
-[Download](../../wp-content/uploads/2018/08/BMG.pdf)[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../wp-content/uploads/2018/08/BMG.pdf)
+[Download](../../wp-content/uploads/2018/08/BMG.pdf)[![](../../wp-content/uploads/2018/08/image_preview.png)](../../wp-content/uploads/2018/08/BMG.pdf)
 
 [Reviews (2)](#accordion-item-reviews)
 

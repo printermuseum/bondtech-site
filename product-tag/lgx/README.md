@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $99.00
 
-[![LGX Primary Double Gear](../../wp-content/uploads/2021/01/LGX-primary-drive-gear-4831-3750x2500-1.jpg)](../../product/lgx-primary-gear/index.html)
+[![LGX Primary Double Gear](../../wp-content/uploads/2021/01/LGX-primary-drive-gear-4831-3750x2500-1-scaled.jpg)](../../product/lgx-primary-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $99.00
 
 $5.00
 
-[![LGX Secondary Gear](../../wp-content/uploads/2021/01/LGX-secondary-drive-gear-4832-3750x2500-1.jpg)](../../product/lgx-secondary-gear/index.html)
+[![LGX Secondary Gear](../../wp-content/uploads/2021/01/LGX-secondary-drive-gear-4832-3750x2500-1-scaled.jpg)](../../product/lgx-secondary-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $5.00
 
 $4.00
 
-[![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px.jpg)](../../product/lgx-steel-drive-train-upgrade-set/index.html)
+[![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg)](../../product/lgx-steel-drive-train-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $4.00
 
 $34.90
 
-[![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1.jpg)](../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
+[![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ $34.90
 
 $79.00
 
-[![LGX PRO Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../product/lgx-pro-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -582,7 +582,7 @@ $79.00
 
 $149.90
 
-[![Copperhead LGX Heat Break](../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1.jpg)](../../product/copperhead-lgx-heat-break/index.html)
+[![Copperhead LGX Heat Break](../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1-scaled.jpg)](../../product/copperhead-lgx-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -590,7 +590,7 @@ $149.90
 
 $29.99
 
-[![PrintSmooth High-Performance Gearing Grease](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/printsmooth-high-performance-gearing-grease/index.html)
+[![PrintSmooth High-Performance Gearing Grease](../../wp-content/uploads/2023/11/bondtech_15189_print-smooth-fb-22-high-performance-gearing-grease_pp2_3750x2500-scaled.jpg)](../../product/printsmooth-high-performance-gearing-grease/index.html)
 
 [Quick View](#quick-view)
 
@@ -598,7 +598,7 @@ $29.99
 
 $3.90
 
-[![LGX Hardened Steel Drive Wheel](../../wp-content/uploads/2021/01/LGX-hardened-steel-drive-wheel-4837-3750x2500-1.jpg)](../../product/lgx-hardened-steel-drive-wheel/index.html)
+[![LGX Hardened Steel Drive Wheel](../../wp-content/uploads/2021/01/LGX-hardened-steel-drive-wheel-4837-3750x2500-1-scaled.jpg)](../../product/lgx-hardened-steel-drive-wheel/index.html)
 
 [Quick View](#quick-view)
 
@@ -606,7 +606,7 @@ $3.90
 
 $12.50
 
-[![LGX PRO 2.85 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-285-large-gears-extruder/index.html)
+[![LGX PRO 2.85 Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX-PRO.jpg)](../../product/lgx-pro-285-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -614,7 +614,7 @@ $12.50
 
 $149.90
 
-[![Nema17 25mm Stepper Motor 14T Gear](../../wp-content/uploads/2021/01/LGX-stepper-motor-4843-3750x2500-1.jpg)](../../product/nema17-25mm-stepper-motor-14t-gear/index.html)
+[![Nema17 25mm Stepper Motor 14T Gear](../../wp-content/uploads/2021/01/LGX-stepper-motor-4843-3750x2500-1-scaled.jpg)](../../product/nema17-25mm-stepper-motor-14t-gear/index.html)
 
 [**+**](../../product/nema17-25mm-stepper-motor-14t-gear/index.html)
 
@@ -626,7 +626,7 @@ Out of stock
 
 $24.00
 
-[![LGX Shortcut Copperhead Printhead](../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1.jpg)](../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
+[![LGX Shortcut Copperhead Printhead](../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -634,7 +634,7 @@ $24.00
 
 $178.00
 
-[![LGX ACE Magnum+ Cold Block & Heatsink](../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px.jpg)](../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ Cold Block & Heatsink](../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px-scaled.jpg)](../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -642,7 +642,7 @@ $178.00
 
 $39.00
 
-[![LGX Mounting Accessories](../../wp-content/uploads/2021/01/LGX-Accessories-5277-3750x2500-1.jpg)](../../product/lgx-mounting-accessories/index.html)
+[![LGX Mounting Accessories](../../wp-content/uploads/2021/01/LGX-Accessories-5277-3750x2500-1-scaled.jpg)](../../product/lgx-mounting-accessories/index.html)
 
 [Quick View](#quick-view)
 
@@ -650,7 +650,7 @@ $39.00
 
 $3.99
 
-[![LGX Aluminum DD Interface Plug](../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px.jpg)](../../product/lgx-aluminum-dd-interface-plug/index.html)
+[![LGX Aluminum DD Interface Plug](../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px-scaled.jpg)](../../product/lgx-aluminum-dd-interface-plug/index.html)
 
 [Quick View](#quick-view)
 
@@ -658,7 +658,7 @@ $3.99
 
 $15.00
 
-[![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px.jpg)](../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
+[![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -666,7 +666,7 @@ $15.00
 
 From: $178.00
 
-[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px.jpg)](../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -674,7 +674,7 @@ From: $178.00
 
 From: $290.00
 
-[![LGX Pro Metal 1.75 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-metal-1-75-extruder/index.html)
+[![LGX Pro Metal 1.75 eXtruder](../../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../../product/lgx-pro-metal-1-75-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -682,7 +682,7 @@ From: $290.00
 
 $249.90
 
-[![LGX Ace Coldblock Mosquito](../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px.jpg)](../../product/lgx-ace-mosquito-cold-block-heatsink/index.html)
+[![LGX Ace Coldblock Mosquito](../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -690,7 +690,7 @@ $249.90
 
 $42.50
 
-[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px.jpg)](../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -698,7 +698,7 @@ $42.50
 
 From: $229.00
 
-[![LGX ACE Mosquito Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px.jpg)](../../product/lgx-ace-mosquito-printhead/index.html)
+[![LGX ACE Mosquito Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -706,7 +706,7 @@ From: $229.00
 
 $248.00
 
-[![LGX ACE Magnum+ Hotend](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px.jpg)](../../product/lgx-ace-magnum-plus-hotend/index.html)
+[![LGX ACE Magnum+ Hotend](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px-scaled.jpg)](../../product/lgx-ace-magnum-plus-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -714,7 +714,7 @@ $248.00
 
 $289.00
 
-[![LGX Pro Metal HT 1.75 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-metal-ht-175-extruder/index.html)
+[![LGX Pro Metal HT 1.75 eXtruder](../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0262_3750x2500-scaled.jpg)](../../product/lgx-pro-metal-ht-175-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -722,7 +722,7 @@ $289.00
 
 $249.90
 
-[![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px.jpg)](../../product/lgx-shortcut-mosquito-printhead/index.html)
+[![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg)](../../product/lgx-shortcut-mosquito-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -730,7 +730,7 @@ $249.90
 
 $248.00
 
-[![LGX Filament Sensor Housing V2 For MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-filament-sensor-housing-v2-for-mk3s/index.html)
+[![LGX Filament Sensor Housing V2 For MK3S](../../wp-content/uploads/2022/12/Filament-Sensor-Box-for-Prusa-8889-2500px-scaled.jpg)](../../product/lgx-filament-sensor-housing-v2-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -738,7 +738,7 @@ $248.00
 
 $12.90
 
-[![LGX ACE Mosquito Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px.jpg)](../../product/lgx-ace-mosquito-hotend/index.html)
+[![LGX ACE Mosquito Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -746,7 +746,7 @@ $12.90
 
 $149.00
 
-[![LGX TPE Lever Grip](../../wp-content/uploads/2021/01/LGX-TPE-lever-grip-4830-3750x2500-1.jpg)](../../product/lgx-tpe-lever-grip/index.html)
+[![LGX TPE Lever Grip](../../wp-content/uploads/2021/01/LGX-TPE-lever-grip-4830-3750x2500-1-scaled.jpg)](../../product/lgx-tpe-lever-grip/index.html)
 
 [Quick View](#quick-view)
 
@@ -754,7 +754,7 @@ $149.00
 
 $1.90
 
-[![LGX ACE Magnum+ Printhead](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px.jpg)](../../product/lgx-ace-magnum-plus-printhead/index.html)
+[![LGX ACE Magnum+ Printhead](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px-scaled.jpg)](../../product/lgx-ace-magnum-plus-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -762,7 +762,7 @@ $1.90
 
 $388.00
 
-[![LGX ACE Magnum+ 2.85 Cold Block & Heatsink](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjczIiB2aWV3Qm94PSIwIDAgMzgwIDI3MyI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-magnum-2-85-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ 2.85 Cold Block & Heatsink](../../wp-content/uploads/2026/01/15089-LGX-Ace-Coldblock-Magnum-2.85.jpg)](../../product/lgx-ace-magnum-2-85-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -770,7 +770,7 @@ $388.00
 
 $39.00
 
-[![LGX Air-Cooled Heat Sink](../../wp-content/uploads/2021/09/LGX-Air-Cold-Block-4640-3750x2500-1.jpg)](../../product/lgx-black-anodized-aluminum-heat-sink/index.html)
+[![LGX Air-Cooled Heat Sink](../../wp-content/uploads/2021/09/LGX-Air-Cold-Block-4640-3750x2500-1-scaled.jpg)](../../product/lgx-black-anodized-aluminum-heat-sink/index.html)
 
 [Quick View](#quick-view)
 
@@ -778,7 +778,7 @@ $39.00
 
 $17.00
 
-[![All items in the box](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
+[![All items in the box](../../wp-content/uploads/2023/01/LGX_Sidewinder_Accessories_15157_8992-Rectangle-scaled.jpg)](../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
 
 [Quick View](#quick-view)
 
@@ -786,18 +786,10 @@ $17.00
 
 $54.90
 
-[![LGX Air-Cooled Cold Block Mounting Hardware](../../wp-content/uploads/2021/01/LGX-air-cooled-cold-block-mounting-hardware-2264-2264px.jpg)](../../product/lgx-air-cooled-cold-block-mounting-hardware/index.html)
+[![LGX Air-Cooled Cold Block Mounting Hardware](../../wp-content/uploads/2021/01/LGX-air-cooled-cold-block-mounting-hardware-2264-2264px-scaled.jpg)](../../product/lgx-air-cooled-cold-block-mounting-hardware/index.html)
 
 [Quick View](#quick-view)
 
 [LGX Air-Cooled Cold Block Mounting Hardware](../../product/lgx-air-cooled-cold-block-mounting-hardware/index.html)
 
 $4.00
-
-[![LGX Direct Drive Interface Plug](../../wp-content/uploads/2021/01/LGX-direct-drive-plug-4743B-2250x1500-1.jpg)](../../product/lgx-direct-drive-interface-plug/index.html)
-
-[Quick View](#quick-view)
-
-[LGX Direct Drive Interface Plug](../../product/lgx-direct-drive-interface-plug/index.html)
-
-$6.00

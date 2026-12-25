@@ -43,8 +43,8 @@ Rated **5** out of 5 based on 3 customer ratings
 
 [(3 customer reviews)](#reviews)
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-x2-m-extruder-for-mosquito/index.html "BMG-X2-M Dual Extruder For Mosquito IDGA")
+* [![](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg)](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
+* [![](../../wp-content/uploads/2019/10/BMG_X2_Mosquito_EXT-BMGX2-M_9323-Rectangle-scaled.jpg)](../bmg-x2-m-extruder-for-mosquito/index.html "BMG-X2-M Dual Extruder For Mosquito IDGA")
 
 > Each **LGX®** extruder is supplied with:
 >
@@ -71,15 +71,15 @@ LGX Large Gears eXtruder quantity
 
 ### You may need
 
-* [![LGX Shortcut Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
+* [![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg) LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
   $79.00
-* [![LGX Steel Drive Train Upgrade Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
+* [![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
   $34.90
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![LGX Shortcut Mosquito Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
+* [![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
   $149.00
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
@@ -381,7 +381,7 @@ Drive wheels’ maintenance windows, for easy cleaning](../../wp-content/uploads
 
 Larger drive wheels, for increased filament grip.](../../wp-content/uploads/2021/01/LGX-details-4415-2250x1500-1.jpg "Larger drive wheels, for increased filament grip.")
 
-[![](../../wp-content/uploads/2021/01/LGX-Packaging-4472-2250x1500-1-scaled.jpg)
+[![](../../wp-content/uploads/2021/01/LGX-Packaging-4472-2250x1500-1.jpg)
 
 a small step for a greener Future, craft boxes without bleaching & no coating](../../wp-content/uploads/2021/01/LGX-Packaging-4472-2250x1500-1.jpg "a small step for a greener Future, craft boxes without bleaching & no coating")
 
@@ -405,7 +405,7 @@ You can find these studs on the accessories bag in your **LGX®** package.
 
 They have a M3 thread with 4 mm depth.
 
-![](../../wp-content/uploads/2021/02/LGX-StepperMotorMountingPoints-5285-3750x2500-1-scaled.jpg)
+![](../../wp-content/uploads/2021/02/LGX-StepperMotorMountingPoints-5285-3750x2500-1.jpg)
 
 [Additional information](#accordion-item-additional_information)
 
@@ -424,11 +424,11 @@ They have a M3 thread with 4 mm depth.
 >
 > Before connecting a **LGX**® to any 3D printer check if the connector pins are wired as shown below:
 
-[![](../../wp-content/uploads/2022/07/LGX-stepper-motor-default-wiring-scaled.jpg)](../../wp-content/uploads/2022/07/LGX-stepper-motor-default-wiring-scaled.jpg)
+[![](../../wp-content/uploads/2022/07/LGX-stepper-motor-default-wiring.jpg)](../../wp-content/uploads/2022/07/LGX-stepper-motor-default-wiring-scaled.jpg)
 
 > After start of service, if the **LGX**® is turning in the wrong direction, swap the top (or bottom) pair of wires to make a correction:
 
-[![](../../wp-content/uploads/2022/07/LGX-stepper-motor-reverse-wiring-scaled.jpg)](../../wp-content/uploads/2022/07/LGX-stepper-motor-reverse-wiring-scaled.jpg)
+[![](../../wp-content/uploads/2022/07/LGX-stepper-motor-reverse-wiring.jpg)](../../wp-content/uploads/2022/07/LGX-stepper-motor-reverse-wiring-scaled.jpg)
 
 ### You may be interested to know
 
@@ -458,7 +458,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 This image below shows what screws are used on the **LGX®**, and the red ones are used to attach the stepper motor and extruder:
 
-![](../../wp-content/uploads/2021/01/LGX-DirectDriveTopView-4652B-ScrewsMeasurements-2250x1500-1-scaled.jpg)
+![](../../wp-content/uploads/2021/01/LGX-DirectDriveTopView-4652B-ScrewsMeasurements-2250x1500-1.jpg)
 
 > To use a plate in between the stepper motor and the extruder, you need to replace the stock M3x27 low head screws with the 3 M3x30 low head screws we send in the accessories bag, which are compatible with printer plates of thicknesses between 0.3 and 2.6mm.
 > **Don’t use a plate in between without using the longer screws.**
@@ -644,18 +644,18 @@ Click the links below to download STEP files with simplified geometries of each 
 
 ### You may need
 
-* [![LGX Shortcut Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
+* [![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg) LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
   $79.00
-* [![LGX Steel Drive Train Upgrade Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
+* [![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
   $34.90
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![LGX Shortcut Mosquito Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
+* [![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
   $149.00
 
 ---

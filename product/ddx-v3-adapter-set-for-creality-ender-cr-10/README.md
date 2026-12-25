@@ -25,8 +25,8 @@ Upgrade Kits
 
 # Bondtech SLS DDX v3 Adapter Set for Creality Ender and CR-10(S)
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/index.html "DDX v3 Adapter Set For Creality CR-10(S)Pro/Max")
-* [![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
+* [![](../../wp-content/uploads/2021/04/DDXaccesories-CR-10SPro-MaxAdapterSet-5623-2250x1500-1-scaled.jpg)](../ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/index.html "DDX v3 Adapter Set For Creality CR-10(S)Pro/Max")
+* [![SKU : EXT-KIT-77](../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg)](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
 
 **This set is necessary to install a **DDX v3** Upgrade Kit on the compatible models.**
 
@@ -305,7 +305,7 @@ DDX v3 Adapter Set For Creality Ender/CR-10 quantity
 ### The **DDX v3** is much easier to install
 
 With the integrated fan shroud and mount included in the **DDX v3** adapter sets, the **DDX v3** is even easier to install. Snap the fan to the shroud without using screws. Adjust the height of the shroud with one front access screw.
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9Ijc0MyIgdmlld0JveD0iMCAwIDE5ODAgNzQzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg== "DDX v3 fan shroud height adjustment")
+![](../../wp-content/uploads/2021/02/FanShroudSetup-scaled.jpg "DDX v3 fan shroud height adjustment")
 
 ---
 

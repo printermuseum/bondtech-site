@@ -21,8 +21,8 @@ Accessories
 
 # Bondtech JST-XH4 to JST-XH6 Sleeved Stepper Motor Cable
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../motor-cable-jst-phr-6-jst-xhp-4-sleeve/index.html "Motor Cable JST-PHR-6 – JST-XHP-4 Sleeve")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html "Motor Cable JST XHP-6 – Dupont-4p Sleeved")
+* [![](../../wp-content/uploads/2024/10/bondtech_14065_Motor-Cable-JST-PHR-6-JST-XHP-4-Sleeve_9673_3750x2500-scaled.jpg)](../motor-cable-jst-phr-6-jst-xhp-4-sleeve/index.html "Motor Cable JST-PHR-6 – JST-XHP-4 Sleeve")
+* [![](../../wp-content/uploads/2024/10/bondtech_14081_Motor-Cable-JST-XHP-6-Dupont-4p-Sleeved_9683_3750x2500-scaled.jpg)](../motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html "Motor Cable JST XHP-6 – Dupont-4p Sleeved")
 
 300 mm, Sleeved, JST XHP-6 6-pin connector to B6B-XH-A 6-pin connector.
 

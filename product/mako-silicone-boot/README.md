@@ -24,7 +24,7 @@ Accessories
 
 # Mako Silicone Boot for Protection from Cooling Air & Plastic Adhesion
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../high-performance-fan-for-bambu-lab/index.html "High Performance Fan for Bambu Lab")
+* [![](../../wp-content/uploads/2026/01/bondtech_SE_BL_FAN_Parent_BambuLabFan_3750x2500.jpg)](../high-performance-fan-for-bambu-lab/index.html "High Performance Fan for Bambu Lab")
 * [![](../../wp-content/uploads/2025/03/IndustrialHeater-30W24V_SliceEngineering_JPEG-scaled.webp)](../industrial-heater-30w-24v/index.html "Industrial heater 30W 24v")
 
 The Mako Silicone Boot is:
@@ -47,9 +47,9 @@ Mako™ Silicone Boot - 1 Pack quantity
 
 ### You may need
 
-* [![DDX PH2 to PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH2 to PH3 Copperhead Upgrade](../ddx-ph2-to-ph3-copperhead-upgrade/index.html "DDX PH2 to PH3 Copperhead Upgrade")
+* [![DDX PH2 to PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH2-PH3-3744-W-2250x1500-1-scaled.jpg) DDX PH2 to PH3 Copperhead Upgrade](../ddx-ph2-to-ph3-copperhead-upgrade/index.html "DDX PH2 to PH3 Copperhead Upgrade")
   ~~$74.98~~ Original price was: $74.98.$52.49Current price is: $52.49.
-* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
+* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
   $99.97
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -328,9 +328,9 @@ Mako™ Silicone Boot - 1 Pack quantity
 
 ### You may need
 
-* [![DDX PH2 to PH3 Copperhead Upgrade](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX PH2 to PH3 Copperhead Upgrade](../ddx-ph2-to-ph3-copperhead-upgrade/index.html "DDX PH2 to PH3 Copperhead Upgrade")
+* [![DDX PH2 to PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH2-PH3-3744-W-2250x1500-1-scaled.jpg) DDX PH2 to PH3 Copperhead Upgrade](../ddx-ph2-to-ph3-copperhead-upgrade/index.html "DDX PH2 to PH3 Copperhead Upgrade")
   ~~$74.98~~ Original price was: $74.98.$52.49Current price is: $52.49.
-* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
+* [![Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../../wp-content/uploads/2020/05/Copperhead-Screw-Mount-Standard.jpg) Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow](../copperhead-for-ddx-lgx/index.html "Copperhead (screw mount) Hotend for DDX/LGX/LGX Lite Arrow")
   $99.97
 
 ---

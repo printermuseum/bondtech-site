@@ -16,7 +16,7 @@ Spare Parts
 
 # LGX Main Double Gear Metal
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-2-85-metal-sleeve/index.html "LGX Ace 2.85 Metal Sleeve")
+* [![](../../wp-content/uploads/2026/01/11069-LGX-Ace-2.85-Metal-Sleeve.jpg)](../lgx-ace-2-85-metal-sleeve/index.html "LGX Ace 2.85 Metal Sleeve")
 * [![](../../wp-content/uploads/2025/04/thermocouple_typektc-scaled.jpg)](../thermocouple-type-k-2m-leads/index.html "Thermocouple – Type K")
 
 This is a replacement main double gear for the **Bondtech LGX Large Gear Extruder**. It is a precision-machined spare part made from hardened **16MnCr5 steel** to ensure high wear resistance and long-term durability in the extrusion drive train.

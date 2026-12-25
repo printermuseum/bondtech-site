@@ -39,7 +39,7 @@
 
 # Find the most Frequently Asked Questions here - Bondtech FAQ
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjEyMDAiIHZpZXdCb3g9IjAgMCAxOTIwIDEyMDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2020/01/Martin-1920x1200.jpg?lossy=0&strip=1&webp=1)
 
 ## Hi! How may we help?
 

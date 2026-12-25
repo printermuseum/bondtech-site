@@ -15,8 +15,8 @@ Spare Parts
 
 # Spare Slice Engineering Custom Type K Thermocouple for Pro2
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-mirrored-fan-shroud-mount/index.html "LGX ACE Mirrored Fan Shroud Mount")
-* [![for Artillery Sidewinder X1, X2 and Genius](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-24v-50w-7cm-heater-for-artillery/index.html "Bondtech 24v 50W 7cm Heater for Artillery")
+* [![](../../wp-content/uploads/2024/01/Bondtech_SPR01MT41185_LGX-ACE-Mirrored-Fan-Shroud-Mount_3461-HDR_3750x2500-scaled.jpg)](../lgx-ace-mirrored-fan-shroud-mount/index.html "LGX ACE Mirrored Fan Shroud Mount")
+* [![for Artillery Sidewinder X1, X2 and Genius](../../wp-content/uploads/2023/01/LGX_Sidewinder_24v_50w_Heater_14056-T_8997-Rectangle-scaled.jpg)](../bondtech-24v-50w-7cm-heater-for-artillery/index.html "Bondtech 24v 50W 7cm Heater for Artillery")
 
 These Slice Engineering custom thermocouples are meant as replacements for the thermocouples included in the Raise3D Pro2 Upgrade Bundles.
 
@@ -30,7 +30,7 @@ Custom Thermocouple – Type K / 285 mm quantity
 
 ### You may need
 
-* [![Raise3D Pro2 Upgrade Bundle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Raise3D Pro2 Upgrade Bundle](../raise3d-pro2-upgrade-bundle/index.html "Raise3D Pro2 Upgrade Bundle")
+* [![Raise3D Pro2 Upgrade Bundle](../../wp-content/uploads/2022/05/Raise3D-Pro2-Slice-Copperhead-Hotend-Upgrade-Product.jpg) Raise3D Pro2 Upgrade Bundle](../raise3d-pro2-upgrade-bundle/index.html "Raise3D Pro2 Upgrade Bundle")
   $239.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -314,7 +314,7 @@ Features:
 
 ### You may need
 
-* [![Raise3D Pro2 Upgrade Bundle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Raise3D Pro2 Upgrade Bundle](../raise3d-pro2-upgrade-bundle/index.html "Raise3D Pro2 Upgrade Bundle")
+* [![Raise3D Pro2 Upgrade Bundle](../../wp-content/uploads/2022/05/Raise3D-Pro2-Slice-Copperhead-Hotend-Upgrade-Product.jpg) Raise3D Pro2 Upgrade Bundle](../raise3d-pro2-upgrade-bundle/index.html "Raise3D Pro2 Upgrade Bundle")
   $239.99
 
 ---

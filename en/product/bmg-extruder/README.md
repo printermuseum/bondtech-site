@@ -31,7 +31,7 @@ Rated **5** out of 5 based on 2 customer ratings
 
 [(2 customer reviews)](#reviews)
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/v2-extruder/index.html "V2™ Extruder")
+* [![](../../../wp-content/uploads/2018/08/BondtechV2-0901.jpg)](../../../product/v2-extruder/index.html "V2™ Extruder")
 * [![](../../../wp-content/uploads/2018/08/QR-3.0_RH_1_web.jpg)](../../../product/qr-extruder/index.html "QR™ Extruder")
 
 > ### New Version **WITH IDGA** Shipping Now!
@@ -62,7 +62,7 @@ BMG Extruder IDGA quantity
 
 * [![Bowden Adapter](../../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg) Bowden Adapter](../../../product/bowden-adapter-1-75/index.html "Bowden Adapter")
   $7.90
-* [![Nema17 22mm Stepper Motor 18mm D-Shaft](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Nema17 22mm Stepper Motor 18mm D-Shaft](../../../product/nema17-22mm-stepper-motor-18mm-d-shaft/index.html "Nema17 22mm Stepper Motor 18mm D-Shaft")
+* [![Nema17 22mm Stepper Motor 18mm D-Shaft](../../../wp-content/uploads/2018/08/StepperMotor-Pancake22mm-6643-2500px-scaled.jpg) Nema17 22mm Stepper Motor 18mm D-Shaft](../../../product/nema17-22mm-stepper-motor-18mm-d-shaft/index.html "Nema17 22mm Stepper Motor 18mm D-Shaft")
   $13.30
 * [![Nema17 25mm Stepper Motor 18mm O-Shaft](../../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg) Nema17 25mm Stepper Motor 18mm O-Shaft](../../../product/nema17-25mm-stepper-motor-18mm-o-shaft/index.html "Nema17 25mm Stepper Motor 18mm O-Shaft")
   $15.10
@@ -450,7 +450,7 @@ The value for the e-steps we present in the description tab is the most common s
 
 ## Datasheet
 
-[Download](../../../wp-content/uploads/2018/08/BMG.pdf)[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../wp-content/uploads/2018/08/BMG.pdf)
+[Download](../../../wp-content/uploads/2018/08/BMG.pdf)[![](../../../wp-content/uploads/2018/08/image_preview.png)](../../../wp-content/uploads/2018/08/BMG.pdf)
 
 [Reviews (2)](#accordion-item-reviews)
 
@@ -460,7 +460,7 @@ The value for the e-steps we present in the description tab is the most common s
   $1.20
 * [![Nema17 25mm Stepper Motor 18mm O-Shaft](../../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg) Nema17 25mm Stepper Motor 18mm O-Shaft](../../../product/nema17-25mm-stepper-motor-18mm-o-shaft/index.html "Nema17 25mm Stepper Motor 18mm O-Shaft")
   $15.10
-* [![Nema17 22mm Stepper Motor 18mm D-Shaft](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Nema17 22mm Stepper Motor 18mm D-Shaft](../../../product/nema17-22mm-stepper-motor-18mm-d-shaft/index.html "Nema17 22mm Stepper Motor 18mm D-Shaft")
+* [![Nema17 22mm Stepper Motor 18mm D-Shaft](../../../wp-content/uploads/2018/08/StepperMotor-Pancake22mm-6643-2500px-scaled.jpg) Nema17 22mm Stepper Motor 18mm D-Shaft](../../../product/nema17-22mm-stepper-motor-18mm-d-shaft/index.html "Nema17 22mm Stepper Motor 18mm D-Shaft")
   $13.30
 * [![Bowden Adapter](../../../wp-content/uploads/2018/08/ADAPTER_1.75_web.jpg) Bowden Adapter](../../../product/bowden-adapter-1-75/index.html "Bowden Adapter")
   $7.90

@@ -19,8 +19,8 @@ Spare Parts
 
 # LGX Shortcut Copperhead Fan Shroud for Prusa
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-shortcut-mosquito-fan-shroud-for-prusa/index.html "LGX Shortcut Mosquito Fan Shroud for Prusa")
-* [![for Artillery Sidewinder X1, X2 and Genius](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-24v-50w-7cm-heater-for-artillery/index.html "Bondtech 24v 50W 7cm Heater for Artillery")
+* [![](../../wp-content/uploads/2023/03/LGX-Shortcut-Mosquito-Fan-Sroud-for-MK3S-10083-5-2500px-scaled.jpg)](../lgx-shortcut-mosquito-fan-shroud-for-prusa/index.html "LGX Shortcut Mosquito Fan Shroud for Prusa")
+* [![for Artillery Sidewinder X1, X2 and Genius](../../wp-content/uploads/2023/01/LGX_Sidewinder_24v_50w_Heater_14056-T_8997-Rectangle-scaled.jpg)](../bondtech-24v-50w-7cm-heater-for-artillery/index.html "Bondtech 24v 50W 7cm Heater for Artillery")
 
 > This fan shroud fits **only** the **LGX Shortcut Copperhead Accessories For MK3S**.
 

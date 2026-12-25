@@ -219,8 +219,8 @@ Product categories
     - [For UltiMaker 3 Extended](../../nozzles/3d-solex-nozzles/for-um3-extended/index.html)
     - [For V3 Matchless Block](../../nozzles/3d-solex-nozzles/for-v3-matchless-block/index.html)
 * [Printheads](../../printheads/index.html)
-  + [LGX ACE](../../printheads/lgx-ace-printheads/index.html)
   + [LGX Shortcut](../../printheads/lgx-shortcut-printheads/index.html)
+  + [LGX ACE](../../printheads/lgx-ace-printheads/index.html)
   + [Spare Parts](../../printheads/spare-parts-printheads/index.html)
 * [Accessories](../index.html)
   + [Bondtech Accessories](index.html)
@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -606,7 +606,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $0.50
 
-[![Needlebearing](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/needlebearing/index.html)
+[![Needlebearing](../../../wp-content/uploads/2018/08/Bearing_K3x5x7_web.jpg)](../../../product/needlebearing/index.html)
 
 [Quick View](#quick-view)
 
@@ -642,7 +642,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $7.90
 
-[![Bondtech HeatLink 24v 50W Heater](../../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px.jpg)](../../../product/bondtech-heatlink-24v-50w-heater/index.html)
+[![Bondtech HeatLink 24v 50W Heater](../../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px-scaled.jpg)](../../../product/bondtech-heatlink-24v-50w-heater/index.html)
 
 [Quick View](#quick-view)
 
@@ -650,7 +650,7 @@ From: $7.90
 
 From: $12.90
 
-[![DDX Thermistor Adapter 3.0 mm](../../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500.jpg)](../../../product/thermistor-adapter-3-0-mm/index.html)
+[![DDX Thermistor Adapter 3.0 mm](../../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500-scaled.jpg)](../../../product/thermistor-adapter-3-0-mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -658,7 +658,7 @@ From: $12.90
 
 $3.99
 
-[![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/secondary-drive-gear-1-75-5mm-set/index.html)
+[![Secondary Drive Gear 1.75/5mm set](../../../wp-content/uploads/2023/07/Secondary_Drive_Gear_1.75_5mm_Set_15178_0603-scaled.jpg)](../../../product/secondary-drive-gear-1-75-5mm-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -666,7 +666,7 @@ $3.99
 
 $11.00
 
-[![OEM RIDGA (V2) Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html)
+[![OEM RIDGA (V2) Set](../../../wp-content/uploads/2023/06/OEM_RIDGA_V2_15167-scaled.jpg)](../../../product/oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html)
 
 [Quick View](#quick-view)
 
@@ -674,7 +674,7 @@ $11.00
 
 $18.00
 
-[![Bondtech HeatLink 300°C Thermistor](../../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px.jpg)](../../../product/bondtech-heatlink-300c-thermistor/index.html)
+[![Bondtech HeatLink 300°C Thermistor](../../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg)](../../../product/bondtech-heatlink-300c-thermistor/index.html)
 
 [**+**](../../../product/bondtech-heatlink-300c-thermistor/index.html)
 
@@ -686,7 +686,7 @@ Out of stock
 
 From: $14.90
 
-[![SKU : EXT-KIT-85](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-internals-set-for-hextrudort/index.html)
+[![SKU : EXT-KIT-85](../../../wp-content/uploads/2021/09/BMG_Internals_Set_HextrudORT_EXT-KIT-85_9662-Rectangle-scaled.jpg)](../../../product/bmg-internals-set-for-hextrudort/index.html)
 
 [Quick View](#quick-view)
 
@@ -694,7 +694,7 @@ From: $14.90
 
 $34.90
 
-[![LGX Steel Drive Train Upgrade Set](../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px.jpg)](../../../product/lgx-steel-drive-train-upgrade-set/index.html)
+[![LGX Steel Drive Train Upgrade Set](../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg)](../../../product/lgx-steel-drive-train-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -702,7 +702,7 @@ $34.90
 
 $34.90
 
-[![PTFE Fittings Set for Prusa Mini](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/pipe-fittings-set-for-prusa-mini/index.html)
+[![PTFE Fittings Set for Prusa Mini](../../../wp-content/uploads/2022/12/Prusa-Mini-Set-8764-2500px-scaled.jpg)](../../../product/pipe-fittings-set-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -710,7 +710,7 @@ $34.90
 
 $14.90
 
-[![BMG ALU-Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-alu-mount/index.html)
+[![BMG ALU-Mount](../../../wp-content/uploads/2018/08/BMG_ALU_Mount_10115_0689-scaled.jpg)](../../../product/bmg-alu-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -718,7 +718,7 @@ $14.90
 
 $15.70
 
-[![OEM IDGA Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/oem-idga-set/index.html)
+[![OEM IDGA Set](../../../wp-content/uploads/2023/06/BMG_Drive_Gears_IDGA_ballbearings_15165_0603-scaled.jpg)](../../../product/oem-idga-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -734,7 +734,7 @@ $18.00
 
 $34.70
 
-[![Bondtech HeatLink JST XHP-2](../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)](../../../product/bondtech-heatlink-jst-xhp-2/index.html)
+[![Bondtech HeatLink JST XHP-2](../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px-scaled.jpg)](../../../product/bondtech-heatlink-jst-xhp-2/index.html)
 
 [Quick View](#quick-view)
 
@@ -750,7 +750,7 @@ $4.90
 
 $2.00
 
-[![Nema17 22mm Stepper Motor 18mm D-Shaft](../../../wp-content/uploads/2018/08/StepperMotor-Pancake22mm-6643-2500px.jpg)](../../../product/nema17-22mm-stepper-motor-18mm-d-shaft/index.html)
+[![Nema17 22mm Stepper Motor 18mm D-Shaft](../../../wp-content/uploads/2018/08/StepperMotor-Pancake22mm-6643-2500px-scaled.jpg)](../../../product/nema17-22mm-stepper-motor-18mm-d-shaft/index.html)
 
 [Quick View](#quick-view)
 
@@ -758,7 +758,7 @@ $2.00
 
 $13.30
 
-[![Motor Cable JST XHP-6 - B6B-XH-A](../../../wp-content/uploads/2021/03/Cables-Stepper-Motor-5390-3750x2500-1.jpg)](../../../product/70cm-stepper-motor-cables/index.html)
+[![Motor Cable JST XHP-6 - B6B-XH-A](../../../wp-content/uploads/2021/03/Cables-Stepper-Motor-5390-3750x2500-1-scaled.jpg)](../../../product/70cm-stepper-motor-cables/index.html)
 
 [Quick View](#quick-view)
 
@@ -766,7 +766,7 @@ $13.30
 
 $4.50
 
-[![BMG IDGA Retro-fit Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-integrated-drive-gear-assembly-set/index.html)
+[![BMG IDGA Retro-fit Set](../../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_ballbearings_15165_0602-scaled.jpg)](../../../product/bmg-integrated-drive-gear-assembly-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -774,7 +774,7 @@ $4.50
 
 $18.00
 
-[![Bondtech HeatLink Ferrule](../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)](../../../product/bondtech-heatlink-ferrule/index.html)
+[![Bondtech HeatLink Ferrule](../../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px-scaled.jpg)](../../../product/bondtech-heatlink-ferrule/index.html)
 
 [Quick View](#quick-view)
 
@@ -782,7 +782,7 @@ $18.00
 
 $4.90
 
-[![BMG Drive Gears IDGA Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-drive-gears-idga-kit/index.html)
+[![BMG Drive Gears IDGA Kit](../../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_Kit_EXT-KIT-96_0602-scaled.jpg)](../../../product/bmg-drive-gears-idga-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -790,7 +790,7 @@ $4.90
 
 $34.90
 
-[![PrintSmooth High-Performance Gearing Grease](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/printsmooth-high-performance-gearing-grease/index.html)
+[![PrintSmooth High-Performance Gearing Grease](../../../wp-content/uploads/2023/11/bondtech_15189_print-smooth-fb-22-high-performance-gearing-grease_pp2_3750x2500-scaled.jpg)](../../../product/printsmooth-high-performance-gearing-grease/index.html)
 
 [Quick View](#quick-view)
 
@@ -798,7 +798,7 @@ $34.90
 
 $3.90
 
-[![DDX Integrated Drive Gear Assembly](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/ddx-integrated-drive-gear-assembly/index.html)
+[![DDX Integrated Drive Gear Assembly](../../../wp-content/uploads/2021/11/Shaft_Assemby_15119_9443-scaled.jpg)](../../../product/ddx-integrated-drive-gear-assembly/index.html)
 
 [Quick View](#quick-view)
 
@@ -806,7 +806,7 @@ $3.90
 
 $16.00
 
-[![Bondtech HeatLink JST SMP-02V-BC](../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)](../../../product/bondtech-heatlink-jst-smp-02v-bc/index.html)
+[![Bondtech HeatLink JST SMP-02V-BC](../../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px-scaled.jpg)](../../../product/bondtech-heatlink-jst-smp-02v-bc/index.html)
 
 [Quick View](#quick-view)
 
@@ -814,7 +814,7 @@ $16.00
 
 $4.90
 
-[![OEM Set for Sherpa Mini RIDGA V2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/oem-set-for-sherpa-mini-ridga/index.html)
+[![OEM Set for Sherpa Mini RIDGA V2](../../../wp-content/uploads/2023/09/bondtech_EXT-KIT-100_oem-set-for-sherpa-mini-ridga_pp1_3750x2500-1-scaled.jpg)](../../../product/oem-set-for-sherpa-mini-ridga/index.html)
 
 [Quick View](#quick-view)
 
@@ -822,7 +822,7 @@ $4.90
 
 $34.90
 
-[![LGX Lite ALU Mount Plate for Mosquito](../../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px.jpg)](../../../product/lgx-lite-alu-mount-plate-for-mosquito/index.html)
+[![LGX Lite ALU Mount Plate for Mosquito](../../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px-scaled.jpg)](../../../product/lgx-lite-alu-mount-plate-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -830,7 +830,7 @@ $34.90
 
 $14.90
 
-[![Bondtech HeatLink 12v 50W Heater](../../../wp-content/uploads/2021/07/BondtechHeater-50w12v-6182-2500px.jpg)](../../../product/bondtech-heatlink-12v-50w-heater/index.html)
+[![Bondtech HeatLink 12v 50W Heater](../../../wp-content/uploads/2021/07/BondtechHeater-50w12v-6182-2500px-scaled.jpg)](../../../product/bondtech-heatlink-12v-50w-heater/index.html)
 
 [Quick View](#quick-view)
 

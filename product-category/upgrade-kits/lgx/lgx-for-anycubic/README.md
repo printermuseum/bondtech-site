@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -538,7 +538,7 @@ Trash it or **Read** it ...
 
 List of Bondtech Upgrade Kits for Anycubic, based on the **LGX**™ Large Gears eXtruder.
 
-[![LGX Shortcut Copperhead Hotend](../../../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1.jpg)](../../../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
+[![LGX Shortcut Copperhead Hotend](../../../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg)](../../../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -546,7 +546,7 @@ List of Bondtech Upgrade Kits for Anycubic, based on the **LGX**™ Large Gears 
 
 $79.00
 
-[![LGX Shortcut Copperhead Printhead](../../../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1.jpg)](../../../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
+[![LGX Shortcut Copperhead Printhead](../../../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg)](../../../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -554,7 +554,7 @@ $79.00
 
 $178.00
 
-[![LGX Shortcut Mosquito Hotend](../../../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px.jpg)](../../../../product/lgx-shortcut-mosquito-hotend/index.html)
+[![LGX Shortcut Mosquito Hotend](../../../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg)](../../../../product/lgx-shortcut-mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -562,7 +562,7 @@ $178.00
 
 $149.00
 
-[![LGX Shortcut Mosquito Printhead](../../../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px.jpg)](../../../../product/lgx-shortcut-mosquito-printhead/index.html)
+[![LGX Shortcut Mosquito Printhead](../../../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg)](../../../../product/lgx-shortcut-mosquito-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -570,7 +570,7 @@ $149.00
 
 $248.00
 
-[![LGX Shortcut Accessories Set for Anycubic](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-shortcut-accessories-set-for-anycubic/index.html)
+[![LGX Shortcut Accessories Set for Anycubic](../../../../wp-content/uploads/2022/09/LGX-Shortcut-For-Anycubic-set-8771-2500px-scaled.jpg)](../../../../product/lgx-shortcut-accessories-set-for-anycubic/index.html)
 
 [Quick View](#quick-view)
 
@@ -580,7 +580,7 @@ $56.90
 
 ON SALE
 
-[![LGX ACE Mosquito for Kobra Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-mosquito-for-kobra-upgrade-kit/index.html)
+[![LGX ACE Mosquito for Kobra Upgrade Kit](../../../../wp-content/uploads/2023/09/Bondtech_UPG01NYC41029_LGX-ACE-Mosquito-for-Anycubic-Kobra-Upgrade-Kit_3043_3750x2500-scaled.jpg)](../../../../product/lgx-ace-mosquito-for-kobra-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -588,7 +588,7 @@ ON SALE
 
 ~~$284.90~~ Original price was: $284.90.$239.00Current price is: $239.00.
 
-[![Spread of items included in the set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-shortcut-mosquito-for-anycubic-mega/index.html)
+[![Spread of items included in the set](../../../../wp-content/uploads/2023/08/bondtech_EXT-KIT-101-02_lgx-shortcut-mosquito-for-anycubic-mega_3750x2500-scaled.jpg)](../../../../product/lgx-shortcut-mosquito-for-anycubic-mega/index.html)
 
 [Quick View](#quick-view)
 
@@ -596,7 +596,7 @@ ON SALE
 
 $299.90
 
-[![Spread of the parts in the set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-shortcut-copperhead-for-anycubic-mega/index.html)
+[![Spread of the parts in the set](../../../../wp-content/uploads/2023/08/bondtech_EXT-KIT-101-01_lgx-shortcut-copperhead-for-anycubic-mega_3750x2500-scaled.jpg)](../../../../product/lgx-shortcut-copperhead-for-anycubic-mega/index.html)
 
 [Quick View](#quick-view)
 

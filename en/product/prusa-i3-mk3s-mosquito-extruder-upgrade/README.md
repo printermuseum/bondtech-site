@@ -30,8 +30,8 @@ Rated **3.5** out of 5 based on 2 customer ratings
 
 [(2 customer reviews)](#reviews)
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage kit for Prusa i3 MK3S")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/body-rebuild-set-update-mk2-3-to-mk3s/index.html "Extruder Body Rebuild Set – Upgrade to MK2.5S/3S")
+* [![](../../../wp-content/uploads/2019/12/X_Carriage_Prusa_i3_MK3S_SLS_15058_0984-scaled.jpg)](../../../product/sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage kit for Prusa i3 MK3S")
+* [![](../../../wp-content/uploads/2019/08/ExtruderBodyRebuildKit-6964.jpg)](../../../product/body-rebuild-set-update-mk2-3-to-mk3s/index.html "Extruder Body Rebuild Set – Upgrade to MK2.5S/3S")
 
 > ### New Version **WITH IDGA** Shipping Now!
 >
@@ -61,23 +61,23 @@ Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA quantity
 
 ### You may need
 
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../../../product/mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../../../product/mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
+* [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
   [Select options](../../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
+* [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
   [Select options](../../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![SLS Filament Sensor Parts for Prusa MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) SLS Filament Sensor Parts for Prusa MK3S](../../../product/sls-filament-sensor-parts-for-prusa-mk3s/index.html "SLS Filament Sensor Parts for Prusa MK3S")
+* [![SLS Filament Sensor Parts for Prusa MK3S](../../../wp-content/uploads/2020/03/SLS-extra-parts-set-0975.jpg) SLS Filament Sensor Parts for Prusa MK3S](../../../product/sls-filament-sensor-parts-for-prusa-mk3s/index.html "SLS Filament Sensor Parts for Prusa MK3S")
   $19.90
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../../../product/mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../../../product/mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![SLS X-Carriage kit for Prusa i3 MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) SLS X-Carriage kit for Prusa i3 MK3S](../../../product/sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage kit for Prusa i3 MK3S")
+* [![SLS X-Carriage kit for Prusa i3 MK3S](../../../wp-content/uploads/2019/12/X_Carriage_Prusa_i3_MK3S_SLS_15058_0984-scaled.jpg) SLS X-Carriage kit for Prusa i3 MK3S](../../../product/sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage kit for Prusa i3 MK3S")
   $38.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -626,23 +626,23 @@ For older versions **[Click here](../../../knowledge-base/firmware-updates-for-p
 
 ### You may need
 
-* [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
+* [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
   [Select options](../../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../../../product/mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../../../product/mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![SLS X-Carriage kit for Prusa i3 MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) SLS X-Carriage kit for Prusa i3 MK3S](../../../product/sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage kit for Prusa i3 MK3S")
+* [![SLS X-Carriage kit for Prusa i3 MK3S](../../../wp-content/uploads/2019/12/X_Carriage_Prusa_i3_MK3S_SLS_15058_0984-scaled.jpg) SLS X-Carriage kit for Prusa i3 MK3S](../../../product/sls-x-carriage-kit-for-prusa-i3-mk3s/index.html "SLS X-Carriage kit for Prusa i3 MK3S")
   $38.00
-* [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
+* [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
   [Select options](../../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../../../product/mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../../../product/mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![SLS Filament Sensor Parts for Prusa MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) SLS Filament Sensor Parts for Prusa MK3S](../../../product/sls-filament-sensor-parts-for-prusa-mk3s/index.html "SLS Filament Sensor Parts for Prusa MK3S")
+* [![SLS Filament Sensor Parts for Prusa MK3S](../../../wp-content/uploads/2020/03/SLS-extra-parts-set-0975.jpg) SLS Filament Sensor Parts for Prusa MK3S](../../../product/sls-filament-sensor-parts-for-prusa-mk3s/index.html "SLS Filament Sensor Parts for Prusa MK3S")
   $19.90
 
 ---

@@ -20,8 +20,8 @@ Upgrade Kits
 
 # Set with LGX® Accessories for Sidewinder X1 and Copperhead®
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-accessories-for-sidewinder-x1-and-mosquito/index.html "LGX Accessories For Sidewinder X1 and Mosquito")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
+* [![](../../wp-content/uploads/2021/01/LGX-ACC-Artillery-Mosquito-4853-3750x2500-1-scaled.jpg)](../lgx-accessories-for-sidewinder-x1-and-mosquito/index.html "LGX Accessories For Sidewinder X1 and Mosquito")
+* [![](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg)](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
 
 > This **LGX®** set is supplied with:
 >

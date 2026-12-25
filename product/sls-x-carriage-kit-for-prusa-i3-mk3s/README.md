@@ -18,7 +18,7 @@ Spare Parts
 
 # SLS X-Carriage Kit to Use with Bondtech Upgrade Kit for Prusa i3 MK3S
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html "Prusa MK3S Mosquito Housing Kit")
+* [![](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html "Prusa MK3S Mosquito Housing Kit")
 * [![Product picture](../../wp-content/uploads/2019/08/ProductPic-6579-1200x1200.jpg)](../prusa-i3-mk3s-mosquito-extruder-upgrade/index.html "Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA")
 
 #### High Temperature X-Carriage

@@ -27,8 +27,8 @@ Accessories
 
 # Attach a Copperhead Groove Mount Hotend Directly onto the LGX Lite
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pa12-mount-for-mgn7-carriages/index.html "LGX Lite PA12 Mount for MGN7 Carriages")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-alu-mount-plate-for-mosquito/index.html "LGX Lite ALU Mount Plate for Mosquito")
+* [![](../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px-scaled.jpg)](../lgx-lite-pa12-mount-for-mgn7-carriages/index.html "LGX Lite PA12 Mount for MGN7 Carriages")
+* [![](../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px-scaled.jpg)](../lgx-lite-alu-mount-plate-for-mosquito/index.html "LGX Lite ALU Mount Plate for Mosquito")
 
 Use this mount to attach your Copperhead Groove Mount hotend directly to the LGX Lite.
 
@@ -48,14 +48,14 @@ LGX Lite PA12 Mount Set for Copperhead (groove mount) quantity
 
 * [![Copperhead Hot Block](../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg) Copperhead Hot Block](../copperhead-hot-block/index.html "Copperhead Hot Block")
   $24.99
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Copperhead Standard Heat Break G2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/index.html "Copperhead Standard Heat Break G2")
+* [![Copperhead Standard Heat Break G2](../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px-scaled.jpg) Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/index.html "Copperhead Standard Heat Break G2")
   $29.99
-* [![Copperhead Heat Sink (groove mount) G2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead Heat Sink (groove mount) G2](../copperhead-heat-sink-groove-mount-g2/index.html "Copperhead Heat Sink (groove mount) G2")
+* [![Copperhead Heat Sink (groove mount) G2](../../wp-content/uploads/2021/10/Copperhead-Heat-Sink-groove-mount-3544-2500px-scaled.jpg) Copperhead Heat Sink (groove mount) G2](../copperhead-heat-sink-groove-mount-g2/index.html "Copperhead Heat Sink (groove mount) G2")
   $44.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -339,13 +339,13 @@ Product includes:
 
 ### You may need
 
-* [![Copperhead Standard Heat Break G2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/index.html "Copperhead Standard Heat Break G2")
+* [![Copperhead Standard Heat Break G2](../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px-scaled.jpg) Copperhead Standard Heat Break G2](../copperhead-standard-heat-break-g2/index.html "Copperhead Standard Heat Break G2")
   $29.99
 * [![Copperhead Hot Block](../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg) Copperhead Hot Block](../copperhead-hot-block/index.html "Copperhead Hot Block")
   $24.99
-* [![Copperhead Heat Sink (groove mount) G2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead Heat Sink (groove mount) G2](../copperhead-heat-sink-groove-mount-g2/index.html "Copperhead Heat Sink (groove mount) G2")
+* [![Copperhead Heat Sink (groove mount) G2](../../wp-content/uploads/2021/10/Copperhead-Heat-Sink-groove-mount-3544-2500px-scaled.jpg) Copperhead Heat Sink (groove mount) G2](../copperhead-heat-sink-groove-mount-g2/index.html "Copperhead Heat Sink (groove mount) G2")
   $44.99
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)

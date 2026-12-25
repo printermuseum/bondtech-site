@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-indx-cht-tool/index.html)
+[![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)](../../product/bondtech-indx-cht-tool/index.html)
 
 [**+**](../../product/bondtech-indx-cht-tool/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -544,7 +544,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $45.00
 
-[![INDX Tool Dock Hardware Accessories](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/indx-tool-dock-hardware-accessories/index.html)
+[![INDX Tool Dock Hardware Accessories](../../wp-content/uploads/2025/12/bondtech_ACC01STS41817_INDX-Tool-Holder-Hardware-Accessories_0002_3750x3750.jpg)](../../product/indx-tool-dock-hardware-accessories/index.html)
 
 [Quick View](#quick-view)
 
@@ -552,7 +552,7 @@ $45.00
 
 $4.90
 
-[![INDX Tool Dock 1515](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/indx-tool-holder-2020/index.html)
+[![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg)](../../product/indx-tool-holder-2020/index.html)
 
 [Quick View](#quick-view)
 
@@ -560,7 +560,7 @@ $4.90
 
 $14.90
 
-[![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-indx-fine-nozzle/index.html)
+[![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)](../../product/bondtech-indx-fine-nozzle/index.html)
 
 [Quick View](#quick-view)
 
@@ -568,7 +568,7 @@ $14.90
 
 $45.00
 
-[![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/indx-passive-tool-0-4mm-flexibles/index.html)
+[![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)](../../product/indx-passive-tool-0-4mm-flexibles/index.html)
 
 [Quick View](#quick-view)
 
@@ -576,7 +576,7 @@ $45.00
 
 $45.00
 
-[![INDX Link Cable XT30](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/indx-cable-harness-short/index.html)
+[![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg)](../../product/indx-cable-harness-short/index.html)
 
 [**+**](../../product/indx-cable-harness-short/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -586,7 +586,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $20.90
 
-[![Bondtech INDX Toolhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-indx-toolhead/index.html)
+[![Bondtech INDX Toolhead](../../wp-content/uploads/2025/12/Bondtech_THD01IDX41838_INDX_Toolhead_DSC0875_3750x2500.jpg)](../../product/bondtech-indx-toolhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -594,7 +594,7 @@ From: $20.90
 
 $390.00
 
-[![INDX Development kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/indx-development-kit/index.html)
+[![INDX Development kit](../../wp-content/uploads/2025/12/ToolChanger-Dev-Kit_v02.jpg)](../../product/indx-development-kit/index.html)
 
 [**+**](../../product/indx-development-kit/index.html)
 
@@ -604,7 +604,7 @@ $390.00
 
 From $410.90
 
-[![INDX MGN-12 X-Carriage](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/indx-mgn-12-x-carriage/index.html)
+[![INDX MGN-12 X-Carriage](../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg)](../../product/indx-mgn-12-x-carriage/index.html)
 
 [Quick View](#quick-view)
 
@@ -612,7 +612,7 @@ From $410.90
 
 $9.90
 
-[![Bondtech INDX Radial Part Cooling](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-indx-radial-part-cooling/index.html)
+[![Bondtech INDX Radial Part Cooling](../../wp-content/uploads/2025/12/bondtech_ACC01PC41785_INDX-Part-cooling_DSC0642_3750x2500.jpg)](../../product/bondtech-indx-radial-part-cooling/index.html)
 
 [Quick View](#quick-view)
 
@@ -620,7 +620,7 @@ $9.90
 
 $28.90
 
-[![Eddy Current Scanner Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/eddy-scanner-mount/index.html)
+[![Eddy Current Scanner Mount](../../wp-content/uploads/2025/12/bondtech_ACC01MT41784_Scanner-Mount_DSC0540_3750x2500.jpg)](../../product/eddy-scanner-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -628,7 +628,7 @@ $28.90
 
 $7.90
 
-[![Bondtech INDX CPAP Part Cooling](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-indx-cpap-part-cooling/index.html)
+[![Bondtech INDX CPAP Part Cooling](../../wp-content/uploads/2025/12/bondtech_ACC01PC41786_INDX-CPAP-Part-Cooling_DSC0523_Comp_3750x2500.jpg)](../../product/bondtech-indx-cpap-part-cooling/index.html)
 
 [Quick View](#quick-view)
 
@@ -636,7 +636,7 @@ $7.90
 
 $89.90
 
-[![Bondtech INDX CPAP Part Cooling - Ducts only](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-indx-cpap-part-cooling-ducts-only/index.html)
+[![Bondtech INDX CPAP Part Cooling - Ducts only](../../wp-content/uploads/2025/12/bondtech_ACC01PC41786_INDX-CPAP-Part-Cooling_DSC0524_3750x2500.jpg)](../../product/bondtech-indx-cpap-part-cooling-ducts-only/index.html)
 
 [Quick View](#quick-view)
 
@@ -644,7 +644,7 @@ $89.90
 
 $19.90
 
-[![INDX Mouse Pad](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/indx-mouse-pad-official-bondtech-merchandise/index.html)
+[![INDX Mouse Pad](../../wp-content/uploads/2026/06/INDX_Mousepad_LogoBack_Mockup.jpg)](../../product/indx-mouse-pad-official-bondtech-merchandise/index.html)
 
 [Quick View](#quick-view)
 
@@ -652,7 +652,7 @@ $19.90
 
 $6.90
 
-[![Bondtech INDX Radial Part Cooling - Ducts only](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-indx-radial-part-cooling-ducts-only/index.html)
+[![Bondtech INDX Radial Part Cooling - Ducts only](../../wp-content/uploads/2025/12/bondtech_ACC01PC41785_INDX-Part-cooling_DSC0640_3750x2500.jpg)](../../product/bondtech-indx-radial-part-cooling-ducts-only/index.html)
 
 [Quick View](#quick-view)
 
@@ -660,7 +660,7 @@ $6.90
 
 $16.90
 
-[![INDX Beanie](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/indx-beanie-official-bondtech-merchandise/index.html)
+[![INDX Beanie](../../wp-content/uploads/2026/06/bondtech_MRC01WRB41831_INDX-beanie_DSC0594_3750x2500.jpg)](../../product/indx-beanie-official-bondtech-merchandise/index.html)
 
 [Quick View](#quick-view)
 
@@ -668,7 +668,7 @@ $16.90
 
 $29.90
 
-[![INDX Scarf](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/indx-multiscarf-official-bondtech-merchandise/index.html)
+[![INDX Scarf](../../wp-content/uploads/2026/05/bondtech_MRC01WRB41830_indx-scarf_DSC0590_3750x2500.jpg)](../../product/indx-multiscarf-official-bondtech-merchandise/index.html)
 
 [Quick View](#quick-view)
 

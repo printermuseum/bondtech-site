@@ -21,8 +21,8 @@ Upgrade Kits
 
 # LGX Spare Part - Aluminum Air-Cooled Cold Block for Shortcut Mosquito
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-aluminum-dd-interface-plug/index.html "LGX Aluminum DD Interface Plug")
+* [![](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg)](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
+* [![](../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px-scaled.jpg)](../lgx-aluminum-dd-interface-plug/index.html "LGX Aluminum DD Interface Plug")
 
 ### For Shortcut Mosquito
 
@@ -41,11 +41,11 @@ LGX Air-Cooled Cold Block M quantity
 
 * [![LGX Air-Cooled Cold Block Mounting Hardware](../../wp-content/uploads/2021/01/LGX-air-cooled-cold-block-mounting-hardware-2264-2264px-scaled.jpg) LGX Air-Cooled Cold Block Mounting Hardware](../lgx-air-cooled-cold-block-mounting-hardware/index.html "LGX Air-Cooled Cold Block Mounting Hardware")
   $4.00
-* [![LGX Shortcut Mosquito Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
+* [![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
   $149.00
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
-* [![LGX Air-Cooled Heat Sink](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Air-Cooled Heat Sink](../lgx-black-anodized-aluminum-heat-sink/index.html "LGX Air-Cooled Heat Sink")
+* [![LGX Air-Cooled Heat Sink](../../wp-content/uploads/2021/09/LGX-Air-Cold-Block-4640-3750x2500-1-scaled.jpg) LGX Air-Cooled Heat Sink](../lgx-black-anodized-aluminum-heat-sink/index.html "LGX Air-Cooled Heat Sink")
   $17.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -325,13 +325,13 @@ LGX Air-Cooled Cold Block M quantity
 
 ### You may need
 
-* [![LGX Air-Cooled Heat Sink](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Air-Cooled Heat Sink](../lgx-black-anodized-aluminum-heat-sink/index.html "LGX Air-Cooled Heat Sink")
+* [![LGX Air-Cooled Heat Sink](../../wp-content/uploads/2021/09/LGX-Air-Cold-Block-4640-3750x2500-1-scaled.jpg) LGX Air-Cooled Heat Sink](../lgx-black-anodized-aluminum-heat-sink/index.html "LGX Air-Cooled Heat Sink")
   $17.00
 * [![LGX Air-Cooled Cold Block Mounting Hardware](../../wp-content/uploads/2021/01/LGX-air-cooled-cold-block-mounting-hardware-2264-2264px-scaled.jpg) LGX Air-Cooled Cold Block Mounting Hardware](../lgx-air-cooled-cold-block-mounting-hardware/index.html "LGX Air-Cooled Cold Block Mounting Hardware")
   $4.00
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
-* [![LGX Shortcut Mosquito Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
+* [![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
   $149.00
 
 ---

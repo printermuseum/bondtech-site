@@ -53,7 +53,7 @@ So, being a problem solver at heart with a laser-focused attitude and a natural 
 
 We’re not here to make better 3D printers (at least not yet). We’re here to make 3D printers better. So the entire 3D printing community can benefit from this amazing tool that enables creators all around the world to express their ideas.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9IjEzMjAiIHZpZXdCb3g9IjAgMCAxOTgwIDEzMjAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![](../../wp-content/uploads/2025/07/imgi_15_3D_Print_Texture_0004-scaled-1.jpg)
 
 ### **Our mission is to follow, and interact closely with our community of creators to develop technologies that improve the performance and value of every designer’s, enginer’s and maker’s filament 3D printer**
 
@@ -65,7 +65,7 @@ We see as our mission to follow, and interact closely with our community of crea
 
 We came a long way and there is still a long way to go through. Here at Bondtech we keep looking forward for the next big breakthrough that will consolidate 3D printing’s value, not only to current users, but also to the whole world as a way to implement a truly decentralized capacity for manufacturing.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9IjExMTQiIHZpZXdCb3g9IjAgMCAxOTgwIDExMTQiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![](../../wp-content/uploads/2025/07/imgi_16_Bontech_TECH_Photos_0126-scaled-1.jpg)
 
 ### **A brand of creators for creators**
 

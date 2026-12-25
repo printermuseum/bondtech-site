@@ -27,8 +27,8 @@ Hotends
 
 # Mako Hotend Upgrade for Bambu Lab by Slice Engineering
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-sk-copperhead-hotend/index.html "LGX SK Copperhead Hotend")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-magnum-hotend-bare-bones/index.html "Mosquito® Magnum Hotend – Bare Bones")
+* [![](../../wp-content/uploads/2024/07/bondtech_HOT01CPP41429_LGX-SK-Copperhead-Hotend_3924_3750x2500-scaled.jpg)](../lgx-sk-copperhead-hotend/index.html "LGX SK Copperhead Hotend")
+* [![](../../wp-content/uploads/2024/03/HOT02MSQ41206_MOsquito-Magnum-hotend-barebones_3873-HDR_3750x2500-scaled.jpg)](../mosquito-magnum-hotend-bare-bones/index.html "Mosquito® Magnum Hotend – Bare Bones")
 
 * Designed for seamless compatibility with Bambu Lab's X1 and P1 series printers, this hotend upgrade improves your 3D printing experience.* Roll cage design that enables easy one-handed nozzle changes.* Achieve up to 60% faster print times and enjoy thousands of hours of reliable performance with Bondtech CHT FIN nozzles.* Embrace efficiency and reliability like never before!
 
@@ -55,12 +55,12 @@ Mako Hotend for Bambu Lab quantity
   ~~$19.99~~ Original price was: $19.99.$12.80Current price is: $12.80.
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
-* [![Bondtech Coated Copper CHT Nozzle FIN](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Coated Copper CHT Nozzle FIN](../bondtech-coated-copper-cht-nozzle-fin/index.html "Bondtech Coated Copper CHT Nozzle FIN")
+* [![Bondtech Coated Copper CHT Nozzle FIN](../../wp-content/uploads/2024/10/bondtech_NOZ01CHT41462_CHT-Nozzle-FIN-Coated-Copper-04mm_4215_3750x2500-scaled.jpg) Bondtech Coated Copper CHT Nozzle FIN](../bondtech-coated-copper-cht-nozzle-fin/index.html "Bondtech Coated Copper CHT Nozzle FIN")
   $24.90
 
   [Select options](../bondtech-coated-copper-cht-nozzle-fin/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
 * [![GammaMaster® Nozzle](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg) GammaMaster® Nozzle](../gammamaster-nozzle/index.html "GammaMaster® Nozzle")
   $24.99
@@ -511,7 +511,7 @@ Included with the Mako Hotend you will find the following items:
 
 * [![Filament Drying Desiccant 2-pack](../../wp-content/uploads/2024/09/20240410-desiccant_packaging-single-SAMPLE_1-scaled.jpg) Filament Drying Desiccant 2-pack](../filament-drying-desiccant-2-pack/index.html "Filament Drying Desiccant 2-pack")
   ~~$19.99~~ Original price was: $19.99.$12.80Current price is: $12.80.
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
@@ -520,7 +520,7 @@ Included with the Mako Hotend you will find the following items:
 
   [Select options](../gammamaster-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech Coated Copper CHT Nozzle FIN](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Coated Copper CHT Nozzle FIN](../bondtech-coated-copper-cht-nozzle-fin/index.html "Bondtech Coated Copper CHT Nozzle FIN")
+* [![Bondtech Coated Copper CHT Nozzle FIN](../../wp-content/uploads/2024/10/bondtech_NOZ01CHT41462_CHT-Nozzle-FIN-Coated-Copper-04mm_4215_3750x2500-scaled.jpg) Bondtech Coated Copper CHT Nozzle FIN](../bondtech-coated-copper-cht-nozzle-fin/index.html "Bondtech Coated Copper CHT Nozzle FIN")
   $24.90
 
   [Select options](../bondtech-coated-copper-cht-nozzle-fin/index.html)

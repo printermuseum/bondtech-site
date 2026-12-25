@@ -19,7 +19,7 @@ Upgrade Kits
 # Singledirect Extruder for Raise3D N Series
 
 * [![](../../wp-content/uploads/2018/08/MKB_REP2_KIT_1_web.jpg)](../makerbot-replicator-2-kit/index.html "Makerbot Replicator 2 Single Kit")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../creality-extruder-kit/index.html "Creality3D CR-10/Ender3 Kit Without Mount")
+* [![](../../wp-content/uploads/2018/08/Bondtech-for-CR-10-no-mount-0043-1200x800.jpg)](../creality-extruder-kit/index.html "Creality3D CR-10/Ender3 Kit Without Mount")
 
 **Legacy Store Offer : 30% OFF**
 

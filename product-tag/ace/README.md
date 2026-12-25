@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX ACE Mosquito Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px.jpg)](../../product/lgx-ace-mosquito-printhead/index.html)
+[![LGX ACE Mosquito Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $248.00
 
-[![LGX ACE Magnum+ Hotend](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px.jpg)](../../product/lgx-ace-magnum-plus-hotend/index.html)
+[![LGX ACE Magnum+ Hotend](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px-scaled.jpg)](../../product/lgx-ace-magnum-plus-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $248.00
 
 $289.00
 
-[![LGX ACE Mosquito Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px.jpg)](../../product/lgx-ace-mosquito-hotend/index.html)
+[![LGX ACE Mosquito Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $289.00
 
 $149.00
 
-[![LGX ACE Magnum+ Printhead](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px.jpg)](../../product/lgx-ace-magnum-plus-printhead/index.html)
+[![LGX ACE Magnum+ Printhead](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px-scaled.jpg)](../../product/lgx-ace-magnum-plus-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $149.00
 
 $388.00
 
-[![LGX ACE Copperhead Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px.jpg)](../../product/lgx-ace-copperhead-printhead/index.html)
+[![LGX ACE Copperhead Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg)](../../product/lgx-ace-copperhead-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ $388.00
 
 $178.00
 
-[![LGX ACE Copperhead Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px.jpg)](../../product/lgx-ace-copperhead-hotend/index.html)
+[![LGX ACE Copperhead Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px-scaled.jpg)](../../product/lgx-ace-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -582,7 +582,7 @@ $178.00
 
 $79.00
 
-[![LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html)
+[![LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](../../wp-content/uploads/2025/06/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4__DSC0401_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html)
 
 [Quick View](#quick-view)
 
@@ -590,7 +590,7 @@ $79.00
 
 $139.90
 
-[![LGX ACE Mosquito 2.85 Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-mosquito-2-85-hotend/index.html)
+[![LGX ACE Mosquito 2.85 Hotend](../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-M-2.85_LGX-ACE-Mosquito-285-hotend_3821-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-mosquito-2-85-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -598,7 +598,7 @@ $139.90
 
 $149.00
 
-[![LGX ACE Magnum+ 2.85 Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-magnum-2-85-hotend/index.html)
+[![LGX ACE Magnum+ 2.85 Hotend](../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-MMP-2.85_LGX-ACE-Magnum-Plus-285-Hotend_3846-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-magnum-2-85-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -606,7 +606,7 @@ $149.00
 
 $289.00
 
-[![LGX ACE Copperhead for Elegoo Neptune 3 Pro](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-copperhead-for-elegoo-neptune-3-pro/index.html)
+[![LGX ACE Copperhead for Elegoo Neptune 3 Pro](../../wp-content/uploads/2024/01/Bondtech_UPG01LG41163_LGX-ACE-Copperhead-for-Elegoo-Neptune-3-Pro_3455-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-copperhead-for-elegoo-neptune-3-pro/index.html)
 
 [Quick View](#quick-view)
 
@@ -614,7 +614,7 @@ $289.00
 
 $229.90
 
-[![LGX ACE Mosquito for Elegoo Neptune 3 Pro](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-mosquito-for-elegoo-neptune-3-pro/index.html)
+[![LGX ACE Mosquito for Elegoo Neptune 3 Pro](../../wp-content/uploads/2024/01/Bondtech_UPG01LG41153_LGX-ACE-Mosquito-for-Elegoo-Neptune-3-Pro_3449-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-mosquito-for-elegoo-neptune-3-pro/index.html)
 
 [Quick View](#quick-view)
 

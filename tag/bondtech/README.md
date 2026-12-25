@@ -3,7 +3,7 @@
 
 # Bondtech - Bondtech
 
-[![](../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
+[![](../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-600x338.jpg)](../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
 ##### [What IN means, in Bondtech INDX](../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
@@ -14,7 +14,7 @@ We unveil more about the Bondtech INDX. What IN means? It relates to a couple [.
 25
 Apr
 
-[![](../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo.jpg)](../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
+[![](../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
 
 ##### [What DX means, in Bondtech INDX](../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
 
@@ -23,7 +23,7 @@ Today we unveil a bit more about the Bondtech INDX. We explain what the DX [...]
 04
 Apr
 
-[![](../../wp-content/uploads/2024/03/spinningtop2.jpg)](../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
+[![](../../wp-content/uploads/2024/03/spinningtop2-600x338.jpg)](../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
 
 ##### [Beat our Design and Engineering skills – The Bondtech Ultimate 3D Printed Spinning Top Challenge!](../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
 
@@ -100,4 +100,4 @@ Bondtech has a new upgrade kit for Creality 3D printers. The DDX is a Direct [..
 Apr
 
 * 1
-* [2](https://www.bondtech.se/tag/bondtech/page/2/?v=2b8741a3dcda)
+* [2](page/2/index.html)

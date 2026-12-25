@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX ACE Magnum+ Cold Block & Heatsink](../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px.jpg)](../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ Cold Block & Heatsink](../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px-scaled.jpg)](../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $39.00
 
-[![LGX Ace Coldblock Mosquito](../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px.jpg)](../../product/lgx-ace-mosquito-cold-block-heatsink/index.html)
+[![LGX Ace Coldblock Mosquito](../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $39.00
 
 $42.50
 
-[![Spare Mosquito Conduction Heat-break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
+[![Spare Mosquito Conduction Heat-break 1.75mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Conduct.jpg)](../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $42.50
 
 $39.99
 
-[![LGX ACE Magnum+ 2.85 Cold Block & Heatsink](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjczIiB2aWV3Qm94PSIwIDAgMzgwIDI3MyI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-magnum-2-85-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ 2.85 Cold Block & Heatsink](../../wp-content/uploads/2026/01/15089-LGX-Ace-Coldblock-Magnum-2.85.jpg)](../../product/lgx-ace-magnum-2-85-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $39.99
 
 $39.00
 
-[![LGX Stepper Motor Back Plate](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-stepper-motor-back-plate/index.html)
+[![LGX Stepper Motor Back Plate](../../wp-content/uploads/2022/10/LGX-Stepper-Motor-Back-Plate-8760-2500px-scaled.jpg)](../../product/lgx-stepper-motor-back-plate/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ $39.00
 
 $5.90
 
-[![LGX ACE Copperhead Cold Block & Heatsink](../../wp-content/uploads/2022/05/LGX-ACE-Copperhead-7292-2500px.jpg)](../../product/lgx-ace-copperhead-cold-block-heatsink/index.html)
+[![LGX ACE Copperhead Cold Block & Heatsink](../../wp-content/uploads/2022/05/LGX-ACE-Copperhead-7292-2500px-scaled.jpg)](../../product/lgx-ace-copperhead-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -582,7 +582,7 @@ $5.90
 
 $29.00
 
-[![LGX ACE Accessories for Kobra](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-accessories-for-kobra/index.html)
+[![LGX ACE Accessories for Kobra](../../wp-content/uploads/2023/09/Bondtech_ACC01NYC41031_LGX-ACE-Accessories-for-Anycubic-Kobra_3051-HDR-scaled.jpg)](../../product/lgx-ace-accessories-for-kobra/index.html)
 
 [Quick View](#quick-view)
 
@@ -590,7 +590,7 @@ $29.00
 
 $49.90
 
-[![LGX Lite PRO Accessories for Elegoo Neptune 4](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html)
+[![LGX Lite PRO Accessories for Elegoo Neptune 4](../../wp-content/uploads/2025/06/bondtech_ACC01LG41738_LGX-Lite-PRO-Accessories-for-Elegoo-Neptune-4_DSC0403_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html)
 
 [Quick View](#quick-view)
 
@@ -598,7 +598,7 @@ $49.90
 
 $24.90
 
-[![LGX ACE for Elegoo Neptune 3 Pro Accessories Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-for-elegoo-neptune-3-pro-accessories-set/index.html)
+[![LGX ACE for Elegoo Neptune 3 Pro Accessories Set](../../wp-content/uploads/2024/01/Bondtech_ACC01LG41155_LGX-ACE-for-Elegoo-Neptune-3-Pro-Accessories-Set_3458-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-for-elegoo-neptune-3-pro-accessories-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -606,7 +606,7 @@ $24.90
 
 $69.90
 
-[![Spare Mosquito Magnum+ Conduction Heat-break 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-magnum-conduction-heat-break-2-85mm/index.html)
+[![Spare Mosquito Magnum+ Conduction Heat-break 2.85mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak285MagnumConduct.jpg)](../../product/spare-mosquito-magnum-conduction-heat-break-2-85mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -616,7 +616,7 @@ $39.99
 
 ON SALE
 
-[![LGX ACE Mosquito for Kobra Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-mosquito-for-kobra-upgrade-kit/index.html)
+[![LGX ACE Mosquito for Kobra Upgrade Kit](../../wp-content/uploads/2023/09/Bondtech_UPG01NYC41029_LGX-ACE-Mosquito-for-Anycubic-Kobra-Upgrade-Kit_3043_3750x2500-scaled.jpg)](../../product/lgx-ace-mosquito-for-kobra-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -624,7 +624,7 @@ ON SALE
 
 ~~$284.90~~ Original price was: $284.90.$239.00Current price is: $239.00.
 
-[![LGX Ace Coldblock Mosquito 2.85](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-coldblock-mosquito-2-85/index.html)
+[![LGX Ace Coldblock Mosquito 2.85](../../wp-content/uploads/2026/01/15090-LGX-Ace-Coldblock-Mosquito-2.85.jpg)](../../product/lgx-ace-coldblock-mosquito-2-85/index.html)
 
 [Quick View](#quick-view)
 
@@ -632,7 +632,7 @@ ON SALE
 
 $42.50
 
-[![LGX ACE Neptune 3 Pro PCB Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-neptune-3-pro-pcb-mount/index.html)
+[![LGX ACE Neptune 3 Pro PCB Mount](../../wp-content/uploads/2024/01/Bondtech_SPR01MT41190_LGX-ACE-Neptune-3-Pro-PCB-Mount_3467-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-neptune-3-pro-pcb-mount/index.html)
 
 [Quick View](#quick-view)
 

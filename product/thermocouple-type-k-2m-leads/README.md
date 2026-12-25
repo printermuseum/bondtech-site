@@ -16,8 +16,8 @@ Spare Parts
 
 # The Slice Engineering Type K Thermocouple
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-main-double-gear-metal/index.html "LGX Main Double Gear Metal")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-sk-copperhead-4010-fan-shroud/index.html "LGX SK Copperhead 4010 Fan shroud")
+* [![](../../wp-content/uploads/2026/01/15187-Monterat-LGX-Dubbel-Kugghjul-Metall-16MnCr5.jpg)](../lgx-main-double-gear-metal/index.html "LGX Main Double Gear Metal")
+* [![](../../wp-content/uploads/2024/07/bondtech_02PRT61FSD00129_LGX-SK-Copperhead-4010-Fan-shroud_3928_3750x2500-scaled.jpg)](../lgx-sk-copperhead-4010-fan-shroud/index.html "LGX SK Copperhead 4010 Fan shroud")
 
 The Type K Thermocouple is a dependable temperature sensor designed to meet the demands of modern 3D printing. With a wide temperature range of up to 400°C, it offers the accuracy and stability needed for consistent results. Whether you’re fine-tuning your setup or scaling production, this versatile sensor provides the performance you can count on.
 

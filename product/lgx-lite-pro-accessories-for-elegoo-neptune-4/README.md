@@ -17,8 +17,8 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # Accessories to Setup Bondtech LGX Lite Pro eXtruder on Elegoo Neptune 4
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html "LGX Lite PRO Upgrade Kit for Elegoo Neptune 4")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-coated-brass-cht-nozzle-elegoo/index.html "Bondtech Coated Brass CHT Nozzle Elegoo")
+* [![](../../wp-content/uploads/2025/06/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4__DSC0401_3750x2500-scaled.jpg)](../lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html "LGX Lite PRO Upgrade Kit for Elegoo Neptune 4")
+* [![](../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg)](../bondtech-coated-brass-cht-nozzle-elegoo/index.html "Bondtech Coated Brass CHT Nozzle Elegoo")
 
 > The **Performance Option** for All Makers.
 >
@@ -46,14 +46,14 @@ LGX Lite PRO Accessories for Elegoo Neptune 4 quantity
 
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
-* [![Bondtech Coated Brass CHT Nozzle Elegoo](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Coated Brass CHT Nozzle Elegoo](../bondtech-coated-brass-cht-nozzle-elegoo/index.html "Bondtech Coated Brass CHT Nozzle Elegoo")
+* [![Bondtech Coated Brass CHT Nozzle Elegoo](../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg) Bondtech Coated Brass CHT Nozzle Elegoo](../bondtech-coated-brass-cht-nozzle-elegoo/index.html "Bondtech Coated Brass CHT Nozzle Elegoo")
   $24.90
 
   [Select options](../bondtech-coated-brass-cht-nozzle-elegoo/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX Lite PRO eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
+* [![LGX Lite PRO eXtruder](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
   $119.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -366,13 +366,13 @@ Click one image below to open/download a PDF file with the step by step guide th
 
 ### You may need
 
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
-* [![LGX Lite PRO eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
+* [![LGX Lite PRO eXtruder](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
   $119.90
 * [![Torque Wrench 1,5 Nm](../../wp-content/uploads/2019/05/Torquewrench_1.jpg) Torque Wrench 1,5 Nm](../torque-wrench-15-nm/index.html "Torque Wrench 1,5 Nm")
   $29.99
-* [![Bondtech Coated Brass CHT Nozzle Elegoo](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Coated Brass CHT Nozzle Elegoo](../bondtech-coated-brass-cht-nozzle-elegoo/index.html "Bondtech Coated Brass CHT Nozzle Elegoo")
+* [![Bondtech Coated Brass CHT Nozzle Elegoo](../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg) Bondtech Coated Brass CHT Nozzle Elegoo](../bondtech-coated-brass-cht-nozzle-elegoo/index.html "Bondtech Coated Brass CHT Nozzle Elegoo")
   $24.90
 
   [Select options](../bondtech-coated-brass-cht-nozzle-elegoo/index.html)

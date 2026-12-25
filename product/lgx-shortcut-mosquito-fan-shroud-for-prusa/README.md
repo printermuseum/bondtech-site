@@ -21,8 +21,8 @@ Upgrade Kits
 
 # LGX Shortcut Mosquito Fan Shroud for Prusa
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-cpap-pcb-cover/index.html "StealthBurner CPAP PCB Cover")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-prusa-fan-shroud/index.html "LGX Shortcut Copperhead Fan Shroud for Prusa")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_CPAP_PCB_Cover_10100-22-T_003-scaled.jpg)](../stealthburner-cpap-pcb-cover/index.html "StealthBurner CPAP PCB Cover")
+* [![](../../wp-content/uploads/2023/03/LGX-Shortcut-Mosquito-Fan-Sroud-for-MK3S-10083-5-2500px-scaled.jpg)](../lgx-prusa-fan-shroud/index.html "LGX Shortcut Copperhead Fan Shroud for Prusa")
 
 > This fan shroud fits **only** the **LGX Shortcut Mosquito Accessories For MK3S**.
 

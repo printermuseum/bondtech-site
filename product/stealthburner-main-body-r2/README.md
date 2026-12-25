@@ -21,7 +21,7 @@ Upgrade Kits
 
 # Bondtech StealthBurner Main Body R2 to Support LGX Lite PRO
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-front-5015-mos-plus/index.html "StealthBurner Front 5015 MOS PLUS")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_Front_5015_MOS_PLUS_10100-02-T_2485-scaled.jpg)](../stealthburner-front-5015-mos-plus/index.html "StealthBurner Front 5015 MOS PLUS")
 
 Spare part for Bondtech LGX Lite for Voron AfterBurner upgrade kits.
 
@@ -43,26 +43,26 @@ StealthBurner Main Body R2 quantity
 
 ### You may need
 
-* [![Bondtech Housing Set StealthBurner CPAP](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Housing Set StealthBurner CPAP](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner CPAP")
+* [![Bondtech Housing Set StealthBurner CPAP](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_EXT-KIT-97-03_2469-scaled.jpg) Bondtech Housing Set StealthBurner CPAP](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner CPAP")
   $169.90
 
   [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX Lite PRO eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
+* [![LGX Lite PRO eXtruder](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
   $119.90
-* [![Bondtech Housing Set StealthBurner 5015 PLUS](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Housing Set StealthBurner 5015 PLUS](../lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html "Bondtech Housing Set StealthBurner 5015 PLUS")
+* [![Bondtech Housing Set StealthBurner 5015 PLUS](../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_PLUS_EXT-KIT-97-02_2475-scaled.jpg) Bondtech Housing Set StealthBurner 5015 PLUS](../lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html "Bondtech Housing Set StealthBurner 5015 PLUS")
   $169.90
 
   [Select options](../lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech Housing Set StealthBurner CPAP PLUS](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Housing Set StealthBurner CPAP PLUS](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html "Bondtech Housing Set StealthBurner CPAP PLUS")
+* [![Bondtech Housing Set StealthBurner CPAP PLUS](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_PLUS_EXT-KIT-97-04_2478-scaled.jpg) Bondtech Housing Set StealthBurner CPAP PLUS](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html "Bondtech Housing Set StealthBurner CPAP PLUS")
   $169.90
 
   [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
+* [![LGX Lite V2 Large Gears eXtruder](../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
   $69.90
-* [![Bondtech Housing Set StealthBurner 5015](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Housing Set StealthBurner 5015](../lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner 5015")
+* [![Bondtech Housing Set StealthBurner 5015](../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_EXT-KIT-97-01_2460-scaled.jpg) Bondtech Housing Set StealthBurner 5015](../lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner 5015")
   $169.90
 
   [Select options](../lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
@@ -343,26 +343,26 @@ This part is compatible with the original FDM 3D printed Voron StealthBurner ext
 
 ### You may need
 
-* [![LGX Lite PRO eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
+* [![LGX Lite PRO eXtruder](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg) LGX Lite PRO eXtruder](../lgx-lite-pro-extruder/index.html "LGX Lite PRO eXtruder")
   $119.90
-* [![Bondtech Housing Set StealthBurner 5015](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Housing Set StealthBurner 5015](../lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner 5015")
+* [![Bondtech Housing Set StealthBurner 5015](../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_EXT-KIT-97-01_2460-scaled.jpg) Bondtech Housing Set StealthBurner 5015](../lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner 5015")
   $169.90
 
   [Select options](../lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech Housing Set StealthBurner CPAP PLUS](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Housing Set StealthBurner CPAP PLUS](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html "Bondtech Housing Set StealthBurner CPAP PLUS")
+* [![Bondtech Housing Set StealthBurner CPAP PLUS](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_PLUS_EXT-KIT-97-04_2478-scaled.jpg) Bondtech Housing Set StealthBurner CPAP PLUS](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html "Bondtech Housing Set StealthBurner CPAP PLUS")
   $169.90
 
   [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech Housing Set StealthBurner CPAP](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Housing Set StealthBurner CPAP](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner CPAP")
+* [![Bondtech Housing Set StealthBurner CPAP](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_EXT-KIT-97-03_2469-scaled.jpg) Bondtech Housing Set StealthBurner CPAP](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html "Bondtech Housing Set StealthBurner CPAP")
   $169.90
 
   [Select options](../lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
+* [![LGX Lite V2 Large Gears eXtruder](../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg) LGX Lite V2 Large Gears eXtruder](../lgx-lite-v2-large-gears-extruder/index.html "LGX Lite V2 Large Gears eXtruder")
   $69.90
-* [![Bondtech Housing Set StealthBurner 5015 PLUS](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Housing Set StealthBurner 5015 PLUS](../lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html "Bondtech Housing Set StealthBurner 5015 PLUS")
+* [![Bondtech Housing Set StealthBurner 5015 PLUS](../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_PLUS_EXT-KIT-97-02_2475-scaled.jpg) Bondtech Housing Set StealthBurner 5015 PLUS](../lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html "Bondtech Housing Set StealthBurner 5015 PLUS")
   $169.90
 
   [Select options](../lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)

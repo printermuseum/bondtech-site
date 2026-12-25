@@ -27,8 +27,8 @@ Extruders
 
 # Bondtech DDX v3 Direct Drive eXtruder for Creality 3D Printers
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
+* [![](../../wp-content/uploads/2021/02/DDX-v3-for-CR-20-Pro-Max-5095-3750x2500-1-scaled.jpg)](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
+* [![](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg)](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
 
 > ### New Version **WITH IDGA** Shipping Now!
 >
@@ -54,13 +54,13 @@ Bondtech DDX v3 For Creality IDGA quantity
 
 ### You may need
 
-* [![DDX v3 Adapter Set For Creality Ender/CR-10](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX v3 Adapter Set For Creality Ender/CR-10](../ddx-v3-adapter-set-for-creality-ender-cr-10/index.html "DDX v3 Adapter Set For Creality Ender/CR-10")
+* [![DDX v3 Adapter Set For Creality Ender/CR-10](../../wp-content/uploads/2021/02/DDXv3accessories-AdapterSet-Ender-CR-10-2250x1500-1-scaled.jpg) DDX v3 Adapter Set For Creality Ender/CR-10](../ddx-v3-adapter-set-for-creality-ender-cr-10/index.html "DDX v3 Adapter Set For Creality Ender/CR-10")
   $38.00
-* [![DDX V3 Adapter Set for CR-10 V2 or V3](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX V3 Adapter Set for CR-10 V2 or V3](../ddx-v3-adapter-set-for-cr-10-v2-v3/index.html "DDX V3 Adapter Set for CR-10 V2 or V3")
+* [![DDX V3 Adapter Set for CR-10 V2 or V3](../../wp-content/uploads/2021/04/DDX_V3_Adapter_Set_For_Creality_EXT-KIT-77-C-V3_0726-scaled.jpg) DDX V3 Adapter Set for CR-10 V2 or V3](../ddx-v3-adapter-set-for-cr-10-v2-v3/index.html "DDX V3 Adapter Set for CR-10 V2 or V3")
   $69.00
-* [![DDX Adapter For Micro Swiss All-Metal](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
+* [![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
   $9.00
-* [![DDX v3 Adapter Set For Creality CR-10(S)Pro/Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX v3 Adapter Set For Creality CR-10(S)Pro/Max](../ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/index.html "DDX v3 Adapter Set For Creality CR-10(S)Pro/Max")
+* [![DDX v3 Adapter Set For Creality CR-10(S)Pro/Max](../../wp-content/uploads/2021/04/DDXaccesories-CR-10SPro-MaxAdapterSet-5623-2250x1500-1-scaled.jpg) DDX v3 Adapter Set For Creality CR-10(S)Pro/Max](../ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/index.html "DDX v3 Adapter Set For Creality CR-10(S)Pro/Max")
   $43.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -328,7 +328,7 @@ Bondtech DDX v3 For Creality IDGA quantity
 ### The **DDX v3** is much easier to install
 
 With the integrated fan shroud and mount included in the **DDX v3** adapter sets, the **DDX v3** is even easier to install. Snap the fan to the shroud without using screws. Adjust the height of the shroud with one front access screw.
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9Ijc0MyIgdmlld0JveD0iMCAwIDE5ODAgNzQzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg== "DDX v3 fan shroud height adjustment")
+![](../../wp-content/uploads/2021/02/FanShroudSetup-scaled.jpg "DDX v3 fan shroud height adjustment")
 
 #### **Using a bed probe with DDX v3**
 
@@ -471,13 +471,13 @@ This is due to the higher position of the push-fit on our extruder, that forces 
 
 ### You may need
 
-* [![DDX Adapter For Micro Swiss All-Metal](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
+* [![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
   $9.00
-* [![DDX v3 Adapter Set For Creality Ender/CR-10](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX v3 Adapter Set For Creality Ender/CR-10](../ddx-v3-adapter-set-for-creality-ender-cr-10/index.html "DDX v3 Adapter Set For Creality Ender/CR-10")
+* [![DDX v3 Adapter Set For Creality Ender/CR-10](../../wp-content/uploads/2021/02/DDXv3accessories-AdapterSet-Ender-CR-10-2250x1500-1-scaled.jpg) DDX v3 Adapter Set For Creality Ender/CR-10](../ddx-v3-adapter-set-for-creality-ender-cr-10/index.html "DDX v3 Adapter Set For Creality Ender/CR-10")
   $38.00
-* [![DDX V3 Adapter Set for CR-10 V2 or V3](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX V3 Adapter Set for CR-10 V2 or V3](../ddx-v3-adapter-set-for-cr-10-v2-v3/index.html "DDX V3 Adapter Set for CR-10 V2 or V3")
+* [![DDX V3 Adapter Set for CR-10 V2 or V3](../../wp-content/uploads/2021/04/DDX_V3_Adapter_Set_For_Creality_EXT-KIT-77-C-V3_0726-scaled.jpg) DDX V3 Adapter Set for CR-10 V2 or V3](../ddx-v3-adapter-set-for-cr-10-v2-v3/index.html "DDX V3 Adapter Set for CR-10 V2 or V3")
   $69.00
-* [![DDX v3 Adapter Set For Creality CR-10(S)Pro/Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX v3 Adapter Set For Creality CR-10(S)Pro/Max](../ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/index.html "DDX v3 Adapter Set For Creality CR-10(S)Pro/Max")
+* [![DDX v3 Adapter Set For Creality CR-10(S)Pro/Max](../../wp-content/uploads/2021/04/DDXaccesories-CR-10SPro-MaxAdapterSet-5623-2250x1500-1-scaled.jpg) DDX v3 Adapter Set For Creality CR-10(S)Pro/Max](../ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/index.html "DDX v3 Adapter Set For Creality CR-10(S)Pro/Max")
   $43.00
 
 ---

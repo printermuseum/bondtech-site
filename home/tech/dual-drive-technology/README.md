@@ -3,7 +3,7 @@
 
 # Bondtech's Original Dual Drive Technology For Filament Extruders
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9IjExMTQiIHZpZXdCb3g9IjAgMCAxOTgwIDExMTQiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![](../../../wp-content/uploads/2024/10/imgi_53_Bontech_TECH_Photos_0126-scaled-1.jpg)
 
 # **Dual Drive Technology (Gen1)**
 
@@ -77,7 +77,7 @@ Extrusion is mastered to the tune of 2 micron feeding resolution.
 
 [QR™ Extruder](../../../product/qr-extruder/index.html)
 
-[![QR-M™ Extruder](../../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1.jpg)](../../../product/qr-m-extruder/index.html)
+[![QR-M™ Extruder](../../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg)](../../../product/qr-m-extruder/index.html)
 
 [QR-M™ Extruder](../../../product/qr-m-extruder/index.html)
 
@@ -132,7 +132,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $155.00
 
-[![QR-M™ Extruder](../../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1.jpg)](../../../product/qr-m-extruder/index.html)
+[![QR-M™ Extruder](../../../wp-content/uploads/2021/03/QR-M-5422-3750x2500-1-scaled.jpg)](../../../product/qr-m-extruder/index.html)
 
 [**+**](../../../product/qr-m-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -502,19 +502,19 @@ Visit Product Page
 
 ##### QR-M Standard 1.75
 
-![](../../../wp-content/uploads/2021/03/QR-M-1.75mm-5409-3750x2500-1-scaled.jpg)
+![](../../../wp-content/uploads/2021/03/QR-M-1.75mm-5409-3750x2500-1.jpg)
 
 ##### QR-M Mirrored 1.75
 
-![](../../../wp-content/uploads/2021/03/QR-M-1.75mm-mirrored-5415-3750x2500-1-scaled.jpg)
+![](../../../wp-content/uploads/2021/03/QR-M-1.75mm-mirrored-5415-3750x2500-1.jpg)
 
 ##### QR-M Standard 2.85
 
-![](../../../wp-content/uploads/2021/03/QR-M-2.85mm-standard-5414-3750x2500-1-scaled.jpg)
+![](../../../wp-content/uploads/2021/03/QR-M-2.85mm-standard-5414-3750x2500-1.jpg)
 
 ##### QR-M Mirrored 2.85
 
-![](../../../wp-content/uploads/2021/03/QR-M-2.85mm-mirrored-5413-3750x2500-1-scaled.jpg)
+![](../../../wp-content/uploads/2021/03/QR-M-2.85mm-mirrored-5413-3750x2500-1.jpg)
 
 SKU
 
@@ -636,7 +636,7 @@ Visit Product PageAdd to cart
 
 **Learn about other Bondtech technologies**
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_37_Bontech_TECH_Photos_0126-768x432-1.jpg)
 
 ##### DUAL DRIVE TECHNOLOGY ( GEN1 )
 
@@ -645,7 +645,7 @@ More precision, less filament slipping, tearing and shredding:
 
 [CLICK TO LEARN MORE](index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_38_Bontech_TECH_Photos_0102-768x432-1.jpg)
 
 ##### PRE-TENSION QUICK RELEASE
 
@@ -654,7 +654,7 @@ No need for tools, just two fingers to setup or release:
 
 [CLICK TO LEARN MORE](../quick-release/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_39_Bontech_TECH_Photos_0130-768x432-1.jpg)
 
 ##### MINI DUAL DRIVE TECHNOLOGY ( GEN2 )
 
@@ -663,7 +663,7 @@ Smaller drive gears; great grip & control; room for a gearbox:
 
 [CLICK TO LEARN MORE](../dual-drive-technology-gen2/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_40_Bontech_TECH_Photos_0098-768x432-1.jpg)
 
 ##### PRE-TENSION LEVER
 
@@ -672,7 +672,7 @@ CAM mechanism that adjusts the distance between drive gears:
 
 [CLICK TO LEARN MORE](../pre-tension-lever/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_41_Bontech_TECH_Photos_0147-768x432-1.jpg)
 
 ##### INtegrated Drive Gear Assembly ( IDGA )
 
@@ -681,7 +681,7 @@ Monolithic construction; less run-out:
 
 [CLICK TO LEARN MORE](../integrated-drive-gear-assembly/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_42_Bontech_TECH_Photos_0140-768x432-1.jpg)
 
 ##### LARGE DUAL DRIVE TECHNOLOGY ( GEN3 )
 
@@ -690,7 +690,7 @@ Largest drive gears; leading grip & control:
 
 [CLICK TO LEARN MORE](../dual-drive-technology-gen3/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_43_Bontech_TECH_Photos_0107-768x432-1.jpg)
 
 ##### SHORT FILAMENT PATH TOOLHEADS
 
@@ -699,7 +699,7 @@ Our solution to print faster with rigid and flexible materials:
 
 [CLICK TO LEARN MORE](../shortcut-toolheads/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_44_Bontech_TECH_Photos_0162-768x432-1.jpg)
 
 ##### CORE HEATING TECHNOLOGY ( CHT )
 
@@ -708,7 +708,7 @@ Our solution to print faster with rigid and flexible materials:
 
 [CLICK TO LEARN MORE](../bondtech-cht/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_45_Bontech_TECH_Photos_0144-768x432-1.jpg)
 
 ##### LGX FULL STEEL DRIVE TRAIN
 
@@ -717,7 +717,7 @@ Steel gears and drive wheels; metal sliding bearings:
 
 [CLICK TO LEARN MORE](../full-steel-drive-train/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNzY4IDUxMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_46_BiMetal_CHT_Environment_0328-768x512-1.jpg)
 
 ##### BI-METAL CHT ( Core Heating Technology )
 

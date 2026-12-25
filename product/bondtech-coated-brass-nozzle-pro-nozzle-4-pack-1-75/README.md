@@ -29,8 +29,8 @@ Upgrade Kits
 
 # 4x Bondtech Coated Brass 1.75 Nozzle for Creality CR-10S Pro (V2) / CR-10 Max
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-coated-copper-cht-nozzle-fin/index.html "Bondtech Coated Copper CHT Nozzle FIN")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-brass-nozzle-pro-nozzle-4-pack-1-75/index.html "Bondtech Brass Nozzle PRO Nozzle 4 Pack 1.75")
+* [![](../../wp-content/uploads/2024/10/bondtech_NOZ01CHT41462_CHT-Nozzle-FIN-Coated-Copper-04mm_4215_3750x2500-scaled.jpg)](../bondtech-coated-copper-cht-nozzle-fin/index.html "Bondtech Coated Copper CHT Nozzle FIN")
+* [![](../../wp-content/uploads/2023/10/bondtech_600-B-PRO-175-T_brass-pro-nozzles-4-pack_3750x2500-scaled.jpg)](../bondtech-brass-nozzle-pro-nozzle-4-pack-1-75/index.html "Bondtech Brass Nozzle PRO Nozzle 4 Pack 1.75")
 
 These nozzles are **manufactured by Bondtech in-house**,
 and will fit the following 3D printers:
@@ -59,9 +59,9 @@ Bondtech Coated Brass Nozzle PRO Nozzle 4 Pack 1.75 quantity
 
 ### You may need
 
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
-* [![Creality3D CR-10S PRO Extruder Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Creality3D CR-10S PRO Extruder Kit](../creality-cr-10s-pro-extruder-kit/index.html "Creality3D CR-10S PRO Extruder Kit")
+* [![Creality3D CR-10S PRO Extruder Kit](../../wp-content/uploads/2019/08/Bondtech-for-CR-10S-Pro-0025-1200x800.jpg) Creality3D CR-10S PRO Extruder Kit](../creality-cr-10s-pro-extruder-kit/index.html "Creality3D CR-10S PRO Extruder Kit")
   $90.00
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
@@ -411,14 +411,14 @@ We recommend changing nozzles when changing materials.
 
 ### You may need
 
-* [![Creality3D CR-10S PRO Extruder Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Creality3D CR-10S PRO Extruder Kit](../creality-cr-10s-pro-extruder-kit/index.html "Creality3D CR-10S PRO Extruder Kit")
+* [![Creality3D CR-10S PRO Extruder Kit](../../wp-content/uploads/2019/08/Bondtech-for-CR-10S-Pro-0025-1200x800.jpg) Creality3D CR-10S PRO Extruder Kit](../creality-cr-10s-pro-extruder-kit/index.html "Creality3D CR-10S PRO Extruder Kit")
   $90.00
 * [![Slice Engineering Thermal Paste](../../wp-content/uploads/2019/01/BoronNitridePasteJPEG_720x.jpg) Slice Engineering Thermal Paste](../mosquito-boron-nitride-paste/index.html "Slice Engineering Thermal Paste")
   From: $4.99
 
   [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
 
 ---

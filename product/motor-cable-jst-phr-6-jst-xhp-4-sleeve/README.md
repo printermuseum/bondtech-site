@@ -21,8 +21,8 @@ Accessories
 
 # Bondtech JST-XH4 to JST-XH6 Sleeved Stepper Motor Cable
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../oem-all-metal-set-for-sherpa-ridga-v2/index.html "OEM All Metal Set for Sherpa RIDGA V2")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../motor-cable-jst-xhp-6-b6b-xh-a-sleeved/index.html "Motor Cable JST XHP-6 – B6B-XH-A Sleeved")
+* [![](../../wp-content/uploads/2024/12/bondtech_DGK01BMG41203_OEM-All-Metal-Set-for-Sherpa-RIDGA-V2_3750x2500-scaled.jpg)](../oem-all-metal-set-for-sherpa-ridga-v2/index.html "OEM All Metal Set for Sherpa RIDGA V2")
+* [![](../../wp-content/uploads/2024/10/bondtech_14082_Motor-Cable-JST-XHP-6-B6B-XH-A-Sleeved_9665_3750x2500-scaled.jpg)](../motor-cable-jst-xhp-6-b6b-xh-a-sleeved/index.html "Motor Cable JST XHP-6 – B6B-XH-A Sleeved")
 
 300 mm, Sleeved, JST PHR-6 6-pin connector to JST-XHP 4-pin connector.
 

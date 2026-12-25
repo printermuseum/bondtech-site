@@ -20,7 +20,7 @@ Accessories
 
 # Mosquito® 12V Fan
 
-* [![Thermistor cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-thermistor/index.html "Mosquito® HT Thermistor 450°C")
+* [![Thermistor cartridge](../../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6269-2500px-scaled.jpg)](../../../product/mosquito-thermistor/index.html "Mosquito® HT Thermistor 450°C")
 * [![](../../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg)](../../../product/mosquito-24v-fan/index.html "Mosquito® 24V Fan")
 
 * High-quality 25 mm box fan with Japanese bearings

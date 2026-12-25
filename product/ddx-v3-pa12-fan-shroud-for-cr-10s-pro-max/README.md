@@ -25,8 +25,8 @@ Upgrade Kits
 
 # PA12 40x40x20 Radial Fan Shroud for Bondtech DDX v3 for Creality
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-tube-mount-for-cr-10s-pro-max/index.html "DDX Tube Mount for CR-10(S) Pro/Max")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-pa12-fan-shroud-for-ender-cr-10s/index.html "DDX v3 PA12 Fan Shroud for Ender/CR-10(S)")
+* [![](../../wp-content/uploads/2021/02/DDX-v3-CR-10-Pro-Max-bowden-mount-5104-3750x2500-1-scaled.jpg)](../ddx-v3-tube-mount-for-cr-10s-pro-max/index.html "DDX Tube Mount for CR-10(S) Pro/Max")
+* [![](../../wp-content/uploads/2021/02/DDXaccesories-40x40x10FanShroud-5616-2250x1500-1-scaled.jpg)](../ddx-v3-pa12-fan-shroud-for-ender-cr-10s/index.html "DDX v3 PA12 Fan Shroud for Ender/CR-10(S)")
 
 * Made of PA12 (nylon);
 * Easier to install;
@@ -310,7 +310,7 @@ With this integrated fan shroud and mount the DDX v3 is even easier to install.
 Snap the fan to the shroud without using screws.
 Adjust the height of the shroud with one front access screw.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9Ijc0MyIgdmlld0JveD0iMCAwIDE5ODAgNzQzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg== "DDX v3 fan shroud height adjustment")
+![](../../wp-content/uploads/2021/02/FanShroudSetup-scaled.jpg "DDX v3 fan shroud height adjustment")
 
 #### Included in this product
 

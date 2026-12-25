@@ -19,7 +19,7 @@ Accessories
 # Mosquito® 24V Fan
 
 * [![](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg)](../mosquito-12v-fan/index.html "Mosquito® 12V Fan")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg)](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
 
 * High-quality 25 mm box fan with Japanese bearings
 * 3.64 CFM

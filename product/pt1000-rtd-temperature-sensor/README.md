@@ -22,7 +22,7 @@ Hotends
 
 # PT1000 RTD Temperature Sensor for Accurate Heat Reading Up to 500°C
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-silicone-boot/index.html "Mosquito Silicone Boot")
+* [![](../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px-scaled.jpg)](../mosquito-silicone-boot/index.html "Mosquito Silicone Boot")
 * [![](../../wp-content/uploads/2021/07/NozzleInsulatorJPEG_720x1.jpg)](../nozzle-insulator-for-mosquito-magnum/index.html "Nozzle Insulator for Mosquito Magnum+")
 
 * Accurate from freeze-your-butt-off cold (-50°C) to instantly-boil-your-innards hot (500°C)* Totally linear temperature response improves sensing accuracy across the range* Virtually eliminates lead measurement error inherent in Pt100 sensors* Highly accurate, IEC 60751 Class B tolerance (+/- 0.3 +0.005 |t| °C)* 15 mm long. 3 mm diameter sensor cartridge* 2 m long bare leads allow for easy adaptation to any 3D printer build* 300 series stainless steel cartridge to boost durability* Robust, thin-film construction sensor* Made in USA
@@ -45,19 +45,19 @@ PT1000 RTD 500°C Temperature Sensor quantity
 
 ### You may need
 
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![Mosquito Magnum+ Air-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Air-cooled 1.75mm](../mosquito-magnum-plus-air-cooled-175mm-hotend/index.html "Mosquito Magnum+ Air-cooled 1.75mm")
+* [![Mosquito Magnum+ Air-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0502-scaled.jpg) Mosquito Magnum+ Air-cooled 1.75mm](../mosquito-magnum-plus-air-cooled-175mm-hotend/index.html "Mosquito Magnum+ Air-cooled 1.75mm")
   From: $289.99
-* [![Mosquito Magnum+ Air-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
+* [![Mosquito Magnum+ Air-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0501-scaled.jpg) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
   From: $289.99
-* [![Mosquito Liquid Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Liquid Hotend](../mosquito-liquid-hotend/index.html "Mosquito Liquid Hotend")
+* [![Mosquito Liquid Hotend](../../wp-content/uploads/2021/06/SliceEngineering-MosquitoLiquid-5985-2250x1500-1-scaled.jpg) Mosquito Liquid Hotend](../mosquito-liquid-hotend/index.html "Mosquito Liquid Hotend")
   From: $189.99
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![Mosquito Magnum+ Liquid-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
+* [![Mosquito Magnum+ Liquid-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0509-scaled.jpg) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
   From: $374.99
-* [![Mosquito Magnum+ Liquid-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Liquid-cooled 1.75mm](../mosquito-magnum-plus-liquid-cooled-175mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 1.75mm")
+* [![Mosquito Magnum+ Liquid-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0508-scaled.jpg) Mosquito Magnum+ Liquid-cooled 1.75mm](../mosquito-magnum-plus-liquid-cooled-175mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 1.75mm")
   From: $374.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -339,19 +339,19 @@ PT1000 Resistance Temperature Detector (RTD) uses a platinum resistor. Platinum 
 
 ### You may need
 
-* [![Mosquito Magnum+ Liquid-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
+* [![Mosquito Magnum+ Liquid-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0509-scaled.jpg) Mosquito Magnum+ Liquid-cooled 2.85mm](../mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 2.85mm")
   From: $374.99
-* [![Mosquito Magnum+ Air-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Air-cooled 1.75mm](../mosquito-magnum-plus-air-cooled-175mm-hotend/index.html "Mosquito Magnum+ Air-cooled 1.75mm")
+* [![Mosquito Magnum+ Air-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0502-scaled.jpg) Mosquito Magnum+ Air-cooled 1.75mm](../mosquito-magnum-plus-air-cooled-175mm-hotend/index.html "Mosquito Magnum+ Air-cooled 1.75mm")
   From: $289.99
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![Mosquito Magnum+ Air-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
+* [![Mosquito Magnum+ Air-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0501-scaled.jpg) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
   From: $289.99
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
-* [![Mosquito Liquid Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Liquid Hotend](../mosquito-liquid-hotend/index.html "Mosquito Liquid Hotend")
+* [![Mosquito Liquid Hotend](../../wp-content/uploads/2021/06/SliceEngineering-MosquitoLiquid-5985-2250x1500-1-scaled.jpg) Mosquito Liquid Hotend](../mosquito-liquid-hotend/index.html "Mosquito Liquid Hotend")
   From: $189.99
-* [![Mosquito Magnum+ Liquid-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Liquid-cooled 1.75mm](../mosquito-magnum-plus-liquid-cooled-175mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 1.75mm")
+* [![Mosquito Magnum+ Liquid-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0508-scaled.jpg) Mosquito Magnum+ Liquid-cooled 1.75mm](../mosquito-magnum-plus-liquid-cooled-175mm-hotend/index.html "Mosquito Magnum+ Liquid-cooled 1.75mm")
   From: $374.99
 
 ---

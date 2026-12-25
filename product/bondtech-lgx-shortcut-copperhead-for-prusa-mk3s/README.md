@@ -27,8 +27,8 @@ Upgrade Kits
 
 # Bondtech LGX Shortcut Copperhead Upgrade Kit for Prusa i3 MK3S (+)
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html "Bondtech LGX Shortcut Mosquito For Prusa MK3S")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-shortcut-x-carriage-for-mk3s/index.html "LGX Shortcut X-carriage for MK3S(+)")
+* [![](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html "Bondtech LGX Shortcut Mosquito For Prusa MK3S")
+* [![](../../wp-content/uploads/2022/01/LGX_Shortcut_X_Carriage_For_Prusa_MK3S_15122_0983-scaled.jpg)](../lgx-shortcut-x-carriage-for-mk3s/index.html "LGX Shortcut X-carriage for MK3S(+)")
 
 > This is a **LGX** Shortcut Upgrade Kit to use on
 > **Prusa MK3S and MK3S+**.
@@ -42,7 +42,7 @@ Upgrade Kits
 
 From: $229.00
 
-[![Bondtech LGX Shortcut X-Carriage for Prusa MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../wp-content/uploads/2022/01/LGX_Shortcut_X_Carriage_For_Prusa_MK3S_15122_0983-scaled.jpg)
+[![Bondtech LGX Shortcut X-Carriage for Prusa MK3S](../../wp-content/uploads/2022/01/LGX_Shortcut_X_Carriage_For_Prusa_MK3S_15122_0983-scaled.jpg)](../../wp-content/uploads/2022/01/LGX_Shortcut_X_Carriage_For_Prusa_MK3S_15122_0983-scaled.jpg)
 
 #### LGX Shortcut X-carriage for MK3S(+)
 
@@ -60,14 +60,14 @@ Add for $38.00 each
 
 ### You may need
 
-* [![LGX Stepper Motor Back Plate](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Stepper Motor Back Plate](../lgx-stepper-motor-back-plate/index.html "LGX Stepper Motor Back Plate")
+* [![LGX Stepper Motor Back Plate](../../wp-content/uploads/2022/10/LGX-Stepper-Motor-Back-Plate-8760-2500px-scaled.jpg) LGX Stepper Motor Back Plate](../lgx-stepper-motor-back-plate/index.html "LGX Stepper Motor Back Plate")
   $5.90
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX Shortcut X-carriage for MK3S(+)](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut X-carriage for MK3S(+)](../lgx-shortcut-x-carriage-for-mk3s/index.html "LGX Shortcut X-carriage for MK3S(+)")
+* [![LGX Shortcut X-carriage for MK3S(+)](../../wp-content/uploads/2022/01/LGX_Shortcut_X_Carriage_For_Prusa_MK3S_15122_0983-scaled.jpg) LGX Shortcut X-carriage for MK3S(+)](../lgx-shortcut-x-carriage-for-mk3s/index.html "LGX Shortcut X-carriage for MK3S(+)")
   $38.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -458,7 +458,7 @@ Different 3D printer mainboards use different stepper motor drivers. Each type o
   The formula for these drivers is Vref = ( I \* 2.5 ) / Imax
   Where I is the target current value measured in A; and Imax is 1.77 on regular mode and 1.2 on SilentStepSticks mode.* **Pololu A4998**.
     The formula for these drivers is Vref = I \* 8 \* R
-    Where I is the target current value measured in A; and R is the Sense Resistor value, that depends on what board are you using. Melzis use 0.1. The Creality Silent boards use 0.15, ...![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODAwIiBoZWlnaHQ9IjkwMCIgdmlld0JveD0iMCAwIDE4MDAgOTAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg== "LGX Technical Drawings with basic dimensions")
+    Where I is the target current value measured in A; and R is the Sense Resistor value, that depends on what board are you using. Melzis use 0.1. The Creality Silent boards use 0.15, ...![](../../wp-content/uploads/2021/01/LGX-bowden-direct-technical-designs-1800x900-1.png "LGX Technical Drawings with basic dimensions")
 
 [Video Guides](#accordion-item-video-guides)
 
@@ -618,11 +618,11 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![LGX Stepper Motor Back Plate](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Stepper Motor Back Plate](../lgx-stepper-motor-back-plate/index.html "LGX Stepper Motor Back Plate")
+* [![LGX Stepper Motor Back Plate](../../wp-content/uploads/2022/10/LGX-Stepper-Motor-Back-Plate-8760-2500px-scaled.jpg) LGX Stepper Motor Back Plate](../lgx-stepper-motor-back-plate/index.html "LGX Stepper Motor Back Plate")
   $5.90
-* [![LGX Shortcut X-carriage for MK3S(+)](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut X-carriage for MK3S(+)](../lgx-shortcut-x-carriage-for-mk3s/index.html "LGX Shortcut X-carriage for MK3S(+)")
+* [![LGX Shortcut X-carriage for MK3S(+)](../../wp-content/uploads/2022/01/LGX_Shortcut_X_Carriage_For_Prusa_MK3S_15122_0983-scaled.jpg) LGX Shortcut X-carriage for MK3S(+)](../lgx-shortcut-x-carriage-for-mk3s/index.html "LGX Shortcut X-carriage for MK3S(+)")
   $38.00
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)

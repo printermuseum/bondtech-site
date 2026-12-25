@@ -219,8 +219,8 @@ Product categories
     - [For UltiMaker 3 Extended](../../product-category/nozzles/3d-solex-nozzles/for-um3-extended/index.html)
     - [For V3 Matchless Block](../../product-category/nozzles/3d-solex-nozzles/for-v3-matchless-block/index.html)
 * [Printheads](../../product-category/printheads/index.html)
-  + [LGX ACE](../../product-category/printheads/lgx-ace-printheads/index.html)
   + [LGX Shortcut](../../product-category/printheads/lgx-shortcut-printheads/index.html)
+  + [LGX ACE](../../product-category/printheads/lgx-ace-printheads/index.html)
   + [Spare Parts](../../product-category/printheads/spare-parts-printheads/index.html)
 * [Accessories](../../product-category/accessories/index.html)
   + [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![IFS Extruder for Prusa Mini(+) IDGA](../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1.jpg)](../../product/ifs-extruder-for-prusa-mini/index.html)
+[![IFS Extruder for Prusa Mini(+) IDGA](../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1-scaled.jpg)](../../product/ifs-extruder-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $75.00
 
-[![LGX Shortcut X-carriage for MK3S(+)](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-shortcut-x-carriage-for-mk3s/index.html)
+[![LGX Shortcut X-carriage for MK3S(+)](../../wp-content/uploads/2022/01/LGX_Shortcut_X_Carriage_For_Prusa_MK3S_15122_0983-scaled.jpg)](../../product/lgx-shortcut-x-carriage-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $38.00
 
 $95.00
 
-[![LGX X-carriage for MK3S & Mosquito](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px.jpg)](../../product/lgx-x-carriage-for-mk3s-mosquito/index.html)
+[![LGX X-carriage for MK3S & Mosquito](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px-scaled.jpg)](../../product/lgx-x-carriage-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $95.00
 
 $38.00
 
-[![LGX Lite Arrow for Creality](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-arrow-for-creality/index.html)
+[![LGX Lite Arrow for Creality](../../wp-content/uploads/2022/05/LGX_Lite_Arrow_For_Creality_EXT-KIT-90_9822-scaled.jpg)](../../product/lgx-lite-arrow-for-creality/index.html)
 
 [Quick View](#quick-view)
 
@@ -576,7 +576,7 @@ $59.90
 
 ON SALE
 
-[![assembled](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-Accessories-6297-2500px.jpg)](../../product/lgx-accessories-for-mk3s-mosquito/index.html)
+[![assembled](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-Accessories-6297-2500px-scaled.jpg)](../../product/lgx-accessories-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -584,17 +584,15 @@ ON SALE
 
 ~~$79.00~~ Original price was: $79.00.$55.30Current price is: $55.30.
 
-ON SALE
-
-[![Prusa MK3S Mosquito Housing Kit](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971.jpg)](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
+[![Prusa MK3S Mosquito Housing Kit](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
 [Prusa MK3S Mosquito Housing Kit](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
-~~$54.90~~ Original price was: $54.90.$38.43Current price is: $38.43.
+$38.43
 
-[![Mini After LGX Lite Upgrade Kit for Voron V0](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
+[![Mini After LGX Lite Upgrade Kit for Voron V0](../../wp-content/uploads/2022/03/Mini_After_LGX_Lite_for_Voron_V0_Full_Set_15307_0979B-scaled.jpg)](../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
 
 [**+**](../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
 
@@ -606,7 +604,7 @@ Out of stock
 
 $119.00
 
-[![LGX Filament Sensor Housing V2 For MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-filament-sensor-housing-v2-for-mk3s/index.html)
+[![LGX Filament Sensor Housing V2 For MK3S](../../wp-content/uploads/2022/12/Filament-Sensor-Box-for-Prusa-8889-2500px-scaled.jpg)](../../product/lgx-filament-sensor-housing-v2-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -614,7 +612,7 @@ $119.00
 
 $12.90
 
-[![LGX Lite for Vyper Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-vyper-upgrade-kit/index.html)
+[![LGX Lite for Vyper Upgrade Kit](../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41017_LGX-Lite-for-Vyper-Upgrade-Kit-scaled.jpg)](../../product/lgx-lite-for-vyper-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -622,7 +620,7 @@ $12.90
 
 $89.90
 
-[![LGX Lite Pro Upgrade Kit for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html)
+[![LGX Lite Pro Upgrade Kit for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -630,7 +628,7 @@ $89.90
 
 $269.00
 
-[![LGX Lite Pro Upgrade Kit for Creality K1 K1C](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html)
+[![LGX Lite Pro Upgrade Kit for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html)
 
 [Quick View](#quick-view)
 
@@ -638,7 +636,7 @@ $269.00
 
 $249.00
 
-[![CPAP Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-cpap-kit/index.html)
+[![CPAP Kit](../../wp-content/uploads/2023/06/Stealthburner_CPAP_kit_15173-scaled.jpg)](../../product/stealthburner-cpap-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -646,7 +644,7 @@ $249.00
 
 $74.90
 
-[![LGX Lite Accessories for Vyper](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-accessories-for-vyper/index.html)
+[![LGX Lite Accessories for Vyper](../../wp-content/uploads/2023/11/Bondtech_ACC01NYC41025_LGX-Lite-Accessories-for-Vyper_3000-HDR-scaled.jpg)](../../product/lgx-lite-accessories-for-vyper/index.html)
 
 [Quick View](#quick-view)
 
@@ -654,7 +652,7 @@ $74.90
 
 $29.90
 
-[![All items in the box](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
+[![All items in the box](../../wp-content/uploads/2023/01/LGX_Sidewinder_Accessories_15157_8992-Rectangle-scaled.jpg)](../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
 
 [Quick View](#quick-view)
 
@@ -662,7 +660,7 @@ $29.90
 
 $54.90
 
-[![StealthBurner EBB36 Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-ebb36-kit/index.html)
+[![StealthBurner EBB36 Kit](../../wp-content/uploads/2023/06/Stealthburner_EBB36_Kit_15171_0003-1-scaled.jpg)](../../product/stealthburner-ebb36-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -670,7 +668,7 @@ $54.90
 
 $114.90
 
-[![Bondtech Housing Set StealthBurner 5015](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
+[![Bondtech Housing Set StealthBurner 5015](../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_EXT-KIT-97-01_2460-scaled.jpg)](../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
 
 [**+**](../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -680,7 +678,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $169.90
 
-[![StealthBurner Nozzle Camera Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-camera-kit/index.html)
+[![StealthBurner Nozzle Camera Kit](../../wp-content/uploads/2023/06/Stealthburner_CameraKit_15172_0003-scaled.jpg)](../../product/stealthburner-camera-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -690,7 +688,7 @@ $128.90
 
 ON SALE
 
-[![LGX Lite Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-upgrade-kit-for-ender-7/index.html)
+[![LGX Lite Upgrade kit for Ender-7](../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-01_creality-ender-7-lgx-lite-upgrade-kit_3750x2500-1-scaled.jpg)](../../product/lgx-lite-upgrade-kit-for-ender-7/index.html)
 
 [Quick View](#quick-view)
 
@@ -698,7 +696,7 @@ ON SALE
 
 ~~$94.90~~ Original price was: $94.90.$69.00Current price is: $69.00.
 
-[![LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html)
+[![LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](../../wp-content/uploads/2025/06/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4__DSC0401_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html)
 
 [Quick View](#quick-view)
 
@@ -706,7 +704,7 @@ ON SALE
 
 $139.90
 
-[![LGX Lite for Vyper & Mosquito Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-vyper-mosquito-upgrade-kit/index.html)
+[![LGX Lite for Vyper & Mosquito Upgrade Kit](../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41035_LGX-Lite-for-Vyper-and-Mosquito-Upgrade-Kit-scaled.jpg)](../../product/lgx-lite-for-vyper-mosquito-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -714,7 +712,7 @@ $139.90
 
 $89.90
 
-[![LGX Lite Pro Accessories for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-accessories-for-creality-k1-max/index.html)
+[![LGX Lite Pro Accessories for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-accessories-for-creality-k1-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -722,7 +720,7 @@ $89.90
 
 $159.00
 
-[![LGX Lite Pro Accessories for Creality K1 K1C](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-accessories-for-creality-k1-k1c/index.html)
+[![LGX Lite Pro Accessories for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-accessories-for-creality-k1-k1c/index.html)
 
 [Quick View](#quick-view)
 
@@ -730,7 +728,7 @@ $159.00
 
 $139.00
 
-[![LGX ACE Accessories for Kobra](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-accessories-for-kobra/index.html)
+[![LGX ACE Accessories for Kobra](../../wp-content/uploads/2023/09/Bondtech_ACC01NYC41031_LGX-ACE-Accessories-for-Anycubic-Kobra_3051-HDR-scaled.jpg)](../../product/lgx-ace-accessories-for-kobra/index.html)
 
 [Quick View](#quick-view)
 
@@ -738,7 +736,7 @@ $139.00
 
 $49.90
 
-[![LGX Lite PRO for Voron V0.2 Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-for-voron-v02-upgrade-kit/index.html)
+[![LGX Lite PRO for Voron V0.2 Upgrade Kit](../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41194_LGX-Lite-PRO-for-Voron-V02-Upgrade-Kit_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-for-voron-v02-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -746,7 +744,7 @@ $49.90
 
 $169.90
 
-[![LGX Lite PRO Accessories for Elegoo Neptune 4](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html)
+[![LGX Lite PRO Accessories for Elegoo Neptune 4](../../wp-content/uploads/2025/06/bondtech_ACC01LG41738_LGX-Lite-PRO-Accessories-for-Elegoo-Neptune-4_DSC0403_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html)
 
 [Quick View](#quick-view)
 
@@ -754,7 +752,7 @@ $169.90
 
 $24.90
 
-[![LGX ACE for Elegoo Neptune 3 Pro Accessories Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-for-elegoo-neptune-3-pro-accessories-set/index.html)
+[![LGX ACE for Elegoo Neptune 3 Pro Accessories Set](../../wp-content/uploads/2024/01/Bondtech_ACC01LG41155_LGX-ACE-for-Elegoo-Neptune-3-Pro-Accessories-Set_3458-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-for-elegoo-neptune-3-pro-accessories-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -764,7 +762,7 @@ $69.90
 
 ON SALE
 
-[![LGX Lite Mosquito Magnum Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html)
+[![LGX Lite Mosquito Magnum Upgrade kit for Ender-7](../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-03_creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit_3750x2500-1-scaled.jpg)](../../product/creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -772,7 +770,7 @@ ON SALE
 
 ~~$279.90~~ Original price was: $279.90.$249.00Current price is: $249.00.
 
-[![LGX Lite PRO for Vyper & Magnum+ Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-for-vyper-magnum-upgrade-kit/index.html)
+[![LGX Lite PRO for Vyper & Magnum+ Upgrade Kit](../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41021_LGX-Lite-PRO-for-Vyper-and-Magnum-Plus-Upgrade-Kit-scaled.jpg)](../../product/lgx-lite-pro-for-vyper-magnum-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -780,7 +778,7 @@ ON SALE
 
 $144.90
 
-[![LGX Lite V2 for Voron V0.2 Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-for-voron-v02-upgrade-kit/index.html)
+[![LGX Lite V2 for Voron V0.2 Upgrade Kit](../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41090_LGX-Lite-for-Voron-V02-Upgrade-Kit_3606-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-v2-for-voron-v02-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -788,7 +786,7 @@ $144.90
 
 $119.90
 
-[![LGX ACE Copperhead for Elegoo Neptune 3 Pro](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-copperhead-for-elegoo-neptune-3-pro/index.html)
+[![LGX ACE Copperhead for Elegoo Neptune 3 Pro](../../wp-content/uploads/2024/01/Bondtech_UPG01LG41163_LGX-ACE-Copperhead-for-Elegoo-Neptune-3-Pro_3455-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-copperhead-for-elegoo-neptune-3-pro/index.html)
 
 [Quick View](#quick-view)
 
@@ -798,7 +796,7 @@ $229.90
 
 ON SALE
 
-[![Mounting Set for LGX Lite and Mosquito on Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mounting-set-for-mosquito-on-ender-7/index.html)
+[![Mounting Set for LGX Lite and Mosquito on Ender-7](../../wp-content/uploads/2023/10/bondtech_15182_creality-ender-7-mosquito-accessories_3750x2500-scaled.jpg)](../../product/mounting-set-for-mosquito-on-ender-7/index.html)
 
 [Quick View](#quick-view)
 
@@ -806,7 +804,7 @@ ON SALE
 
 ~~$49.90~~ Original price was: $49.90.$34.93Current price is: $34.93.
 
-[![LGX SK Copperhead Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-sk-copperhead-upgrade-kit/index.html)
+[![LGX SK Copperhead Upgrade Kit](../../wp-content/uploads/2024/07/bondtech_UPG01CRL41427_LGX-SK-Copperhead-Upgrade-Kit_3932_3750x2500-scaled.jpg)](../../product/lgx-sk-copperhead-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -814,7 +812,7 @@ ON SALE
 
 $199.90
 
-[![LGX ACE Mosquito for Elegoo Neptune 3 Pro](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-mosquito-for-elegoo-neptune-3-pro/index.html)
+[![LGX ACE Mosquito for Elegoo Neptune 3 Pro](../../wp-content/uploads/2024/01/Bondtech_UPG01LG41153_LGX-ACE-Mosquito-for-Elegoo-Neptune-3-Pro_3449-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-mosquito-for-elegoo-neptune-3-pro/index.html)
 
 [Quick View](#quick-view)
 
@@ -824,7 +822,7 @@ $299.90
 
 ON SALE
 
-[![LGX ACE Mosquito for Kobra Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-mosquito-for-kobra-upgrade-kit/index.html)
+[![LGX ACE Mosquito for Kobra Upgrade Kit](../../wp-content/uploads/2023/09/Bondtech_UPG01NYC41029_LGX-ACE-Mosquito-for-Anycubic-Kobra-Upgrade-Kit_3043_3750x2500-scaled.jpg)](../../product/lgx-ace-mosquito-for-kobra-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -834,7 +832,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Mosquito Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-mosquito-upgrade-kit-for-ender-7/index.html)
+[![LGX Lite Mosquito Upgrade kit for Ender-7](../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-02_creality-ender-7-lgx-lite-mosquito-upgrade-kit_3750x2500-1-scaled.jpg)](../../product/lgx-lite-mosquito-upgrade-kit-for-ender-7/index.html)
 
 [Quick View](#quick-view)
 

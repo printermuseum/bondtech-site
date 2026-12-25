@@ -23,7 +23,7 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # INDX Toolhead for Induction Toolchanging and High-Performance 3D Printing
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
+* [![](../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg)](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
 
 **Next-generation performance in a compact package.**
 The standalone INDX Toolhead is the core unit of Bondtech’s induction-based ecosystem. Designed for advanced custom integrations (Voron, RatRig, and custom builds), it combines our jam-free openable extruder with the speed and reliability of induction heating.
@@ -46,14 +46,14 @@ Bondtech INDX Toolhead quantity
 
 * [![INDX Tool Dock Hardware Accessories](../../wp-content/uploads/2025/12/bondtech_ACC01STS41817_INDX-Tool-Holder-Hardware-Accessories_0002_3750x3750.jpg) INDX Tool Dock Hardware Accessories](../indx-tool-dock-hardware-accessories/index.html "INDX Tool Dock Hardware Accessories")
   $4.90
-* [![INDX MGN-12 X-Carriage](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
+* [![INDX MGN-12 X-Carriage](../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
   $9.90
-* [![INDX Link Cable XT30](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
+* [![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
   From: $20.90
 
   [Select options](../indx-cable-harness-short/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![INDX Tool Dock 1515](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
+* [![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
   $14.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -388,14 +388,14 @@ Designed to mate perfectly with the INDX openable extruder, the Passive Tool fea
 
 * [![INDX Tool Dock Hardware Accessories](../../wp-content/uploads/2025/12/bondtech_ACC01STS41817_INDX-Tool-Holder-Hardware-Accessories_0002_3750x3750.jpg) INDX Tool Dock Hardware Accessories](../indx-tool-dock-hardware-accessories/index.html "INDX Tool Dock Hardware Accessories")
   $4.90
-* [![INDX MGN-12 X-Carriage](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
+* [![INDX MGN-12 X-Carriage](../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg) INDX MGN-12 X-Carriage](../indx-mgn-12-x-carriage/index.html "INDX MGN-12 X-Carriage")
   $9.90
-* [![INDX Link Cable XT30](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
+* [![INDX Link Cable XT30](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg) INDX Link Cable XT30](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
   From: $20.90
 
   [Select options](../indx-cable-harness-short/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![INDX Tool Dock 1515](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
+* [![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg) INDX Tool Dock 1515](../indx-tool-holder-2020/index.html "INDX Tool Dock 1515")
   $14.90
 
 ---

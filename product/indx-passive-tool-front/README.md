@@ -18,7 +18,7 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # INDX Passive Tool Front
 
-* [![Bondtech INDX Development Kit cover set, injection-molded left and right front covers and back cover](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-development-kit-cover-set/index.html "Cover Set for INDX Development Kit")
+* [![Bondtech INDX Development Kit cover set, injection-molded left and right front covers and back cover](../../wp-content/uploads/2026/10/bondtech_SPR01HSP41853_INDX-Dev-Kit-Cover-Set_DSC0979_3750x2500.jpg)](../indx-development-kit-cover-set/index.html "Cover Set for INDX Development Kit")
 
 Injection-molded tool front for Bondtech INDX Passive Tools. It fits the tools on both the INDX Development Kit and Bondtech INDX for the Prusa CORE One+, and is available as a spare or replacement.
 

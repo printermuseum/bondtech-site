@@ -26,7 +26,7 @@ Rated **5** out of 5 based on 1 customer rating
 
 [(1 customer review)](#reviews)
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../wanhao-d6-kit/index.html "Wanhao D6 / D6 Plus Kit")
+* [![](../../wp-content/uploads/2018/08/WanhaoD6UpgradeKit-0313-B.jpg)](../wanhao-d6-kit/index.html "Wanhao D6 / D6 Plus Kit")
 * [![](../../wp-content/uploads/2018/08/Assembly-kit-Ultimaker-2.jpg)](../assembly-kit-ultimaker-2/index.html "Assembly Kit Ultimaker 2")
 
 **Legacy Store Offer : Value of the Mounting Set**

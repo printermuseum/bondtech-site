@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -548,7 +548,7 @@ Check compatible and supported models at the bottom of this page.
 
 $99.00
 
-[![LGX SK Copperhead Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-sk-copperhead-upgrade-kit/index.html)
+[![LGX SK Copperhead Upgrade Kit](../../../../wp-content/uploads/2024/07/bondtech_UPG01CRL41427_LGX-SK-Copperhead-Upgrade-Kit_3932_3750x2500-scaled.jpg)](../../../../product/lgx-sk-copperhead-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -556,7 +556,7 @@ $99.00
 
 $199.90
 
-[![LGX SK Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-sk-copperhead-hotend/index.html)
+[![LGX SK Copperhead Hotend](../../../../wp-content/uploads/2024/07/bondtech_HOT01CPP41429_LGX-SK-Copperhead-Hotend_3924_3750x2500-scaled.jpg)](../../../../product/lgx-sk-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -564,7 +564,7 @@ $199.90
 
 $74.90
 
-[![LGX SK Copperhead Accessories Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-sk-copperhead-accessories-set/index.html)
+[![LGX SK Copperhead Accessories Set](../../../../wp-content/uploads/2024/07/bondtech_ACCO1CRL41428_LGX-SK-Copperhead-Accessories_3928_3750x2500-scaled.jpg)](../../../../product/lgx-sk-copperhead-accessories-set/index.html)
 
 [Quick View](#quick-view)
 

@@ -69,7 +69,7 @@
 
 Search for:
 
-[![](../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04.jpg)](../../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
+[![](../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04-600x300.jpg)](../../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
 
 LEARN
 
@@ -77,7 +77,7 @@ LEARN
 
 September 2, 2025
 
-[![](../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
+[![](../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-400x225.jpg)](../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
 Bondtech INDX LEARN NEWS
 
@@ -115,7 +115,7 @@ March 4, 2024
 
 In the ever-evolving landscape of 3D printing technology, a groundbreaking innovation has emerged that promises to revolutionize the way thermoplastic filaments are melted and deposited [...]
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 
@@ -123,7 +123,7 @@ Join this journey by subscribing to our newsletter and get the latest insights r
 
 Leave this field empty if you're human:
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 

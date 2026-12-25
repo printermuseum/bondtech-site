@@ -17,8 +17,8 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # INDX X-Carriage MGN12H for Voron and CoreXY Toolchanging
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-indx-toolhead/index.html "Bondtech INDX Toolhead")
+* [![](../../wp-content/uploads/2026/02/bondtech_ACC01CBL41815_INDX-Link-Cable-XT30-178cm_DSC0767_3750x2500.jpg)](../indx-cable-harness-short/index.html "INDX Link Cable XT30")
+* [![](../../wp-content/uploads/2025/12/Bondtech_THD01IDX41838_INDX_Toolhead_DSC0875_3750x2500.jpg)](../bondtech-indx-toolhead/index.html "Bondtech INDX Toolhead")
 
 (MGN12H / Voron Compatible)
 
@@ -39,7 +39,7 @@ INDX MGN-12 X-Carriage quantity
 
 ### You may need
 
-* [![Bondtech INDX Toolhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech INDX Toolhead](../bondtech-indx-toolhead/index.html "Bondtech INDX Toolhead")
+* [![Bondtech INDX Toolhead](../../wp-content/uploads/2025/12/Bondtech_THD01IDX41838_INDX_Toolhead_DSC0875_3750x2500.jpg) Bondtech INDX Toolhead](../bondtech-indx-toolhead/index.html "Bondtech INDX Toolhead")
   $390.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -341,7 +341,7 @@ The carriage provides a robust, four-bolt mounting interface specifically for th
 
 ### You may need
 
-* [![Bondtech INDX Toolhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech INDX Toolhead](../bondtech-indx-toolhead/index.html "Bondtech INDX Toolhead")
+* [![Bondtech INDX Toolhead](../../wp-content/uploads/2025/12/Bondtech_THD01IDX41838_INDX_Toolhead_DSC0875_3750x2500.jpg) Bondtech INDX Toolhead](../bondtech-indx-toolhead/index.html "Bondtech INDX Toolhead")
   $390.00
 
 ---

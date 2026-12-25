@@ -21,8 +21,8 @@ Upgrade Kits
 
 # Bondtech DDX v3 Adapter Set for Creality CR-10S Pro & CR-10 Max
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../fdm-sensor-spacer-for-creality-cr-10-v2/index.html "FDM Sensor Spacer for Creality CR-10 V2")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-adapter-set-for-creality-ender-cr-10/index.html "DDX v3 Adapter Set For Creality Ender/CR-10")
+* [![](../../wp-content/uploads/2022/01/CrealityCR-10V2-FDM-Sensor-Spacer-6801-2500px-scaled.jpg)](../fdm-sensor-spacer-for-creality-cr-10-v2/index.html "FDM Sensor Spacer for Creality CR-10 V2")
+* [![](../../wp-content/uploads/2021/02/DDXv3accessories-AdapterSet-Ender-CR-10-2250x1500-1-scaled.jpg)](../ddx-v3-adapter-set-for-creality-ender-cr-10/index.html "DDX v3 Adapter Set For Creality Ender/CR-10")
 
 **This set is necessary to install a DDX, or DDX V3 Upgrade Kit on the compatible models.**
 
@@ -301,7 +301,7 @@ DDX v3 Adapter Set For Creality CR-10(S)Pro/Max quantity
 ### The **DDX v3** is much easier to install
 
 With the integrated fan shroud and mount included in the **DDX v3** adapter sets, the **DDX v3** is even easier to install. Snap the fan to the shroud without using screws. Adjust the height of the shroud with one front access screw.
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9Ijc0MyIgdmlld0JveD0iMCAwIDE5ODAgNzQzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg== "DDX v3 fan shroud height adjustment")
+![](../../wp-content/uploads/2021/02/FanShroudSetup-scaled.jpg "DDX v3 fan shroud height adjustment")
 
 ---
 

@@ -21,8 +21,8 @@ Upgrade Kits
 
 # Bondtech Adapter for Creality Thermistors - Cartridge and Thermal Paste
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-adapter-set-for-copperhead/index.html "DDX Adapter Set For Copperhead")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-adapter-for-copperhead-screw-mount/index.html "DDX™ Adapter For Copperhead™ Screw Mount")
+* [![](../../wp-content/uploads/2020/05/DDX-CopperheadAdapter-2965.jpg)](../ddx-adapter-set-for-copperhead/index.html "DDX Adapter Set For Copperhead")
+* [![](../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3752-W-2250x1500-1-scaled.jpg)](../ddx-adapter-for-copperhead-screw-mount/index.html "DDX™ Adapter For Copperhead™ Screw Mount")
 
 Use this adapter set to fit the Creality original Thermistor into a Copperhead™ or Mosquito™ Hot Block.
 
@@ -45,7 +45,7 @@ DDX Thermistor Adapter 3.0 mm quantity
 
 ### You may need
 
-* [![Copperhead MK8 Heat Break](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead MK8 Heat Break](../copperhead-mk8-heat-break/index.html "Copperhead MK8 Heat Break")
+* [![Copperhead MK8 Heat Break](../../wp-content/uploads/2020/05/Copperhead-MK8-1200x800-2.jpg) Copperhead MK8 Heat Break](../copperhead-mk8-heat-break/index.html "Copperhead MK8 Heat Break")
   $27.99
 
   [Read more](../copperhead-mk8-heat-break/index.html)
@@ -340,7 +340,7 @@ DDX Thermistor Adapter 3.0 mm quantity
 
 ### You may need
 
-* [![Copperhead MK8 Heat Break](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead MK8 Heat Break](../copperhead-mk8-heat-break/index.html "Copperhead MK8 Heat Break")
+* [![Copperhead MK8 Heat Break](../../wp-content/uploads/2020/05/Copperhead-MK8-1200x800-2.jpg) Copperhead MK8 Heat Break](../copperhead-mk8-heat-break/index.html "Copperhead MK8 Heat Break")
   $27.99
 
   [Read more](../copperhead-mk8-heat-break/index.html)

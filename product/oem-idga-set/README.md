@@ -23,8 +23,8 @@ Accessories
 
 # OEM IDGA Integrated Drive Gear Assembly Set for Voron ClockWork 2 (CW2)
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html "OEM RIDGA (V2) Set")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-drive-gears-idga-kit/index.html "BMG Drive Gears IDGA Kit")
+* [![](../../wp-content/uploads/2023/06/OEM_RIDGA_V2_15167-scaled.jpg)](../oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html "OEM RIDGA (V2) Set")
+* [![](../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_Kit_EXT-KIT-96_0602-scaled.jpg)](../bmg-drive-gears-idga-kit/index.html "BMG Drive Gears IDGA Kit")
 
 **Reduce the runout of the main drive gear on your Dual Drive extruder.**
 
@@ -44,7 +44,7 @@ OEM IDGA Set quantity
 
 ### You may need
 
-* [![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Secondary Drive Gear 1.75/5mm set](../secondary-drive-gear-1-75-5mm-set/index.html "Secondary Drive Gear 1.75/5mm set")
+* [![Secondary Drive Gear 1.75/5mm set](../../wp-content/uploads/2023/07/Secondary_Drive_Gear_1.75_5mm_Set_15178_0603-scaled.jpg) Secondary Drive Gear 1.75/5mm set](../secondary-drive-gear-1-75-5mm-set/index.html "Secondary Drive Gear 1.75/5mm set")
   $11.00
 * [![Ballbearing 4x8x3.0](../../wp-content/uploads/2018/09/MR85ZZ_Web.jpg) Ballbearing 4x8x3.0](../ballbearing-4x8x3/index.html "Ballbearing 4x8x3.0")
   $1.50
@@ -505,7 +505,7 @@ Rotate the phone 90 degrees to update the chart.
 
 * [![Ballbearing 4x8x3.0](../../wp-content/uploads/2018/09/MR85ZZ_Web.jpg) Ballbearing 4x8x3.0](../ballbearing-4x8x3/index.html "Ballbearing 4x8x3.0")
   $1.50
-* [![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Secondary Drive Gear 1.75/5mm set](../secondary-drive-gear-1-75-5mm-set/index.html "Secondary Drive Gear 1.75/5mm set")
+* [![Secondary Drive Gear 1.75/5mm set](../../wp-content/uploads/2023/07/Secondary_Drive_Gear_1.75_5mm_Set_15178_0603-scaled.jpg) Secondary Drive Gear 1.75/5mm set](../secondary-drive-gear-1-75-5mm-set/index.html "Secondary Drive Gear 1.75/5mm set")
   $11.00
 
 ---

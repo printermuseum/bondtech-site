@@ -27,7 +27,7 @@
 
 # Customer Service - Support Center for Bondtech Customers and Users
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjU4MSIgdmlld0JveD0iMCAwIDE5MjAgNTgxIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2020/01/question-mark-1872634-LoFAQ.jpg)
 
 ## What’s on your mind?
 
@@ -509,7 +509,7 @@ There are two ways of solving this issue:
    Use the firmware to revert the direction of rotation.
 
 > **See why this happens, and how to solve it here:**
-> [Troubleshooting Extruder](https://www.bondtech.se/customer-service/troubleshooting/?accordion=1#tab_extrusion "Visit Troubleshooting Extruder")
+> [Troubleshooting Extruder](../../customer-service/troubleshooting/index.html#tab_extrusion "Visit Troubleshooting Extruder")
 
 [The extruder's stepper motor vibrates and doesn't rotate](#accordion-item-the-extruder's-stepper-motor-vibrates-and-doesn't-rotate)
 
@@ -757,7 +757,7 @@ The easiest way to solve the issue is:
 
 The push-fit collar replacement is easy to do. You just need to buy a replacement.
 
-* You can buy a [collar replacement](../../product/push-fit-collar/index.html "Visit Push-Fit Collar") at our webshop, or in a [Bondtech Sales Partner](https://www.bondtech.se/resellers/ "Visit Bondtech Sales Partners List") near you. This is a very common and affordable component that can be purchased from many other vendors as well. Choose the one closer to you to lower the shipping costs.
+* You can buy a [collar replacement](../../product/push-fit-collar/index.html "Visit Push-Fit Collar") at our webshop, or in a [Bondtech Sales Partner](../../resellers/index.html "Visit Bondtech Sales Partners List") near you. This is a very common and affordable component that can be purchased from many other vendors as well. Choose the one closer to you to lower the shipping costs.
 
 #### Here is a more detailed explanation on the causes
 
@@ -909,7 +909,7 @@ The high resolution and push force of our BMG and BMG based extruders is achieve
 In many of the Bondtech upgrade kits we don't supply the wiring and stepper motors. The originals are used. Because our extruders are connected where the original extruders were, there is a need to swap wires in the connection pins.
 
 You can find information on how to reverse the direction of the stepper motors here:
-<https://www.bondtech.se/customer-service/troubleshooting/#tab_extrusion>
+[https://www.bondtech.se/customer-service/troubleshooting/#tab\_extrusion](../../customer-service/troubleshooting/index.html#tab_extrusion)
 
 If you are using an Upgrade Kit supplied by Bondtech, that includes the stepper motor and wiring, this reversing will not be necessary.
 
@@ -1311,11 +1311,11 @@ Coil 1 is between PIN1 and PIN3, Coil 2 between pin 4 and 6.
 
 You can also change the setting in the firmware, the below picture shows the file Configuration.h in the Marlin Firmware for Ultimaker, to change the rotation direction edit the appropriate line from TRUE to FALSE or the other way round.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/marlin-768x148-1-380x73-1.jpg?lossy=0&strip=1&webp=1)
+![](../../wp-content/uploads/2018/09/marlin-768x148-1.jpg)
 
 The picture below shows the configuration file for Smoothieboard. Change the direction by adding a ! after the 0.22 on the line highlighted below.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/Smoothie-1024x152-300x45.png?lossy=0&strip=1&webp=1)
+![](../../wp-content/uploads/2018/09/Smoothie-1024x152.jpg)
 
 [Retract distance too long](#accordion-item-retract-distance-too-long)
 
@@ -1343,7 +1343,7 @@ The PTFE tube is highlighted in blue color.
 
 X-section of QR 1.75](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/QR-1.75-Direct-252x300.jpg?lossy=0&strip=1&webp=1 "X-section of QR 1.75")
 
-[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxIiBoZWlnaHQ9IjEiIHZpZXdCb3g9IjAgMCAxIDEiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)](../../wp-content/uploads/2020/01/filler.png)
+[![](../../wp-content/uploads/2020/01/filler.png)](../../wp-content/uploads/2020/01/filler.png)
 
 [![](../../wp-content/uploads/2018/09/QR-3.0-Bowden-adapter-264x300.png)
 
@@ -1357,7 +1357,7 @@ To learn how to setup a Mosquito hotend on a BMG check [this guide](https://supp
 
 Different controller board uses different connectors for the cables to the steppermotors. We currently have 3 different options of cables. Our standard is the PC2510 connector but we also supply cables with JST-XH4 and the Dupont connector. Outside dimensions of the connectors are presented below. Further options of different types of connectors are available as customized products, please contact us if you have a need for any special connector.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/Cable_Connectors-380x196-1.jpg?lossy=0&strip=1&webp=1)
+![](../../wp-content/uploads/2018/09/Cable_Connectors.jpg)
 
 [Stepper motors - Supply voltage](#accordion-item-stepper-motors---supply-voltage)
 
@@ -1404,7 +1404,7 @@ Our bowden couplings can withstand a force of 14 kg for the 4 mm push-fit connec
 **Very IMPORTANT!**
 If the bowden tubes have been pushed out, you will need to cut off approximately 10 mm in order for the steel teeth of the bowden coupler to bite into a fresh PTFE surface. As the tube get damaged after repeated pushouts, failing to refresh the bite area will invariably result in more pushouts.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/Damagaged-PTFE-tube-300x171-150x86.jpg?lossy=0&strip=1&webp=1)
+![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/Damagaged-PTFE-tube-300x171.jpg?lossy=0&strip=1&webp=1)
 
 [Bowden tube not properly inserted](#accordion-item-bowden-tube-not-properly-inserted)
 
@@ -1434,7 +1434,7 @@ If the bowden tube is not fully inserted into the housing it can move that can l
 
 If the bowden clip is not used the bowden tube will move during retractions, this can give the bowden enough momentum to break out of the bowden connector. It is also bad for your retractions since a part of the retraction distance gets eaten up of the movement of the bowden tube. If you do not have any bowden clips you can download the STL models from [this page](../../customer-service/faq/index.html#tab_stl-models).
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/Bowdenclip-300x192-150x96.jpg?lossy=0&strip=1&webp=1)
+![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/Bowdenclip-300x192.jpg?lossy=0&strip=1&webp=1)
 
 Bowden clip for 4mm push-fit
 
@@ -1444,13 +1444,13 @@ Our bowden adapters will let you connect a bowden tube to the bottom of the extr
 
 The PTFE tubes are highlighted in blue color in the images below.
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/QR-Filamentguide-1.75-269x300-135x150.png?lossy=0&strip=1&webp=1)
+[![](../../wp-content/uploads/2018/09/QR-Filamentguide-1.75-269x300-269x300-1.jpg)
 
 X-section of QR 1.75](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/QR-Filamentguide-1.75-269x300.jpg?lossy=0&strip=1&webp=1 "X-section of QR 1.75")
 
-[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxIiBoZWlnaHQ9IjEiIHZpZXdCb3g9IjAgMCAxIDEiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)](../../wp-content/uploads/2020/01/filler.png)
+[![](../../wp-content/uploads/2020/01/filler.png)](../../wp-content/uploads/2020/01/filler.png)
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/QR-Filamentguide-3.0-250x300-125x150-1.jpg?lossy=0&strip=1&webp=1)
+[![](../../wp-content/uploads/2018/09/QR-Filamentguide-3.0-250x300-250x300-1.jpg)
 
 X-section of QR 2.85/3.00](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/QR-Filamentguide-3.0-250x300.jpg?lossy=0&strip=1&webp=1 "X-section of QR 2.85/3.00")
 
@@ -1474,13 +1474,13 @@ Different materials uses different temperature settings, lower extrusion tempera
 
 If dirt particles enters the hot-end there is a risk of getting the nozzle clogged if the particle size is in the range of nozzle diameter, smaller nozzles equals higher risk since smaller particles will block the nozzle. A good solution for this is to use a filament filter (a small sponge that the filament goes through and that cleans the filament before the hot-end. Here is a good design from Creative Tools:
 
-[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/Filament_filter-300x224-150x112.jpg?lossy=0&strip=1&webp=1)](http://www.thingiverse.com/thing:492067)
+[![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/Filament_filter-300x224.jpg?lossy=0&strip=1&webp=1)](http://www.thingiverse.com/thing:492067)
 
 [Nozzle too close to build surface](#accordion-item-nozzle-too-close-to-build-surface)
 
 If the nozzle is too close to the build surface the extrusion pressure also goes up creating high extrusion forces. Bondtech Extruders can supply about twice the extrusion force when compared to other extruders but at some point it will of course reach the maximum holding force of the bowden connector.
 
-![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/Nozzle_too_close-300x248-150x124.jpg?lossy=0&strip=1&webp=1)
+![](https://b1394146.assetcdn.net/1394146/wp-content/uploads/2018/09/Nozzle_too_close-300x248.jpg?lossy=0&strip=1&webp=1)
 
 [Hot-end cooling fan](#accordion-item-hot-end-cooling-fan)
 

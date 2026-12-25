@@ -3,7 +3,7 @@
 
 # you win - Bondtech
 
-[![](../../wp-content/uploads/2024/03/spinningtop2.jpg)](../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
+[![](../../wp-content/uploads/2024/03/spinningtop2-600x338.jpg)](../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
 
 ##### [Beat our Design and Engineering skills – The Bondtech Ultimate 3D Printed Spinning Top Challenge!](../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
 

@@ -27,8 +27,8 @@ Upgrade Kits
 
 # Wanhao D9 Kit
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../creality-cr-10-kit/index.html "Creality3D CR-10/Ender3 Upgrade Kit")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../flashforge-pro-2016-kit/index.html "Flashforge Creator Pro 2016 Kit")
+* [![](../../wp-content/uploads/2018/10/Bondtech-for-TCR-10-and-evo-Tornado-0043-1200x800.jpg)](../creality-cr-10-kit/index.html "Creality3D CR-10/Ender3 Upgrade Kit")
+* [![](../../wp-content/uploads/2018/08/FlashForge-CreatorPro2016-1200x800-1.jpg)](../flashforge-pro-2016-kit/index.html "Flashforge Creator Pro 2016 Kit")
 
 The Wanhao D9 kit combines high performance and resolution with low weight and a compact building envelope. Together with our proven and highly celebrated Dual-Drive technology you can expect problem free material feeding. This extruder setup will now support both V1.5 and V1.7 of the breakout board.
 

@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -544,7 +544,7 @@ Trash it or **Read** it ...
 
 Improve the extrusion capacity of your 3D printer with these upgrade kits from Bondtech.
 
-[![IFS Extruder for Prusa Mini(+) IDGA](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1.jpg)](../../../product/ifs-extruder-for-prusa-mini/index.html)
+[![IFS Extruder for Prusa Mini(+) IDGA](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1-scaled.jpg)](../../../product/ifs-extruder-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -584,7 +584,7 @@ $105.00
 
 $115.00
 
-[![Prusa Mini Extruder Upgrade To IFS™](../../../wp-content/uploads/2021/06/IFS-Extruder-Upgrade-for-Prusa-Mini-5863-2250x1500-1.jpg)](../../../product/prusa-mini-extruder-upgrade-to-ifs/index.html)
+[![Prusa Mini Extruder Upgrade To IFS™](../../../wp-content/uploads/2021/06/IFS-Extruder-Upgrade-for-Prusa-Mini-5863-2250x1500-1-scaled.jpg)](../../../product/prusa-mini-extruder-upgrade-to-ifs/index.html)
 
 [Quick View](#quick-view)
 
@@ -592,7 +592,7 @@ $115.00
 
 $34.00
 
-[![right view](../../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px.jpg)](../../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
+[![right view](../../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -600,7 +600,7 @@ $34.00
 
 From: $178.00
 
-[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px.jpg)](../../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -620,7 +620,7 @@ ON SALE
 
 ON SALE
 
-[![Prusa MK3S Mosquito Housing Kit](../../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971.jpg)](../../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
+[![Prusa MK3S Mosquito Housing Kit](../../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -628,7 +628,7 @@ ON SALE
 
 ~~$54.90~~ Original price was: $54.90.$38.43Current price is: $38.43.
 
-[![Prusa Mini Copperhead Hotend Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
+[![Prusa Mini Copperhead Hotend Upgrade Kit](../../../wp-content/uploads/2024/06/bondtech_14310_Prusa-Mini-Copperhead-Hotend-Upgrade-Kit_004_3750x2500-scaled.jpg)](../../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -636,7 +636,7 @@ ON SALE
 
 $89.99
 
-[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 

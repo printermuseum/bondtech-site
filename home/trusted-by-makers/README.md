@@ -3,13 +3,13 @@
 
 # Bondtech Technology is trusted by so many amazing partners
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjQ2MCIgdmlld0JveD0iMCAwIDE5MjAgNDYwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2024/03/imgi_34_TrustedByMakers_Header.jpg)
 
 # **Our technology is trusted by amazing brands**
 
 The list of brands featuring Bondtech technology is growing. These Makers include in their machines Dual Drive gears, standard feeders, or custom extruders. Big industrial machines, profesional desktop 3D printers, and simple RepRap units, all can benefit from Bondtech Dual Drive technology.
 
-[Apply to be a Partner](https://www.bondtech.se/home/xpanse/become-a-reseller-or-oem/)
+[Apply to be a Partner](../xpanse/become-a-reseller-or-oem/index.html)
 
 ![](../../wp-content/uploads/2024/03/AddWise_Logo_600x300.webp)
 
@@ -27,7 +27,7 @@ The list of brands featuring Bondtech technology is growing. These Makers includ
 
 ![](../../wp-content/uploads/2024/03/Modix-Logo_600x300_v2.webp)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNDEiIGhlaWdodD0iMTQ4IiB2aWV3Qm94PSIwIDAgMzQxIDE0OCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../wp-content/uploads/2023/08/download-37-1.webp)
 
 ![](../../wp-content/uploads/2024/03/Pulse_Logo_600x300.webp)
 
@@ -185,4 +185,4 @@ Add value to your printer by joining a growing community of Makers that trust ou
 Discover the power of our extrusion solutions. Seamless integration, immediate availability, and tailored options await OEM manufacturers.
 Let's collaborate to enhance your 3D printing systems efficiently and effectively.
 
-[Apply to be a Partner](https://www.bondtech.se/home/xpanse/become-a-reseller-or-oem/oem-application/)
+[Apply to be a Partner](../xpanse/become-a-reseller-or-oem/oem-application/index.html)

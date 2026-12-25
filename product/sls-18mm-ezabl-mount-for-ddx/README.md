@@ -23,8 +23,8 @@ Upgrade Kits
 
 # SLS Made 18mm EZABL Mount for Bondtech DDX for Creality
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-bed-rod-holder-set-ender-5-plus/index.html "DDX Bed Rod Holder Set for Ender-5 Plus")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-12mm-ezabl-mount-for-ddx/index.html "SLS 12mm EZABL Mount For DDX")
+* [![](../../wp-content/uploads/2020/10/DDX-BedRodHolder-3787-W-2250x1500-1-scaled.jpg)](../ddx-bed-rod-holder-set-ender-5-plus/index.html "DDX Bed Rod Holder Set for Ender-5 Plus")
+* [![](../../wp-content/uploads/2020/10/DDX-EZABL12mmMount-3960-W-2250x1500-1-scaled.jpg)](../sls-12mm-ezabl-mount-for-ddx/index.html "SLS 12mm EZABL Mount For DDX")
 
 * Mount a 18mm EZABL bed levelling sensor onto the DDX.
 * Part made of PA12 (Nylon) with the SLS 3D printing process.

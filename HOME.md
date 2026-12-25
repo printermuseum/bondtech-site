@@ -17,7 +17,7 @@ Holiday Hours
 4 January
 :   Back at full speed
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjEyODAiIHZpZXdCb3g9IjAgMCAxOTIwIDEyODAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![](wp-content/uploads/2024/03/imgi_18_3D_Print_Texture_0005.jpg)
 
 Bondtech · Sweden
 
@@ -28,7 +28,7 @@ Bondtech started in 2014 with one idea: Dual Drive, two gears that grip the fila
 [Shop all products](shop/index.html)
 [Find a reseller](shop/where-to-buy/index.html)
 
-![INDX](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMzQ3IiBoZWlnaHQ9Ijg5OSIgdmlld0JveD0iMCAwIDEzNDcgODk5Ij48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![INDX](wp-content/uploads/2025/11/INDX_ToolChanger_v17_Header_Logo.jpg)
 
 Featured · INDX
 
@@ -68,25 +68,25 @@ Shop
 
 ## Shop by Product
 
-[![INDX Passive Tool](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE3MDciIHZpZXdCb3g9IjAgMCAyNTYwIDE3MDciPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+[![INDX Passive Tool](wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500-scaled.jpg)
 
 ### INDX
 
 Passive tools, Tool Docks and accessories
 Shop INDX](product-category/indx/index.html)
-[![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjEwMDAiIHZpZXdCb3g9IjAgMCAxNjAwIDEwMDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+[![LGX Large Gears eXtruder](wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg)
 
 ### Extruders and Upgrade Kits
 
 Upgrade kits for Prusa, Creality, Voron, Bambu Lab and more
 Shop upgrade kits](product-category/upgrade-kits/index.html)
-[![Bondtech CHT coated brass nozzles](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9IjEzMjAiIHZpZXdCb3g9IjAgMCAxOTgwIDEzMjAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+[![Bondtech CHT coated brass nozzles](wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg)
 
 ### Nozzles
 
 Bondtech CHT, brass and coated nozzles
 Shop nozzles](product-category/nozzles/index.html)
-[![Slice Engineering Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNzY4IDUxMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+[![Slice Engineering Mosquito hotend](wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500.jpg)
 
 ### Hotends and Hotend Parts
 
@@ -103,7 +103,7 @@ Technology · 2015 to today
 
 INDX grips with its own Dynamic eXtruder (DX), developed from ten years of Dual Drive and Pre-tension Lever work, with a CHT nozzle in every tool.
 
-[![Dual Drive gears gripping a filament](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9IjExMTQiIHZpZXdCb3g9IjAgMCAxOTgwIDExMTQiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+[![Dual Drive gears gripping a filament](wp-content/uploads/2024/10/imgi_53_Bontech_TECH_Photos_0126-scaled-1.jpg)
 
 2015
 
@@ -113,7 +113,7 @@ Two counter-rotating drive gears grip the filament from both sides.
 Top precision and full control.
 Less slipping and grinding
 See how Dual Drive works](home/tech/dual-drive-technology/index.html)
-[![Pre-tension Lever on an extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9IjExMTQiIHZpZXdCb3g9IjAgMCAxOTgwIDExMTQiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+[![Pre-tension Lever on an extruder](wp-content/uploads/2024/12/imgi_50_Bondtech_TECH_Photos_0098-scaled-1.jpg)
 
 2019
 
@@ -122,7 +122,7 @@ See how Dual Drive works](home/tech/dual-drive-technology/index.html)
 Flick a lever to set the filament pre-tension.
 Get the same results when using the same materials and settings.
 See how the lever works](home/tech/pre-tension-lever/index.html)
-[![Bondtech CHT nozzles](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNTM2IiBoZWlnaHQ9Ijg2NCIgdmlld0JveD0iMCAwIDE1MzYgODY0Ij48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+[![Bondtech CHT nozzles](wp-content/uploads/2025/03/imgi_62_Bontech_TECH_Photos_0162-1536x864-1.jpg)
 
 2021
 
@@ -131,7 +131,7 @@ See how the lever works](home/tech/pre-tension-lever/index.html)
 By splitting the filament into three thinner strands, the nozzle melts material from within, significantly boosting flow rates and ensuring strong layer adhesion even at high print speeds.
 Print faster at the same quality
 See how CHT works](home/tech/bondtech-cht/index.html)
-[![INDX toolhead opened, line drawing](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjAiIGhlaWdodD0iNjQ4IiB2aWV3Qm94PSIwIDAgNzYwIDY0OCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+[![INDX toolhead opened, line drawing](wp-content/uploads/2026/10/indx-prev-indx-devkit-v04.jpg)
 
 2025
 

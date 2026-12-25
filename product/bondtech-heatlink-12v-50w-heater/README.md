@@ -35,8 +35,8 @@ Accessories
 
 # Bondtech HeatLink 12V 50W Heater with Molex Micro-Fit 3.0 Connector
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-heatlink-ferrule/index.html "Bondtech HeatLink Ferrule")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
+* [![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px-scaled.jpg)](../bondtech-heatlink-ferrule/index.html "Bondtech HeatLink Ferrule")
+* [![](../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px-scaled.jpg)](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
 
 #### Plug & Play Heater
 
@@ -53,7 +53,7 @@ Check compatibility table at bottom of this page.
 
 From: $12.90
 
-[![Bondtech HeatLink-JST XHP-2-6128-2500px](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px-scaled.jpg)
+[![Bondtech HeatLink-JST XHP-2-6128-2500px](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px-scaled.jpg)
 
 #### Bondtech HeatLink JST XHP-2
 
@@ -67,7 +67,7 @@ padding-top: 30px;
 
 Add for $4.90 each
 
-[![Bondtech HeatLink-JST VHR-2N-6129-2500px](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px-scaled.jpg)
+[![Bondtech HeatLink-JST VHR-2N-6129-2500px](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px-scaled.jpg)
 
 #### Bondtech HeatLink JST VHR-2N
 
@@ -81,7 +81,7 @@ padding-top: 30px;
 
 Add for $4.90 each
 
-[![Bondtech HeatLink-JST SMP-02V-BC-6131-2500px](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px-scaled.jpg)
+[![Bondtech HeatLink-JST SMP-02V-BC-6131-2500px](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px-scaled.jpg)
 
 #### Bondtech HeatLink JST SMP-02V-BC
 
@@ -95,7 +95,7 @@ padding-top: 30px;
 
 Add for $4.90 each
 
-[![Bondtech HeatLink-Ferrule-6132-2500px](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px-scaled.jpg)
+[![Bondtech HeatLink-Ferrule-6132-2500px](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px-scaled.jpg)
 
 #### Bondtech HeatLink Ferrule
 
@@ -111,13 +111,13 @@ Add for $4.90 each
 
 ### You may need
 
-* [![Bondtech HeatLink 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
+* [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
   [Read more](../bondtech-heatlink-300c-thermistor/index.html)
-* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
+* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
   $137.00
-* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
+* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-CR-20-Pro-Max-5095-3750x2500-1-scaled.jpg) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
   $142.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -398,17 +398,17 @@ The **HeatLink** range is an alternative group of thermistors and heater cables 
 
 #### Bondtech **HeatLink**
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)
 
 [![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px.jpg)
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)
 
 ![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6166-2500px.jpg)
 
@@ -434,46 +434,46 @@ The **HeatLink** range is an alternative group of thermistors and heater cables 
 JST
 XH-2 W/ LOCK
 
-![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6162-2500px-scaled.jpg)
+![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6162-2500px.jpg)
 
 **HeatLink**
 JST
 XHP-2
 
-![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6161-2500px-scaled.jpg)
+![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6161-2500px.jpg)
 
 **HeatLink**
 JST
 VHR-2N
 
-![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6158-2500px-scaled.jpg)
+![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6158-2500px.jpg)
 
 **HeatLink**
 JST
 SMP-02V-BC
 
-![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6159-2500px-scaled.jpg)
+![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6159-2500px.jpg)
 
 **HeatLink**
 Molex
 MX-50-57-9002
 
-![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6160-2500px-scaled.jpg)
+![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6160-2500px.jpg)
 
 **HeatLink**
  
 Ferrule
 
-![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6157-2500px-scaled.jpg)
+![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6157-2500px.jpg)
 
-![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6162-2500px-scaled.jpg)
+![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6162-2500px.jpg)
 
 **HeatLink**
 JST
 XH-2 W/ LOCK
 compatible with:
 
-![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6161-2500px-scaled.jpg)
+![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6161-2500px.jpg)
 
 **HeatLink**
 JST
@@ -482,7 +482,7 @@ compatible with:
 
 Ender-6
 
-![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6158-2500px-scaled.jpg)
+![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6158-2500px.jpg)
 
 **HeatLink**
 JST
@@ -495,7 +495,7 @@ CR-10 Max
 CR-10 V2
 CR-10 V3
 
-![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6159-2500px-scaled.jpg)
+![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6159-2500px.jpg)
 
 **HeatLink**
 JST
@@ -506,14 +506,14 @@ Ender-5
 Ender-5 Pro
 Ender-5 Plus
 
-![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6160-2500px-scaled.jpg)
+![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6160-2500px.jpg)
 
 **HeatLink**
 MOLEX
 MX-50-57-9002
 compatible with:
 
-![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6157-2500px-scaled.jpg)
+![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6157-2500px.jpg)
 
 **HeatLink**
  
@@ -589,13 +589,13 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
+* [![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg) Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../bondtech-ddx-v3-for-creality-ender-cr-10s/index.html "Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA")
   $137.00
-* [![Bondtech HeatLink 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
+* [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
   [Read more](../bondtech-heatlink-300c-thermistor/index.html)
-* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
+* [![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-CR-20-Pro-Max-5095-3750x2500-1-scaled.jpg) Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html "Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA")
   $142.00
 
 ---

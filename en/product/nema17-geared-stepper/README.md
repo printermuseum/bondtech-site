@@ -16,7 +16,7 @@ Accessories
 # Nema17 40+28mm Geared Stepper Motor 20mm D-Shaft
 
 * [![](../../../wp-content/uploads/2018/08/ADAPTERS_web.jpg)](../../../product/bowden-adapter-1-75/index.html "Bowden Adapter")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/nema17-22mm-stepper-motor-18mm-d-shaft/index.html "Nema17 22mm Stepper Motor 18mm D-Shaft")
+* [![](../../../wp-content/uploads/2018/08/StepperMotor-Pancake22mm-6643-2500px-scaled.jpg)](../../../product/nema17-22mm-stepper-motor-18mm-d-shaft/index.html "Nema17 22mm Stepper Motor 18mm D-Shaft")
 
 Nema17 geared stepper with a planetary gear reducer.
 

@@ -17,8 +17,8 @@ Nozzles
 
 # Bondtech Brass Nozzle M6x0.75x5x13 1.75 for Creality CR-10S Pro / V2
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html "Bondtech Brass MK8 Nozzle 1.75")
+* [![](../../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg)](../../../product/bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
+* [![](../../../wp-content/uploads/2020/04/bondtech_600-B-MK8-175-T_brass-mk8-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html "Bondtech Brass MK8 Nozzle 1.75")
 
 This nozzle is **manufactured by Bondtech in-house**,
 and will fit the following 3D printers:
@@ -46,7 +46,7 @@ Bondtech Brass Nozzle M6×0.75×5×13 1.75 quantity
 
 ### You may need
 
-* [![Creality3D CR-10S PRO Extruder Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Creality3D CR-10S PRO Extruder Kit](../../../product/creality-cr-10s-pro-extruder-kit/index.html "Creality3D CR-10S PRO Extruder Kit")
+* [![Creality3D CR-10S PRO Extruder Kit](../../../wp-content/uploads/2019/08/Bondtech-for-CR-10S-Pro-0025-1200x800.jpg) Creality3D CR-10S PRO Extruder Kit](../../../product/creality-cr-10s-pro-extruder-kit/index.html "Creality3D CR-10S PRO Extruder Kit")
   $90.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -392,7 +392,7 @@ We recommend changing nozzles when changing materials.
 
 ### You may need
 
-* [![Creality3D CR-10S PRO Extruder Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Creality3D CR-10S PRO Extruder Kit](../../../product/creality-cr-10s-pro-extruder-kit/index.html "Creality3D CR-10S PRO Extruder Kit")
+* [![Creality3D CR-10S PRO Extruder Kit](../../../wp-content/uploads/2019/08/Bondtech-for-CR-10S-Pro-0025-1200x800.jpg) Creality3D CR-10S PRO Extruder Kit](../../../product/creality-cr-10s-pro-extruder-kit/index.html "Creality3D CR-10S PRO Extruder Kit")
   $90.00
 
 ---

@@ -36,7 +36,7 @@ Main Shaft Assembly quantity
 
 * [![Singledirect Extruder for Raise3D N Series](../../../wp-content/uploads/2018/08/SingleDirect_web-1.jpg) Singledirect Extruder for Raise3D N Series](../../../product/raise3d-singledirect/index.html "Singledirect Extruder for Raise3D N Series")
   ~~$110.00~~ Original price was: $110.00.$77.00Current price is: $77.00.
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../../../product/bmg-extruder/index.html "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](../../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../../../product/bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
   [Select options](../../../product/bmg-extruder/index.html)
@@ -317,7 +317,7 @@ Main Shaft Assembly quantity
 
 * [![DualDirect Extruder for Raise3D N Series](../../../wp-content/uploads/2018/08/DualDirect_web.jpg) DualDirect Extruder for Raise3D N Series](../../../product/raise3d-dualdirect/index.html "DualDirect Extruder for Raise3D N Series")
   $200.00
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../../../product/bmg-extruder/index.html "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](../../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../../../product/bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
   [Select options](../../../product/bmg-extruder/index.html)

@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -545,7 +545,7 @@ Nozzle update is required : from stock to RepRap standard (M6x1x7.5×12.5).
 > **ALL the PH3 Hotend Upgrade Kits are compatible with ALL DDX versions.**
 > Check the available [PH1 direct extruder upgrade kits](../ddx-phase-1/index.html "DDX PH1 Direct Extruder Upgrades").
 
-[![DDX PH3 Mosquito Upgrade](../../../../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1.jpg)](../../../../../product/ddx-ph3-mosquito-upgrade/index.html)
+[![DDX PH3 Mosquito Upgrade](../../../../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3756-W-2250x1500-1-scaled.jpg)](../../../../../product/ddx-ph3-mosquito-upgrade/index.html)
 
 [Quick View](#quick-view)
 
@@ -553,7 +553,7 @@ Nozzle update is required : from stock to RepRap standard (M6x1x7.5×12.5).
 
 $159.99
 
-[![DDX PH3 Mosquito Magnum Upgrade](../../../../../wp-content/uploads/2020/09/DDX-PH3-MosquitoMagnum-3763-W-2250x1500-1.jpg)](../../../../../product/ddx-ph3-mosquito-magnum-upgrade/index.html)
+[![DDX PH3 Mosquito Magnum Upgrade](../../../../../wp-content/uploads/2020/09/DDX-PH3-MosquitoMagnum-3763-W-2250x1500-1-scaled.jpg)](../../../../../product/ddx-ph3-mosquito-magnum-upgrade/index.html)
 
 [Quick View](#quick-view)
 
@@ -561,7 +561,7 @@ $159.99
 
 $179.99
 
-[![DDX PH3 Copperhead Upgrade](../../../../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1.jpg)](../../../../../product/ddx-ph3-copperhead-upgrade/index.html)
+[![DDX PH3 Copperhead Upgrade](../../../../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3745-W-2250x1500-1-scaled.jpg)](../../../../../product/ddx-ph3-copperhead-upgrade/index.html)
 
 [Quick View](#quick-view)
 
@@ -571,7 +571,7 @@ $109.99
 
 ON SALE
 
-[![DDX PH2 to PH3 Copperhead Upgrade](../../../../../wp-content/uploads/2020/09/DDX-PH2-PH3-3744-W-2250x1500-1.jpg)](../../../../../product/ddx-ph2-to-ph3-copperhead-upgrade/index.html)
+[![DDX PH2 to PH3 Copperhead Upgrade](../../../../../wp-content/uploads/2020/09/DDX-PH2-PH3-3744-W-2250x1500-1-scaled.jpg)](../../../../../product/ddx-ph2-to-ph3-copperhead-upgrade/index.html)
 
 [Quick View](#quick-view)
 

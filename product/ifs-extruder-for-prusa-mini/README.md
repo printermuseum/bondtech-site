@@ -27,8 +27,8 @@ Extruders
 
 # Bondtech IFS Internal Filament Sensor Extruder for Prusa Mini or Mini+
 
-* [![right view](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-lgx-for-mk3s-mosquito/index.html "Bondtech LGX for MK3S & Mosquito")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../prusa-mini-extruder-upgrade-to-ifs/index.html "Prusa Mini Extruder Upgrade To IFS™")
+* [![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../bondtech-lgx-for-mk3s-mosquito/index.html "Bondtech LGX for MK3S & Mosquito")
+* [![](../../wp-content/uploads/2021/06/IFS-Extruder-Upgrade-for-Prusa-Mini-5863-2250x1500-1-scaled.jpg)](../prusa-mini-extruder-upgrade-to-ifs/index.html "Prusa Mini Extruder Upgrade To IFS™")
 
 > ### New Version **WITH IDGA** Shipping Now!
 >
@@ -55,14 +55,14 @@ IFS Extruder for Prusa Mini(+) IDGA quantity
 
 ### You may need
 
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Copperhead Heat-break for Prusa Mini](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead Heat-break for Prusa Mini](../copperhead-heat-break-for-prusa-mini/index.html "Copperhead Heat-break for Prusa Mini")
+* [![Copperhead Heat-break for Prusa Mini](../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C-scaled.jpg) Copperhead Heat-break for Prusa Mini](../copperhead-heat-break-for-prusa-mini/index.html "Copperhead Heat-break for Prusa Mini")
   $34.90
-* [![PTFE Fittings Set for Prusa Mini](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PTFE Fittings Set for Prusa Mini](../pipe-fittings-set-for-prusa-mini/index.html "PTFE Fittings Set for Prusa Mini")
+* [![PTFE Fittings Set for Prusa Mini](../../wp-content/uploads/2022/12/Prusa-Mini-Set-8764-2500px-scaled.jpg) PTFE Fittings Set for Prusa Mini](../pipe-fittings-set-for-prusa-mini/index.html "PTFE Fittings Set for Prusa Mini")
   $14.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -452,14 +452,14 @@ If you are upgrading from stock extruder to IFS, you must update the e-steps val
 
 ### You may need
 
-* [![PTFE Fittings Set for Prusa Mini](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PTFE Fittings Set for Prusa Mini](../pipe-fittings-set-for-prusa-mini/index.html "PTFE Fittings Set for Prusa Mini")
+* [![PTFE Fittings Set for Prusa Mini](../../wp-content/uploads/2022/12/Prusa-Mini-Set-8764-2500px-scaled.jpg) PTFE Fittings Set for Prusa Mini](../pipe-fittings-set-for-prusa-mini/index.html "PTFE Fittings Set for Prusa Mini")
   $14.90
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Copperhead Heat-break for Prusa Mini](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Copperhead Heat-break for Prusa Mini](../copperhead-heat-break-for-prusa-mini/index.html "Copperhead Heat-break for Prusa Mini")
+* [![Copperhead Heat-break for Prusa Mini](../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C-scaled.jpg) Copperhead Heat-break for Prusa Mini](../copperhead-heat-break-for-prusa-mini/index.html "Copperhead Heat-break for Prusa Mini")
   $34.90
 
 ---

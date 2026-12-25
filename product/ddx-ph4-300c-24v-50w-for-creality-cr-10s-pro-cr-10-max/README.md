@@ -19,8 +19,8 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # DDX PH4 300°C Thermistor 24V 50W Heater for Creality CR-10(S)Pro/Max
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-lgx-b-for-anycubic-mega-x/index.html "Bondtech LGX B for Anycubic Mega-X")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-ph4-300c-24v-50w-for-creality-ender/index.html "DDX PH4 300°C 24v 50W for Ender-5")
+* [![](../../wp-content/uploads/2021/01/LGX-extruder-bowden-4407-2250x1500-1-scaled.jpg)](../bondtech-lgx-b-for-anycubic-mega-x/index.html "Bondtech LGX B for Anycubic Mega-X")
+* [![](../../wp-content/uploads/2020/11/DDX-PH4-Ender-4200-4205-W-2250x1500-1-scaled.jpg)](../ddx-ph4-300c-24v-50w-for-creality-ender/index.html "DDX PH4 300°C 24v 50W for Ender-5")
 
 **Product reached EOL (End Of Life)**
 

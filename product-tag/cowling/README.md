@@ -529,14 +529,14 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
 ON SALE
 
-[![PA12 Cowling for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pa12-cowling-for-mini-after-lgx-lite/index.html)
+[![PA12 Cowling for Mini After LGX Lite](../../wp-content/uploads/2022/03/PA12_Cowling_for_Mini_After_LGX_Lite_10090-1-T_0971-scaled.jpg)](../../product/pa12-cowling-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -546,7 +546,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite for Voron V0.2 Cowling](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-cowling/index.html)
+[![LGX Lite for Voron V0.2 Cowling](../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41092_LGX-Lite-for-Voron-V02-Cowling_3645-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-cowling/index.html)
 
 [Quick View](#quick-view)
 

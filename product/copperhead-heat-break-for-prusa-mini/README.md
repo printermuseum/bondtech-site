@@ -19,8 +19,8 @@ Accessories
 
 # P Mini, Copper and Steel Copperhead Heat-Break for Prusa Mini
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-shortcut-accessories-set-for-anycubic/index.html "LGX Shortcut Accessories Set for Anycubic")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../oem-reverse-integrated-drive-gear-assembly/index.html "OEM Reverse Integrated Drive Gear Assembly")
+* [![](../../wp-content/uploads/2022/09/LGX-Shortcut-For-Anycubic-set-8771-2500px-scaled.jpg)](../lgx-shortcut-accessories-set-for-anycubic/index.html "LGX Shortcut Accessories Set for Anycubic")
+* [![](../../wp-content/uploads/2021/11/Shaft_Assemby_15149_9440-scaled.jpg)](../oem-reverse-integrated-drive-gear-assembly/index.html "OEM Reverse Integrated Drive Gear Assembly")
 
 ### Level-up and solve the heat-creep
 
@@ -41,17 +41,17 @@ Copperhead Heat-break for Prusa Mini quantity
 
 ### You may need
 
-* [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
+* [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
   [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
+* [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
   [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
@@ -361,19 +361,19 @@ The whole process is divided into 3 stages. Click each tab's arrow below to reve
 
 ### Step 1. Unload Filament
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7756-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7756-2500px.jpg)
 
 Turn your printer ON.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7756-2500px-scaled.jpg "Turn your printer ON.")
 
 Turn your printer ON
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7780-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7780-2500px.jpg)
 
 Use the option Filament > Unload Filament. Choose the material to pre-heat.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7780-2500px-scaled.jpg "Use the option Filament > Unload Filament. Choose the material to pre-heat.")
 
 Use option Filament > Unload Filament
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7787-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7787-2500px.jpg)
 
 Wait for the filament to unload.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7787-2500px-scaled.jpg "Wait for the filament to unload.")
 
@@ -381,19 +381,19 @@ Wait for filament to unload
 
 ### Step 2. Release The Nozzle
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7789-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7789-2500px.jpg)
 
 Use option Settings > Temperature.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7789-2500px-scaled.jpg "Use option Settings > Temperature.")
 
 Use option Settings > Temperature
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7793-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7793-2500px.jpg)
 
 Set nozzle temperature to 250C.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7793-2500px-scaled.jpg "Set nozzle temperature to 250C.")
 
 Set nozzle temperature to 250C
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7792-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7792-2500px.jpg)
 
 Unscrew the nozzle half a turn by holding the block with one wrench, and unscrewing the nozzle with a torque wrench. Let it cool down afterwards.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7792-2500px-scaled.jpg "Unscrew the nozzle half a turn by holding the block with one wrench, and unscrewing the nozzle with a torque wrench. Let it cool down afterwards.")
 
@@ -403,19 +403,19 @@ Unscrew the nozzle half a turn
 
 ### Step 3. Release The Main Cable's Strain Relief
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7798-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7798-2500px.jpg)
 
 Unscrew the strain relief holder's screw.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7798-2500px-scaled.jpg "Unscrew the strain relief holder's screw.")
 
 Unscrew the strain relief holder's screw
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7799-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7799-2500px.jpg)
 
 Pull the holder backwards.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7799-2500px-scaled.jpg "Pull the holder backwards.")
 
 Pull the holder backwards
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7800-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7800-2500px.jpg)
 
 Lift the holder up.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7800-2500px-scaled.jpg "Lift the holder up.")
 
@@ -423,19 +423,19 @@ Lift the holder up
 
 ### Step 4. Release The PINDA Holder
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7802-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7802-2500px.jpg)
 
 Unfasten this screw.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7802-2500px-scaled.jpg "Unfasten this screw.")
 
 Unfasten this screw
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7803-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7803-2500px.jpg)
 
 Unfasten this screw.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7803-2500px-scaled.jpg "Unfasten this screw.")
 
 Unfasten this screw
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7804-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7804-2500px.jpg)
 
 Release the PINDA holder and tuck it above the x-axis rods.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7804-2500px-scaled.jpg "Release the PINDA holder and tuck it above the x-axis rods.")
 
@@ -443,19 +443,19 @@ Release the PINDA holder
 
 ### Step 5. Disconnect the Bowden Tube
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7806-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7806-2500px.jpg)
 
 Unfasten the bottom fitting from the heat sink](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7806-2500px-scaled.jpg "Unfasten the bottom fitting from the heat sink")
 
 Unfasten the bottom fitting
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7807-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7807-2500px.jpg)
 
 Unfasten the pipe fittings from each other.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7807-2500px-scaled.jpg "Unfasten the pipe fittings from each other.")
 
 Unfasten the pipe fittings
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7808-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7808-2500px.jpg)
 
 Remove the bowden tube.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7808-2500px-scaled.jpg "Remove the bowden tube.")
 
@@ -463,19 +463,19 @@ Remove the bowden tube
 
 ### Step 6. Remove The Heat-break
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7811-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7811-2500px.jpg)
 
 Unfasten the 3 heat-break set screws.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7811-2500px-scaled.jpg "Unfasten the 3 heat-break set screws.")
 
 Unfasten the 3 set screws
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7818-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7818-2500px.jpg)
 
 Pull the hot block and heat-break down.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7818-2500px-scaled.jpg "Pull the hot block and heat-break down.")
 
 Pull the hot block down
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7820-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7820-2500px.jpg)
 
 Remove the heat-break from the heat-sink.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7820-2500px-scaled.jpg "Remove the heat-break from the heat-sink.")
 
@@ -499,25 +499,25 @@ For that reason we send with the Copperhead heat-break a bag of thermal paste an
 
 ### Step 1. Replace The Stock Heat-break
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7822-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7822-2500px.jpg)
 
 Remove the stock heat-break from the heat block.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7822-2500px-scaled.jpg "Remove the stock heat-break from the heat block.")
 
 Unscrew the stock heat-break out of the heat-block
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7823-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7823-2500px.jpg)
 
 Check there is a 2mm gap between the nozzle's head and the heat-block.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7823-2500px-scaled.jpg "Check there is a 2mm gap between the nozzle's head and the heat-block.")
 
 Verify the nozzle head is ~2mm away from the heat-block
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7828-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7828-2500px.jpg)
 
 Screw the P Mini heat break into the heat block.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7828-2500px-scaled.jpg "Screw the P Mini heat break into the heat block.")
 
 Screw the P Mini heat-break into the heat-block
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7830-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7830-2500px.jpg)
 
 Final setup looks like this.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7830-2500px-scaled.jpg "Final setup looks like this.")
 
@@ -525,19 +525,19 @@ Gaps between nozzle/heat-break and heat-block look like these
 
 ### Step 2. Create Slack On The Pipe Fitting
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7837-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7837-2500px.jpg)
 
 Use a 10mm wrench.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7837-2500px-scaled.jpg "Use a 10mm wrench.")
 
 Use a 10mm wrench
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7838-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7838-2500px.jpg)
 
 Turn it counter clock wise 1/4 of a turn.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7838-2500px-scaled.jpg "Turn it counter clock wise 1/4 of a turn.")
 
 Unscrew the fitting 1/4 of a turn
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7839-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7839-2500px.jpg)
 
 Check the gap between the pipe fitting and the heat-sink.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7839-2500px-scaled.jpg "Check the gap between the pipe fitting and the heat-sink.")
 
@@ -545,19 +545,19 @@ Check the gap
 
 ### Step 3. Place The P Mini Heat-break
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7842-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7842-2500px.jpg)
 
 Insert the P Mini into the heat-sink.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7842-2500px-scaled.jpg "Insert the P Mini into the heat-sink.")
 
 Insert the P Mini into the heat-sink
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7846-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7846-2500px.jpg)
 
 Push it all the way up, and If necessary use a hex-key to align the PTFE tube.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7846-2500px-scaled.jpg "Push it all the way up, and If necessary use a hex-key to align the PTFE tube.")
 
 Use a hex-key to align the PTFE tube
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7851-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7851-2500px.jpg)
 
 Keep pressuring it up and tighten the 3 heat-break set-screws.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7851-2500px-scaled.jpg "Keep pressuring it up and tighten the 3 heat-break set-screws.")
 
@@ -565,19 +565,19 @@ Tighten the 3 heat-break set screws
 
 ### Step 4. Re-connect The Bowden Tube
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7854-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7854-2500px.jpg)
 
 Tighten the bottom pipe fitting nut.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7854-2500px-scaled.jpg "Tighten the bottom pipe fitting nut.")
 
 Tighten the pipe-fitting's bottom
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7856-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7856-2500px.jpg)
 
 Re-connect the top pipe fitting with PTFE tube.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7856-2500px-scaled.jpg "Re-connect the top pipe fitting with PTFE tube.")
 
 Reconnect the pipe-fitting's top
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7860-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7860-2500px.jpg)
 
 Tighten the top pipe fitting by hand and then use wrenches to tighten it well.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7860-2500px-scaled.jpg "Tighten the top pipe fitting by hand and then use wrenches to tighten it well.")
 
@@ -585,19 +585,19 @@ Tighten the pipe fitting
 
 ### Step 5. Re-install the PINDA mount
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7864-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7864-2500px.jpg)
 
 Re-position the PINDA mount on the fan and heatsink.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7864-2500px-scaled.jpg "Re-position the PINDA mount on the fan and heatsink.")
 
 Place the PINDA mount back
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7865-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7865-2500px.jpg)
 
 Tighten this screw.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7865-2500px-scaled.jpg "Tighten this screw.")
 
 Tighten this screw
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7866-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7866-2500px.jpg)
 
 And tighten the other screw.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7866-2500px-scaled.jpg "And tighten the other screw.")
 
@@ -605,19 +605,19 @@ And tighten the other
 
 ### Step 6. Re-install the Main Cable strain relief
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7867-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7867-2500px.jpg)
 
 Re-position the main cable strain relief.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7867-2500px-scaled.jpg "Re-position the main cable strain relief.")
 
 Place the strain relief back
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7868-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7868-2500px.jpg)
 
 Align the holes on the strain relief.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7868-2500px-scaled.jpg "Align the holes on the strain relief.")
 
 Align the mounting holes
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7871-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7871-2500px.jpg)
 
 Screw the strain relief in place.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7871-2500px-scaled.jpg "Screw the strain relief in place.")
 
@@ -627,19 +627,19 @@ Use the screw to tighten it in place
 
 ### Step 1. Hot Tighten The Nozzle
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7872-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7872-2500px.jpg)
 
 Use the Settings menu to raise the temperature.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7872-2500px-scaled.jpg "Use the Settings menu to raise the temperature.")
 
 Raise nozzle temperature in Settings
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7874-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7874-2500px.jpg)
 
 Navigate to Settings > Temperature > Nozzle and set the temperature to 250C.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7874-2500px-scaled.jpg "Navigate to Settings > Temperature > Nozzle and set the temperature to 250C.")
 
 Set the nozzle's temperature to 250C.
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7877-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7877-2500px.jpg)
 
 Hold the heat-block with a wrench and tighten the nozzle with a 1.5Nm torque wrench.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7877-2500px-scaled.jpg "Hold the heat-block with a wrench and tighten the nozzle with a 1.5Nm torque wrench.")
 
@@ -651,37 +651,37 @@ Tighten the nozzle with a torque wrench
 
 > Check the [Prusa Mini MINDA / Super PINDA Height Adjustment guide](https://help.prusa3d.com/guide/height-adjustment-of-m-i-n-d-a-superpinda-sensor-mini-_154547 "Prusa Mini MINDA / Super PINDA Height adjustment") for further details.
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7883-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7883-2500px.jpg)
 
 Turn the Mini OFF.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7883-2500px-scaled.jpg "Turn the Mini OFF.")
 
 Turn the Mini OFF
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7886-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7886-2500px.jpg)
 
 Lower the X-axis using the ball-screw.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7886-2500px-scaled.jpg "Lower the X-axis using the ball-screw.")
 
 Lower the X-axis
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7888-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7888-2500px.jpg)
 
 Until the nozzle touches the print-bed.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7888-2500px-scaled.jpg "Until the nozzle touches the print-bed.")
 
 Until the nozzle touches the bed
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7889-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7889-2500px.jpg)
 
 Release the PINDA set-screw.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7889-2500px-scaled.jpg "Release the PINDA set-screw.")
 
 Release the PINDA set-screw
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7891-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7891-2500px.jpg)
 
 Let it slide down until it touches a credit card (use an old one. the magnets in the print bed can render it unusable).](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7891-2500px-scaled.jpg "Let it slide down until it touches a credit card (use an old one. the magnets in the print bed can render it unusable).")
 
 Let the PINDA slide down
 
-[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7893-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7893-2500px.jpg)
 
 Tighten the PINDA set-screw again and take the card. PINDA height is set.](../../wp-content/uploads/2022/08/Installing-P-Mini-on-Prusa-Mini-7893-2500px-scaled.jpg "Tighten the PINDA set-screw again and take the card. PINDA height is set.")
 
@@ -707,17 +707,17 @@ At the end the main difference is the Bondtech Heat Break for Prusa Mini is a so
 
 ### You may need
 
-* [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
+* [![Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-C-MOS-175-T_coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech Coated Nozzle M6×1×7.5×12.5 1.75](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html "Bondtech Coated Nozzle M6×1×7.5×12.5 1.75")
   $14.99
 
   [Select options](../bondtech-coated-nozzle-m6x1x7-5x12-5-1-75-mosquito-e3d-v6/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
+* [![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg) Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html "Bondtech Brass Nozzle M6×1×7.5×12.5 1.75")
   $8.99
 
   [Select options](../bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)

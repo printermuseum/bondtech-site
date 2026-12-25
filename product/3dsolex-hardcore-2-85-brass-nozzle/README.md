@@ -19,8 +19,8 @@ Nozzles
 
 # 3DSolex Nozzle for Hardcore Print Cores to Use with Ultimaker 3 - S3 - S5
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../3dsolex-hardcore-ice-for-um3-s3-s5/index.html "3DSolex Hardcore ICE Nozzle")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../3dsolex-matchless-2-85mm-nozzle/index.html "3DSolex Matchless 2.85mm nozzle")
+* [![](../../wp-content/uploads/2020/02/Brass-CHT-Coated-M6x0.75x4.5-UM3-0851.jpg)](../3dsolex-hardcore-ice-for-um3-s3-s5/index.html "3DSolex Hardcore ICE Nozzle")
+* [![](../../wp-content/uploads/2020/02/Brass-CHT-Coated-E3D-M6x1x7.5-UM2-0848.jpg)](../3dsolex-matchless-2-85mm-nozzle/index.html "3DSolex Matchless 2.85mm nozzle")
 
 ### Core Heating Technology
 

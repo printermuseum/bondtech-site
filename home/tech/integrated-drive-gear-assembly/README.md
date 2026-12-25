@@ -3,7 +3,7 @@
 
 # Bondtech's Integrated Drive Gear Assembly for DDX Extruders
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9IjExMTQiIHZpZXdCb3g9IjAgMCAxOTgwIDExMTQiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![](../../../wp-content/uploads/2024/12/imgi_7_Bondtech_TECH_Photos_0147-scaled-1.jpg)
 
 # **Bondtech's Integrated Drive Gear Assembly for DDX Extruders**
 
@@ -71,53 +71,53 @@ Since the DDX we now include this advancement in all BMG type extruders.
 
 **Find this tech in these products**
 
-[![IFS Extruder for Prusa Mini(+) IDGA](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1.jpg)](../../../product/ifs-extruder-for-prusa-mini/index.html)
+[![IFS Extruder for Prusa Mini(+) IDGA](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1-scaled.jpg)](../../../product/ifs-extruder-for-prusa-mini/index.html)
 
 [IFS Extruder for Prusa Mini(+) IDGA](../../../product/ifs-extruder-for-prusa-mini/index.html)
 
-[![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html)
+[![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../../../wp-content/uploads/2021/02/DDX-v3-for-CR-20-Pro-Max-5095-3750x2500-1-scaled.jpg)](../../../product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html)
 
 [Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../../../product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html)
 
-[![Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/index.html)
+[![Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](../../../wp-content/uploads/2021/04/DDX_V3_Adapter_Set_For_Creality_EXT-KIT-77-C-V3_0728B-scaled.jpg)](../../../product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/index.html)
 
 [Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](../../../product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/index.html)
 
-[![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-ddx-v3-for-creality/index.html)
+[![SKU : EXT-KIT-77](../../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg)](../../../product/bondtech-ddx-v3-for-creality/index.html)
 
 [Bondtech DDX v3 For Creality IDGA](../../../product/bondtech-ddx-v3-for-creality/index.html)
 
-[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1.jpg)](../../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
+[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg)](../../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
 
 [Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
 
-[![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-extruder/index.html)
+[![BMG Extruder IDGA](../../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)](../../../product/bmg-extruder/index.html)
 
 [BMG Extruder IDGA](../../../product/bmg-extruder/index.html)
 
-[![BMG-M Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-m-extruder/index.html)
+[![BMG-M Extruder IDGA](../../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg)](../../../product/bmg-m-extruder/index.html)
 
 [BMG-M Extruder IDGA](../../../product/bmg-m-extruder/index.html)
 
-[![BMG-HT for Funmat HT IDGA](../../../wp-content/uploads/2019/06/BMG-HT-4516-2250x1500-1.jpg)](../../../product/bmg-ht-for-funmat-ht/index.html)
+[![BMG-HT for Funmat HT IDGA](../../../wp-content/uploads/2019/06/BMG-HT-4516-2250x1500-1-scaled.jpg)](../../../product/bmg-ht-for-funmat-ht/index.html)
 
 [BMG-HT for Funmat HT IDGA](../../../product/bmg-ht-for-funmat-ht/index.html)
 
-[![BMG Drive Gears IDGA Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-drive-gears-idga-kit/index.html)
+[![BMG Drive Gears IDGA Kit](../../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_Kit_EXT-KIT-96_0602-scaled.jpg)](../../../product/bmg-drive-gears-idga-kit/index.html)
 
 [BMG Drive Gears IDGA Kit](../../../product/bmg-drive-gears-idga-kit/index.html)
 
-[![BMG IDGA Retro-fit Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-integrated-drive-gear-assembly-set/index.html)
+[![BMG IDGA Retro-fit Set](../../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_ballbearings_15165_0602-scaled.jpg)](../../../product/bmg-integrated-drive-gear-assembly-set/index.html)
 
 [BMG IDGA Retro-fit Set](../../../product/bmg-integrated-drive-gear-assembly-set/index.html)
 
 New
 
-[![BMG-X2-M Dual Extruder For Mosquito IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-x2-m-extruder-for-mosquito/index.html)
+[![BMG-X2-M Dual Extruder For Mosquito IDGA](../../../wp-content/uploads/2019/10/BMG_X2_Mosquito_EXT-BMGX2-M_9323-Rectangle-scaled.jpg)](../../../product/bmg-x2-m-extruder-for-mosquito/index.html)
 
 [BMG-X2-M Dual Extruder For Mosquito IDGA](../../../product/bmg-x2-m-extruder-for-mosquito/index.html)
 
-[![BMG-X2 Dual Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-x2-extruder/index.html)
+[![BMG-X2 Dual Extruder IDGA](../../../wp-content/uploads/2018/09/BMG_X2_Extruder_CC18.00_EXT-BMGX2-1_9306-Rectangle-scaled.jpg)](../../../product/bmg-x2-extruder/index.html)
 
 [BMG-X2 Dual Extruder IDGA](../../../product/bmg-x2-extruder/index.html)
 
@@ -140,7 +140,7 @@ Thanks so much for all the assistance getting this **working perfectly**. I real
 
 [Click here to open the IDGA enabled extruders' Comparison Chart](#accordion-item-click-here-to-open-the-idga-enabled-extruders'-comparison-chart)
 
-[![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-extruder/index.html)
+[![BMG Extruder IDGA](../../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)](../../../product/bmg-extruder/index.html)
 
 [**+**](../../../product/bmg-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -150,7 +150,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $80.00
 
-[![BMG-M Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-m-extruder/index.html)
+[![BMG-M Extruder IDGA](../../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg)](../../../product/bmg-m-extruder/index.html)
 
 [**+**](../../../product/bmg-m-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -160,7 +160,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $80.00
 
-[![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-ddx-v3-for-creality/index.html)
+[![SKU : EXT-KIT-77](../../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg)](../../../product/bondtech-ddx-v3-for-creality/index.html)
 
 [Quick View](#quick-view)
 
@@ -168,7 +168,7 @@ $80.00
 
 $99.00
 
-[![IFS Extruder for Prusa Mini(+) IDGA](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1.jpg)](../../../product/ifs-extruder-for-prusa-mini/index.html)
+[![IFS Extruder for Prusa Mini(+) IDGA](../../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1-scaled.jpg)](../../../product/ifs-extruder-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -343,7 +343,7 @@ Motor included?
 
 ##### BMG Standard extruder
 
-![](../../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)
+![](../../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle.jpg)
 
 ##### BMG Mirrored extruder
 
@@ -525,7 +525,7 @@ Visit Product Page
 
 ![Vertical View Right 3 quarters](../../../wp-content/uploads/2020/05/DDX-Vertical-View-Right-3-quarters-1200x800-1.jpg)
 
-[![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-ddx-v3-for-creality/index.html)
+[![SKU : EXT-KIT-77](../../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg)](../../../product/bondtech-ddx-v3-for-creality/index.html)
 
 [Quick View](#quick-view)
 
@@ -756,7 +756,7 @@ Visit Product Page
 
 **Learn about other Bondtech technologies**
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_37_Bontech_TECH_Photos_0126-768x432-1.jpg)
 
 ##### DUAL DRIVE TECHNOLOGY ( GEN1 )
 
@@ -765,7 +765,7 @@ More precision, less filament slipping, tearing and shredding:
 
 [CLICK TO LEARN MORE](../dual-drive-technology/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_38_Bontech_TECH_Photos_0102-768x432-1.jpg)
 
 ##### PRE-TENSION QUICK RELEASE
 
@@ -774,7 +774,7 @@ No need for tools, just two fingers to setup or release:
 
 [CLICK TO LEARN MORE](../quick-release/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_39_Bontech_TECH_Photos_0130-768x432-1.jpg)
 
 ##### MINI DUAL DRIVE TECHNOLOGY ( GEN2 )
 
@@ -783,7 +783,7 @@ Smaller drive gears; great grip & control; room for a gearbox:
 
 [CLICK TO LEARN MORE](../dual-drive-technology-gen2/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_40_Bontech_TECH_Photos_0098-768x432-1.jpg)
 
 ##### PRE-TENSION LEVER
 
@@ -792,7 +792,7 @@ CAM mechanism that adjusts the distance between drive gears:
 
 [CLICK TO LEARN MORE](../pre-tension-lever/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_41_Bontech_TECH_Photos_0147-768x432-1.jpg)
 
 ##### INtegrated Drive Gear Assembly ( IDGA )
 
@@ -801,7 +801,7 @@ Monolithic construction; less run-out:
 
 [CLICK TO LEARN MORE](index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_42_Bontech_TECH_Photos_0140-768x432-1.jpg)
 
 ##### LARGE DUAL DRIVE TECHNOLOGY ( GEN3 )
 
@@ -810,7 +810,7 @@ Largest drive gears; leading grip & control:
 
 [CLICK TO LEARN MORE](../dual-drive-technology-gen3/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_43_Bontech_TECH_Photos_0107-768x432-1.jpg)
 
 ##### SHORT FILAMENT PATH TOOLHEADS
 
@@ -819,7 +819,7 @@ Our solution to print faster with rigid and flexible materials:
 
 [CLICK TO LEARN MORE](../shortcut-toolheads/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_44_Bontech_TECH_Photos_0162-768x432-1.jpg)
 
 ##### CORE HEATING TECHNOLOGY ( CHT )
 
@@ -828,7 +828,7 @@ Our solution to print faster with rigid and flexible materials:
 
 [CLICK TO LEARN MORE](../bondtech-cht/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNDMyIiB2aWV3Qm94PSIwIDAgNzY4IDQzMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_45_Bontech_TECH_Photos_0144-768x432-1.jpg)
 
 ##### LGX FULL STEEL DRIVE TRAIN
 
@@ -837,7 +837,7 @@ Steel gears and drive wheels; metal sliding bearings:
 
 [CLICK TO LEARN MORE](../full-steel-drive-train/index.html)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjgiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNzY4IDUxMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../wp-content/uploads/2024/10/imgi_46_BiMetal_CHT_Environment_0328-768x512-1.jpg)
 
 ##### BI-METAL CHT ( Core Heating Technology )
 

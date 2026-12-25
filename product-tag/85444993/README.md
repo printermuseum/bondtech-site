@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![Motor Cable JST XHP-6 - PC2510 Sleeved](../../wp-content/uploads/2021/03/Cables-stepper-motor-5304-3750x2500-1.jpg)](../../product/jst-xh4-sleeved/index.html)
+[![Motor Cable JST XHP-6 - PC2510 Sleeved](../../wp-content/uploads/2021/03/Cables-stepper-motor-5304-3750x2500-1-scaled.jpg)](../../product/jst-xh4-sleeved/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $1.50
 
-[![Motor Cable JST-PHR-6 - JST-XHP-4 Sleeve](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/motor-cable-jst-phr-6-jst-xhp-4-sleeve/index.html)
+[![Motor Cable JST-PHR-6 - JST-XHP-4 Sleeve](../../wp-content/uploads/2024/10/bondtech_14065_Motor-Cable-JST-PHR-6-JST-XHP-4-Sleeve_9673_3750x2500-scaled.jpg)](../../product/motor-cable-jst-phr-6-jst-xhp-4-sleeve/index.html)
 
 [Quick View](#quick-view)
 
@@ -552,7 +552,7 @@ $1.50
 
 ON SALE
 
-[![Motor Cable JST XHP-6 - Dupont-4p Sleeved](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html)
+[![Motor Cable JST XHP-6 - Dupont-4p Sleeved](../../wp-content/uploads/2024/10/bondtech_14081_Motor-Cable-JST-XHP-6-Dupont-4p-Sleeved_9683_3750x2500-scaled.jpg)](../../product/motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html)
 
 [Quick View](#quick-view)
 
@@ -560,7 +560,7 @@ ON SALE
 
 ~~$1.50~~ Original price was: $1.50.$1.05Current price is: $1.05.
 
-[![Motor Cable JST XHP-6 - B6B-XH-A Sleeved](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/motor-cable-jst-xhp-6-b6b-xh-a-sleeved/index.html)
+[![Motor Cable JST XHP-6 - B6B-XH-A Sleeved](../../wp-content/uploads/2024/10/bondtech_14082_Motor-Cable-JST-XHP-6-B6B-XH-A-Sleeved_9665_3750x2500-scaled.jpg)](../../product/motor-cable-jst-xhp-6-b6b-xh-a-sleeved/index.html)
 
 [Quick View](#quick-view)
 

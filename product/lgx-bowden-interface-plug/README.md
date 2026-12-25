@@ -17,8 +17,8 @@ Upgrade Kits
 
 # Bondtech LGX™ Spare Part - Bowden Interface Plug Made of PA12
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-tpe-lever-grip/index.html "LGX TPE Lever Grip")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-direct-drive-interface-plug/index.html "LGX Direct Drive Interface Plug")
+* [![](../../wp-content/uploads/2021/01/LGX-TPE-lever-grip-4830-3750x2500-1-scaled.jpg)](../lgx-tpe-lever-grip/index.html "LGX TPE Lever Grip")
+* [![](../../wp-content/uploads/2021/01/LGX-direct-drive-plug-4743B-2250x1500-1-scaled.jpg)](../lgx-direct-drive-interface-plug/index.html "LGX Direct Drive Interface Plug")
 
 Spare part made of PA12 to replace the Bowden Interface Plug on a Bondtech LGX™ Large Gears eXtruder.
 

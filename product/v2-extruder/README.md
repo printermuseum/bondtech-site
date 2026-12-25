@@ -20,8 +20,8 @@ Extruders
 
 # V2™ Extruder
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-x2-extruder/index.html "BMG-X2 Dual Extruder IDGA")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-extruder/index.html "BMG Extruder IDGA")
+* [![](../../wp-content/uploads/2018/09/BMG_X2_Extruder_CC18.00_EXT-BMGX2-1_9306-Rectangle-scaled.jpg)](../bmg-x2-extruder/index.html "BMG-X2 Dual Extruder IDGA")
+* [![](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)](../bmg-extruder/index.html "BMG Extruder IDGA")
 
 > The Bondtech Extruder Universal is based on our revolutionary new DualDrive technology that gives the best performance that are available today on the market.
 >

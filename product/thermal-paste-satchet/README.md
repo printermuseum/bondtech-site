@@ -16,8 +16,8 @@ Accessories
 
 # 0.5g Satchet of Thermal Paste to Improve Heat Transmission/Reading
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../70cm-stepper-motor-cables/index.html "Motor Cable JST XHP-6 – B6B-XH-A")
-* [![Copper with W2S (Tungsten Disulfide) coating](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-c-e-heat-break/index.html "Copperhead C-E Heat Break")
+* [![](../../wp-content/uploads/2021/03/Cables-Stepper-Motor-5390-3750x2500-1-scaled.jpg)](../70cm-stepper-motor-cables/index.html "Motor Cable JST XHP-6 – B6B-XH-A")
+* [![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-E-Heat-Break-4072-W-2250x1500-1-scaled.jpg)](../copperhead-c-e-heat-break/index.html "Copperhead C-E Heat Break")
 
 * Thermal paste to improve heat conduction;
 * Coat your heater and thermistor cartridges before inserting them in the hot block.
@@ -33,7 +33,7 @@ Thermal Paste Satchet 0.5g quantity
 
 ### You may need
 
-* [![DDX Thermistor Adapter 3.0 mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html "DDX Thermistor Adapter 3.0 mm")
+* [![DDX Thermistor Adapter 3.0 mm](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500-scaled.jpg) DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html "DDX Thermistor Adapter 3.0 mm")
   $3.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -321,7 +321,7 @@ by clicking each of the corresponding links.
 
 ### You may need
 
-* [![DDX Thermistor Adapter 3.0 mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html "DDX Thermistor Adapter 3.0 mm")
+* [![DDX Thermistor Adapter 3.0 mm](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500-scaled.jpg) DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html "DDX Thermistor Adapter 3.0 mm")
   $3.99
 
 ---

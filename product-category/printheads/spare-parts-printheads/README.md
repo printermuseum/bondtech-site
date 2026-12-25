@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX Steel Drive Train Upgrade Set](../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px.jpg)](../../../product/lgx-steel-drive-train-upgrade-set/index.html)
+[![LGX Steel Drive Train Upgrade Set](../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg)](../../../product/lgx-steel-drive-train-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $34.90
 
-[![LGX ACE Magnum+ Cold Block & Heatsink](../../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px.jpg)](../../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ Cold Block & Heatsink](../../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px-scaled.jpg)](../../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $34.90
 
 $39.00
 
-[![LGX Ace Coldblock Mosquito](../../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px.jpg)](../../../product/lgx-ace-mosquito-cold-block-heatsink/index.html)
+[![LGX Ace Coldblock Mosquito](../../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px-scaled.jpg)](../../../product/lgx-ace-mosquito-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $39.00
 
 $42.50
 
-[![LGX ACE Magnum+ 2.85 Cold Block & Heatsink](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjczIiB2aWV3Qm94PSIwIDAgMzgwIDI3MyI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-ace-magnum-2-85-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ 2.85 Cold Block & Heatsink](../../../wp-content/uploads/2026/01/15089-LGX-Ace-Coldblock-Magnum-2.85.jpg)](../../../product/lgx-ace-magnum-2-85-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $42.50
 
 $39.00
 
-[![LGX Stepper Motor Back Plate](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-stepper-motor-back-plate/index.html)
+[![LGX Stepper Motor Back Plate](../../../wp-content/uploads/2022/10/LGX-Stepper-Motor-Back-Plate-8760-2500px-scaled.jpg)](../../../product/lgx-stepper-motor-back-plate/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ $39.00
 
 $5.90
 
-[![LGX ACE Copperhead Cold Block & Heatsink](../../../wp-content/uploads/2022/05/LGX-ACE-Copperhead-7292-2500px.jpg)](../../../product/lgx-ace-copperhead-cold-block-heatsink/index.html)
+[![LGX ACE Copperhead Cold Block & Heatsink](../../../wp-content/uploads/2022/05/LGX-ACE-Copperhead-7292-2500px-scaled.jpg)](../../../product/lgx-ace-copperhead-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -582,7 +582,7 @@ $5.90
 
 $29.00
 
-[![LGX Ace Coldblock Mosquito 2.85](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-ace-coldblock-mosquito-2-85/index.html)
+[![LGX Ace Coldblock Mosquito 2.85](../../../wp-content/uploads/2026/01/15090-LGX-Ace-Coldblock-Mosquito-2.85.jpg)](../../../product/lgx-ace-coldblock-mosquito-2-85/index.html)
 
 [Quick View](#quick-view)
 

@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -546,7 +546,7 @@ From: $4.99
 
 ON SALE
 
-[![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px.jpg)](../../product/vanadium-nozzle/index.html)
+[![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg)](../../product/vanadium-nozzle/index.html)
 
 [**+**](../../product/vanadium-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -564,7 +564,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $29.99
 
-[![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-hotend/index.html)
+[![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg)](../../product/mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -572,7 +572,7 @@ $29.99
 
 $149.99
 
-[![Mosquito Silicone Boot](../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px.jpg)](../../product/mosquito-silicone-boot/index.html)
+[![Mosquito Silicone Boot](../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px-scaled.jpg)](../../product/mosquito-silicone-boot/index.html)
 
 [Quick View](#quick-view)
 
@@ -596,7 +596,7 @@ $14.99
 
 $6.99
 
-[![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-magnum-hotend/index.html)
+[![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg)](../../product/mosquito-magnum-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -604,7 +604,7 @@ $6.99
 
 $174.99
 
-[![RTD cartridge](../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px.jpg)](../../product/pt1000-rtd-temperature-sensor/index.html)
+[![RTD cartridge](../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px-scaled.jpg)](../../product/pt1000-rtd-temperature-sensor/index.html)
 
 [Quick View](#quick-view)
 
@@ -612,7 +612,7 @@ $174.99
 
 $24.99
 
-[![Slice 300°C Thermistor](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px.jpg)](../../product/slice-300c-thermistor-2m-bare-leads/index.html)
+[![Slice 300°C Thermistor](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg)](../../product/slice-300c-thermistor-2m-bare-leads/index.html)
 
 [Quick View](#quick-view)
 
@@ -620,7 +620,7 @@ $24.99
 
 $24.99
 
-[![GammaMaster® Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/gammamaster-nozzle/index.html)
+[![GammaMaster® Nozzle](../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg)](../../product/gammamaster-nozzle/index.html)
 
 [**+**](../../product/gammamaster-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -630,7 +630,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $24.99
 
-[![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-E-Heat-Break-4072-W-2250x1500-1.jpg)](../../product/copperhead-c-e-heat-break/index.html)
+[![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-E-Heat-Break-4072-W-2250x1500-1-scaled.jpg)](../../product/copperhead-c-e-heat-break/index.html)
 
 [**+**](../../product/copperhead-c-e-heat-break/index.html)
 
@@ -642,7 +642,7 @@ Out of stock
 
 $31.99
 
-[![Copperhead Hot Block](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/copperhead-hot-block/index.html)
+[![Copperhead Hot Block](../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg)](../../product/copperhead-hot-block/index.html)
 
 [Quick View](#quick-view)
 
@@ -650,7 +650,7 @@ $31.99
 
 $24.99
 
-[![Thermistor cartridge](../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6269-2500px.jpg)](../../product/mosquito-thermistor/index.html)
+[![Thermistor cartridge](../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6269-2500px-scaled.jpg)](../../product/mosquito-thermistor/index.html)
 
 [**+**](../../product/mosquito-thermistor/index.html)
 
@@ -670,7 +670,7 @@ $69.99
 
 $5.99
 
-[![Copperhead Standard Heat Break G2](../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px.jpg)](../../product/copperhead-standard-heat-break-g2/index.html)
+[![Copperhead Standard Heat Break G2](../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px-scaled.jpg)](../../product/copperhead-standard-heat-break-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -678,7 +678,7 @@ $5.99
 
 $29.99
 
-[![Copperhead Silicone Boot](../../wp-content/uploads/2022/03/Copperhead-SiliconeBooth-7190-2500px.jpg)](../../product/copperhead-silicone-boot/index.html)
+[![Copperhead Silicone Boot](../../wp-content/uploads/2022/03/Copperhead-SiliconeBooth-7190-2500px-scaled.jpg)](../../product/copperhead-silicone-boot/index.html)
 
 [Quick View](#quick-view)
 
@@ -688,7 +688,7 @@ $9.99
 
 ON SALE
 
-[![Filament Drying Desiccant 2-pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/filament-drying-desiccant-2-pack/index.html)
+[![Filament Drying Desiccant 2-pack](../../wp-content/uploads/2024/09/20240410-desiccant_packaging-single-SAMPLE_1-scaled.jpg)](../../product/filament-drying-desiccant-2-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -724,7 +724,7 @@ $29.99
 
 $4.99
 
-[![Copperhead LGX Heat Break](../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1.jpg)](../../product/copperhead-lgx-heat-break/index.html)
+[![Copperhead LGX Heat Break](../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1-scaled.jpg)](../../product/copperhead-lgx-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -732,7 +732,7 @@ $4.99
 
 $29.99
 
-[![Copperhead Heat-break for Prusa Mini](../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C.jpg)](../../product/copperhead-heat-break-for-prusa-mini/index.html)
+[![Copperhead Heat-break for Prusa Mini](../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C-scaled.jpg)](../../product/copperhead-heat-break-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -748,7 +748,7 @@ $34.90
 
 $22.99
 
-[![Industrial heater 50W 24v](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/industrial-heater-50w-24v/index.html)
+[![Industrial heater 50W 24v](../../wp-content/uploads/2025/03/IndustrialHeater-50W24V_SliceEngineering_JPEG-scaled.webp)](../../product/industrial-heater-50w-24v/index.html)
 
 [Quick View](#quick-view)
 
@@ -756,7 +756,7 @@ $22.99
 
 $19.99
 
-[![Spare Mosquito Heat-break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-heat-break-1-75mm-standard/index.html)
+[![Spare Mosquito Heat-break 1.75mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Standard.jpg)](../../product/spare-mosquito-heat-break-1-75mm-standard/index.html)
 
 [Quick View](#quick-view)
 
@@ -772,7 +772,7 @@ $29.99
 
 $99.97
 
-[![Spare Mosquito Magnum Heat Break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-magnum-heat-break-1-75mm/index.html)
+[![Spare Mosquito Magnum Heat Break 1.75mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Magnum.jpg)](../../product/spare-mosquito-magnum-heat-break-1-75mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -780,7 +780,7 @@ $99.97
 
 $29.99
 
-[![Copperhead™ Heat Sink (screw mount) G2](../../wp-content/uploads/2021/10/Copperhead-HeatSinkScrewMount-3540-2500px.jpg)](../../product/copperhead-heat-sink-screw-mount-g2/index.html)
+[![Copperhead™ Heat Sink (screw mount) G2](../../wp-content/uploads/2021/10/Copperhead-HeatSinkScrewMount-3540-2500px-scaled.jpg)](../../product/copperhead-heat-sink-screw-mount-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -788,7 +788,7 @@ $29.99
 
 $44.99
 
-[![Mako Hotend for Bambu Lab](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mako-hotend-for-bambu-lab/index.html)
+[![Mako Hotend for Bambu Lab](../../wp-content/uploads/2024/07/Mako-Hotend-No-Fan-1-scaled.jpg)](../../product/mako-hotend-for-bambu-lab/index.html)
 
 [**+**](../../product/mako-hotend-for-bambu-lab/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -800,7 +800,7 @@ From: $129.99
 
 ON SALE
 
-[![Mosquito® 24V Fan with XHP-2 Plug](../../wp-content/uploads/2021/03/MosquitoFan-forArtillery-5397-3750x2500-1.jpg)](../../product/mosquito-24v-fan-with-xhp-2-plug/index.html)
+[![Mosquito® 24V Fan with XHP-2 Plug](../../wp-content/uploads/2021/03/MosquitoFan-forArtillery-5397-3750x2500-1-scaled.jpg)](../../product/mosquito-24v-fan-with-xhp-2-plug/index.html)
 
 [Quick View](#quick-view)
 
@@ -808,7 +808,7 @@ ON SALE
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
-[![Mosquito Magnum+ Air-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
+[![Mosquito Magnum+ Air-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0502-scaled.jpg)](../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -816,7 +816,7 @@ ON SALE
 
 From: $289.99
 
-[![High Performance Fan for Bambu Lab](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/high-performance-fan-for-bambu-lab/index.html)
+[![High Performance Fan for Bambu Lab](../../wp-content/uploads/2026/01/bondtech_SE_BL_FAN_Parent_BambuLabFan_3750x2500.jpg)](../../product/high-performance-fan-for-bambu-lab/index.html)
 
 [**+**](../../product/high-performance-fan-for-bambu-lab/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -826,7 +826,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $19.99
 
-[![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-Heat-Break-4073-W-2250x1500-1.jpg)](../../product/copperhead-c-pro-max-heat-break/index.html)
+[![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-Heat-Break-4073-W-2250x1500-1-scaled.jpg)](../../product/copperhead-c-pro-max-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -834,7 +834,7 @@ $19.99
 
 $31.99
 
-[![Mosquito Magnum+ Convection Shield](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-magnum-convection-shield/index.html)
+[![Mosquito Magnum+ Convection Shield](../../wp-content/uploads/2022/09/convectionshield_2_1000x1000.jpg)](../../product/mosquito-magnum-convection-shield/index.html)
 
 [Quick View](#quick-view)
 
@@ -842,7 +842,7 @@ $31.99
 
 $44.99
 
-[![Prusa Mini Copperhead Hotend Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
+[![Prusa Mini Copperhead Hotend Upgrade Kit](../../wp-content/uploads/2024/06/bondtech_14310_Prusa-Mini-Copperhead-Hotend-Upgrade-Kit_004_3750x2500-scaled.jpg)](../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 

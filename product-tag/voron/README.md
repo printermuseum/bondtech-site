@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![INDX Tool Dock 1515](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/indx-tool-holder-2020/index.html)
+[![INDX Tool Dock 1515](../../wp-content/uploads/2025/12/bondtech_ACC01STS41816_INDX-Tool-dock_DSC0635_3750x2500.jpg)](../../product/indx-tool-holder-2020/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $14.90
 
-[![INDX MGN-12 X-Carriage](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/indx-mgn-12-x-carriage/index.html)
+[![INDX MGN-12 X-Carriage](../../wp-content/uploads/2025/12/bondtech_ACC01MT41813_MGN12H-X-carriage_DSC0647_3750x2500.jpg)](../../product/indx-mgn-12-x-carriage/index.html)
 
 [Quick View](#quick-view)
 
@@ -552,7 +552,7 @@ $9.90
 
 ON SALE
 
-[![LGX Lite Front Plate Voron](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-front-plate-voron/index.html)
+[![LGX Lite Front Plate Voron](../../wp-content/uploads/2022/03/LGX_Lite_Front_Plate_for_Voron_10087-1E_0977-scaled.jpg)](../../product/lgx-lite-front-plate-voron/index.html)
 
 [Quick View](#quick-view)
 
@@ -560,7 +560,7 @@ ON SALE
 
 ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.
 
-[![Mini After LGX Lite Upgrade Kit for Voron V0](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
+[![Mini After LGX Lite Upgrade Kit for Voron V0](../../wp-content/uploads/2022/03/Mini_After_LGX_Lite_for_Voron_V0_Full_Set_15307_0979B-scaled.jpg)](../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
 
 [**+**](../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
 
@@ -574,7 +574,7 @@ $119.00
 
 ON SALE
 
-[![Dragon 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-6-7040-2500px.jpg)](../../product/dragon-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragon 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-6-7040-2500px-scaled.jpg)](../../product/dragon-3007-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -584,7 +584,7 @@ ON SALE
 
 ON SALE
 
-[![PA12 Klicky Mount for Mini After LGX Lite](../../wp-content/uploads/2022/03/LGX-Lite-Mini-After-Clicky-7067-2500px.jpg)](../../product/pa12-klicky-mount-for-mini-after-lgx-lite/index.html)
+[![PA12 Klicky Mount for Mini After LGX Lite](../../wp-content/uploads/2022/03/LGX-Lite-Mini-After-Clicky-7067-2500px-scaled.jpg)](../../product/pa12-klicky-mount-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -594,7 +594,7 @@ ON SALE
 
 ON SALE
 
-[![PA12 X-Carriage for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pa12-x-carriage-for-mini-after-lgx-lite/index.html)
+[![PA12 X-Carriage for Mini After LGX Lite](../../wp-content/uploads/2022/03/PA12_XCarriage_for_Mini_After_LGX_Lite_10090-10-T_0972-scaled.jpg)](../../product/pa12-x-carriage-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -604,7 +604,7 @@ ON SALE
 
 ON SALE
 
-[![PA12 Mini After LGX Lite Main Plastic Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pa12-mini-after-lgx-lite-main-plastic-set/index.html)
+[![PA12 Mini After LGX Lite Main Plastic Set](../../wp-content/uploads/2022/03/Mini_After_LGX_Lite_for_Voron_V0_Full_Set_15307_0979-scaled.jpg)](../../product/pa12-mini-after-lgx-lite-main-plastic-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -614,7 +614,7 @@ ON SALE
 
 ON SALE
 
-[![Dragonfly 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-8-7039-2500px.jpg)](../../product/dragonfly-3010-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragonfly 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-8-7039-2500px-scaled.jpg)](../../product/dragonfly-3010-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -624,7 +624,7 @@ ON SALE
 
 ON SALE
 
-[![Dragonfly 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-7-7041-2500px.jpg)](../../product/dragonfly-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragonfly 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-7-7041-2500px-scaled.jpg)](../../product/dragonfly-3007-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -634,7 +634,7 @@ ON SALE
 
 ON SALE
 
-[![PA12 Strain Relief Set for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pa12-strain-relief-set-for-mini-after-lgx-lite/index.html)
+[![PA12 Strain Relief Set for Mini After LGX Lite](../../wp-content/uploads/2022/03/Voron_V0_Strain_Relief_Set_15308_0975-scaled.jpg)](../../product/pa12-strain-relief-set-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -644,7 +644,7 @@ ON SALE
 
 ON SALE
 
-[![Mosquito 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-3-7042-2500px.jpg)](../../product/mosquito-3010-adapter-for-mini-after-lgx-lite/index.html)
+[![Mosquito 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-3-7042-2500px-scaled.jpg)](../../product/mosquito-3010-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -654,7 +654,7 @@ ON SALE
 
 ON SALE
 
-[![PA12 Cowling for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pa12-cowling-for-mini-after-lgx-lite/index.html)
+[![PA12 Cowling for Mini After LGX Lite](../../wp-content/uploads/2022/03/PA12_Cowling_for_Mini_After_LGX_Lite_10090-1-T_0971-scaled.jpg)](../../product/pa12-cowling-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -664,7 +664,7 @@ ON SALE
 
 ON SALE
 
-[![Mosquito 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-2-7044-2500px.jpg)](../../product/mosquito-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Mosquito 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-2-7044-2500px-scaled.jpg)](../../product/mosquito-3007-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -672,7 +672,7 @@ ON SALE
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
-[![Bondtech Housing Set StealthBurner 5015](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
+[![Bondtech Housing Set StealthBurner 5015](../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_EXT-KIT-97-01_2460-scaled.jpg)](../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
 
 [**+**](../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -682,7 +682,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $169.90
 
-[![LGX Lite for Voron V0.2 Accessories Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-accessories-set/index.html)
+[![LGX Lite for Voron V0.2 Accessories Set](../../wp-content/uploads/2024/02/Bondtech_ACC01VRN41091_LGX-Lite-for-Voron-V02-Accessory-Set_3699-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-accessories-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -692,7 +692,7 @@ $49.90
 
 ON SALE
 
-[![LGX Lite Orbiter Style Mount](../../wp-content/uploads/2022/03/LGX-Lite-Orbiter-Style-Mount-7032-2500px.jpg)](../../product/lgx-lite-orbiter-style-mount/index.html)
+[![LGX Lite Orbiter Style Mount](../../wp-content/uploads/2022/03/LGX-Lite-Orbiter-Style-Mount-7032-2500px-scaled.jpg)](../../product/lgx-lite-orbiter-style-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -700,7 +700,7 @@ ON SALE
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
-[![Bondtech Housing Set StealthBurner CPAP PLUS](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html)
+[![Bondtech Housing Set StealthBurner CPAP PLUS](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_PLUS_EXT-KIT-97-04_2478-scaled.jpg)](../../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html)
 
 [**+**](../../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum-plus/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -710,7 +710,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $169.90
 
-[![Bondtech Housing Set StealthBurner CPAP](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html)
+[![Bondtech Housing Set StealthBurner CPAP](../../wp-content/uploads/2023/06/StealthBurner_V2.4_CPAP_EXT-KIT-97-03_2469-scaled.jpg)](../../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html)
 
 [**+**](../../product/lgx-lite-voron-stealthburner-cpap-part-cooling-mosquito-magnum/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -720,7 +720,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $169.90
 
-[![LGX Lite PRO for Voron V0.2 Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-for-voron-v02-upgrade-kit/index.html)
+[![LGX Lite PRO for Voron V0.2 Upgrade Kit](../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41194_LGX-Lite-PRO-for-Voron-V02-Upgrade-Kit_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-for-voron-v02-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -728,7 +728,7 @@ $169.90
 
 $169.90
 
-[![Bondtech Housing Set StealthBurner 5015 PLUS](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)
+[![Bondtech Housing Set StealthBurner 5015 PLUS](../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_PLUS_EXT-KIT-97-02_2475-scaled.jpg)](../../product/lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)
 
 [**+**](../../product/lgx-lite-voron-stealthburner-5015-part-cooling-magnum-plus/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -738,7 +738,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $169.90
 
-[![LGX Lite for Voron V0.2 Mosquito Hotend Adapter](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-mosquito-hotend-adapter/index.html)
+[![LGX Lite for Voron V0.2 Mosquito Hotend Adapter](../../wp-content/uploads/2024/02/Bondtech_ACC01ADP41116_LGX-Lite-for-Voron-V02-Mosquito-Hotend-Adapter_3624-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-mosquito-hotend-adapter/index.html)
 
 [Quick View](#quick-view)
 
@@ -746,7 +746,7 @@ $169.90
 
 $13.90
 
-[![LGX Lite V2 for Voron V0.2 Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-for-voron-v02-upgrade-kit/index.html)
+[![LGX Lite V2 for Voron V0.2 Upgrade Kit](../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41090_LGX-Lite-for-Voron-V02-Upgrade-Kit_3606-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-v2-for-voron-v02-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -756,7 +756,7 @@ $119.90
 
 ON SALE
 
-[![LGX Lite for Voron V0.2 eXtruder Plate](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-extruder-plate/index.html)
+[![LGX Lite for Voron V0.2 eXtruder Plate](../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41104_LGX-Lite-for-Voron-V02-eXtruder-Plate_3639-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-extruder-plate/index.html)
 
 [Quick View](#quick-view)
 
@@ -764,7 +764,7 @@ ON SALE
 
 ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.
 
-[![LGX Lite for Voron V0.2 (Stock) Hotend Adapter](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-stock-hotend-adapter/index.html)
+[![LGX Lite for Voron V0.2 (Stock) Hotend Adapter](../../wp-content/uploads/2024/02/Bondtech_ACC01ADP41149_LGX-Lite-for-Voron-V02-Voron-Revo-Hotend-Adapter_3615-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-stock-hotend-adapter/index.html)
 
 [Quick View](#quick-view)
 
@@ -774,7 +774,7 @@ $13.90
 
 ON SALE
 
-[![StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-lite-pro-magnum-plus-cpap-with-nozzle-cam/index.html)
+[![StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam](../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_5015_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../../product/stealthburner-lite-pro-magnum-plus-cpap-with-nozzle-cam/index.html)
 
 [Quick View](#quick-view)
 
@@ -784,7 +784,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite for Voron V0.2 Cowling](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-cowling/index.html)
+[![LGX Lite for Voron V0.2 Cowling](../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41092_LGX-Lite-for-Voron-V02-Cowling_3645-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-cowling/index.html)
 
 [Quick View](#quick-view)
 
@@ -794,7 +794,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html)
+[![StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam](../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_CPAP_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../../product/stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html)
 
 [Quick View](#quick-view)
 
@@ -804,7 +804,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite for Voron V0.2 Back Stabilizer](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-voron-v0-2-back-stabilizer/index.html)
+[![LGX Lite for Voron V0.2 Back Stabilizer](../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41115_LGX-Lite-for-Voron-V02-Back-Stabilizer_3633-HDR_3750x2500-scaled.jpg)](../../product/lgx-lite-for-voron-v0-2-back-stabilizer/index.html)
 
 [Quick View](#quick-view)
 

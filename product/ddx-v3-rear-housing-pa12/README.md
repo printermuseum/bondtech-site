@@ -21,8 +21,8 @@ Upgrade Kits
 
 # Rear Housing for Bondtech DDX v3 Direct Drive eXtruder Made of PA12
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-front-housing-pa12/index.html "DDX v3 Front Housing PA12")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-bed-rod-holder-set-ender-5-plus/index.html "DDX Bed Rod Holder Set for Ender-5 Plus")
+* [![](../../wp-content/uploads/2021/02/DDX-v3-front-housing-5170-3750x2500-1-scaled.jpg)](../ddx-v3-front-housing-pa12/index.html "DDX v3 Front Housing PA12")
+* [![](../../wp-content/uploads/2020/10/DDX-BedRodHolder-3787-W-2250x1500-1-scaled.jpg)](../ddx-bed-rod-holder-set-ender-5-plus/index.html "DDX Bed Rod Holder Set for Ender-5 Plus")
 
 **Extended compatibility:**
 
@@ -41,7 +41,7 @@ DDX v3 Rear Housing PA12 quantity
 
 ### You may need
 
-* [![DDX Adapter For Micro Swiss All-Metal](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
+* [![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
   $9.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -328,7 +328,7 @@ With this integrated fan shroud and mount the DDX v3 is even easier to install.
 Snap the fan to the shroud without using screws.
 Adjust the height of the shroud with one front access screw.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9Ijc0MyIgdmlld0JveD0iMCAwIDE5ODAgNzQzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg== "DDX v3 fan shroud height adjustment")
+![](../../wp-content/uploads/2021/02/FanShroudSetup-scaled.jpg "DDX v3 fan shroud height adjustment")
 
 ### Improved Levelling Sensors Mount
 
@@ -371,7 +371,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![DDX Adapter For Micro Swiss All-Metal](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
+* [![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
   $9.00
 
 ---

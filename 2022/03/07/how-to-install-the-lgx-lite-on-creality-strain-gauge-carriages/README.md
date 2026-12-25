@@ -22,7 +22,7 @@ The sets are compatible with the previously mentioned Creality models and Bondte
 For requiring more information or sending us feedback comment below or contact our
 [Customer Support](../../../../contact/index.html "Contact Customer Support").
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjU3NSIgdmlld0JveD0iMCAwIDEwMjAgNTc1Ij48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-6-SE-CR-10-Smart.jpg)
 
 #### Photos Gallery
 
@@ -226,11 +226,11 @@ The M3x27 screw mentioned above can also be replaced with a M3x25 or M3x30.
 
 Before installing the LGX Lite mount plate into the LGX Lite, place the four M3 square nuts into its bottom pockets, then assemble it back again.
 
-[![](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px-scaled.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px.jpg)
 
 Install 2 square nuts in the bottom front pockets. It is a hard fit. Press them down well.](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px.jpg "Install 2 square nuts in the bottom front pockets. It is a hard fit. Press them down well.")
 
-[![](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px-scaled.jpg)
+[![](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px.jpg)
 
 Install 2 square nuts in the bottom rear pockets. It is a hard fit. Press them down well.](../../../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px.jpg "Install 2 square nuts in the bottom rear pockets. It is a hard fit. Press them down well.")
 
@@ -295,7 +295,7 @@ Copy the code of each and paste it to replace the whole slicer’s Start or End 
 
 ![](../../../../wp-content/uploads/2022/03/Start-g-code.jpg)
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNzMiIGhlaWdodD0iMzE4IiB2aWV3Qm94PSIwIDAgMzczIDMxOCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](../../../../wp-content/uploads/2022/03/End-g-code.jpg)
 
 ### You may also download ( and use these additional resources )
 
@@ -321,13 +321,13 @@ Use this g-code file to print a test file that will help you know if your setup 
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
 
-[![](../../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)](../../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)
+[![](../../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px.jpg)](../../../../wp-content/uploads/2022/03/Bondtech-Coin-HT-PLA-7109-2500px-scaled.jpg)
 
 ### Products Gallery ( you may add to cart from here )
 
 ON SALE
 
-[![LGX Lite Perch Set For Creality CR-6](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px.jpg)](../../../../product/lgx-lite-perch-set-for-creality-cr-6/index.html)
+[![LGX Lite Perch Set For Creality CR-6](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px-scaled.jpg)](../../../../product/lgx-lite-perch-set-for-creality-cr-6/index.html)
 
 [Quick View](#quick-view)
 
@@ -337,7 +337,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Perch Set For Creality CR-10 Smart](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-6-mount-7174-2500px-2.jpg)](../../../../product/lgx-lite-perch-set-for-creality-cr-10-smart/index.html)
+[![LGX Lite Perch Set For Creality CR-10 Smart](../../../../wp-content/uploads/2022/03/LGX-Lite-CR-6-mount-7174-2500px-2-scaled.jpg)](../../../../product/lgx-lite-perch-set-for-creality-cr-10-smart/index.html)
 
 [Quick View](#quick-view)
 
@@ -363,7 +363,7 @@ If you didn't already, you can also **[subscribe to our newsletter](../../../../
 
 ## Latest Bondtech Blog Posts
 
-[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-2048x1366.jpg)](../../../../2026/07/29/indx-hardened-nozzles-update/index.html)
+[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-600x400.jpg)](../../../../2026/07/29/indx-hardened-nozzles-update/index.html)
 
 Bondtech INDX NEWS
 
@@ -373,7 +373,7 @@ July 29, 2026
 
 Dear customers, You backed the INDX before anyone had one in their hands, and we deeply appreciate you putting your faith in our new product. [...]
 
-[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-2048x1024.jpg)](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
+[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-600x300.jpg)](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
 
 NEWS
 
@@ -383,7 +383,7 @@ January 23, 2026
 
 A smoother shopping experience for our customers in the US We’re happy to share an update that makes shopping with us even easier. To improve [...]
 
-[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-2048x1144.jpg)](../../../../2025/10/08/new-currency-exchange-policy/index.html)
+[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-600x335.jpg)](../../../../2025/10/08/new-currency-exchange-policy/index.html)
 
 NEWS
 
@@ -391,7 +391,7 @@ NEWS
 
 October 8, 2025
 
-[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-2048x1166.jpg)](../../../../2025/09/26/good-things-take-time/index.html)
+[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-600x342.jpg)](../../../../2025/09/26/good-things-take-time/index.html)
 
 Bondtech INDX
 
@@ -399,7 +399,7 @@ Bondtech INDX
 
 September 26, 2025
 
-[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04.jpg)](../../../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
+[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04-600x300.jpg)](../../../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
 
 LEARN
 
@@ -407,7 +407,7 @@ LEARN
 
 September 2, 2025
 
-[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](../../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
+[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-600x338.jpg)](../../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
 Bondtech INDX LEARN NEWS
 
@@ -417,7 +417,7 @@ April 25, 2025
 
 We unveil more about the Bondtech INDX. What IN means? It relates to a couple of technologies at the core of the INDX's multi-tool capacity.
 
-[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo.jpg)](../../../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
+[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
 
 Bondtech INDX LEARN NEWS
 
@@ -427,7 +427,7 @@ April 4, 2025
 
 Today we unveil a bit more about the Bondtech INDX. We explain what the DX means, and what is it all about.
 
-[![](../../../../wp-content/uploads/2024/03/spinningtop2.jpg)](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
+[![](../../../../wp-content/uploads/2024/03/spinningtop2-600x338.jpg)](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
 
 LEARN
 
@@ -435,7 +435,7 @@ LEARN
 
 October 1, 2024
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 
@@ -443,7 +443,7 @@ Join this journey by subscribing to our newsletter and get the latest insights r
 
 Leave this field empty if you're human:
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 

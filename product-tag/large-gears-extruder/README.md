@@ -219,8 +219,8 @@ Product categories
     - [For UltiMaker 3 Extended](../../product-category/nozzles/3d-solex-nozzles/for-um3-extended/index.html)
     - [For V3 Matchless Block](../../product-category/nozzles/3d-solex-nozzles/for-v3-matchless-block/index.html)
 * [Printheads](../../product-category/printheads/index.html)
-  + [LGX ACE](../../product-category/printheads/lgx-ace-printheads/index.html)
   + [LGX Shortcut](../../product-category/printheads/lgx-shortcut-printheads/index.html)
+  + [LGX ACE](../../product-category/printheads/lgx-ace-printheads/index.html)
   + [Spare Parts](../../product-category/printheads/spare-parts-printheads/index.html)
 * [Accessories](../../product-category/accessories/index.html)
   + [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $99.00
 
-[![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1.jpg)](../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
+[![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $99.00
 
 $79.00
 
-[![LGX PRO Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../product/lgx-pro-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $79.00
 
 $149.90
 
-[![LGX PRO 2.85 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-285-large-gears-extruder/index.html)
+[![LGX PRO 2.85 Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX-PRO.jpg)](../../product/lgx-pro-285-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $149.90
 
 $149.90
 
-[![LGX Shortcut Copperhead Printhead](../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1.jpg)](../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
+[![LGX Shortcut Copperhead Printhead](../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -576,7 +576,7 @@ $178.00
 
 ON SALE
 
-[![LGX Lite Front Plate Voron](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-front-plate-voron/index.html)
+[![LGX Lite Front Plate Voron](../../wp-content/uploads/2022/03/LGX_Lite_Front_Plate_for_Voron_10087-1E_0977-scaled.jpg)](../../product/lgx-lite-front-plate-voron/index.html)
 
 [Quick View](#quick-view)
 
@@ -584,7 +584,7 @@ ON SALE
 
 ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.
 
-[![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px.jpg)](../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
+[![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -592,7 +592,7 @@ ON SALE
 
 From: $178.00
 
-[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px.jpg)](../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -600,7 +600,7 @@ From: $178.00
 
 From: $290.00
 
-[![LGX Pro Metal 1.75 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-metal-1-75-extruder/index.html)
+[![LGX Pro Metal 1.75 eXtruder](../../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../../product/lgx-pro-metal-1-75-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -608,7 +608,7 @@ From: $290.00
 
 $249.90
 
-[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px.jpg)](../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -616,7 +616,7 @@ $249.90
 
 From: $229.00
 
-[![LGX ACE Mosquito Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px.jpg)](../../product/lgx-ace-mosquito-printhead/index.html)
+[![LGX ACE Mosquito Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-PrintHead-6990-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -624,7 +624,7 @@ From: $229.00
 
 $248.00
 
-[![LGX ACE Magnum+ Hotend](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px.jpg)](../../product/lgx-ace-magnum-plus-hotend/index.html)
+[![LGX ACE Magnum+ Hotend](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px-scaled.jpg)](../../product/lgx-ace-magnum-plus-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -632,7 +632,7 @@ $248.00
 
 $289.00
 
-[![LGX Lite Front Plate BeeHive](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-BeeHive-6745-2500px.jpg)](../../product/lgx-lite-front-plate-beehive/index.html)
+[![LGX Lite Front Plate BeeHive](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-BeeHive-6745-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-beehive/index.html)
 
 [Quick View](#quick-view)
 
@@ -640,7 +640,7 @@ $289.00
 
 $5.90
 
-[![LGX Pro Metal HT 1.75 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-metal-ht-175-extruder/index.html)
+[![LGX Pro Metal HT 1.75 eXtruder](../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0262_3750x2500-scaled.jpg)](../../product/lgx-pro-metal-ht-175-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -648,7 +648,7 @@ $5.90
 
 $249.90
 
-[![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px.jpg)](../../product/lgx-shortcut-mosquito-printhead/index.html)
+[![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg)](../../product/lgx-shortcut-mosquito-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -656,7 +656,7 @@ $249.90
 
 $248.00
 
-[![LGX ACE Mosquito Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px.jpg)](../../product/lgx-ace-mosquito-hotend/index.html)
+[![LGX ACE Mosquito Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -666,7 +666,7 @@ $149.00
 
 ON SALE
 
-[![LGX Lite Front Plate Desert](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Desert-6747-2500px.jpg)](../../product/lgx-lite-front-plate-desert/index.html)
+[![LGX Lite Front Plate Desert](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Desert-6747-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-desert/index.html)
 
 [Quick View](#quick-view)
 
@@ -676,7 +676,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Front Plate Cubes](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px.jpg)](../../product/lgx-lite-front-plate-cubes/index.html)
+[![LGX Lite Front Plate Cubes](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-cubes/index.html)
 
 [Quick View](#quick-view)
 
@@ -684,7 +684,7 @@ ON SALE
 
 ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.
 
-[![LGX ACE Magnum+ Printhead](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px.jpg)](../../product/lgx-ace-magnum-plus-printhead/index.html)
+[![LGX ACE Magnum+ Printhead](../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-PrintHead-6994-2500px-scaled.jpg)](../../product/lgx-ace-magnum-plus-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -692,7 +692,7 @@ ON SALE
 
 $388.00
 
-[![LGX Lite Front Plate Annular](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Annular-6749-2500px.jpg)](../../product/lgx-lite-front-plate-annular/index.html)
+[![LGX Lite Front Plate Annular](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Annular-6749-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-annular/index.html)
 
 [Quick View](#quick-view)
 
@@ -702,7 +702,7 @@ $5.90
 
 ON SALE
 
-[![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/index.html)
+[![Fully assembled set](../../wp-content/uploads/2023/01/LGX-Sidewinder-Mosquito-EXT-KIT-93-M_9065-Rectangle-scaled.jpg)](../../product/upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/index.html)
 
 [Quick View](#quick-view)
 
@@ -710,7 +710,7 @@ ON SALE
 
 ~~$299.00~~ Original price was: $299.00.$244.00Current price is: $244.00.
 
-[![LGX Pro Metal 2.85 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-metal-2-85-extruder/index.html)
+[![LGX Pro Metal 2.85 eXtruder](../../wp-content/uploads/2024/04/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder-285-3_3750x2500-1-scaled.jpg)](../../product/lgx-pro-metal-2-85-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -718,7 +718,7 @@ ON SALE
 
 $249.90
 
-[![LGX ACE Copperhead Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px.jpg)](../../product/lgx-ace-copperhead-printhead/index.html)
+[![LGX ACE Copperhead Printhead](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-PrintHead-6988-2500px-scaled.jpg)](../../product/lgx-ace-copperhead-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -726,7 +726,7 @@ $249.90
 
 $178.00
 
-[![LGX ACE Copperhead Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px.jpg)](../../product/lgx-ace-copperhead-hotend/index.html)
+[![LGX ACE Copperhead Hotend](../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px-scaled.jpg)](../../product/lgx-ace-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -734,7 +734,7 @@ $178.00
 
 $79.00
 
-[![LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html)
+[![LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](../../wp-content/uploads/2025/06/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4__DSC0401_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html)
 
 [Quick View](#quick-view)
 
@@ -742,7 +742,7 @@ $79.00
 
 $139.90
 
-[![LGX ACE Mosquito 2.85 Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-mosquito-2-85-hotend/index.html)
+[![LGX ACE Mosquito 2.85 Hotend](../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-M-2.85_LGX-ACE-Mosquito-285-hotend_3821-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-mosquito-2-85-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -750,7 +750,7 @@ $139.90
 
 $149.00
 
-[![LGX Pro Metal HT 2.85 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-metal-ht-285-extruder/index.html)
+[![LGX Pro Metal HT 2.85 eXtruder](../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0261_3750x2500-scaled.jpg)](../../product/lgx-pro-metal-ht-285-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -760,7 +760,7 @@ $249.90
 
 ON SALE
 
-[![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/upgrade-kit-lgx-copperhead-for-artillery-sw-x1-x2-genius/index.html)
+[![Fully assembled set](../../wp-content/uploads/2023/01/LGX_Sidewinder_CopperHead_EXT-KIT-93-C_9058-Rectangle-scaled.jpg)](../../product/upgrade-kit-lgx-copperhead-for-artillery-sw-x1-x2-genius/index.html)
 
 [Quick View](#quick-view)
 
@@ -768,7 +768,7 @@ ON SALE
 
 ~~$249.00~~ Original price was: $249.00.$194.00Current price is: $194.00.
 
-[![LGX ACE Magnum+ 2.85 Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-magnum-2-85-hotend/index.html)
+[![LGX ACE Magnum+ 2.85 Hotend](../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-MMP-2.85_LGX-ACE-Magnum-Plus-285-Hotend_3846-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-magnum-2-85-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -778,7 +778,7 @@ $289.00
 
 ON SALE
 
-[![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/upgrade-kit-lgx-ace-magnum-plus-for-artillery-sw-x1-x2-genius/index.html)
+[![Fully assembled set](../../wp-content/uploads/2023/01/LGX_Sidewinder_ACE_Magnum_Plus_EXT-KIT-93-ACE-MMP_9070-Rectangle-scaled.jpg)](../../product/upgrade-kit-lgx-ace-magnum-plus-for-artillery-sw-x1-x2-genius/index.html)
 
 [Quick View](#quick-view)
 
@@ -788,7 +788,7 @@ ON SALE
 
 ON SALE
 
-[![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/index.html)
+[![Fully assembled set](../../wp-content/uploads/2023/01/LGX-Sidewinder_Mosquito_Magnum_EXT-KIT-93-MM_9067-Rectangle-scaled.jpg)](../../product/upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/index.html)
 
 [Quick View](#quick-view)
 

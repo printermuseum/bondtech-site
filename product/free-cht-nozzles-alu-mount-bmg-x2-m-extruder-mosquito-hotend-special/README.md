@@ -23,8 +23,8 @@ Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../br
 
 # Free CHT Nozzles | BMG-X2-M & Mosquito | Dual Extrusion Special
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html "StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../free-cht-nozzles-bmg-m-extruder-mosquito-hotend-special/index.html "BMG-M & Mosquito | Single Extrusion Special")
+* [![](../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_CPAP_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html "StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam")
+* [![](../../wp-content/uploads/2022/11/Single-Extrusion-Special-4x3-1-scaled.jpg)](../free-cht-nozzles-bmg-m-extruder-mosquito-hotend-special/index.html "BMG-M & Mosquito | Single Extrusion Special")
 
 > **FREE** 4x High Flow RepRap Bondtech CHT nozzles
 > **FREE** 2x BMG ALU Mount

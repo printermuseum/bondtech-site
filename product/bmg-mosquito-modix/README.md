@@ -5,7 +5,7 @@
 
 [**Filter**](#product-sidebar)
 
-![Awaiting product image](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjEyMDAiIHZpZXdCb3g9IjAgMCAxMjAwIDEyMDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Awaiting product image](../../wp-content/uploads/woocommerce-placeholder.webp)
 
 SKU: EXT-BMG-M-MODIX
 Category: [Uncategorized](../../product-category/uncategorized/index.html)
@@ -14,7 +14,7 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # BMG Mosquito Modix
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-m-extruder-standard-for-lulzbot/index.html "Protected: BMG-M Extruder Standard for Lulzbot")
+* [![](../../wp-content/uploads/2020/06/New-BMG-M-2678.jpg)](../bmg-m-extruder-standard-for-lulzbot/index.html "Protected: BMG-M Extruder Standard for Lulzbot")
 
 **Price:**
 

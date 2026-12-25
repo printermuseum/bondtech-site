@@ -21,8 +21,8 @@ Extruders
 
 # Bondtech LGX Large Gears eXtruder with Steel Drive Train for OEMs
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-pro-metal-ht-175-extruder/index.html "LGX Pro Metal HT 1.75 eXtruder")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-pro-metal-1-75-extruder/index.html "LGX Pro Metal 1.75 eXtruder")
+* [![](../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0262_3750x2500-scaled.jpg)](../lgx-pro-metal-ht-175-extruder/index.html "LGX Pro Metal HT 1.75 eXtruder")
+* [![](../../wp-content/uploads/2024/04/bondtech_EXT01LGX41036_LGX-PRO-Metal-eXtruder-3_3750x2500-scaled.jpg)](../lgx-pro-metal-1-75-extruder/index.html "LGX Pro Metal 1.75 eXtruder")
 
 > Each **LGX®** w/ Steel Drive Train extruder is supplied with:
 >
@@ -45,16 +45,16 @@ $122.00
 
 ### You may need
 
-* [![LGX Shortcut Mosquito Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
+* [![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
   $149.00
-* [![LGX Shortcut Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
+* [![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg) LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
   $79.00
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
@@ -357,7 +357,7 @@ Drive wheels’ maintenance windows, for easy cleaning](../../wp-content/uploads
 
 Larger drive wheels, for increased filament grip.](../../wp-content/uploads/2021/01/LGX-details-4415-2250x1500-1.jpg "Larger drive wheels, for increased filament grip.")
 
-[![](../../wp-content/uploads/2021/01/LGX-Packaging-4472-2250x1500-1-scaled.jpg)
+[![](../../wp-content/uploads/2021/01/LGX-Packaging-4472-2250x1500-1.jpg)
 
 a small step for a greener Future, craft boxes without bleaching & no coating](../../wp-content/uploads/2021/01/LGX-Packaging-4472-2250x1500-1.jpg "a small step for a greener Future, craft boxes without bleaching & no coating")
 
@@ -381,7 +381,7 @@ You can find these studs on the accessories bag in your **LGX®** package.
 
 They have a M3 thread with 4 mm depth.
 
-![](../../wp-content/uploads/2021/02/LGX-StepperMotorMountingPoints-5285-3750x2500-1-scaled.jpg)
+![](../../wp-content/uploads/2021/02/LGX-StepperMotorMountingPoints-5285-3750x2500-1.jpg)
 
 [Additional information](#accordion-item-additional_information)
 
@@ -400,11 +400,11 @@ They have a M3 thread with 4 mm depth.
 >
 > Before connecting a **LGX**® to any 3D printer check if the connector pins are wired as shown below:
 
-[![](../../wp-content/uploads/2022/07/LGX-stepper-motor-default-wiring-scaled.jpg)](../../wp-content/uploads/2022/07/LGX-stepper-motor-default-wiring-scaled.jpg)
+[![](../../wp-content/uploads/2022/07/LGX-stepper-motor-default-wiring.jpg)](../../wp-content/uploads/2022/07/LGX-stepper-motor-default-wiring-scaled.jpg)
 
 > After start of service, if the **LGX**® is turning in the wrong direction, swap the top (or bottom) pair of wires to make a correction:
 
-[![](../../wp-content/uploads/2022/07/LGX-stepper-motor-reverse-wiring-scaled.jpg)](../../wp-content/uploads/2022/07/LGX-stepper-motor-reverse-wiring-scaled.jpg)
+[![](../../wp-content/uploads/2022/07/LGX-stepper-motor-reverse-wiring.jpg)](../../wp-content/uploads/2022/07/LGX-stepper-motor-reverse-wiring-scaled.jpg)
 
 ### You may be interested to know
 
@@ -434,7 +434,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 This image below shows what screws are used on the **LGX®**, and the red ones are used to attach the stepper motor and extruder:
 
-![](../../wp-content/uploads/2021/01/LGX-DirectDriveTopView-4652B-ScrewsMeasurements-2250x1500-1-scaled.jpg)
+![](../../wp-content/uploads/2021/01/LGX-DirectDriveTopView-4652B-ScrewsMeasurements-2250x1500-1.jpg)
 
 > To use a plate in between the stepper motor and the extruder, you need to replace the stock M3x27 low head screws with the 3 M3x30 low head screws we send in the accessories bag, which are compatible with printer plates of thicknesses between 0.3 and 2.6mm.
 > **Don’t use a plate in between without using the longer screws.**
@@ -610,16 +610,16 @@ Click the links below to download STEP files with simplified geometries of each 
 
 ### You may need
 
-* [![LGX Shortcut Mosquito Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
+* [![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg) LGX Shortcut Mosquito Hotend](../lgx-shortcut-mosquito-hotend/index.html "LGX Shortcut Mosquito Hotend")
   $149.00
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![LGX Shortcut Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
+* [![LGX Shortcut Copperhead Hotend](../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg) LGX Shortcut Copperhead Hotend](../bondtech-lgx-shortcut-copperhead-hotend/index.html "LGX Shortcut Copperhead Hotend")
   $79.00
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)

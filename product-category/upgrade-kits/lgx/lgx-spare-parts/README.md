@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -554,7 +554,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $2.10
 
-[![Needlebearing](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/needlebearing/index.html)
+[![Needlebearing](../../../../wp-content/uploads/2018/08/Bearing_K3x5x7_web.jpg)](../../../../product/needlebearing/index.html)
 
 [Quick View](#quick-view)
 
@@ -562,7 +562,7 @@ From: $2.10
 
 $1.60
 
-[![LGX Primary Double Gear](../../../../wp-content/uploads/2021/01/LGX-primary-drive-gear-4831-3750x2500-1.jpg)](../../../../product/lgx-primary-gear/index.html)
+[![LGX Primary Double Gear](../../../../wp-content/uploads/2021/01/LGX-primary-drive-gear-4831-3750x2500-1-scaled.jpg)](../../../../product/lgx-primary-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -570,7 +570,7 @@ $1.60
 
 $5.00
 
-[![LGX Secondary Gear](../../../../wp-content/uploads/2021/01/LGX-secondary-drive-gear-4832-3750x2500-1.jpg)](../../../../product/lgx-secondary-gear/index.html)
+[![LGX Secondary Gear](../../../../wp-content/uploads/2021/01/LGX-secondary-drive-gear-4832-3750x2500-1-scaled.jpg)](../../../../product/lgx-secondary-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -578,7 +578,7 @@ $5.00
 
 $4.00
 
-[![Copperhead LGX Heat Break](../../../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1.jpg)](../../../../product/copperhead-lgx-heat-break/index.html)
+[![Copperhead LGX Heat Break](../../../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1-scaled.jpg)](../../../../product/copperhead-lgx-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -586,7 +586,7 @@ $4.00
 
 $29.99
 
-[![LGX Hardened Steel Drive Wheel](../../../../wp-content/uploads/2021/01/LGX-hardened-steel-drive-wheel-4837-3750x2500-1.jpg)](../../../../product/lgx-hardened-steel-drive-wheel/index.html)
+[![LGX Hardened Steel Drive Wheel](../../../../wp-content/uploads/2021/01/LGX-hardened-steel-drive-wheel-4837-3750x2500-1-scaled.jpg)](../../../../product/lgx-hardened-steel-drive-wheel/index.html)
 
 [Quick View](#quick-view)
 
@@ -594,7 +594,7 @@ $29.99
 
 $12.50
 
-[![Nema17 25mm Stepper Motor 14T Gear](../../../../wp-content/uploads/2021/01/LGX-stepper-motor-4843-3750x2500-1.jpg)](../../../../product/nema17-25mm-stepper-motor-14t-gear/index.html)
+[![Nema17 25mm Stepper Motor 14T Gear](../../../../wp-content/uploads/2021/01/LGX-stepper-motor-4843-3750x2500-1-scaled.jpg)](../../../../product/nema17-25mm-stepper-motor-14t-gear/index.html)
 
 [**+**](../../../../product/nema17-25mm-stepper-motor-14t-gear/index.html)
 
@@ -606,7 +606,7 @@ Out of stock
 
 $24.00
 
-[![LGX Mounting Accessories](../../../../wp-content/uploads/2021/01/LGX-Accessories-5277-3750x2500-1.jpg)](../../../../product/lgx-mounting-accessories/index.html)
+[![LGX Mounting Accessories](../../../../wp-content/uploads/2021/01/LGX-Accessories-5277-3750x2500-1-scaled.jpg)](../../../../product/lgx-mounting-accessories/index.html)
 
 [Quick View](#quick-view)
 
@@ -614,7 +614,7 @@ $24.00
 
 $3.99
 
-[![LGX Aluminum DD Interface Plug](../../../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px.jpg)](../../../../product/lgx-aluminum-dd-interface-plug/index.html)
+[![LGX Aluminum DD Interface Plug](../../../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px-scaled.jpg)](../../../../product/lgx-aluminum-dd-interface-plug/index.html)
 
 [Quick View](#quick-view)
 
@@ -622,7 +622,7 @@ $3.99
 
 $15.00
 
-[![LGX Filament Sensor Housing V2 For MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-filament-sensor-housing-v2-for-mk3s/index.html)
+[![LGX Filament Sensor Housing V2 For MK3S](../../../../wp-content/uploads/2022/12/Filament-Sensor-Box-for-Prusa-8889-2500px-scaled.jpg)](../../../../product/lgx-filament-sensor-housing-v2-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -630,7 +630,7 @@ $15.00
 
 $12.90
 
-[![LGX TPE Lever Grip](../../../../wp-content/uploads/2021/01/LGX-TPE-lever-grip-4830-3750x2500-1.jpg)](../../../../product/lgx-tpe-lever-grip/index.html)
+[![LGX TPE Lever Grip](../../../../wp-content/uploads/2021/01/LGX-TPE-lever-grip-4830-3750x2500-1-scaled.jpg)](../../../../product/lgx-tpe-lever-grip/index.html)
 
 [Quick View](#quick-view)
 
@@ -638,7 +638,7 @@ $12.90
 
 $1.90
 
-[![LGX Air-Cooled Heat Sink](../../../../wp-content/uploads/2021/09/LGX-Air-Cold-Block-4640-3750x2500-1.jpg)](../../../../product/lgx-black-anodized-aluminum-heat-sink/index.html)
+[![LGX Air-Cooled Heat Sink](../../../../wp-content/uploads/2021/09/LGX-Air-Cold-Block-4640-3750x2500-1-scaled.jpg)](../../../../product/lgx-black-anodized-aluminum-heat-sink/index.html)
 
 [Quick View](#quick-view)
 
@@ -646,7 +646,7 @@ $1.90
 
 $17.00
 
-[![LGX Air-Cooled Cold Block Mounting Hardware](../../../../wp-content/uploads/2021/01/LGX-air-cooled-cold-block-mounting-hardware-2264-2264px.jpg)](../../../../product/lgx-air-cooled-cold-block-mounting-hardware/index.html)
+[![LGX Air-Cooled Cold Block Mounting Hardware](../../../../wp-content/uploads/2021/01/LGX-air-cooled-cold-block-mounting-hardware-2264-2264px-scaled.jpg)](../../../../product/lgx-air-cooled-cold-block-mounting-hardware/index.html)
 
 [Quick View](#quick-view)
 
@@ -654,7 +654,7 @@ $17.00
 
 $4.00
 
-[![LGX Direct Drive Interface Plug](../../../../wp-content/uploads/2021/01/LGX-direct-drive-plug-4743B-2250x1500-1.jpg)](../../../../product/lgx-direct-drive-interface-plug/index.html)
+[![LGX Direct Drive Interface Plug](../../../../wp-content/uploads/2021/01/LGX-direct-drive-plug-4743B-2250x1500-1-scaled.jpg)](../../../../product/lgx-direct-drive-interface-plug/index.html)
 
 [Quick View](#quick-view)
 
@@ -662,7 +662,7 @@ $4.00
 
 $6.00
 
-[![LGX Bowden Interface Plug](../../../../wp-content/uploads/2021/01/LGX-bowden-interface-plug-4845-3750x2500-1.jpg)](../../../../product/lgx-bowden-interface-plug/index.html)
+[![LGX Bowden Interface Plug](../../../../wp-content/uploads/2021/01/LGX-bowden-interface-plug-4845-3750x2500-1-scaled.jpg)](../../../../product/lgx-bowden-interface-plug/index.html)
 
 [Quick View](#quick-view)
 
@@ -670,7 +670,7 @@ $6.00
 
 $7.00
 
-[![Nema17 25mm Hybrid Stepper 14T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/nema17-25mm-hybrid-stepper-14t-gear/index.html)
+[![Nema17 25mm Hybrid Stepper 14T Gear](../../../../wp-content/uploads/2024/12/Bondtech_ACC01STM41048_Nema17_25mm_Hybrid_Stepper_14T_Gear_0002_3750x2500.jpg)](../../../../product/nema17-25mm-hybrid-stepper-14t-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -678,7 +678,7 @@ $7.00
 
 $24.00
 
-[![LGX Air-Cooled Cold Block M](../../../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-ColdBlock-6940-2500px.jpg)](../../../../product/lgx-air-cooled-cold-block-shortcut-mosquito/index.html)
+[![LGX Air-Cooled Cold Block M](../../../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-ColdBlock-6940-2500px-scaled.jpg)](../../../../product/lgx-air-cooled-cold-block-shortcut-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -688,7 +688,7 @@ $19.00
 
 ON SALE
 
-[![LGX Air-Cooled Cold Block](../../../../wp-content/uploads/2021/01/LGX-Air-Cold-Block-4637-3750x2500-2.jpg)](../../../../product/lgx-air-cooled-cold-block-shortcut-copperhead/index.html)
+[![LGX Air-Cooled Cold Block](../../../../wp-content/uploads/2021/01/LGX-Air-Cold-Block-4637-3750x2500-2-scaled.jpg)](../../../../product/lgx-air-cooled-cold-block-shortcut-copperhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -696,7 +696,7 @@ ON SALE
 
 ~~$15.00~~ Original price was: $15.00.$10.50Current price is: $10.50.
 
-[![LGX Shortcut Copperhead Fan Shroud for Prusa](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-prusa-fan-shroud/index.html)
+[![LGX Shortcut Copperhead Fan Shroud for Prusa](../../../../wp-content/uploads/2023/03/LGX-Shortcut-Mosquito-Fan-Sroud-for-MK3S-10083-5-2500px-scaled.jpg)](../../../../product/lgx-prusa-fan-shroud/index.html)
 
 [Quick View](#quick-view)
 
@@ -706,7 +706,7 @@ $9.00
 
 ON SALE
 
-[![LGX Shortcut Mosquito Fan Shroud for Prusa](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-shortcut-mosquito-fan-shroud-for-prusa/index.html)
+[![LGX Shortcut Mosquito Fan Shroud for Prusa](../../../../wp-content/uploads/2023/03/LGX-Shortcut-Mosquito-Fan-Sroud-for-MK3S-10083-5-2500px-scaled.jpg)](../../../../product/lgx-shortcut-mosquito-fan-shroud-for-prusa/index.html)
 
 [Quick View](#quick-view)
 
@@ -714,7 +714,7 @@ ON SALE
 
 ~~$9.00~~ Original price was: $9.00.$6.30Current price is: $6.30.
 
-[![LGX SK Copperhead 4010 Fan shroud](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-sk-copperhead-4010-fan-shroud/index.html)
+[![LGX SK Copperhead 4010 Fan shroud](../../../../wp-content/uploads/2024/07/bondtech_02PRT61FSD00129_LGX-SK-Copperhead-4010-Fan-shroud_3928_3750x2500-scaled.jpg)](../../../../product/lgx-sk-copperhead-4010-fan-shroud/index.html)
 
 [Quick View](#quick-view)
 

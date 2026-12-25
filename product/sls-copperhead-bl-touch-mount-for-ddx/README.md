@@ -23,8 +23,8 @@ Upgrade Kits
 
 # SLS Made BL Touch Mount for Copperhead on Bondtech DDX for Creality
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-12mm-ezabl-mount-for-ddx/index.html "SLS 12mm EZABL Mount For DDX")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-pro-mosquito-bl-touch-mount-for-ddx/index.html "SLS Pro/Mosquito BL Touch Mount For DDX")
+* [![](../../wp-content/uploads/2020/10/DDX-EZABL12mmMount-3960-W-2250x1500-1-scaled.jpg)](../sls-12mm-ezabl-mount-for-ddx/index.html "SLS 12mm EZABL Mount For DDX")
+* [![](../../wp-content/uploads/2021/10/SLS_PROMosquito_BL_Touch_Mount_DDX_10079-61_0991-scaled.jpg)](../sls-pro-mosquito-bl-touch-mount-for-ddx/index.html "SLS Pro/Mosquito BL Touch Mount For DDX")
 
 * Mount a BL Touch bed levelling sensor onto the DDX.
 * Part made of PA12 (Nylon) with the SLS 3D printing process.

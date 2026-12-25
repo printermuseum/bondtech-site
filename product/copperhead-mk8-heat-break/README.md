@@ -22,8 +22,8 @@ Hotends
 
 # Slice Engineering MK8 Heat Break for Copperhead™ Hotends
 
-* [![Copper with W2S (Tungsten Disulfide) coating](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-c-e-heat-break/index.html "Copperhead C-E Heat Break")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-mk10-heat-break/index.html "Copperhead MK10 Heat Break")
+* [![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-E-Heat-Break-4072-W-2250x1500-1-scaled.jpg)](../copperhead-c-e-heat-break/index.html "Copperhead C-E Heat Break")
+* [![](../../wp-content/uploads/2020/05/Copperhead-MK10-1200x800-2.jpg)](../copperhead-mk10-heat-break/index.html "Copperhead MK10 Heat Break")
 
 This Heat break reached EOL and will not be re-stocked due to have been discontinued by Slice Engineering.
 

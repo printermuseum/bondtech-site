@@ -19,8 +19,8 @@ Upgrade Kits
 
 # Bondtech DDX Tube Mount for CR-10(S) Pro/Max
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-tube-mount-for-cr-10-v2-v3/index.html "DDX Tube Mount for CR-10 v2 & v3")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-pa12-fan-shroud-for-cr-10s-pro-max/index.html "DDX v3 PA12 Fan Shroud for CR-10(S) Pro/Max")
+* [![](../../wp-content/uploads/2021/02/DDX-CR-10v2-bowden-mount-5263-3750x2500-1-scaled.jpg)](../ddx-tube-mount-for-cr-10-v2-v3/index.html "DDX Tube Mount for CR-10 v2 & v3")
+* [![](../../wp-content/uploads/2021/02/DDXaccesories-40x40x20FanShroud-5618-2250x1500-1-scaled.jpg)](../ddx-v3-pa12-fan-shroud-for-cr-10s-pro-max/index.html "DDX v3 PA12 Fan Shroud for CR-10(S) Pro/Max")
 
 * Spare part of the DDX Adapter sets for CR-10(S) Pro/Max
 * Made of PA12 (nylon);

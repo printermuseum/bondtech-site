@@ -17,8 +17,8 @@ Spare Parts
 
 # Replacement 24V 50W Heater for LGX Mosquito for Sidewinder
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../custom-thermocouple-type-k-285-mm/index.html "Custom Thermocouple – Type K / 285 mm")
-* [![All items in the box](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-accessories-for-artillery-sidewinder-and-genius/index.html "LGX Accessories For Artillery Sidewinder and Genius")
+* [![](../../wp-content/uploads/2023/01/CustomThermocouple-TypeK-scaled.jpg)](../custom-thermocouple-type-k-285-mm/index.html "Custom Thermocouple – Type K / 285 mm")
+* [![All items in the box](../../wp-content/uploads/2023/01/LGX_Sidewinder_Accessories_15157_8992-Rectangle-scaled.jpg)](../lgx-accessories-for-artillery-sidewinder-and-genius/index.html "LGX Accessories For Artillery Sidewinder and Genius")
 
 > This heater has the following specifications:
 >
@@ -34,9 +34,9 @@ $9.90
 
 ### You may need
 
-* [![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Mosquito Magnum for SideWinder & Genius](../upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/index.html "LGX Mosquito Magnum for SideWinder & Genius")
+* [![Fully assembled set](../../wp-content/uploads/2023/01/LGX-Sidewinder_Mosquito_Magnum_EXT-KIT-93-MM_9067-Rectangle-scaled.jpg) LGX Mosquito Magnum for SideWinder & Genius](../upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/index.html "LGX Mosquito Magnum for SideWinder & Genius")
   ~~$329.00~~ Original price was: $329.00.$274.00Current price is: $274.00.
-* [![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Mosquito for SideWinder & Genius](../upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/index.html "LGX Mosquito for SideWinder & Genius")
+* [![Fully assembled set](../../wp-content/uploads/2023/01/LGX-Sidewinder-Mosquito-EXT-KIT-93-M_9065-Rectangle-scaled.jpg) LGX Mosquito for SideWinder & Genius](../upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/index.html "LGX Mosquito for SideWinder & Genius")
   ~~$299.00~~ Original price was: $299.00.$244.00Current price is: $244.00.
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -326,9 +326,9 @@ $9.90
 
 ### You may need
 
-* [![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Mosquito for SideWinder & Genius](../upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/index.html "LGX Mosquito for SideWinder & Genius")
+* [![Fully assembled set](../../wp-content/uploads/2023/01/LGX-Sidewinder-Mosquito-EXT-KIT-93-M_9065-Rectangle-scaled.jpg) LGX Mosquito for SideWinder & Genius](../upgrade-kit-lgx-mosquito-for-artillery-sw-x1-x2-genius/index.html "LGX Mosquito for SideWinder & Genius")
   ~~$299.00~~ Original price was: $299.00.$244.00Current price is: $244.00.
-* [![Fully assembled set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Mosquito Magnum for SideWinder & Genius](../upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/index.html "LGX Mosquito Magnum for SideWinder & Genius")
+* [![Fully assembled set](../../wp-content/uploads/2023/01/LGX-Sidewinder_Mosquito_Magnum_EXT-KIT-93-MM_9067-Rectangle-scaled.jpg) LGX Mosquito Magnum for SideWinder & Genius](../upgrade-kit-lgx-mosquito-magnum-for-artillery-sw-x1-x2-genius/index.html "LGX Mosquito Magnum for SideWinder & Genius")
   ~~$329.00~~ Original price was: $329.00.$274.00Current price is: $274.00.
 
 ---

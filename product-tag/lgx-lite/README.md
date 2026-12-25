@@ -219,8 +219,8 @@ Product categories
     - [For UltiMaker 3 Extended](../../product-category/nozzles/3d-solex-nozzles/for-um3-extended/index.html)
     - [For V3 Matchless Block](../../product-category/nozzles/3d-solex-nozzles/for-v3-matchless-block/index.html)
 * [Printheads](../../product-category/printheads/index.html)
-  + [LGX ACE](../../product-category/printheads/lgx-ace-printheads/index.html)
   + [LGX Shortcut](../../product-category/printheads/lgx-shortcut-printheads/index.html)
+  + [LGX ACE](../../product-category/printheads/lgx-ace-printheads/index.html)
   + [Spare Parts](../../product-category/printheads/spare-parts-printheads/index.html)
 * [Accessories](../../product-category/accessories/index.html)
   + [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../product/lgx-lite-v2-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $69.90
 
-[![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px.jpg)](../../product/lgx-steel-drive-train-upgrade-set/index.html)
+[![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg)](../../product/lgx-steel-drive-train-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $69.90
 
 $34.90
 
-[![LGX Lite PRO eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../product/lgx-lite-pro-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $34.90
 
 $119.90
 
-[![LGX Lite V2 Large Gears eXtruder (no motor)](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-large-gears-extruder-no-motor/index.html)
+[![LGX Lite V2 Large Gears eXtruder (no motor)](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41008_LGX-Lite-V2-Large-Gears-eXtruder_no-motor_2940_3750x2500-scaled.jpg)](../../product/lgx-lite-v2-large-gears-extruder-no-motor/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $119.90
 
 $57.90
 
-[![LGX Lite ALU Mount Plate for Mosquito](../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px.jpg)](../../product/lgx-lite-alu-mount-plate-for-mosquito/index.html)
+[![LGX Lite ALU Mount Plate for Mosquito](../../wp-content/uploads/2021/12/LGX-Lite-Mosquito-Adapter-6783-2500px-scaled.jpg)](../../product/lgx-lite-alu-mount-plate-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ $57.90
 
 $14.90
 
-[![Nema14 20mm Round Stepper Motor 10T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html)
+[![Nema14 20mm Round Stepper Motor 10T Gear](../../wp-content/uploads/2024/06/bondtech_ACC04STM41213_Nema14-20mm-Round-Stepper-Motor-10T-Gear_9618_3750x2500-scaled.jpg)](../../product/nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html)
 
 [Quick View](#quick-view)
 
@@ -584,7 +584,7 @@ $24.00
 
 ON SALE
 
-[![LGX Lite Front Plate Voron](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-front-plate-voron/index.html)
+[![LGX Lite Front Plate Voron](../../wp-content/uploads/2022/03/LGX_Lite_Front_Plate_for_Voron_10087-1E_0977-scaled.jpg)](../../product/lgx-lite-front-plate-voron/index.html)
 
 [Quick View](#quick-view)
 
@@ -592,7 +592,7 @@ ON SALE
 
 ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.
 
-[![LGX Lite to LGX Lite V2 Upgrade Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-to-lgx-lite-v2-upgrade-set/index.html)
+[![LGX Lite to LGX Lite V2 Upgrade Set](../../wp-content/uploads/2023/11/Bondtech_ACC01STS41013_LGXX-Lite-V1-to-V2-Upgrade-Set_2864_3750x2500-scaled.jpg)](../../product/lgx-lite-to-lgx-lite-v2-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -600,7 +600,7 @@ ON SALE
 
 $24.90
 
-[![LGX Lite Arrow for Creality](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-arrow-for-creality/index.html)
+[![LGX Lite Arrow for Creality](../../wp-content/uploads/2022/05/LGX_Lite_Arrow_For_Creality_EXT-KIT-90_9822-scaled.jpg)](../../product/lgx-lite-arrow-for-creality/index.html)
 
 [Quick View](#quick-view)
 
@@ -608,7 +608,7 @@ $24.90
 
 $59.90
 
-[![Mini After LGX Lite Upgrade Kit for Voron V0](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
+[![Mini After LGX Lite Upgrade Kit for Voron V0](../../wp-content/uploads/2022/03/Mini_After_LGX_Lite_for_Voron_V0_Full_Set_15307_0979B-scaled.jpg)](../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
 
 [**+**](../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
 
@@ -622,7 +622,7 @@ $119.00
 
 ON SALE
 
-[![Dragon 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-6-7040-2500px.jpg)](../../product/dragon-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragon 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-6-7040-2500px-scaled.jpg)](../../product/dragon-3007-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -630,17 +630,15 @@ ON SALE
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
-ON SALE
-
-[![PA12 Klicky Mount for Mini After LGX Lite](../../wp-content/uploads/2022/03/LGX-Lite-Mini-After-Clicky-7067-2500px.jpg)](../../product/pa12-klicky-mount-for-mini-after-lgx-lite/index.html)
+[![PA12 Klicky Mount for Mini After LGX Lite](../../wp-content/uploads/2022/03/LGX-Lite-Mini-After-Clicky-7067-2500px-scaled.jpg)](../../product/pa12-klicky-mount-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
 [PA12 Klicky Mount for Mini After LGX Lite](../../product/pa12-klicky-mount-for-mini-after-lgx-lite/index.html)
 
-~~$9.00~~ Original price was: $9.00.$6.30Current price is: $6.30.
+$6.30
 
-[![LGX Lite Front Plate BeeHive](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-BeeHive-6745-2500px.jpg)](../../product/lgx-lite-front-plate-beehive/index.html)
+[![LGX Lite Front Plate BeeHive](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-BeeHive-6745-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-beehive/index.html)
 
 [Quick View](#quick-view)
 
@@ -650,7 +648,7 @@ $5.90
 
 ON SALE
 
-[![PA12 X-Carriage for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pa12-x-carriage-for-mini-after-lgx-lite/index.html)
+[![PA12 X-Carriage for Mini After LGX Lite](../../wp-content/uploads/2022/03/PA12_XCarriage_for_Mini_After_LGX_Lite_10090-10-T_0972-scaled.jpg)](../../product/pa12-x-carriage-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -660,7 +658,7 @@ ON SALE
 
 ON SALE
 
-[![PA12 Mini After LGX Lite Main Plastic Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pa12-mini-after-lgx-lite-main-plastic-set/index.html)
+[![PA12 Mini After LGX Lite Main Plastic Set](../../wp-content/uploads/2022/03/Mini_After_LGX_Lite_for_Voron_V0_Full_Set_15307_0979-scaled.jpg)](../../product/pa12-mini-after-lgx-lite-main-plastic-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -668,7 +666,7 @@ ON SALE
 
 ~~$49.00~~ Original price was: $49.00.$34.30Current price is: $34.30.
 
-[![Arrow Hotend Upgrade Adapter Set](../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1.jpg)](../../product/arrow-hotend-upgrade-adapter-set/index.html)
+[![Arrow Hotend Upgrade Adapter Set](../../wp-content/uploads/2022/05/LGX-Lite-Arrow-hoted-adapter-set-ADAPTER-7284-2500px-1-scaled.jpg)](../../product/arrow-hotend-upgrade-adapter-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -678,7 +676,7 @@ $29.90
 
 ON SALE
 
-[![Dragonfly 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-8-7039-2500px.jpg)](../../product/dragonfly-3010-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragonfly 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-8-7039-2500px-scaled.jpg)](../../product/dragonfly-3010-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -686,7 +684,7 @@ ON SALE
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
-[![LGX Lite PA12 Mount Set for Copperhead (groove mount)](../../wp-content/uploads/2021/12/LGX-Lite-Copperhead-mount-6919-2500px.jpg)](../../product/lgx-lite-pa12-mount-set-for-copperhead/index.html)
+[![LGX Lite PA12 Mount Set for Copperhead (groove mount)](../../wp-content/uploads/2021/12/LGX-Lite-Copperhead-mount-6919-2500px-scaled.jpg)](../../product/lgx-lite-pa12-mount-set-for-copperhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -696,7 +694,7 @@ $14.90
 
 ON SALE
 
-[![LGX Lite Front Plate Desert](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Desert-6747-2500px.jpg)](../../product/lgx-lite-front-plate-desert/index.html)
+[![LGX Lite Front Plate Desert](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Desert-6747-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-desert/index.html)
 
 [Quick View](#quick-view)
 
@@ -706,7 +704,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Front Plate Cubes](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px.jpg)](../../product/lgx-lite-front-plate-cubes/index.html)
+[![LGX Lite Front Plate Cubes](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-cubes/index.html)
 
 [Quick View](#quick-view)
 
@@ -716,7 +714,7 @@ ON SALE
 
 ON SALE
 
-[![Dragonfly 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-7-7041-2500px.jpg)](../../product/dragonfly-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragonfly 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-7-7041-2500px-scaled.jpg)](../../product/dragonfly-3007-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -724,7 +722,7 @@ ON SALE
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
-[![CPAP Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-cpap-kit/index.html)
+[![CPAP Kit](../../wp-content/uploads/2023/06/Stealthburner_CPAP_kit_15173-scaled.jpg)](../../product/stealthburner-cpap-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -732,7 +730,7 @@ ON SALE
 
 $74.90
 
-[![LGX Lite Accessories for Vyper](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-accessories-for-vyper/index.html)
+[![LGX Lite Accessories for Vyper](../../wp-content/uploads/2023/11/Bondtech_ACC01NYC41025_LGX-Lite-Accessories-for-Vyper_3000-HDR-scaled.jpg)](../../product/lgx-lite-accessories-for-vyper/index.html)
 
 [Quick View](#quick-view)
 
@@ -742,7 +740,7 @@ $29.90
 
 ON SALE
 
-[![PA12 Strain Relief Set for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pa12-strain-relief-set-for-mini-after-lgx-lite/index.html)
+[![PA12 Strain Relief Set for Mini After LGX Lite](../../wp-content/uploads/2022/03/Voron_V0_Strain_Relief_Set_15308_0975-scaled.jpg)](../../product/pa12-strain-relief-set-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -752,7 +750,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Perch Set For Creality CR-6](../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px.jpg)](../../product/lgx-lite-perch-set-for-creality-cr-6/index.html)
+[![LGX Lite Perch Set For Creality CR-6](../../wp-content/uploads/2022/03/LGX-Lite-CR-10-Smart-Mount-7175-2500px-scaled.jpg)](../../product/lgx-lite-perch-set-for-creality-cr-6/index.html)
 
 [Quick View](#quick-view)
 
@@ -762,7 +760,7 @@ ON SALE
 
 ON SALE
 
-[![Mosquito 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-3-7042-2500px.jpg)](../../product/mosquito-3010-adapter-for-mini-after-lgx-lite/index.html)
+[![Mosquito 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-3-7042-2500px-scaled.jpg)](../../product/mosquito-3010-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -772,7 +770,7 @@ ON SALE
 
 ON SALE
 
-[![PA12 Cowling for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pa12-cowling-for-mini-after-lgx-lite/index.html)
+[![PA12 Cowling for Mini After LGX Lite](../../wp-content/uploads/2022/03/PA12_Cowling_for_Mini_After_LGX_Lite_10090-1-T_0971-scaled.jpg)](../../product/pa12-cowling-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -780,7 +778,7 @@ ON SALE
 
 ~~$27.00~~ Original price was: $27.00.$18.90Current price is: $18.90.
 
-[![LGX Lite Front Plate Annular](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Annular-6749-2500px.jpg)](../../product/lgx-lite-front-plate-annular/index.html)
+[![LGX Lite Front Plate Annular](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Annular-6749-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-annular/index.html)
 
 [Quick View](#quick-view)
 
@@ -788,7 +786,7 @@ ON SALE
 
 $5.90
 
-[![LGX Lite PA12 Mount for MGN12 Carriages](../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px.jpg)](../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN12 Carriages](../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px-scaled.jpg)](../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -798,7 +796,7 @@ $9.90
 
 ON SALE
 
-[![LGX Lite PA12 Mount for MGN9 Carriages](../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px.jpg)](../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN9 Carriages](../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px-scaled.jpg)](../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -806,7 +804,7 @@ ON SALE
 
 ~~$9.90~~ Original price was: $9.90.$6.93Current price is: $6.93.
 
-[![StealthBurner EBB36 Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-ebb36-kit/index.html)
+[![StealthBurner EBB36 Kit](../../wp-content/uploads/2023/06/Stealthburner_EBB36_Kit_15171_0003-1-scaled.jpg)](../../product/stealthburner-ebb36-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -816,7 +814,7 @@ $114.90
 
 ON SALE
 
-[![Mosquito 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-2-7044-2500px.jpg)](../../product/mosquito-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Mosquito 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-2-7044-2500px-scaled.jpg)](../../product/mosquito-3007-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -824,7 +822,7 @@ ON SALE
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
-[![Bondtech Housing Set StealthBurner 5015](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
+[![Bondtech Housing Set StealthBurner 5015](../../wp-content/uploads/2023/06/StealthBurner_V2.4_5015_EXT-KIT-97-01_2460-scaled.jpg)](../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
 
 [**+**](../../product/lgx-lite-voron-stealthburner-5015-part-cooling-mosquito-magnum/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -834,7 +832,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $169.90
 
-[![LGX Lite PA12 Mount for MGN7 Carriages](../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px.jpg)](../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN7 Carriages](../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px-scaled.jpg)](../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -842,7 +840,7 @@ $169.90
 
 $9.90
 
-[![StealthBurner Nozzle Camera Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-camera-kit/index.html)
+[![StealthBurner Nozzle Camera Kit](../../wp-content/uploads/2023/06/Stealthburner_CameraKit_15172_0003-scaled.jpg)](../../product/stealthburner-camera-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -852,7 +850,7 @@ $128.90
 
 ON SALE
 
-[![LGX Lite Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-upgrade-kit-for-ender-7/index.html)
+[![LGX Lite Upgrade kit for Ender-7](../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-01_creality-ender-7-lgx-lite-upgrade-kit_3750x2500-1-scaled.jpg)](../../product/lgx-lite-upgrade-kit-for-ender-7/index.html)
 
 [Quick View](#quick-view)
 

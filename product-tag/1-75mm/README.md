@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $99.00
 
-[![IFS Extruder for Prusa Mini(+) IDGA](../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1.jpg)](../../product/ifs-extruder-for-prusa-mini/index.html)
+[![IFS Extruder for Prusa Mini(+) IDGA](../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1-scaled.jpg)](../../product/ifs-extruder-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $99.00
 
 $75.00
 
-[![BMG-M Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bmg-m-extruder/index.html)
+[![BMG-M Extruder IDGA](../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg)](../../product/bmg-m-extruder/index.html)
 
 [**+**](../../product/bmg-m-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -560,7 +560,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $80.00
 
-[![LGX PRO Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-pro-large-gears-extruder/index.html)
+[![LGX PRO Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX_Pro_Large_Gears_eXtruder_EXT-LGX-PRO_2009B-scaled.jpg)](../../product/lgx-pro-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -568,7 +568,7 @@ $80.00
 
 $149.90
 
-[![Prusa Mini Extruder Upgrade To IFS™](../../wp-content/uploads/2021/06/IFS-Extruder-Upgrade-for-Prusa-Mini-5863-2250x1500-1.jpg)](../../product/prusa-mini-extruder-upgrade-to-ifs/index.html)
+[![Prusa Mini Extruder Upgrade To IFS™](../../wp-content/uploads/2021/06/IFS-Extruder-Upgrade-for-Prusa-Mini-5863-2250x1500-1-scaled.jpg)](../../product/prusa-mini-extruder-upgrade-to-ifs/index.html)
 
 [Quick View](#quick-view)
 
@@ -576,7 +576,7 @@ $149.90
 
 $34.00
 
-[![LGX Shortcut Copperhead Printhead](../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1.jpg)](../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
+[![LGX Shortcut Copperhead Printhead](../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -584,7 +584,7 @@ $34.00
 
 $178.00
 
-[![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px.jpg)](../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
+[![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -592,7 +592,7 @@ $178.00
 
 From: $178.00
 
-[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px.jpg)](../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -600,7 +600,7 @@ From: $178.00
 
 From: $290.00
 
-[![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px.jpg)](../../product/lgx-shortcut-mosquito-hotend/index.html)
+[![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg)](../../product/lgx-shortcut-mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -610,7 +610,7 @@ $149.00
 
 New
 
-[![BMG-X2-M Dual Extruder For Mosquito IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bmg-x2-m-extruder-for-mosquito/index.html)
+[![BMG-X2-M Dual Extruder For Mosquito IDGA](../../wp-content/uploads/2019/10/BMG_X2_Mosquito_EXT-BMGX2-M_9323-Rectangle-scaled.jpg)](../../product/bmg-x2-m-extruder-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -618,7 +618,7 @@ New
 
 $135.00
 
-[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px.jpg)](../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -626,7 +626,7 @@ $135.00
 
 From: $229.00
 
-[![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px.jpg)](../../product/lgx-shortcut-mosquito-printhead/index.html)
+[![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg)](../../product/lgx-shortcut-mosquito-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -634,7 +634,7 @@ From: $229.00
 
 $248.00
 
-[![Spare Mosquito Conduction Heat-break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
+[![Spare Mosquito Conduction Heat-break 1.75mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Conduct.jpg)](../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -674,7 +674,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-lite-pro-magnum-plus-cpap-with-nozzle-cam/index.html)
+[![StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam](../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_5015_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../../product/stealthburner-lite-pro-magnum-plus-cpap-with-nozzle-cam/index.html)
 
 [Quick View](#quick-view)
 
@@ -684,7 +684,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html)
+[![StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam](../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_CPAP_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../../product/stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html)
 
 [Quick View](#quick-view)
 

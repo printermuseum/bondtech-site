@@ -529,20 +529,20 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-![](../../../../../wp-content/uploads/2023/01/LGX_Sidewinder_ACE_Magnum_Plus_EXT-KIT-93-ACE-MMP_9166-scaled.jpg)
+![](../../../../../wp-content/uploads/2023/01/LGX_Sidewinder_ACE_Magnum_Plus_EXT-KIT-93-ACE-MMP_9166.jpg)
 
-![](../../../../../wp-content/uploads/2023/01/LGX_Sidewinder_CopperHead_EXT-KIT-93-C_9245-scaled.jpg)
+![](../../../../../wp-content/uploads/2023/01/LGX_Sidewinder_CopperHead_EXT-KIT-93-C_9245.jpg)
 
-![](../../../../../wp-content/uploads/2023/01/LGX-Sidewinder_Mosquito_Magnum_EXT-KIT-93-MM_9224-scaled.jpg)
+![](../../../../../wp-content/uploads/2023/01/LGX-Sidewinder_Mosquito_Magnum_EXT-KIT-93-MM_9224.jpg)
 
 Use these items to upgrade your Artillery SideWinder to process 2.85mm filament with the LGX™ Pro 2.85 Large Gears eXtruder and Mosquito Magnum+ 2.85 hotend.
 
-[![LGX PRO 2.85 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../../product/lgx-pro-285-large-gears-extruder/index.html)
+[![LGX PRO 2.85 Large Gears eXtruder](../../../../../wp-content/uploads/2023/05/LGX-PRO.jpg)](../../../../../product/lgx-pro-285-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ Use these items to upgrade your Artillery SideWinder to process 2.85mm filament 
 
 $149.90
 
-[![All items in the box](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
+[![All items in the box](../../../../../wp-content/uploads/2023/01/LGX_Sidewinder_Accessories_15157_8992-Rectangle-scaled.jpg)](../../../../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $149.90
 
 $54.90
 
-[![LGX ACE Magnum+ 2.85 Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../../product/lgx-ace-magnum-2-85-hotend/index.html)
+[![LGX ACE Magnum+ 2.85 Hotend](../../../../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-MMP-2.85_LGX-ACE-Magnum-Plus-285-Hotend_3846-HDR_3750x2500-scaled.jpg)](../../../../../product/lgx-ace-magnum-2-85-hotend/index.html)
 
 [Quick View](#quick-view)
 

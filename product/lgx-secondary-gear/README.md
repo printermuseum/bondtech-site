@@ -17,8 +17,8 @@ Upgrade Kits
 
 # Bondtech LGX™ Spare Part - Secondary Gear Made of High Temp Plastic
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-primary-gear/index.html "LGX Primary Double Gear")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-hardened-steel-drive-wheel/index.html "LGX Hardened Steel Drive Wheel")
+* [![](../../wp-content/uploads/2021/01/LGX-primary-drive-gear-4831-3750x2500-1-scaled.jpg)](../lgx-primary-gear/index.html "LGX Primary Double Gear")
+* [![](../../wp-content/uploads/2021/01/LGX-hardened-steel-drive-wheel-4837-3750x2500-1-scaled.jpg)](../lgx-hardened-steel-drive-wheel/index.html "LGX Hardened Steel Drive Wheel")
 
 Spare part made of a technical polymer called PBT, with higher mechanical and working temperature resistance than POM, to replace a secondary gear on Bondtech LGX™ Large Gears eXtruders.
 

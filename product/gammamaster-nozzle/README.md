@@ -28,8 +28,8 @@ Nozzles
 
 # GammaMaster Nozzles for Abrasive Materials by Slice Engineering
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-cht-spider-coated-brass-nozzle/index.html "Bondtech CHT® Spider Coated Brass Nozzle")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-cht-bimetal-mk8-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack")
+* [![](../../wp-content/uploads/2023/09/bondtech_600-C-CHT-CSP-175-T_cht-coated-brass-spider-nozzles-triad_3750x2500-scaled.jpg)](../bondtech-cht-spider-coated-brass-nozzle/index.html "Bondtech CHT® Spider Coated Brass Nozzle")
+* [![](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../bondtech-cht-bimetal-mk8-coated-4-nozzle-pack/index.html "Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack")
 
 Introducing the GammaMaster® Nozzle – the newest nozzle technology by Slice Engineering, incorporating cutting-edge developments in metallurgy and surface preparation.
 

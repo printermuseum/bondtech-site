@@ -23,8 +23,8 @@ Accessories
 
 # Slice Engineering Groove Mount Heat Sink G2 for Copperhead Hotends
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-heat-sink-screw-mount-g2/index.html "Copperhead™ Heat Sink (screw mount) G2")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-standard-heat-break-g2/index.html "Copperhead Standard Heat Break G2")
+* [![](../../wp-content/uploads/2021/10/Copperhead-HeatSinkScrewMount-3540-2500px-scaled.jpg)](../copperhead-heat-sink-screw-mount-g2/index.html "Copperhead™ Heat Sink (screw mount) G2")
+* [![](../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px-scaled.jpg)](../copperhead-standard-heat-break-g2/index.html "Copperhead Standard Heat Break G2")
 
 This Heat Sink is a part of the new flexible assembly
 **Copperhead™ Hotend** from Slice Engineering

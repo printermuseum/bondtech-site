@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![IFS Extruder for Prusa Mini(+) IDGA](../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1.jpg)](../../product/ifs-extruder-for-prusa-mini/index.html)
+[![IFS Extruder for Prusa Mini(+) IDGA](../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1-scaled.jpg)](../../product/ifs-extruder-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $75.00
 
-[![OEM IDGA Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/oem-idga-set/index.html)
+[![OEM IDGA Set](../../wp-content/uploads/2023/06/BMG_Drive_Gears_IDGA_ballbearings_15165_0603-scaled.jpg)](../../product/oem-idga-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $75.00
 
 $18.00
 
-[![BMG IDGA Retro-fit Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bmg-integrated-drive-gear-assembly-set/index.html)
+[![BMG IDGA Retro-fit Set](../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_ballbearings_15165_0602-scaled.jpg)](../../product/bmg-integrated-drive-gear-assembly-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $18.00
 
 $18.00
 
-[![BMG Drive Gears IDGA Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bmg-drive-gears-idga-kit/index.html)
+[![BMG Drive Gears IDGA Kit](../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_Kit_EXT-KIT-96_0602-scaled.jpg)](../../product/bmg-drive-gears-idga-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $18.00
 
 $34.90
 
-[![Prusa Mini Extruder Upgrade To IFS™](../../wp-content/uploads/2021/06/IFS-Extruder-Upgrade-for-Prusa-Mini-5863-2250x1500-1.jpg)](../../product/prusa-mini-extruder-upgrade-to-ifs/index.html)
+[![Prusa Mini Extruder Upgrade To IFS™](../../wp-content/uploads/2021/06/IFS-Extruder-Upgrade-for-Prusa-Mini-5863-2250x1500-1-scaled.jpg)](../../product/prusa-mini-extruder-upgrade-to-ifs/index.html)
 
 [Quick View](#quick-view)
 

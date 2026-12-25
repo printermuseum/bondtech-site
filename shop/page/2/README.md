@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![Bondtech Brass MK8 Nozzle 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html)
+[![Bondtech Brass MK8 Nozzle 1.75](../../../wp-content/uploads/2020/04/bondtech_600-B-MK8-175-T_brass-mk8-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html)
 
 [**+**](../../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -554,7 +554,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $7.90
 
-[![Bondtech HeatLink 24v 50W Heater](../../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px.jpg)](../../../product/bondtech-heatlink-24v-50w-heater/index.html)
+[![Bondtech HeatLink 24v 50W Heater](../../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px-scaled.jpg)](../../../product/bondtech-heatlink-24v-50w-heater/index.html)
 
 [Quick View](#quick-view)
 
@@ -562,7 +562,7 @@ From: $7.90
 
 From: $12.90
 
-[![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mosquito-magnum-hotend/index.html)
+[![Mosquito Magnum Hotend](../../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg)](../../../product/mosquito-magnum-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -570,7 +570,7 @@ From: $12.90
 
 $174.99
 
-[![LGX Primary Double Gear](../../../wp-content/uploads/2021/01/LGX-primary-drive-gear-4831-3750x2500-1.jpg)](../../../product/lgx-primary-gear/index.html)
+[![LGX Primary Double Gear](../../../wp-content/uploads/2021/01/LGX-primary-drive-gear-4831-3750x2500-1-scaled.jpg)](../../../product/lgx-primary-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -578,7 +578,7 @@ $174.99
 
 $5.00
 
-[![RTD cartridge](../../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px.jpg)](../../../product/pt1000-rtd-temperature-sensor/index.html)
+[![RTD cartridge](../../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px-scaled.jpg)](../../../product/pt1000-rtd-temperature-sensor/index.html)
 
 [Quick View](#quick-view)
 
@@ -586,7 +586,7 @@ $5.00
 
 $24.99
 
-[![DDX Thermistor Adapter 3.0 mm](../../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500.jpg)](../../../product/thermistor-adapter-3-0-mm/index.html)
+[![DDX Thermistor Adapter 3.0 mm](../../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500-scaled.jpg)](../../../product/thermistor-adapter-3-0-mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -594,7 +594,7 @@ $24.99
 
 $3.99
 
-[![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/secondary-drive-gear-1-75-5mm-set/index.html)
+[![Secondary Drive Gear 1.75/5mm set](../../../wp-content/uploads/2023/07/Secondary_Drive_Gear_1.75_5mm_Set_15178_0603-scaled.jpg)](../../../product/secondary-drive-gear-1-75-5mm-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -602,7 +602,7 @@ $3.99
 
 $11.00
 
-[![Slice 300°C Thermistor](../../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px.jpg)](../../../product/slice-300c-thermistor-2m-bare-leads/index.html)
+[![Slice 300°C Thermistor](../../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg)](../../../product/slice-300c-thermistor-2m-bare-leads/index.html)
 
 [Quick View](#quick-view)
 
@@ -610,7 +610,7 @@ $11.00
 
 $24.99
 
-[![OEM RIDGA (V2) Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html)
+[![OEM RIDGA (V2) Set](../../../wp-content/uploads/2023/06/OEM_RIDGA_V2_15167-scaled.jpg)](../../../product/oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html)
 
 [Quick View](#quick-view)
 
@@ -618,7 +618,7 @@ $24.99
 
 $18.00
 
-[![GammaMaster® Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/gammamaster-nozzle/index.html)
+[![GammaMaster® Nozzle](../../../wp-content/uploads/2023/05/GammaMaster-RepRap-0.4-scaled.jpg)](../../../product/gammamaster-nozzle/index.html)
 
 [**+**](../../../product/gammamaster-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -628,7 +628,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $24.99
 
-[![Copper with W2S (Tungsten Disulfide) coating](../../../wp-content/uploads/2020/09/DDX-PH2-C-E-Heat-Break-4072-W-2250x1500-1.jpg)](../../../product/copperhead-c-e-heat-break/index.html)
+[![Copper with W2S (Tungsten Disulfide) coating](../../../wp-content/uploads/2020/09/DDX-PH2-C-E-Heat-Break-4072-W-2250x1500-1-scaled.jpg)](../../../product/copperhead-c-e-heat-break/index.html)
 
 [**+**](../../../product/copperhead-c-e-heat-break/index.html)
 
@@ -656,7 +656,7 @@ $113.00
 
 $110.00
 
-[![Bondtech CHT BiMetal MK8 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
+[![Bondtech CHT BiMetal MK8 Coated Nozzle](../../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
 
 [**+**](../../../product/bondtech-cht-bimetal-mk8-coated-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -666,7 +666,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $39.90
 
-[![Bondtech HeatLink 300°C Thermistor](../../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px.jpg)](../../../product/bondtech-heatlink-300c-thermistor/index.html)
+[![Bondtech HeatLink 300°C Thermistor](../../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg)](../../../product/bondtech-heatlink-300c-thermistor/index.html)
 
 [**+**](../../../product/bondtech-heatlink-300c-thermistor/index.html)
 
@@ -678,7 +678,7 @@ Out of stock
 
 From: $14.90
 
-[![DDX Adapter For Mosquito](../../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3753-W-2250x1500-1.jpg)](../../../product/ddx-adapter-for-mosquito/index.html)
+[![DDX Adapter For Mosquito](../../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3753-W-2250x1500-1-scaled.jpg)](../../../product/ddx-adapter-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -686,7 +686,7 @@ From: $14.90
 
 $9.00
 
-[![BMG-M Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-m-extruder/index.html)
+[![BMG-M Extruder IDGA](../../../wp-content/uploads/2019/01/BMG_Mosquito_Mirrored_EXT-BMG-M-LH-SN_9357-Rectangle-scaled.jpg)](../../../product/bmg-m-extruder/index.html)
 
 [**+**](../../../product/bmg-m-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -696,7 +696,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $80.00
 
-[![LGX Secondary Gear](../../../wp-content/uploads/2021/01/LGX-secondary-drive-gear-4832-3750x2500-1.jpg)](../../../product/lgx-secondary-gear/index.html)
+[![LGX Secondary Gear](../../../wp-content/uploads/2021/01/LGX-secondary-drive-gear-4832-3750x2500-1-scaled.jpg)](../../../product/lgx-secondary-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -704,7 +704,7 @@ $80.00
 
 $4.00
 
-[![DDX v3 Adapter Set For Creality Ender/CR-10](../../../wp-content/uploads/2021/02/DDXv3accessories-AdapterSet-Ender-CR-10-2250x1500-1.jpg)](../../../product/ddx-v3-adapter-set-for-creality-ender-cr-10/index.html)
+[![DDX v3 Adapter Set For Creality Ender/CR-10](../../../wp-content/uploads/2021/02/DDXv3accessories-AdapterSet-Ender-CR-10-2250x1500-1-scaled.jpg)](../../../product/ddx-v3-adapter-set-for-creality-ender-cr-10/index.html)
 
 [Quick View](#quick-view)
 
@@ -712,7 +712,7 @@ $4.00
 
 $38.00
 
-[![SKU : EXT-KIT-85](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-internals-set-for-hextrudort/index.html)
+[![SKU : EXT-KIT-85](../../../wp-content/uploads/2021/09/BMG_Internals_Set_HextrudORT_EXT-KIT-85_9662-Rectangle-scaled.jpg)](../../../product/bmg-internals-set-for-hextrudort/index.html)
 
 [Quick View](#quick-view)
 
@@ -720,7 +720,7 @@ $38.00
 
 $34.90
 
-[![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-indx-fine-nozzle/index.html)
+[![Bondtech INDX Passive Tool – injection-moulded body](../../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)](../../../product/bondtech-indx-fine-nozzle/index.html)
 
 [Quick View](#quick-view)
 
@@ -728,7 +728,7 @@ $34.90
 
 $45.00
 
-[![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../product/lgx-lite-v2-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -736,7 +736,7 @@ $45.00
 
 $69.90
 
-[![Copperhead Hot Block](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/copperhead-hot-block/index.html)
+[![Copperhead Hot Block](../../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg)](../../../product/copperhead-hot-block/index.html)
 
 [Quick View](#quick-view)
 
@@ -744,7 +744,7 @@ $69.90
 
 $24.99
 
-[![LGX Steel Drive Train Upgrade Set](../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px.jpg)](../../../product/lgx-steel-drive-train-upgrade-set/index.html)
+[![LGX Steel Drive Train Upgrade Set](../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg)](../../../product/lgx-steel-drive-train-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -752,7 +752,7 @@ $24.99
 
 $34.90
 
-[![Bondtech Coated Copper CHT Nozzle FIN](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-coated-copper-cht-nozzle-fin/index.html)
+[![Bondtech Coated Copper CHT Nozzle FIN](../../../wp-content/uploads/2024/10/bondtech_NOZ01CHT41462_CHT-Nozzle-FIN-Coated-Copper-04mm_4215_3750x2500-scaled.jpg)](../../../product/bondtech-coated-copper-cht-nozzle-fin/index.html)
 
 [**+**](../../../product/bondtech-coated-copper-cht-nozzle-fin/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -762,7 +762,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $24.90
 
-[![SLS X-Carriage kit for Prusa i3 MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/sls-x-carriage-kit-for-prusa-i3-mk3s/index.html)
+[![SLS X-Carriage kit for Prusa i3 MK3S](../../../wp-content/uploads/2019/12/X_Carriage_Prusa_i3_MK3S_SLS_15058_0984-scaled.jpg)](../../../product/sls-x-carriage-kit-for-prusa-i3-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -770,7 +770,7 @@ $24.90
 
 $38.00
 
-[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1.jpg)](../../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
+[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg)](../../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
 
 [Quick View](#quick-view)
 
@@ -778,7 +778,7 @@ $38.00
 
 $137.00
 
-[![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/indx-passive-tool-0-4mm-flexibles/index.html)
+[![Bondtech INDX Passive Tool – injection-moulded body](../../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)](../../../product/indx-passive-tool-0-4mm-flexibles/index.html)
 
 [Quick View](#quick-view)
 
@@ -786,7 +786,7 @@ $137.00
 
 $45.00
 
-[![PTFE Fittings Set for Prusa Mini](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/pipe-fittings-set-for-prusa-mini/index.html)
+[![PTFE Fittings Set for Prusa Mini](../../../wp-content/uploads/2022/12/Prusa-Mini-Set-8764-2500px-scaled.jpg)](../../../product/pipe-fittings-set-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -802,7 +802,7 @@ $14.90
 
 $105.00
 
-[![Bondtech Brass Nozzle M6×0.75×5×13 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
+[![Bondtech Brass Nozzle M6×0.75×5×13 1.75](../../../wp-content/uploads/2020/04/bondtech_600-B-PRO-175-T_brass-pro-nozzles-triad_3750x2500-scaled.jpg)](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
 
 [**+**](../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -812,7 +812,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $8.99
 
-[![LGX Shortcut Copperhead Hotend](../../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
+[![LGX Shortcut Copperhead Hotend](../../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg)](../../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -820,7 +820,7 @@ $8.99
 
 $79.00
 
-[![Push-Fit Connector](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/push-fit-connector/index.html)
+[![Push-Fit Connector](../../../wp-content/uploads/2018/08/Pushfit-connectors-alu.jpg)](../../../product/push-fit-connector/index.html)
 
 [**+**](../../../product/push-fit-connector/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -838,7 +838,7 @@ From: $2.10
 
 $85.00
 
-[![Thermistor cartridge](../../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6269-2500px.jpg)](../../../product/mosquito-thermistor/index.html)
+[![Thermistor cartridge](../../../wp-content/uploads/2019/01/SliceEngineeering-HT450Thermistor-6269-2500px-scaled.jpg)](../../../product/mosquito-thermistor/index.html)
 
 [**+**](../../../product/mosquito-thermistor/index.html)
 

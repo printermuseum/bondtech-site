@@ -21,8 +21,8 @@ Accessories
 
 # Bondtech JST-XH4 to JST-XH6 Sleeved Stepper Motor Cable
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-for-elegoo-neptune-3-pro-accessories-set/index.html "LGX ACE for Elegoo Neptune 3 Pro Accessories Set")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
+* [![](../../wp-content/uploads/2024/01/Bondtech_ACC01LG41155_LGX-ACE-for-Elegoo-Neptune-3-Pro-Accessories-Set_3458-HDR_3750x2500-scaled.jpg)](../lgx-ace-for-elegoo-neptune-3-pro-accessories-set/index.html "LGX ACE for Elegoo Neptune 3 Pro Accessories Set")
+* [![](../../wp-content/uploads/2023/12/Bondtech_ACC01CBL41043_DDG-V2-UM-Converter-Cable_3159-3750px-scaled.jpg)](../ddg-v2-um-converter-cable/index.html "DDG V2 UM Converter Cable")
 
 700 mm, JST XHP-6 6-pin connector to PC2510 4-pin connector.
 

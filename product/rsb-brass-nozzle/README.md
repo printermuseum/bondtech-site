@@ -22,7 +22,7 @@ Nozzles
 # 3DSolex RSB Brass Nozzle for 2.85mm Filament - 0.25 to 0.8mm Diameter
 
 * [![](../../wp-content/uploads/2020/02/Brass-Coated2-M6x1x5.5-Pro2-Raise3D-0839-1200x1200-1.jpg)](../3dsolex-nozzle-for-raise3d-pro2/index.html "3DSolex Nozzle for Raise3D PRO2")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../body-rebuild-set-update-mk2-3-to-mk3s/index.html "Extruder Body Rebuild Set – Upgrade to MK2.5S/3S")
+* [![](../../wp-content/uploads/2019/08/ExtruderBodyRebuildKit-6964.jpg)](../body-rebuild-set-update-mk2-3-to-mk3s/index.html "Extruder Body Rebuild Set – Upgrade to MK2.5S/3S")
 
 ### Widely used 2.85mm nozzle
 

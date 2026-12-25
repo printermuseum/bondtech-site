@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bmg-extruder/index.html)
+[![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg)](../../product/bmg-extruder/index.html)
 
 [**+**](../../product/bmg-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -554,7 +554,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $0.50
 
-[![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../product/lgx-lite-v2-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -562,7 +562,7 @@ From: $0.50
 
 $69.90
 
-[![LGX Lite PRO eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../product/lgx-lite-pro-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -570,7 +570,7 @@ $69.90
 
 $119.90
 
-[![LGX Lite V2 Large Gears eXtruder (no motor)](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-large-gears-extruder-no-motor/index.html)
+[![LGX Lite V2 Large Gears eXtruder (no motor)](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41008_LGX-Lite-V2-Large-Gears-eXtruder_no-motor_2940_3750x2500-scaled.jpg)](../../product/lgx-lite-v2-large-gears-extruder-no-motor/index.html)
 
 [Quick View](#quick-view)
 
@@ -578,7 +578,7 @@ $119.90
 
 $57.90
 
-[![LGX Lite to LGX Lite V2 Upgrade Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-to-lgx-lite-v2-upgrade-set/index.html)
+[![LGX Lite to LGX Lite V2 Upgrade Set](../../wp-content/uploads/2023/11/Bondtech_ACC01STS41013_LGXX-Lite-V1-to-V2-Upgrade-Set_2864_3750x2500-scaled.jpg)](../../product/lgx-lite-to-lgx-lite-v2-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -586,7 +586,7 @@ $57.90
 
 $24.90
 
-[![DDG V2 Upgrade Kit for UM S3 S5 S7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/ddg-v2-upgrade-kit-for-um-s3-s5-s7/index.html)
+[![DDG V2 Upgrade Kit for UM S3 S5 S7](../../wp-content/uploads/2023/11/Bondtech_UPG01LTM41042_DDG-V2-for-UM-S3-S5-S7-Upgrade-Kit_3078-3750px-scaled.jpg)](../../product/ddg-v2-upgrade-kit-for-um-s3-s5-s7/index.html)
 
 [Quick View](#quick-view)
 
@@ -594,7 +594,7 @@ $24.90
 
 $224.90
 
-[![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-ddg-v2-extruder/index.html)
+[![Bondtech DDG V2 Extruder](../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41016_DDG-V2-extruder-standard_3069-HDR_3750x2500-scaled.jpg)](../../product/bondtech-ddg-v2-extruder/index.html)
 
 [**+**](../../product/bondtech-ddg-v2-extruder/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -604,7 +604,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $114.90
 
-[![LGX Lite V2 Mirrored Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-mirrored-with-motor/index.html)
+[![LGX Lite V2 Mirrored Large Gears eXtruder](../../wp-content/uploads/2024/01/bondtech_EXT01LGX41005_LGX-Lite-V2-Mirrored-Large-Gears-eXtruder_9073_3750x3750-scaled.jpg)](../../product/lgx-lite-v2-mirrored-with-motor/index.html)
 
 [Quick View](#quick-view)
 
@@ -622,7 +622,7 @@ ON SALE
 
 ~~$289.70~~ Original price was: $289.70.$230.00Current price is: $230.00.
 
-[![LGX SK Copperhead Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-sk-copperhead-upgrade-kit/index.html)
+[![LGX SK Copperhead Upgrade Kit](../../wp-content/uploads/2024/07/bondtech_UPG01CRL41427_LGX-SK-Copperhead-Upgrade-Kit_3932_3750x2500-scaled.jpg)](../../product/lgx-sk-copperhead-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -642,7 +642,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-lite-pro-magnum-plus-cpap-with-nozzle-cam/index.html)
+[![StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam](../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_5015_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../../product/stealthburner-lite-pro-magnum-plus-cpap-with-nozzle-cam/index.html)
 
 [Quick View](#quick-view)
 
@@ -652,7 +652,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html)
+[![StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam](../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_CPAP_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../../product/stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html)
 
 [Quick View](#quick-view)
 

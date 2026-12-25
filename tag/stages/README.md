@@ -5,7 +5,7 @@
 
 [Skip to content](#main)
 
-[![](../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-2048x1166.jpg)](../../2025/09/26/good-things-take-time/index.html)
+[![](../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-600x342.jpg)](../../2025/09/26/good-things-take-time/index.html)
 
 ##### [Good Things Take Time](../../2025/09/26/good-things-take-time/index.html)
 

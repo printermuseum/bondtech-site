@@ -25,8 +25,8 @@ Hotends
 
 # Slice Engineering MK10 Heat Break for Copperhead™ Hotends
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-mk8-heat-break/index.html "Copperhead MK8 Heat Break")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-rep-rap-175-heat-break/index.html "Copperhead RepRap 1.75 Heat Break")
+* [![](../../wp-content/uploads/2020/05/Copperhead-MK8-1200x800-2.jpg)](../copperhead-mk8-heat-break/index.html "Copperhead MK8 Heat Break")
+* [![](../../wp-content/uploads/2020/05/Copperhead-RepRap-1200x800-2-1.jpg)](../copperhead-rep-rap-175-heat-break/index.html "Copperhead RepRap 1.75 Heat Break")
 
 **This product reached EOL and will be discontinued after reaching end of stock.**
 

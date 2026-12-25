@@ -19,7 +19,7 @@ Extruders
 
 # LGX Lite V2 Large Gears eXtruder with Steel Drive Train
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-pro-metal-2-85-extruder/index.html "LGX Pro Metal 2.85 eXtruder")
+* [![](../../wp-content/uploads/2024/04/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder-285-3_3750x2500-1-scaled.jpg)](../lgx-pro-metal-2-85-extruder/index.html "LGX Pro Metal 2.85 eXtruder")
 * [![](../../wp-content/uploads/2024/01/bondtech_EXT01LGX41005_LGX-Lite-V2-Mirrored-Large-Gears-eXtruder_9073_3750x3750-scaled.jpg)](../lgx-lite-v2-mirrored-with-motor/index.html "LGX Lite V2 Mirrored Large Gears eXtruder")
 
 > * Tighter **tolerances**;

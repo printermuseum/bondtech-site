@@ -23,8 +23,8 @@ Accessories
 
 # Slice Engineering Standard Heat Break for Copperhead™ Hotends G2
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-heat-sink-groove-mount-g2/index.html "Copperhead Heat Sink (groove mount) G2")
-* [![SKU : EXT-KIT-85](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-internals-set-for-hextrudort/index.html "BMG Internals Set for HextrudORT")
+* [![](../../wp-content/uploads/2021/10/Copperhead-Heat-Sink-groove-mount-3544-2500px-scaled.jpg)](../copperhead-heat-sink-groove-mount-g2/index.html "Copperhead Heat Sink (groove mount) G2")
+* [![SKU : EXT-KIT-85](../../wp-content/uploads/2021/09/BMG_Internals_Set_HextrudORT_EXT-KIT-85_9662-Rectangle-scaled.jpg)](../bmg-internals-set-for-hextrudort/index.html "BMG Internals Set for HextrudORT")
 
 This Heat Break is a part of the new flexible assembly
 **Copperhead™ Hotend** from Slice Engineering

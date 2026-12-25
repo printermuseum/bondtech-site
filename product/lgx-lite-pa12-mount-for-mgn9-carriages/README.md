@@ -25,8 +25,8 @@ Accessories
 
 # Mount the LGX Lite on MGN9C or MGN9H Carriages for Linear Motion Rails
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pa12-mount-for-mgn12-carriages/index.html "LGX Lite PA12 Mount for MGN12 Carriages")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pa12-mount-for-mgn7-carriages/index.html "LGX Lite PA12 Mount for MGN7 Carriages")
+* [![](../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px-scaled.jpg)](../lgx-lite-pa12-mount-for-mgn12-carriages/index.html "LGX Lite PA12 Mount for MGN12 Carriages")
+* [![](../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px-scaled.jpg)](../lgx-lite-pa12-mount-for-mgn7-carriages/index.html "LGX Lite PA12 Mount for MGN7 Carriages")
 
 > Use this mount to install the LGX Lite on a MGN**9C** or MGN**9H** carriage.
 > **Not compatible** with LGX Lite V2.

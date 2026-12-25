@@ -27,7 +27,7 @@ Martin realized that he had found a solution to a problem that he shared with a 
 
 After a while he got some new observations. People thought it was a bit clumsy to shift materials. Martin took out a new version of the extruder, with a QuickRelease button to easily displace the material, if needed. Martin thought that the design of the extruder was a bit too cute, so he took the opportunity to release the new improved version of the extruder with a new design. After this version, he has also developed a few [different extruder models](../../../../en/product-category/extruders/index.html), for 1.75 and 3.0 mm and also a right-hand and a left-hand version of theese.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NjUiIGhlaWdodD0iNDAwIiB2aWV3Qm94PSIwIDAgNjY1IDQwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](https://www.bondtech.se.hemsida.eu/wp-content/uploads/2017/03/extrudor-3d-technology-2.jpg)
 
 Martin have continued to develop customized feeders for a perfect replacement on several of the most popular 3D-printers on the market and are continuing to create feeding solutions for more and more printers in order to help people all over the world solving their extrusion issues. Today Martin have manufactured [extruders for a lot of different printers](../../../../en/product-category/extruders/index.html).
 
@@ -35,7 +35,7 @@ Martin is really passionate about using technology, he thinks that the most amaz
 
 ## Latest Bondtech Blog Posts
 
-[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-2048x1366.jpg)](../../../../2026/07/29/indx-hardened-nozzles-update/index.html)
+[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-600x400.jpg)](../../../../2026/07/29/indx-hardened-nozzles-update/index.html)
 
 Bondtech INDX NEWS
 
@@ -45,7 +45,7 @@ July 29, 2026
 
 Dear customers, You backed the INDX before anyone had one in their hands, and we deeply appreciate you putting your faith in our new product. [...]
 
-[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-2048x1024.jpg)](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
+[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-600x300.jpg)](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
 
 NEWS
 
@@ -55,7 +55,7 @@ January 23, 2026
 
 A smoother shopping experience for our customers in the US We’re happy to share an update that makes shopping with us even easier. To improve [...]
 
-[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-2048x1144.jpg)](../../../../2025/10/08/new-currency-exchange-policy/index.html)
+[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-600x335.jpg)](../../../../2025/10/08/new-currency-exchange-policy/index.html)
 
 NEWS
 
@@ -63,7 +63,7 @@ NEWS
 
 October 8, 2025
 
-[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-2048x1166.jpg)](../../../../2025/09/26/good-things-take-time/index.html)
+[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-600x342.jpg)](../../../../2025/09/26/good-things-take-time/index.html)
 
 Bondtech INDX
 
@@ -71,7 +71,7 @@ Bondtech INDX
 
 September 26, 2025
 
-[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04.jpg)](../../../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
+[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04-600x300.jpg)](../../../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
 
 LEARN
 
@@ -79,7 +79,7 @@ LEARN
 
 September 2, 2025
 
-[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](../../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
+[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-600x338.jpg)](../../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
 Bondtech INDX LEARN NEWS
 
@@ -89,7 +89,7 @@ April 25, 2025
 
 We unveil more about the Bondtech INDX. What IN means? It relates to a couple of technologies at the core of the INDX's multi-tool capacity.
 
-[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo.jpg)](../../../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
+[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
 
 Bondtech INDX LEARN NEWS
 
@@ -99,7 +99,7 @@ April 4, 2025
 
 Today we unveil a bit more about the Bondtech INDX. We explain what the DX means, and what is it all about.
 
-[![](../../../../wp-content/uploads/2024/03/spinningtop2.jpg)](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
+[![](../../../../wp-content/uploads/2024/03/spinningtop2-600x338.jpg)](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
 
 LEARN
 
@@ -107,7 +107,7 @@ LEARN
 
 October 1, 2024
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 
@@ -115,7 +115,7 @@ Join this journey by subscribing to our newsletter and get the latest insights r
 
 Leave this field empty if you're human:
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 

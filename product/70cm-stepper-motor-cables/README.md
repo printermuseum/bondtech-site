@@ -16,8 +16,8 @@ Accessories
 
 # Stepper Motor Extension Cable JST-PH6 to JST-XH6
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../silver-based-thermal-paste-satchet-0-5g/index.html "Silver Based Thermal Paste Sachet 0.5g")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../thermal-paste-satchet/index.html "Thermal Paste Satchet 0.5g")
+* [![](../../wp-content/uploads/2020/03/HeatBreak-PrusaMini-ThermalPaste-20210423_100603-3750x2500-1-scaled.jpg)](../silver-based-thermal-paste-satchet-0-5g/index.html "Silver Based Thermal Paste Sachet 0.5g")
+* [![](../../wp-content/uploads/2020/12/ThermalPaste-0.5g-4384-1200x800-1.png)](../thermal-paste-satchet/index.html "Thermal Paste Satchet 0.5g")
 
 70cm stepper motor cables with JST-XH6 6-pin connector to plug on the Bondtech stepper motors.
 
@@ -33,7 +33,7 @@ Motor Cable JST XHP-6 - B6B-XH-A quantity
 
 ### You may need
 
-* [![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
+* [![SKU : EXT-KIT-77](../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
   $99.00
 * [![Nema17 25mm Stepper Motor 18mm O-Shaft](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg) Nema17 25mm Stepper Motor 18mm O-Shaft](../nema17-25mm-stepper-motor-18mm-o-shaft/index.html "Nema17 25mm Stepper Motor 18mm O-Shaft")
   $15.10
@@ -364,7 +364,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
+* [![SKU : EXT-KIT-77](../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
   $99.00
 * [![Nema17 25mm Stepper Motor 18mm O-Shaft](../../wp-content/uploads/2018/08/Nema17-25mm-Pancake_web.jpg) Nema17 25mm Stepper Motor 18mm O-Shaft](../nema17-25mm-stepper-motor-18mm-o-shaft/index.html "Nema17 25mm Stepper Motor 18mm O-Shaft")
   $15.10

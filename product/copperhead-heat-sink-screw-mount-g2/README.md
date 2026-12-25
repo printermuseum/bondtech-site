@@ -21,8 +21,8 @@ Accessories
 
 # Slice Engineering Screw Mount Heat Sink G2 for Copperhead Hotends
 
-* [![SKU : EXT-KIT-86](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-internals-set-for-sherpa-mini/index.html "BMG Internals Set for Sherpa Mini")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-heat-sink-groove-mount-g2/index.html "Copperhead Heat Sink (groove mount) G2")
+* [![SKU : EXT-KIT-86](../../wp-content/uploads/2021/10/BMG_Internals_Set_Sherpa_Mini_EXT-KIT-86_9672-Rectangle-scaled.jpg)](../bmg-internals-set-for-sherpa-mini/index.html "BMG Internals Set for Sherpa Mini")
+* [![](../../wp-content/uploads/2021/10/Copperhead-Heat-Sink-groove-mount-3544-2500px-scaled.jpg)](../copperhead-heat-sink-groove-mount-g2/index.html "Copperhead Heat Sink (groove mount) G2")
 
 This Heat Sink is a part of the new flexible assembly
 **Copperhead™ Hotend** from Slice Engineering

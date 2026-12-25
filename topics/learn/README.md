@@ -3,14 +3,14 @@
 
 # LEARN - Bondtech
 
-[![](../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04.jpg)](../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
+[![](../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04-600x300.jpg)](../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
 
 ##### [Why Extra Costs May Apply to Your Order](../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
 
 02
 Sep
 
-[![](../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
+[![](../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-600x338.jpg)](../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
 ##### [What IN means, in Bondtech INDX](../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
@@ -21,7 +21,7 @@ We unveil more about the Bondtech INDX. What IN means? It relates to a couple [.
 25
 Apr
 
-[![](../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo.jpg)](../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
+[![](../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
 
 ##### [What DX means, in Bondtech INDX](../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
 
@@ -30,7 +30,7 @@ Today we unveil a bit more about the Bondtech INDX. We explain what the DX [...]
 04
 Apr
 
-[![](../../wp-content/uploads/2024/03/spinningtop2.jpg)](../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
+[![](../../wp-content/uploads/2024/03/spinningtop2-600x338.jpg)](../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
 
 ##### [Beat our Design and Engineering skills – The Bondtech Ultimate 3D Printed Spinning Top Challenge!](../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
 
@@ -98,4 +98,4 @@ Bondtech shares instructions plus the STEP and STL models of the parts required 
 May
 
 * 1
-* [2](https://www.bondtech.se/topics/learn/page/2/?v=2b8741a3dcda)
+* [2](page/2/index.html)

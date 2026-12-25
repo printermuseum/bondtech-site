@@ -20,8 +20,8 @@ Brand: [Slice Engineering](../../brand/slice-engineering/index.html)
 
 # Mosquito® 24V Fan with XHP-2 Plug
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-adapter-for-cr-10-ender-hotend/index.html "DDX Adapter For CR-10/Ender Hotend")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-tube-mount-for-cr-10s-pro-max/index.html "DDX Tube Mount for CR-10(S) Pro/Max")
+* [![](../../wp-content/uploads/2021/02/DDX-v3-5100-3750x2500-1-scaled.jpg)](../ddx-adapter-for-cr-10-ender-hotend/index.html "DDX Adapter For CR-10/Ender Hotend")
+* [![](../../wp-content/uploads/2021/02/DDX-v3-CR-10-Pro-Max-bowden-mount-5104-3750x2500-1-scaled.jpg)](../ddx-v3-tube-mount-for-cr-10s-pro-max/index.html "DDX Tube Mount for CR-10(S) Pro/Max")
 
 * High-quality 25 mm box fan with Japanese bearings
 * 3.64 CFM

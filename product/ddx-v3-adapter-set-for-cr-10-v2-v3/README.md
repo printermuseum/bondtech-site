@@ -33,8 +33,8 @@ Upgrade Kits
 
 # Bondtech DDX v3 Adapter Set for Creality CR-10 v2 and v3
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-pa12-5015-fan-shroud-for-cr-10-v2-v3/index.html "DDX v3 PA12 Fan Shroud for 5015 Fans")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-z-sensor-plate-cr-10-v2-v3/index.html "DDX Z-sensor Plate CR-10 v2 & v3")
+* [![](../../wp-content/uploads/2021/04/DDXaccesories-5015FanShroud-5614-2250x1500-1-scaled.jpg)](../ddx-v3-pa12-5015-fan-shroud-for-cr-10-v2-v3/index.html "DDX v3 PA12 Fan Shroud for 5015 Fans")
+* [![](../../wp-content/uploads/2021/02/DDX-CR-10v2-Z-sensor-plate-5261-3750x2500-1-scaled.jpg)](../ddx-z-sensor-plate-cr-10-v2-v3/index.html "DDX Z-sensor Plate CR-10 v2 & v3")
 
 * Compatible with DDX v3, now even easier to install;
 * Fit a Direct Drive eXtruder on the CR-10 v2 and CR-10 v3;
@@ -52,7 +52,7 @@ DDX V3 Adapter Set for CR-10 V2 or V3 quantity
 
 ### You may need
 
-* [![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
+* [![SKU : EXT-KIT-77](../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
   $99.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -395,7 +395,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
+* [![SKU : EXT-KIT-77](../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
   $99.00
 
 ---

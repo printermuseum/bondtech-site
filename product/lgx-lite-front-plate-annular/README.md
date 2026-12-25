@@ -17,8 +17,8 @@ Accessories
 
 # Bondtech LGX® Lite Annular Front Plate Replacement Part
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-front-plate-beehive/index.html "LGX Lite Front Plate BeeHive")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../nema14-20mm-round-stepper-motor-10t-gear/index.html "Nema14 20mm Round Stepper Motor 10T Gear")
+* [![](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-BeeHive-6745-2500px-scaled.jpg)](../lgx-lite-front-plate-beehive/index.html "LGX Lite Front Plate BeeHive")
+* [![](../../wp-content/uploads/2021/10/RoundNema14StepperMotor-LDO-36STH20-1004AHGXH-6658-2500px-scaled.jpg)](../nema14-20mm-round-stepper-motor-10t-gear/index.html "Nema14 20mm Round Stepper Motor 10T Gear")
 
 **Spare part for the Bondtech LGX® Lite**
 ***Annular Design***

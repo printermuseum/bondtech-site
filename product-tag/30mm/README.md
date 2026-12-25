@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![Nema17 30mm Stepper Motor 14T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/nema17-30mm-stepper-motor-14t-gear/index.html)
+[![Nema17 30mm Stepper Motor 14T Gear](../../wp-content/uploads/2023/06/Nema17_Pancake-Stepper_30mm_14T_13014_2447-scaled.jpg)](../../product/nema17-30mm-stepper-motor-14t-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $32.00
 
-[![Nema17 27mm Hybrid Stepper 14T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/nema17-27mm-hybrid-stepper-14t-gear/index.html)
+[![Nema17 27mm Hybrid Stepper 14T Gear](../../wp-content/uploads/2024/12/Bondtech_01LCT00STM00168_Nema17-30mm-Stepper-Motor-14T-Gear-Wire-Out-_0381_3750x3750-scaled.jpg)](../../product/nema17-27mm-hybrid-stepper-14t-gear/index.html)
 
 [Quick View](#quick-view)
 

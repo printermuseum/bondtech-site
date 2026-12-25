@@ -33,8 +33,8 @@ Upgrade Kits
 
 # Bondtech LGX™ for Prusa i3 MK3S with Mosquito™ Hotends
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../raise3d-e2-upgrade-bundle/index.html "Raise3D E2 Upgrade Bundle")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-x-carriage-for-mk3s-mosquito/index.html "LGX X-carriage for MK3S & Mosquito")
+* [![](../../wp-content/uploads/2021/12/Raise3D-E2-Slice-Copperhead-Hotend-Upgrade-Product.jpg)](../raise3d-e2-upgrade-bundle/index.html "Raise3D E2 Upgrade Bundle")
+* [![](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px-scaled.jpg)](../lgx-x-carriage-for-mk3s-mosquito/index.html "LGX X-carriage for MK3S & Mosquito")
 
 > This is a **LGX** upgrade kit to use on
 > **Prusa MK3S and MK3S+**.
@@ -50,7 +50,7 @@ Upgrade Kits
 
 From: $178.00
 
-[![Prusa-X-carriage-LGX-Mosquito-6890-2500px](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px.jpg)](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px-scaled.jpg)
+[![Prusa-X-carriage-LGX-Mosquito-6890-2500px](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px-scaled.jpg)](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px-scaled.jpg)
 
 #### LGX X-carriage for MK3S & Mosquito
 
@@ -64,11 +64,11 @@ Add for $38.00 each
 
 ### You may need
 
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![LGX X-carriage for MK3S & Mosquito](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX X-carriage for MK3S & Mosquito](../lgx-x-carriage-for-mk3s-mosquito/index.html "LGX X-carriage for MK3S & Mosquito")
+* [![LGX X-carriage for MK3S & Mosquito](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px-scaled.jpg) LGX X-carriage for MK3S & Mosquito](../lgx-x-carriage-for-mk3s-mosquito/index.html "LGX X-carriage for MK3S & Mosquito")
   $38.00
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -450,7 +450,7 @@ Different 3D printer mainboards use different stepper motor drivers. Each type o
   The formula for these drivers is Vref = ( I \* 2.5 ) / Imax
   Where I is the target current value measured in A; and Imax is 1.77 on regular mode and 1.2 on SilentStepSticks mode.* **Pololu A4998**.
     The formula for these drivers is Vref = I \* 8 \* R
-    Where I is the target current value measured in A; and R is the Sense Resistor value, that depends on what board are you using. Melzis use 0.1. The Creality Silent boards use 0.15, ...![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODAwIiBoZWlnaHQ9IjkwMCIgdmlld0JveD0iMCAwIDE4MDAgOTAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg== "LGX Technical Drawings with basic dimensions")
+    Where I is the target current value measured in A; and R is the Sense Resistor value, that depends on what board are you using. Melzis use 0.1. The Creality Silent boards use 0.15, ...![](../../wp-content/uploads/2021/01/LGX-bowden-direct-technical-designs-1800x900-1.png "LGX Technical Drawings with basic dimensions")
 
 [Video Guides](#accordion-item-video-guides)
 
@@ -614,11 +614,11 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### You may need
 
-* [![LGX X-carriage for MK3S & Mosquito](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX X-carriage for MK3S & Mosquito](../lgx-x-carriage-for-mk3s-mosquito/index.html "LGX X-carriage for MK3S & Mosquito")
+* [![LGX X-carriage for MK3S & Mosquito](../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px-scaled.jpg) LGX X-carriage for MK3S & Mosquito](../lgx-x-carriage-for-mk3s-mosquito/index.html "LGX X-carriage for MK3S & Mosquito")
   $38.00
-* [![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
+* [![Mosquito Magnum Hotend](../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg) Mosquito Magnum Hotend](../mosquito-magnum-hotend/index.html "Mosquito Magnum Hotend")
   $174.99
-* [![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
+* [![Mosquito hotend](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg) Mosquito hotend](../mosquito-hotend/index.html "Mosquito hotend")
   $149.99
 
 ---

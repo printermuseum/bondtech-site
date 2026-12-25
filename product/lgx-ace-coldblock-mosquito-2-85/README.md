@@ -17,8 +17,8 @@ Hotends
 
 # LGX ACE Mosquito Black Anodized Aluminum Cold Block & Heatsink
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-magnum-2-85-cold-block-heatsink/index.html "LGX ACE Magnum+ 2.85 Cold Block & Heatsink")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-neptune-3-pro-pcb-mount/index.html "LGX ACE Neptune 3 Pro PCB Mount")
+* [![](../../wp-content/uploads/2026/01/15089-LGX-Ace-Coldblock-Magnum-2.85.jpg)](../lgx-ace-magnum-2-85-cold-block-heatsink/index.html "LGX ACE Magnum+ 2.85 Cold Block & Heatsink")
+* [![](../../wp-content/uploads/2024/01/Bondtech_SPR01MT41190_LGX-ACE-Neptune-3-Pro-PCB-Mount_3467-HDR_3750x2500-scaled.jpg)](../lgx-ace-neptune-3-pro-pcb-mount/index.html "LGX ACE Neptune 3 Pro PCB Mount")
 
 Spare / replacement / service part.
 
@@ -38,11 +38,11 @@ LGX Ace Coldblock Mosquito 2.85 quantity
 
 ### You may need
 
-* [![LGX ACE Mosquito 2.85 Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mosquito 2.85 Hotend](../lgx-ace-mosquito-2-85-hotend/index.html "LGX ACE Mosquito 2.85 Hotend")
+* [![LGX ACE Mosquito 2.85 Hotend](../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-M-2.85_LGX-ACE-Mosquito-285-hotend_3821-HDR_3750x2500-scaled.jpg) LGX ACE Mosquito 2.85 Hotend](../lgx-ace-mosquito-2-85-hotend/index.html "LGX ACE Mosquito 2.85 Hotend")
   $149.00
 * [![LGX PRO 2.85 Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX-PRO.jpg) LGX PRO 2.85 Large Gears eXtruder](../lgx-pro-285-large-gears-extruder/index.html "LGX PRO 2.85 Large Gears eXtruder")
   $149.90
-* [![24V 4010 Axial Fan PHR-2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) 24V 4010 Axial Fan PHR-2](../24v-4010-axial-fan-phr-2/index.html "24V 4010 Axial Fan PHR-2")
+* [![24V 4010 Axial Fan PHR-2](../../wp-content/uploads/2024/01/bondtech_ACC01FAN41187_24V-4010-Axial-Fan-PHR-2_DSC0597_3750x2500.jpg) 24V 4010 Axial Fan PHR-2](../24v-4010-axial-fan-phr-2/index.html "24V 4010 Axial Fan PHR-2")
   $12.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -316,11 +316,11 @@ LGX Ace Coldblock Mosquito 2.85 quantity
 
 ### You may need
 
-* [![LGX ACE Mosquito 2.85 Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mosquito 2.85 Hotend](../lgx-ace-mosquito-2-85-hotend/index.html "LGX ACE Mosquito 2.85 Hotend")
+* [![LGX ACE Mosquito 2.85 Hotend](../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-M-2.85_LGX-ACE-Mosquito-285-hotend_3821-HDR_3750x2500-scaled.jpg) LGX ACE Mosquito 2.85 Hotend](../lgx-ace-mosquito-2-85-hotend/index.html "LGX ACE Mosquito 2.85 Hotend")
   $149.00
 * [![LGX PRO 2.85 Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX-PRO.jpg) LGX PRO 2.85 Large Gears eXtruder](../lgx-pro-285-large-gears-extruder/index.html "LGX PRO 2.85 Large Gears eXtruder")
   $149.90
-* [![24V 4010 Axial Fan PHR-2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) 24V 4010 Axial Fan PHR-2](../24v-4010-axial-fan-phr-2/index.html "24V 4010 Axial Fan PHR-2")
+* [![24V 4010 Axial Fan PHR-2](../../wp-content/uploads/2024/01/bondtech_ACC01FAN41187_24V-4010-Axial-Fan-PHR-2_DSC0597_3750x2500.jpg) 24V 4010 Axial Fan PHR-2](../24v-4010-axial-fan-phr-2/index.html "24V 4010 Axial Fan PHR-2")
   $12.90
 
 ---

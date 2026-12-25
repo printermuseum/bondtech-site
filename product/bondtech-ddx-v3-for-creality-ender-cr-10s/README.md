@@ -33,8 +33,8 @@ Upgrade Kits
 
 # Bondtech DDX v3 Direct Drive eXtruder for Ender/CR-10 3D Printers
 
-* [![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-heat-break-for-prusa-mini/index.html "Bondtech Heat-break Kit for Prusa Mini")
+* [![SKU : EXT-KIT-77](../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg)](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
+* [![](../../wp-content/uploads/2020/03/MiniHeatBreak-0980-1200x800-1.jpg)](../bondtech-heat-break-for-prusa-mini/index.html "Bondtech Heat-break Kit for Prusa Mini")
 
 > ### New Version **WITH IDGA** Shipping Now!
 >
@@ -62,13 +62,13 @@ Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA quantity
 
 ### You may need
 
-* [![DDX Adapter For Micro Swiss All-Metal](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
+* [![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
   $9.00
-* [![DDX Adapter Set For Mosquito](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter Set For Mosquito](../ddx-adapter-set-for-mosquito/index.html "DDX Adapter Set For Mosquito")
+* [![DDX Adapter Set For Mosquito](../../wp-content/uploads/2020/05/DDX-MosquitoAdapter-2966.jpg) DDX Adapter Set For Mosquito](../ddx-adapter-set-for-mosquito/index.html "DDX Adapter Set For Mosquito")
   $12.89
-* [![DDX Bed Rod Holder Set for Ender-5 Plus](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Bed Rod Holder Set for Ender-5 Plus](../ddx-bed-rod-holder-set-ender-5-plus/index.html "DDX Bed Rod Holder Set for Ender-5 Plus")
+* [![DDX Bed Rod Holder Set for Ender-5 Plus](../../wp-content/uploads/2020/10/DDX-BedRodHolder-3787-W-2250x1500-1-scaled.jpg) DDX Bed Rod Holder Set for Ender-5 Plus](../ddx-bed-rod-holder-set-ender-5-plus/index.html "DDX Bed Rod Holder Set for Ender-5 Plus")
   $29.90
-* [![DDX Adapter Set For Copperhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter Set For Copperhead](../ddx-adapter-set-for-copperhead/index.html "DDX Adapter Set For Copperhead")
+* [![DDX Adapter Set For Copperhead](../../wp-content/uploads/2020/05/DDX-CopperheadAdapter-2965.jpg) DDX Adapter Set For Copperhead](../ddx-adapter-set-for-copperhead/index.html "DDX Adapter Set For Copperhead")
   $11.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -344,7 +344,7 @@ With this integrated fan shroud and mount the DDX v3 is even easier to install.
 Snap the fan to the shroud without using screws.
 Adjust the height of the shroud with one front access screw.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9Ijc0MyIgdmlld0JveD0iMCAwIDE5ODAgNzQzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg== "DDX v3 fan shroud height adjustment")
+![](../../wp-content/uploads/2021/02/FanShroudSetup-scaled.jpg "DDX v3 fan shroud height adjustment")
 
 #### **Using a bed probe with DDX**
 
@@ -414,9 +414,9 @@ The black plastic injected molded hinge holds the following parts:
 
 * 1x 3x32mm shaft* 1x 3x20mm shaft* 2x needle bearings* 1x Secondary drive gear
 
-[![](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7182-2500px-scaled.jpg)](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7182-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7182-2500px.jpg)](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7182-2500px-scaled.jpg)
 
-[![](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7181-2500px-scaled.jpg)](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7181-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7181-2500px.jpg)](../../wp-content/uploads/2022/03/DDX-Required-To-Function-7181-2500px-scaled.jpg)
 
 ### Main Shaft Assembly
 
@@ -518,19 +518,19 @@ Find the stepper motor Technical Data Sheet here:
 
 ## The 4 PHases of DDX
 
-[![](../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4-scaled.jpg)](../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4-scaled.jpg)
+[![](../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4.jpg)](../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4-scaled.jpg)
 
 [Reviews (0)](#accordion-item-reviews)
 
 ### You may need
 
-* [![DDX Adapter Set For Copperhead](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter Set For Copperhead](../ddx-adapter-set-for-copperhead/index.html "DDX Adapter Set For Copperhead")
+* [![DDX Adapter Set For Copperhead](../../wp-content/uploads/2020/05/DDX-CopperheadAdapter-2965.jpg) DDX Adapter Set For Copperhead](../ddx-adapter-set-for-copperhead/index.html "DDX Adapter Set For Copperhead")
   $11.99
-* [![DDX Bed Rod Holder Set for Ender-5 Plus](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Bed Rod Holder Set for Ender-5 Plus](../ddx-bed-rod-holder-set-ender-5-plus/index.html "DDX Bed Rod Holder Set for Ender-5 Plus")
+* [![DDX Bed Rod Holder Set for Ender-5 Plus](../../wp-content/uploads/2020/10/DDX-BedRodHolder-3787-W-2250x1500-1-scaled.jpg) DDX Bed Rod Holder Set for Ender-5 Plus](../ddx-bed-rod-holder-set-ender-5-plus/index.html "DDX Bed Rod Holder Set for Ender-5 Plus")
   $29.90
-* [![DDX Adapter For Micro Swiss All-Metal](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
+* [![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg) DDX Adapter For Micro Swiss All-Metal](../ddx-adapter-for-micro-swiss-all-metal/index.html "DDX Adapter For Micro Swiss All-Metal")
   $9.00
-* [![DDX Adapter Set For Mosquito](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Adapter Set For Mosquito](../ddx-adapter-set-for-mosquito/index.html "DDX Adapter Set For Mosquito")
+* [![DDX Adapter Set For Mosquito](../../wp-content/uploads/2020/05/DDX-MosquitoAdapter-2966.jpg) DDX Adapter Set For Mosquito](../ddx-adapter-set-for-mosquito/index.html "DDX Adapter Set For Mosquito")
   $12.89
 
 ---

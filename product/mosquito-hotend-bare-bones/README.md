@@ -23,8 +23,8 @@ Hotends
 
 # Slice Engineering's Affordable Barebones Mosquito Hotend
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-magnum-hotend-bare-bones/index.html "Mosquito® Magnum Hotend – Bare Bones")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-mosquito-2-85-hotend/index.html "LGX ACE Mosquito 2.85 Hotend")
+* [![](../../wp-content/uploads/2024/03/HOT02MSQ41206_MOsquito-Magnum-hotend-barebones_3873-HDR_3750x2500-scaled.jpg)](../mosquito-magnum-hotend-bare-bones/index.html "Mosquito® Magnum Hotend – Bare Bones")
+* [![](../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-M-2.85_LGX-ACE-Mosquito-285-hotend_3821-HDR_3750x2500-scaled.jpg)](../lgx-ace-mosquito-2-85-hotend/index.html "LGX ACE Mosquito 2.85 Hotend")
 
 ### Latest added Features
 
@@ -54,13 +54,13 @@ Mosquito® Hotend - Bare Bones quantity
 
   [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![RTD cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
+* [![RTD cartridge](../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px-scaled.jpg) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
   $24.99
 * [![Mosquito® 12V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 12V Fan](../mosquito-12v-fan/index.html "Mosquito® 12V Fan")
   $4.99
 * [![Mosquito® 24V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 24V Fan](../mosquito-24v-fan/index.html "Mosquito® 24V Fan")
   $6.99
-* [![Slice 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html "Slice 300°C Thermistor")
+* [![Slice 300°C Thermistor](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg) Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html "Slice 300°C Thermistor")
   $24.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -417,7 +417,7 @@ By re-imagining how a hotend is designed and structured from the ground up. The 
 
 ### You may need
 
-* [![Slice 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html "Slice 300°C Thermistor")
+* [![Slice 300°C Thermistor](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg) Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html "Slice 300°C Thermistor")
   $24.99
 * [![Mosquito® 24V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 24V Fan](../mosquito-24v-fan/index.html "Mosquito® 24V Fan")
   $6.99
@@ -428,7 +428,7 @@ By re-imagining how a hotend is designed and structured from the ground up. The 
 
   [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![RTD cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
+* [![RTD cartridge](../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px-scaled.jpg) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
   $24.99
 
 ---

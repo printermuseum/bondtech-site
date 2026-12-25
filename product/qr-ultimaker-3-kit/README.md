@@ -22,7 +22,7 @@ Upgrade Kits
 
 # QR Ultimaker 3 Kit
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../flashforge-pro-2016-kit/index.html "Flashforge Creator Pro 2016 Kit")
+* [![](../../wp-content/uploads/2018/08/FlashForge-CreatorPro2016-1200x800-1.jpg)](../flashforge-pro-2016-kit/index.html "Flashforge Creator Pro 2016 Kit")
 * [![](../../wp-content/uploads/2018/08/MKB_REP2X_KIT_1_web.jpg)](../makerbot-replicator-2x-kit/index.html "Makerbot Replicator 2x Kit")
 
 **Legacy Store Offer : Value of the Mounting Set**

@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -539,7 +539,7 @@ Trash it or **Read** it ...
 List of Bondtech and Slice Engineering hotends, accessories and spare parts to use with Upgrade Kits for Creality based on the **LGX Lite** Large Gears eXtruder.
 Accessories and spare parts can be found in the sub categories.
 
-[![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../../../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../../../product/lgx-lite-v2-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -547,7 +547,7 @@ Accessories and spare parts can be found in the sub categories.
 
 $69.90
 
-[![LGX Lite V2 Large Gears eXtruder (no motor)](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-v2-large-gears-extruder-no-motor/index.html)
+[![LGX Lite V2 Large Gears eXtruder (no motor)](../../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41008_LGX-Lite-V2-Large-Gears-eXtruder_no-motor_2940_3750x2500-scaled.jpg)](../../../../product/lgx-lite-v2-large-gears-extruder-no-motor/index.html)
 
 [Quick View](#quick-view)
 
@@ -555,7 +555,7 @@ $69.90
 
 $57.90
 
-[![LGX Lite Arrow Upgrade Kit for Creality](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-arrow-upgrade-kit-for-creality/index.html)
+[![LGX Lite Arrow Upgrade Kit for Creality](../../../../wp-content/uploads/2023/03/LGX_Lite_Arrow_Upgrade_Kit_For_Creality_EXT-KIT-95_9815B-scaled.jpg)](../../../../product/lgx-lite-arrow-upgrade-kit-for-creality/index.html)
 
 [Quick View](#quick-view)
 
@@ -563,7 +563,7 @@ $57.90
 
 $129.80
 
-[![LGX Lite Pro Upgrade Kit for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html)
+[![LGX Lite Pro Upgrade Kit for Creality K1 Max](../../../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../../../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -571,7 +571,7 @@ $129.80
 
 $269.00
 
-[![LGX Lite Pro Upgrade Kit for Creality K1 K1C](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html)
+[![LGX Lite Pro Upgrade Kit for Creality K1 K1C](../../../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../../../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html)
 
 [Quick View](#quick-view)
 
@@ -581,7 +581,7 @@ $249.00
 
 ON SALE
 
-[![LGX Lite Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-upgrade-kit-for-ender-7/index.html)
+[![LGX Lite Upgrade kit for Ender-7](../../../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-01_creality-ender-7-lgx-lite-upgrade-kit_3750x2500-1-scaled.jpg)](../../../../product/lgx-lite-upgrade-kit-for-ender-7/index.html)
 
 [Quick View](#quick-view)
 
@@ -589,7 +589,7 @@ ON SALE
 
 ~~$94.90~~ Original price was: $94.90.$69.00Current price is: $69.00.
 
-[![LGX Lite V2 Mirrored Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-v2-mirrored-with-motor/index.html)
+[![LGX Lite V2 Mirrored Large Gears eXtruder](../../../../wp-content/uploads/2024/01/bondtech_EXT01LGX41005_LGX-Lite-V2-Mirrored-Large-Gears-eXtruder_9073_3750x3750-scaled.jpg)](../../../../product/lgx-lite-v2-mirrored-with-motor/index.html)
 
 [Quick View](#quick-view)
 
@@ -597,7 +597,7 @@ ON SALE
 
 $69.90
 
-[![LGX Lite Pro Accessories for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-pro-accessories-for-creality-k1-max/index.html)
+[![LGX Lite Pro Accessories for Creality K1 Max](../../../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../../../../product/lgx-lite-pro-accessories-for-creality-k1-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -605,7 +605,7 @@ $69.90
 
 $159.00
 
-[![LGX Lite Pro Accessories for Creality K1 K1C](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-pro-accessories-for-creality-k1-k1c/index.html)
+[![LGX Lite Pro Accessories for Creality K1 K1C](../../../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../../../../product/lgx-lite-pro-accessories-for-creality-k1-k1c/index.html)
 
 [Quick View](#quick-view)
 
@@ -615,7 +615,7 @@ $139.00
 
 ON SALE
 
-[![LGX Lite Mosquito Magnum Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html)
+[![LGX Lite Mosquito Magnum Upgrade kit for Ender-7](../../../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-03_creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit_3750x2500-1-scaled.jpg)](../../../../product/creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -625,7 +625,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Mosquito Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-mosquito-upgrade-kit-for-ender-7/index.html)
+[![LGX Lite Mosquito Upgrade kit for Ender-7](../../../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-02_creality-ender-7-lgx-lite-mosquito-upgrade-kit_3750x2500-1-scaled.jpg)](../../../../product/lgx-lite-mosquito-upgrade-kit-for-ender-7/index.html)
 
 [Quick View](#quick-view)
 

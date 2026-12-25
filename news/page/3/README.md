@@ -209,7 +209,7 @@ Click and drag to rotate the view.
 Roll back and forth to zoom in and out.
 Click and drag to rotate the view.
 
-[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMjgiIGhlaWdodD0iMjA1IiB2aWV3Qm94PSIwIDAgMjI4IDIwNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../wp-content/uploads/2021/12/269795368_1248796335607950_824650128341599998_n.jpg)
+[![](../../../wp-content/uploads/2021/12/269795368_1248796335607950_824650128341599998_n.jpg)](../../../wp-content/uploads/2021/12/269795368_1248796335607950_824650128341599998_n.jpg)
 
 Because the Download STL File buttons are pointing to STL files, and not to ZIP archives,
 right-click the blue buttons and **use “Save Link As”** to download the STL files.
@@ -336,7 +336,7 @@ Attach the assembly to the X-carriage using two M3x30 with the motor and tighten
 
 Your browser does not support the video tag.](https://www.bondtech.se/video/MiniAfterLGXlite/stage06_step02_assemble.mp4)
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 
 [**+**](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -346,7 +346,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $19.90
 
-[![Mosquito Silicone Boot](../../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px.jpg)](../../../product/mosquito-silicone-boot/index.html)
+[![Mosquito Silicone Boot](../../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px-scaled.jpg)](../../../product/mosquito-silicone-boot/index.html)
 
 [Quick View](#quick-view)
 
@@ -451,7 +451,7 @@ Thank you for your patience.
 
 #### Or to order **LGX Lite** directly from Bondtech here:
 
-[![LGX Lite PA12 Mount for MGN7 Carriages](../../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px.jpg)](../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN7 Carriages](../../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px-scaled.jpg)](../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -461,7 +461,7 @@ $9.90
 
 ON SALE
 
-[![LGX Lite PA12 Mount for MGN9 Carriages](../../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px.jpg)](../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN9 Carriages](../../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px-scaled.jpg)](../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -469,7 +469,7 @@ ON SALE
 
 ~~$9.90~~ Original price was: $9.90.$6.93Current price is: $6.93.
 
-[![LGX Lite PA12 Mount for MGN12 Carriages](../../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px.jpg)](../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN12 Carriages](../../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px-scaled.jpg)](../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -477,7 +477,7 @@ ON SALE
 
 $9.90
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 
 [**+**](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -601,7 +601,7 @@ M500; Saves these new parameters to the EEPROM.
 
 [![](../../../wp-content/uploads/2021/11/LGX-Lite-on-FLSUN-Super-Racer-PTFE-tube.jpg)](../../../wp-content/uploads/2021/11/LGX-Lite-on-FLSUN-Super-Racer-PTFE-tube.jpg)
 
-[![](../../../wp-content/uploads/2021/11/PXL_20211104_100841420.jpg.6639cce9f050fba263f1cdc8fb2413631-scaled.jpg)](../../../wp-content/uploads/2021/11/PXL_20211104_100841420.jpg.6639cce9f050fba263f1cdc8fb2413631.jpg)
+[![](../../../wp-content/uploads/2021/11/PXL_20211104_100841420.jpg.6639cce9f050fba263f1cdc8fb2413631.jpg)](../../../wp-content/uploads/2021/11/PXL_20211104_100841420.jpg.6639cce9f050fba263f1cdc8fb2413631.jpg)
 
 Printing
 
@@ -648,25 +648,25 @@ The voting process had 2 steps: Selection and Confirmation. Not all voters confi
 | C . Cubes | /intranet/i-vote-on-option-c/ | 235 | 216 |
 | D . Desert | /intranet/i-vote-on-option-d/ | 191 | 167 |
 
-[![](../../../wp-content/uploads/2021/11/AnalyticsReport-scaled.jpg)
+[![](../../../wp-content/uploads/2021/11/AnalyticsReport.jpg)
 
 This partial report screen capture shows views and unique views of the voting pages. The URLs at the top report the Direct Access numbers. Below there is a long list of Newletter votes that are counted individually. Click to zoom-in.](../../../wp-content/uploads/2021/11/AnalyticsReport-scaled.jpg "This partial report screen capture shows views and unique views of the voting pages. The URLs at the top report the Direct Access numbers. Below there is a long list of Newletter votes that are counted individually.  Click to zoom-in.")
 
 #### Thank you for voting !!
 
-[![](../../../wp-content/uploads/2021/11/Front-Cover-Annular-v2.png)](../../../intranet/i-vote-on-option-a/index.html)
+[![](../../../wp-content/uploads/2021/11/Front-Cover-Annular-v2.png)](https://www.bondtech.se/intranet/i-vote-on-option-a/)
 
 A . Annular
 
-[![](../../../wp-content/uploads/2021/11/Front-Cover-BeeHive-v2.png)](../../../intranet/i-vote-on-option-b/index.html)
+[![](../../../wp-content/uploads/2021/11/Front-Cover-BeeHive-v2.png)](https://www.bondtech.se/intranet/i-vote-on-option-b/)
 
 B . BeeHive
 
-[![](../../../wp-content/uploads/2021/11/Front-Cover-Cubes-v2.png)](../../../intranet/i-vote-on-option-c/index.html)
+[![](../../../wp-content/uploads/2021/11/Front-Cover-Cubes-v2.png)](https://www.bondtech.se/intranet/i-vote-on-option-c/)
 
 C . Cubes
 
-[![](../../../wp-content/uploads/2021/11/Front-Cover-Desert-v2.png)](../../../intranet/i-vote-on-option-d/index.html)
+[![](../../../wp-content/uploads/2021/11/Front-Cover-Desert-v2.png)](https://www.bondtech.se/intranet/i-vote-on-option-d/)
 
 D . Desert
 
@@ -683,7 +683,7 @@ Below we show detailed information on both that will show you why we decided to 
 
 Be aware the 36STH**17** may be used with this extruder, but we do not recommend it.
 
-![](../../../wp-content/uploads/2021/10/RoundNema14StepperMotor-LDO-36STH20-1004AHGXH-6658-2500px-scaled.jpg)
+![](../../../wp-content/uploads/2021/10/RoundNema14StepperMotor-LDO-36STH20-1004AHGXH-6658-2500px.jpg)
 
 Round Nema14 20mm Pancake stepper motor
 
@@ -861,7 +861,7 @@ This list will be updated regularly. We will try to have it as up to date as pos
 | TinyMachines3D | tinymachines3d.com | USA (TX) |
 | Unique Prints | uniqueprints.shop | Australia (VI) |
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -869,7 +869,7 @@ This list will be updated regularly. We will try to have it as up to date as pos
 
 $84.58
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 
 [**+**](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -915,7 +915,7 @@ Please accept [marketing](javascript:Cookiebot.renew()) cookies to watch this vi
 
 ### What About Cold Pulls?
 
-[![](../../../wp-content/uploads/2021/09/BondtechCHT-AtomicPull-scaled.jpg)](../../../wp-content/uploads/2021/09/BondtechCHT-AtomicPull-scaled.jpg)
+[![](../../../wp-content/uploads/2021/09/BondtechCHT-AtomicPull.jpg)](../../../wp-content/uploads/2021/09/BondtechCHT-AtomicPull-scaled.jpg)
 
 No problem with doing cold pulls or atomic pulls. This is how the strand comes out from the extruder side.
 
@@ -931,7 +931,7 @@ No problem with retractions. Here is a skull printed with a 0.6mm nozzle using 0
 
 ### What About Abrasive Materials?
 
-[![](../../../wp-content/uploads/2021/10/AbrasiveMaterial-AduraX-6598-2500px-scaled.jpg)](../../../wp-content/uploads/2021/10/AbrasiveMaterial-AduraX-6598-2500px-scaled.jpg)
+[![](../../../wp-content/uploads/2021/10/AbrasiveMaterial-AduraX-6598-2500px.jpg)](../../../wp-content/uploads/2021/10/AbrasiveMaterial-AduraX-6598-2500px-scaled.jpg)
 
 Not compatible with abrasive materials. First version out is Nickel Coated Brass. We plan to have a harder versions later.
 
@@ -972,7 +972,7 @@ Standard vs. Bondtech CHT ®
 
 * After **30 hours** printing **you save at least 10*** Each **machine-hour** saved **cost at most $1 . 99 USD*** **The nozzle is then on for free**
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -980,7 +980,7 @@ Standard vs. Bondtech CHT ®
 
 $84.58
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 
 [**+**](../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page

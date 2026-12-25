@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -552,7 +552,7 @@ Rated up to 450°C, the Copperhead™ hot-end covers a wide gamut of printable t
 
 $6.99
 
-[![Copper with W2S (Tungsten Disulfide) coating](../../../../wp-content/uploads/2020/09/DDX-PH2-C-E-Heat-Break-4072-W-2250x1500-1.jpg)](../../../../product/copperhead-c-e-heat-break/index.html)
+[![Copper with W2S (Tungsten Disulfide) coating](../../../../wp-content/uploads/2020/09/DDX-PH2-C-E-Heat-Break-4072-W-2250x1500-1-scaled.jpg)](../../../../product/copperhead-c-e-heat-break/index.html)
 
 [**+**](../../../../product/copperhead-c-e-heat-break/index.html)
 
@@ -564,7 +564,7 @@ Out of stock
 
 $31.99
 
-[![Copperhead Hot Block](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/copperhead-hot-block/index.html)
+[![Copperhead Hot Block](../../../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg)](../../../../product/copperhead-hot-block/index.html)
 
 [Quick View](#quick-view)
 
@@ -572,7 +572,7 @@ $31.99
 
 $24.99
 
-[![Copperhead Standard Heat Break G2](../../../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px.jpg)](../../../../product/copperhead-standard-heat-break-g2/index.html)
+[![Copperhead Standard Heat Break G2](../../../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px-scaled.jpg)](../../../../product/copperhead-standard-heat-break-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -580,7 +580,7 @@ $24.99
 
 $29.99
 
-[![Copperhead Silicone Boot](../../../../wp-content/uploads/2022/03/Copperhead-SiliconeBooth-7190-2500px.jpg)](../../../../product/copperhead-silicone-boot/index.html)
+[![Copperhead Silicone Boot](../../../../wp-content/uploads/2022/03/Copperhead-SiliconeBooth-7190-2500px-scaled.jpg)](../../../../product/copperhead-silicone-boot/index.html)
 
 [Quick View](#quick-view)
 
@@ -608,7 +608,7 @@ $29.99
 
 $4.99
 
-[![Copperhead LGX Heat Break](../../../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1.jpg)](../../../../product/copperhead-lgx-heat-break/index.html)
+[![Copperhead LGX Heat Break](../../../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1-scaled.jpg)](../../../../product/copperhead-lgx-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -624,7 +624,7 @@ $29.99
 
 $99.97
 
-[![Copperhead™ Heat Sink (screw mount) G2](../../../../wp-content/uploads/2021/10/Copperhead-HeatSinkScrewMount-3540-2500px.jpg)](../../../../product/copperhead-heat-sink-screw-mount-g2/index.html)
+[![Copperhead™ Heat Sink (screw mount) G2](../../../../wp-content/uploads/2021/10/Copperhead-HeatSinkScrewMount-3540-2500px-scaled.jpg)](../../../../product/copperhead-heat-sink-screw-mount-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -632,7 +632,7 @@ $99.97
 
 $44.99
 
-[![Copper with W2S (Tungsten Disulfide) coating](../../../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-Heat-Break-4073-W-2250x1500-1.jpg)](../../../../product/copperhead-c-pro-max-heat-break/index.html)
+[![Copper with W2S (Tungsten Disulfide) coating](../../../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-Heat-Break-4073-W-2250x1500-1-scaled.jpg)](../../../../product/copperhead-c-pro-max-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -640,7 +640,7 @@ $44.99
 
 $31.99
 
-[![Prusa Mini Copperhead Hotend Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
+[![Prusa Mini Copperhead Hotend Upgrade Kit](../../../../wp-content/uploads/2024/06/bondtech_14310_Prusa-Mini-Copperhead-Hotend-Upgrade-Kit_004_3750x2500-scaled.jpg)](../../../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -670,7 +670,7 @@ ON SALE
 
 ~~$29.99~~ Original price was: $29.99.$20.99Current price is: $20.99.
 
-[![Copperhead for CR-10(S) Pro/Max DDX PH2](../../../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-3723-W-2250x1500-1.jpg)](../../../../product/copperhead-for-cr-10s-pro-max-on-ddx-ph2/index.html)
+[![Copperhead for CR-10(S) Pro/Max DDX PH2](../../../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-3723-W-2250x1500-1-scaled.jpg)](../../../../product/copperhead-for-cr-10s-pro-max-on-ddx-ph2/index.html)
 
 [Quick View](#quick-view)
 
@@ -678,7 +678,7 @@ ON SALE
 
 $69.99
 
-[![Copperhead Heat Sink (groove mount) G2](../../../../wp-content/uploads/2021/10/Copperhead-Heat-Sink-groove-mount-3544-2500px.jpg)](../../../../product/copperhead-heat-sink-groove-mount-g2/index.html)
+[![Copperhead Heat Sink (groove mount) G2](../../../../wp-content/uploads/2021/10/Copperhead-Heat-Sink-groove-mount-3544-2500px-scaled.jpg)](../../../../product/copperhead-heat-sink-groove-mount-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -686,7 +686,7 @@ $69.99
 
 $44.99
 
-[![Copperhead Hotend Upgrade for CraftBot Flow](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/copperhead-hotend-upgrade-for-craftbot-flow/index.html)
+[![Copperhead Hotend Upgrade for CraftBot Flow](../../../../wp-content/uploads/2024/09/craftbot-flow-bundle-v2-2-scaled.jpg)](../../../../product/copperhead-hotend-upgrade-for-craftbot-flow/index.html)
 
 [Quick View](#quick-view)
 
@@ -694,7 +694,7 @@ $44.99
 
 $109.99
 
-[![Creality Ender Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/creality-ender-upgrade-kit/index.html)
+[![Creality Ender Upgrade Kit](../../../../wp-content/uploads/2023/02/CrealityE-nderUpgradeKit-01-scaled.jpg)](../../../../product/creality-ender-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 

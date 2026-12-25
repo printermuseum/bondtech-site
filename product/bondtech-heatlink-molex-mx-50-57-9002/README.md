@@ -19,8 +19,8 @@ Accessories
 
 # Bondtech HeatLink Molex MX-50-57-9002 / Micro-Fit 3.0 Male Connector
 
-* [![assembled](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-accessories-for-mk3s-mosquito/index.html "LGX Accessories for MK3S & Mosquito")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-heatlink-jst-smp-02v-bc/index.html "Bondtech HeatLink JST SMP-02V-BC")
+* [![assembled](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-Accessories-6297-2500px-scaled.jpg)](../lgx-accessories-for-mk3s-mosquito/index.html "LGX Accessories for MK3S & Mosquito")
+* [![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px-scaled.jpg)](../bondtech-heatlink-jst-smp-02v-bc/index.html "Bondtech HeatLink JST SMP-02V-BC")
 
 #### Plug & Play Interface Cable – Molex MX-50-57-9002
 
@@ -36,7 +36,7 @@ Bondtech HeatLink™ Molex MX-50-57-9002 quantity
 
 ### You may need
 
-* [![Bondtech HeatLink 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
+* [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
   [Read more](../bondtech-heatlink-300c-thermistor/index.html)
@@ -319,17 +319,17 @@ The **HeatLink** range is an alternative group of thermistors and heater cables 
 
 #### Bondtech **HeatLink**
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)
 
 [![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px.jpg)
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)
 
 ![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6166-2500px.jpg)
 
@@ -378,7 +378,7 @@ No drawings to show for now.
 
 ### You may need
 
-* [![Bondtech HeatLink 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
+* [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
   [Read more](../bondtech-heatlink-300c-thermistor/index.html)

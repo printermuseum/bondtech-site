@@ -79,7 +79,7 @@ I had long known that existing extruders caused significant damage to the filame
 
 I ordered two Bondtech QRs in my first order specifically so I could test this. I was extremely pleased as they worked flawlessly. Attached is a photo graph of a two color print made with the two Bondtech QR extruders and the E3D Cyclops hot end. This is by far the most challenging part I’ve ever made and probably one of the most challenging parts anyone could make! To date, the Bondtech QR is the ONLY extruder that I’ve had 100% success and 100% reliability with and I use them on all 10 of my 3D printers.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1NDAiIGhlaWdodD0iNTQwIiB2aWV3Qm94PSIwIDAgNTQwIDU0MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](https://www.bondtech.se.hemsida.eu/wp-content/uploads/2017/04/hackney-3d-printing-community-2.jpg)
 
 I frequently recommend bondtech to others. I have a fairly large following in the 3D printing community and many people follow my example and recommendations. I’ve written several posts about Bondtech on my blog and MANY in various forums and groups.
 
@@ -133,7 +133,7 @@ Martin realized that he had found a solution to a problem that he shared with a 
 
 After a while he got some new observations. People thought it was a bit clumsy to shift materials. Martin took out a new version of the extruder, with a QuickRelease button to easily displace the material, if needed. Martin thought that the design of the extruder was a bit too cute, so he took the opportunity to release the new improved version of the extruder with a new design. After this version, he has also developed a few [different extruder models](../../../en/product-category/extruders/index.html), for 1.75 and 3.0 mm and also a right-hand and a left-hand version of theese.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NjUiIGhlaWdodD0iNDAwIiB2aWV3Qm94PSIwIDAgNjY1IDQwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](https://www.bondtech.se.hemsida.eu/wp-content/uploads/2017/03/extrudor-3d-technology-2.jpg)
 
 Martin have continued to develop customized feeders for a perfect replacement on several of the most popular 3D-printers on the market and are continuing to create feeding solutions for more and more printers in order to help people all over the world solving their extrusion issues. Today Martin have manufactured [extruders for a lot of different printers](../../../en/product-category/extruders/index.html).
 
@@ -141,11 +141,11 @@ Martin is really passionate about using technology, he thinks that the most amaz
 
 Stepper motors natural behavior that it moves in steps instead of a continues motion does generate vibrations that transforms to sound giving it it´s classical sound. In some applications a more quiet operation is needed and we have been working to find a solution for this. On the Ultimaker printers where the extruder is mounted on the back plate the vibrations transfers to the rear panel that will actually amplify the sound generated making it louder. In order to solve this we have developed a new mount that uses a special type of foam material that isolates the motor from the mount itself greatly reducing the sound generated. Our now mount is included in all Ultimaker upgrade kits and is also available as a separate purchase. This mount is 3D printed in a professional industrial SLS printer in very strong nylon and then painted in black color.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjcwIiB2aWV3Qm94PSIwIDAgMzAwIDI3MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjQ2IiB2aWV3Qm94PSIwIDAgMzAwIDI0NiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)
+![](https://www.bondtech.se.hemsida.eu/wp-content/uploads/2017/01/UM2_mount_1-830x746-300x270.jpeg) ![](https://www.bondtech.se.hemsida.eu/wp-content/uploads/2017/01/UM2_mount_2-350x287-300x246.jpeg)
 
-* [1](https://www.bondtech.se/news/page/1/?v=2b8741a3dcda)
+* [1](../1/index.html)
 * …
 * [4](../4/index.html)
-* [5](https://www.bondtech.se/news/page/5/?v=2b8741a3dcda)
-* [6](https://www.bondtech.se/news/page/6/?v=2b8741a3dcda)
+* [5](../5/index.html)
+* [6](../6/index.html)
 * 7

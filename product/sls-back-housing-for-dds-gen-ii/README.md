@@ -17,8 +17,8 @@ Spare Parts
 
 # Bondtech SLS 3D Printed Spare Part - Back Housing for DDS Gen II
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-front-housing-for-dds-gen-ii/index.html "SLS Front Housing for DDS Gen II")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../dds-main-cable-120cm/index.html "DDS Main Cable Assembly")
+* [![](../../wp-content/uploads/2020/03/DDS-Housing-Front-Gen-II-0395-1200x800-1.jpg)](../sls-front-housing-for-dds-gen-ii/index.html "SLS Front Housing for DDS Gen II")
+* [![](../../wp-content/uploads/2020/03/DDS-Main-Cable-0880-1200x800-1.jpg)](../dds-main-cable-120cm/index.html "DDS Main Cable Assembly")
 
 ### Spare Part to use with:
 

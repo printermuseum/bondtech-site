@@ -16,7 +16,7 @@ Accessories
 
 # Extruder Bracket for Wanhao i3
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-alu-mount/index.html "BMG ALU-Mount")
+* [![](../../wp-content/uploads/2018/08/BMG_ALU_Mount_10115_0689-scaled.jpg)](../bmg-alu-mount/index.html "BMG ALU-Mount")
 * [![](../../wp-content/uploads/2018/08/Drivegears_web.jpg)](../drivegear-kits/index.html "Drivegear Kits")
 
 Custom bracket for mounting the Bondtech Mini onto the Wanhao I3 or Wanhao I3+ printer without any modification to the original mount, makes the installation really simple and straight forward.

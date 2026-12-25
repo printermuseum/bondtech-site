@@ -20,8 +20,8 @@ Accessories
 
 # Round Nema14 1.8 Degrees Pancake 20mm Stepper Motor
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-front-plate-annular/index.html "LGX Lite Front Plate Annular")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../nema17-25mm-stepper-motor-14t-gear/index.html "Nema17 25mm Stepper Motor 14T Gear")
+* [![](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Annular-6749-2500px-scaled.jpg)](../lgx-lite-front-plate-annular/index.html "LGX Lite Front Plate Annular")
+* [![](../../wp-content/uploads/2021/01/LGX-stepper-motor-4843-3750x2500-1-scaled.jpg)](../nema17-25mm-stepper-motor-14t-gear/index.html "Nema17 25mm Stepper Motor 14T Gear")
 
 > Nema14 High resolution 1.8 degree pancake stepper motor.
 > Compatible with the following compact extruders:
@@ -41,7 +41,7 @@ Out of stock
 
 ### You may need
 
-* [![SKU : EXT-KIT-85](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Internals Set for HextrudORT](../bmg-internals-set-for-hextrudort/index.html "BMG Internals Set for HextrudORT")
+* [![SKU : EXT-KIT-85](../../wp-content/uploads/2021/09/BMG_Internals_Set_HextrudORT_EXT-KIT-85_9662-Rectangle-scaled.jpg) BMG Internals Set for HextrudORT](../bmg-internals-set-for-hextrudort/index.html "BMG Internals Set for HextrudORT")
   $34.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -341,7 +341,7 @@ For common ratings, specifications and dimensions please check the Technical Dat
 
 ### You may need
 
-* [![SKU : EXT-KIT-85](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Internals Set for HextrudORT](../bmg-internals-set-for-hextrudort/index.html "BMG Internals Set for HextrudORT")
+* [![SKU : EXT-KIT-85](../../wp-content/uploads/2021/09/BMG_Internals_Set_HextrudORT_EXT-KIT-85_9662-Rectangle-scaled.jpg) BMG Internals Set for HextrudORT](../bmg-internals-set-for-hextrudort/index.html "BMG Internals Set for HextrudORT")
   $34.90
 
 ---

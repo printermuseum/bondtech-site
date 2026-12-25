@@ -3,7 +3,7 @@
 
 # Simple Measures To Prevent 3D Printing Issues From Happening
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjQwMyIgdmlld0JveD0iMCAwIDEwMjAgNDAzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2019/11/Simple-Measures-To-Prevent-Errors-article-Grey.jpg)
 
 # **Simple Measures To Prevent 3D Printing Issues From Happening**
 
@@ -284,7 +284,7 @@ We use Facebook to engage and interact with our community. Like our page and be 
 
 Subscribe to our newsletter or visit our news page regularly to know about all things Bondtech, tips and tricks, OEM integration partners, and much more.
 
-[Click Here To Check the News](https://www.bondtech.se/bondtech-blog/)
+[Click Here To Check the News](../../bondtech-blog/index.html)
 
 ##### Shortest Way To Get Help Is To Create A Support Ticket
 
@@ -308,7 +308,7 @@ Click the image to visit the page.
 
 [Troubleshooting](#accordion-item-troubleshooting)
 
-[![](../../wp-content/uploads/2019/11/trouble_shooting_top_layer.jpg)](https://www.bondtech.se/customer-service/troubleshooting/#tab_extrusion)
+[![](../../wp-content/uploads/2019/11/trouble_shooting_top_layer.jpg)](../../customer-service/troubleshooting/index.html#tab_extrusion)
 
 ##### Troubleshooting extrusion issues
 
@@ -316,7 +316,7 @@ Here you can find some solutions for extrusion and extruders related issues.
 
 Click the image to visit the page.
 
-[![](../../wp-content/uploads/2019/11/PreemptiveStrike-0331-1200px.jpg)](https://www.bondtech.se/customer-service/troubleshooting/#tab_stepper-motors)
+[![](../../wp-content/uploads/2019/11/PreemptiveStrike-0331-1200px.jpg)](../../customer-service/troubleshooting/index.html#tab_stepper-motors)
 
 ##### Troubleshooting stepper motor issues
 
@@ -324,7 +324,7 @@ Here you can find some solutions for stepper motors related issues.
 
 Click the image to visit the page.
 
-[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyOTgiIGhlaWdodD0iMTY5IiB2aWV3Qm94PSIwIDAgMjk4IDE2OSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/customer-service/troubleshooting/#tab_bowden-tube)
+[![](../../wp-content/uploads/2019/11/images.jpg)](../../customer-service/troubleshooting/index.html#tab_bowden-tube)
 
 ##### Troubleshooting bowden tube issues
 
@@ -332,7 +332,7 @@ Here you can find some solutions for bowden tube related issues.
 
 Click the image to visit the page.
 
-[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNzIiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgMjcyIDIyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](https://www.bondtech.se/customer-service/troubleshooting/#tab_hotends)
+[![](../../wp-content/uploads/2019/11/FSmGRhHXmZYENut5.png)](../../customer-service/troubleshooting/index.html#tab_hotends)
 
 ##### Troubleshooting hot end issues
 
@@ -340,7 +340,7 @@ Here you can find some solutions for hotend related issues.
 
 Click the image to visit the page.
 
-[![](../../wp-content/uploads/2020/06/grindingfilament.jpg)](https://www.bondtech.se/customer-service/troubleshooting/#tab_filament)
+[![](../../wp-content/uploads/2020/06/grindingfilament.jpg)](../../customer-service/troubleshooting/index.html#tab_filament)
 
 ##### Troubleshooting filament issues
 

@@ -25,8 +25,8 @@ Accessories
 
 # Mount the LGX Lite on MGN12C or MGN12H Carriages for Linear Rails
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-front-plate-voron/index.html "LGX Lite Front Plate Voron")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pa12-mount-for-mgn9-carriages/index.html "LGX Lite PA12 Mount for MGN9 Carriages")
+* [![](../../wp-content/uploads/2022/03/LGX_Lite_Front_Plate_for_Voron_10087-1E_0977-scaled.jpg)](../lgx-lite-front-plate-voron/index.html "LGX Lite Front Plate Voron")
+* [![](../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px-scaled.jpg)](../lgx-lite-pa12-mount-for-mgn9-carriages/index.html "LGX Lite PA12 Mount for MGN9 Carriages")
 
 > Use this mount to install the LGX Lite on a MGN**12C** or MGN**12H** carriage.
 

@@ -21,8 +21,8 @@ Accessories
 
 # Stepper Motor Cable Adapter for DDG V2 on UltiMaker 2+ and UM3
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddg-v2-upgrade-kit-for-um-s3-s5-s7/index.html "DDG V2 Upgrade Kit for UM S3 S5 S7")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-accessories-for-kobra/index.html "LGX ACE Accessories for Kobra")
+* [![](../../wp-content/uploads/2023/11/Bondtech_UPG01LTM41042_DDG-V2-for-UM-S3-S5-S7-Upgrade-Kit_3078-3750px-scaled.jpg)](../ddg-v2-upgrade-kit-for-um-s3-s5-s7/index.html "DDG V2 Upgrade Kit for UM S3 S5 S7")
+* [![](../../wp-content/uploads/2023/09/Bondtech_ACC01NYC41031_LGX-ACE-Accessories-for-Anycubic-Kobra_3051-HDR-scaled.jpg)](../lgx-ace-accessories-for-kobra/index.html "LGX ACE Accessories for Kobra")
 
 To upgrade the UM 2+ or UM 3 with the new DDG V2, you must use this stepper motor cable adapter.
 
@@ -38,9 +38,9 @@ DDG V2 UM Converter Cable quantity
 
 ### You may need
 
-* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
+* [![Bondtech DDG V2 Extruder](../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41041_DDG-V2-extruder-mirrored_3257-HDR_3750x2500-scaled.jpg) Bondtech DDG V2 Extruder](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
   $114.90
-* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
+* [![Bondtech DDG V2 Extruder](../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41041_DDG-V2-extruder-mirrored_3066-HDR_3750x2500-scaled.jpg) Bondtech DDG V2 Extruder](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
   $114.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -330,9 +330,9 @@ This cable is necessary to prevent reversing the filament feeding direction.
 
 ### You may need
 
-* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
+* [![Bondtech DDG V2 Extruder](../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41041_DDG-V2-extruder-mirrored_3257-HDR_3750x2500-scaled.jpg) Bondtech DDG V2 Extruder](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
   $114.90
-* [![Bondtech DDG V2 Extruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDG V2 Extruder](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
+* [![Bondtech DDG V2 Extruder](../../wp-content/uploads/2023/11/Bondtech_EXT01DDG41041_DDG-V2-extruder-mirrored_3066-HDR_3750x2500-scaled.jpg) Bondtech DDG V2 Extruder](../bondtech-ddg-v2-extruder/index.html "Bondtech DDG V2 Extruder")
   $114.90
 
 ---

@@ -27,8 +27,8 @@ Accessories
 
 # Iron-Free Solder Sleeves for Making Cables Shorter or Longer
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html "Motor Cable JST XHP-6 – Dupont-4p Sleeved")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html "Nema14 20mm Round Stepper Motor 10T Gear")
+* [![](../../wp-content/uploads/2024/10/bondtech_14081_Motor-Cable-JST-XHP-6-Dupont-4p-Sleeved_9683_3750x2500-scaled.jpg)](../motor-cable-jst-xhp-6-dupont-4p-sleeved/index.html "Motor Cable JST XHP-6 – Dupont-4p Sleeved")
+* [![](../../wp-content/uploads/2024/06/bondtech_ACC04STM41213_Nema14-20mm-Round-Stepper-Motor-10T-Gear_9618_3750x2500-scaled.jpg)](../nema14-20mm-round-stepper-motor-10t-gear-ldo/index.html "Nema14 20mm Round Stepper Motor 10T Gear")
 
 * Reliable Connection: Provides strong, secure electrical and mechanical bonds.* Waterproof Sealing: Heat-shrinkable tubing with adhesive, making connections waterproof.* Easy to Use: No special tools are required beyond a heat source.* Quick Installation: Fast, clean, and efficient soldering process.
 
@@ -314,7 +314,7 @@ Solder Sleeves 5-Pack quantity
 
 Use these solder sleeves to shorten the LGX Lite Pro motor wires, for a good fit on the K1, K1C and K1 Max.
 
-[![LGX Lite Pro Upgrade Kit for Creality K1 K1C](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html)
+[![LGX Lite Pro Upgrade Kit for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html)
 
 [Quick View](#quick-view)
 
@@ -322,7 +322,7 @@ Use these solder sleeves to shorten the LGX Lite Pro motor wires, for a good fit
 
 $249.00
 
-[![LGX Lite Pro Upgrade Kit for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html)
+[![LGX Lite Pro Upgrade Kit for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -330,7 +330,7 @@ $249.00
 
 $269.00
 
-[![LGX Lite Pro Accessories for Creality K1 K1C](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pro-accessories-for-creality-k1-k1c/index.html)
+[![LGX Lite Pro Accessories for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../lgx-lite-pro-accessories-for-creality-k1-k1c/index.html)
 
 [Quick View](#quick-view)
 
@@ -338,7 +338,7 @@ $269.00
 
 $139.00
 
-[![LGX Lite Pro Accessories for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pro-accessories-for-creality-k1-max/index.html)
+[![LGX Lite Pro Accessories for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../lgx-lite-pro-accessories-for-creality-k1-max/index.html)
 
 [Quick View](#quick-view)
 

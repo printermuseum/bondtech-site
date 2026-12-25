@@ -219,8 +219,8 @@ Product categories
     - [For UltiMaker 3 Extended](../../nozzles/3d-solex-nozzles/for-um3-extended/index.html)
     - [For V3 Matchless Block](../../nozzles/3d-solex-nozzles/for-v3-matchless-block/index.html)
 * [Printheads](../../printheads/index.html)
-  + [LGX ACE](../../printheads/lgx-ace-printheads/index.html)
   + [LGX Shortcut](../../printheads/lgx-shortcut-printheads/index.html)
+  + [LGX ACE](../../printheads/lgx-ace-printheads/index.html)
   + [Spare Parts](../../printheads/spare-parts-printheads/index.html)
 * [Accessories](../../accessories/index.html)
   + [Bondtech Accessories](../../accessories/bondtech-accessories/index.html)
@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -552,7 +552,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $0.65
 
-[![Main Shaft Assembly](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/shaft-assembly/index.html)
+[![Main Shaft Assembly](../../../wp-content/uploads/2023/01/Shaft_Assemby_15021_9438-Rectangle-1-scaled.jpg)](../../../product/shaft-assembly/index.html)
 
 [Quick View](#quick-view)
 
@@ -596,7 +596,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $2.10
 
-[![Needlebearing](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/needlebearing/index.html)
+[![Needlebearing](../../../wp-content/uploads/2018/08/Bearing_K3x5x7_web.jpg)](../../../product/needlebearing/index.html)
 
 [Quick View](#quick-view)
 
@@ -630,7 +630,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $1.20
 
-[![LGX Primary Double Gear](../../../wp-content/uploads/2021/01/LGX-primary-drive-gear-4831-3750x2500-1.jpg)](../../../product/lgx-primary-gear/index.html)
+[![LGX Primary Double Gear](../../../wp-content/uploads/2021/01/LGX-primary-drive-gear-4831-3750x2500-1-scaled.jpg)](../../../product/lgx-primary-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -638,7 +638,7 @@ From: $1.20
 
 $5.00
 
-[![DDX Thermistor Adapter 3.0 mm](../../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500.jpg)](../../../product/thermistor-adapter-3-0-mm/index.html)
+[![DDX Thermistor Adapter 3.0 mm](../../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500-scaled.jpg)](../../../product/thermistor-adapter-3-0-mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -646,7 +646,7 @@ $5.00
 
 $3.99
 
-[![DDX Adapter For Mosquito](../../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3753-W-2250x1500-1.jpg)](../../../product/ddx-adapter-for-mosquito/index.html)
+[![DDX Adapter For Mosquito](../../../wp-content/uploads/2020/09/DDX-PH3-Mosquito-3753-W-2250x1500-1-scaled.jpg)](../../../product/ddx-adapter-for-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -654,7 +654,7 @@ $3.99
 
 $9.00
 
-[![LGX Secondary Gear](../../../wp-content/uploads/2021/01/LGX-secondary-drive-gear-4832-3750x2500-1.jpg)](../../../product/lgx-secondary-gear/index.html)
+[![LGX Secondary Gear](../../../wp-content/uploads/2021/01/LGX-secondary-drive-gear-4832-3750x2500-1-scaled.jpg)](../../../product/lgx-secondary-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -662,7 +662,7 @@ $9.00
 
 $4.00
 
-[![LGX Steel Drive Train Upgrade Set](../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px.jpg)](../../../product/lgx-steel-drive-train-upgrade-set/index.html)
+[![LGX Steel Drive Train Upgrade Set](../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg)](../../../product/lgx-steel-drive-train-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -670,7 +670,7 @@ $4.00
 
 $34.90
 
-[![SLS X-Carriage kit for Prusa i3 MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/sls-x-carriage-kit-for-prusa-i3-mk3s/index.html)
+[![SLS X-Carriage kit for Prusa i3 MK3S](../../../wp-content/uploads/2019/12/X_Carriage_Prusa_i3_MK3S_SLS_15058_0984-scaled.jpg)](../../../product/sls-x-carriage-kit-for-prusa-i3-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -678,7 +678,7 @@ $34.90
 
 $38.00
 
-[![Push-Fit Connector](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/push-fit-connector/index.html)
+[![Push-Fit Connector](../../../wp-content/uploads/2018/08/Pushfit-connectors-alu.jpg)](../../../product/push-fit-connector/index.html)
 
 [**+**](../../../product/push-fit-connector/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -688,7 +688,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $2.10
 
-[![OEM IDGA Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/oem-idga-set/index.html)
+[![OEM IDGA Set](../../../wp-content/uploads/2023/06/BMG_Drive_Gears_IDGA_ballbearings_15165_0603-scaled.jpg)](../../../product/oem-idga-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -714,7 +714,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $5.20
 
-[![DDX™ Adapter For Copperhead™ Screw Mount](../../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3752-W-2250x1500-1.jpg)](../../../product/ddx-adapter-for-copperhead-screw-mount/index.html)
+[![DDX™ Adapter For Copperhead™ Screw Mount](../../../wp-content/uploads/2020/09/DDX-PH3-Copperhead-3752-W-2250x1500-1-scaled.jpg)](../../../product/ddx-adapter-for-copperhead-screw-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -722,7 +722,7 @@ From: $5.20
 
 $9.00
 
-[![BMG IDGA Retro-fit Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-integrated-drive-gear-assembly-set/index.html)
+[![BMG IDGA Retro-fit Set](../../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_ballbearings_15165_0602-scaled.jpg)](../../../product/bmg-integrated-drive-gear-assembly-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -730,7 +730,7 @@ $9.00
 
 $18.00
 
-[![BMG Drive Gears IDGA Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/bmg-drive-gears-idga-kit/index.html)
+[![BMG Drive Gears IDGA Kit](../../../wp-content/uploads/2023/04/BMG_Drive_Gears_IDGA_Kit_EXT-KIT-96_0602-scaled.jpg)](../../../product/bmg-drive-gears-idga-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -738,7 +738,7 @@ $18.00
 
 $34.90
 
-[![Copperhead LGX Heat Break](../../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1.jpg)](../../../product/copperhead-lgx-heat-break/index.html)
+[![Copperhead LGX Heat Break](../../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1-scaled.jpg)](../../../product/copperhead-lgx-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -746,7 +746,7 @@ $34.90
 
 $29.99
 
-[![DDX Integrated Drive Gear Assembly](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/ddx-integrated-drive-gear-assembly/index.html)
+[![DDX Integrated Drive Gear Assembly](../../../wp-content/uploads/2021/11/Shaft_Assemby_15119_9443-scaled.jpg)](../../../product/ddx-integrated-drive-gear-assembly/index.html)
 
 [Quick View](#quick-view)
 
@@ -754,7 +754,7 @@ $29.99
 
 $16.00
 
-[![LGX Hardened Steel Drive Wheel](../../../wp-content/uploads/2021/01/LGX-hardened-steel-drive-wheel-4837-3750x2500-1.jpg)](../../../product/lgx-hardened-steel-drive-wheel/index.html)
+[![LGX Hardened Steel Drive Wheel](../../../wp-content/uploads/2021/01/LGX-hardened-steel-drive-wheel-4837-3750x2500-1-scaled.jpg)](../../../product/lgx-hardened-steel-drive-wheel/index.html)
 
 [Quick View](#quick-view)
 
@@ -778,7 +778,7 @@ $12.89
 
 $19.90
 
-[![Nema17 25mm Stepper Motor 14T Gear](../../../wp-content/uploads/2021/01/LGX-stepper-motor-4843-3750x2500-1.jpg)](../../../product/nema17-25mm-stepper-motor-14t-gear/index.html)
+[![Nema17 25mm Stepper Motor 14T Gear](../../../wp-content/uploads/2021/01/LGX-stepper-motor-4843-3750x2500-1-scaled.jpg)](../../../product/nema17-25mm-stepper-motor-14t-gear/index.html)
 
 [**+**](../../../product/nema17-25mm-stepper-motor-14t-gear/index.html)
 
@@ -798,7 +798,7 @@ $24.00
 
 $11.99
 
-[![LGX ACE Magnum+ Cold Block & Heatsink](../../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px.jpg)](../../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ Cold Block & Heatsink](../../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px-scaled.jpg)](../../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -806,7 +806,7 @@ $11.99
 
 $39.00
 
-[![LGX Mounting Accessories](../../../wp-content/uploads/2021/01/LGX-Accessories-5277-3750x2500-1.jpg)](../../../product/lgx-mounting-accessories/index.html)
+[![LGX Mounting Accessories](../../../wp-content/uploads/2021/01/LGX-Accessories-5277-3750x2500-1-scaled.jpg)](../../../product/lgx-mounting-accessories/index.html)
 
 [Quick View](#quick-view)
 
@@ -814,7 +814,7 @@ $39.00
 
 $3.99
 
-[![LGX Aluminum DD Interface Plug](../../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px.jpg)](../../../product/lgx-aluminum-dd-interface-plug/index.html)
+[![LGX Aluminum DD Interface Plug](../../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px-scaled.jpg)](../../../product/lgx-aluminum-dd-interface-plug/index.html)
 
 [Quick View](#quick-view)
 
@@ -822,7 +822,7 @@ $3.99
 
 $15.00
 
-[![DDX v3 Front Housing PA12](../../../wp-content/uploads/2021/02/DDX-v3-front-housing-5170-3750x2500-1.jpg)](../../../product/ddx-v3-front-housing-pa12/index.html)
+[![DDX v3 Front Housing PA12](../../../wp-content/uploads/2021/02/DDX-v3-front-housing-5170-3750x2500-1-scaled.jpg)](../../../product/ddx-v3-front-housing-pa12/index.html)
 
 [Quick View](#quick-view)
 
@@ -830,20 +830,10 @@ $15.00
 
 $24.00
 
-ON SALE
-
-[![Prusa MK3S Mosquito Housing Kit](../../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971.jpg)](../../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
+[![Prusa MK3S Mosquito Housing Kit](../../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
 [Prusa MK3S Mosquito Housing Kit](../../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
-~~$54.90~~ Original price was: $54.90.$38.43Current price is: $38.43.
-
-[![24V 5015 Radial Fan PHR-2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/24v-5015-radial-fan-phr-2/index.html)
-
-[Quick View](#quick-view)
-
-[24V 5015 Radial Fan PHR-2](../../../product/24v-5015-radial-fan-phr-2/index.html)
-
-$22.90
+$38.43

@@ -19,8 +19,8 @@ Accessories
 
 # 2g of High Performance Gearing Grease for LGX Steel Drive Train
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-accessories-for-vyper/index.html "LGX Lite Accessories for Vyper")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-to-lgx-lite-v2-upgrade-set/index.html "LGX Lite to LGX Lite V2 Upgrade Set")
+* [![](../../wp-content/uploads/2023/11/Bondtech_ACC01NYC41025_LGX-Lite-Accessories-for-Vyper_3000-HDR-scaled.jpg)](../lgx-lite-accessories-for-vyper/index.html "LGX Lite Accessories for Vyper")
+* [![](../../wp-content/uploads/2023/11/Bondtech_ACC01STS41013_LGXX-Lite-V1-to-V2-Upgrade-Set_2864_3750x2500-scaled.jpg)](../lgx-lite-to-lgx-lite-v2-upgrade-set/index.html "LGX Lite to LGX Lite V2 Upgrade Set")
 
 Extend the life of the **LGX Steel Drive Train** on your LGX type eXtruder using this high performance gearing grease.
 
@@ -38,7 +38,7 @@ PrintSmooth High-Performance Gearing Grease quantity
 
 ### You may need
 
-* [![LGX Steel Drive Train Upgrade Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
+* [![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
   $34.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -372,7 +372,7 @@ LGX Lite PRO coming soon…
 
 ### You may need
 
-* [![LGX Steel Drive Train Upgrade Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
+* [![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
   $34.90
 
 ---

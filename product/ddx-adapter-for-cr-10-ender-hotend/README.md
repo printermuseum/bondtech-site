@@ -21,8 +21,8 @@ Upgrade Kits
 
 # Bondtech SLS DDX Adapter for CR-10 and Ender Stock Hotends
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-universal-bl-touch-mount-for-ddx-v3/index.html "SLS Universal BL Touch Mount For DDX V3")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-pa12-5015-fan-shroud-for-cr-10-v2-v3/index.html "DDX v3 PA12 Fan Shroud for 5015 Fans")
+* [![](../../wp-content/uploads/2021/10/Universal_BL_Touch_Mount_for_DDX_V3_10079-66_1007-scaled.jpg)](../sls-universal-bl-touch-mount-for-ddx-v3/index.html "SLS Universal BL Touch Mount For DDX V3")
+* [![](../../wp-content/uploads/2021/04/DDXaccesories-5015FanShroud-5614-2250x1500-1-scaled.jpg)](../ddx-v3-pa12-5015-fan-shroud-for-cr-10-v2-v3/index.html "DDX v3 PA12 Fan Shroud for 5015 Fans")
 
 **This product reached EOL and will be discontinued after reaching end of stock.**
 
@@ -42,7 +42,7 @@ DDX Adapter For CR-10/Ender Hotend quantity
 
 ### You may need
 
-* [![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
+* [![SKU : EXT-KIT-77](../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
   $99.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -335,7 +335,7 @@ This set is necessary to install the Creality CR-10 and Ender families’ stock 
 
 ### You may need
 
-* [![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
+* [![SKU : EXT-KIT-77](../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg) Bondtech DDX v3 For Creality IDGA](../bondtech-ddx-v3-for-creality/index.html "Bondtech DDX v3 For Creality IDGA")
   $99.00
 
 ---

@@ -21,8 +21,8 @@ Upgrade Kits
 
 # PA12 Mount Plate for Bondtech DDX and Creality CR-10 v2 and v3
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-z-sensor-plate-cr-10-v2-v3/index.html "DDX Z-sensor Plate CR-10 v2 & v3")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-tube-mount-for-cr-10-v2-v3/index.html "DDX Tube Mount for CR-10 v2 & v3")
+* [![](../../wp-content/uploads/2021/02/DDX-CR-10v2-Z-sensor-plate-5261-3750x2500-1-scaled.jpg)](../ddx-z-sensor-plate-cr-10-v2-v3/index.html "DDX Z-sensor Plate CR-10 v2 & v3")
+* [![](../../wp-content/uploads/2021/02/DDX-CR-10v2-bowden-mount-5263-3750x2500-1-scaled.jpg)](../ddx-tube-mount-for-cr-10-v2-v3/index.html "DDX Tube Mount for CR-10 v2 & v3")
 
 **This product reached EOL and will be discontinued after reaching end of stock.**
 

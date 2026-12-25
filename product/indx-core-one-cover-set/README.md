@@ -16,8 +16,8 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # INDX Cover Set for Prusa CORE One+
 
-* [![Bondtech INDX Development Kit cover set, injection-molded left and right front covers and back cover](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-development-kit-cover-set/index.html "Cover Set for INDX Development Kit")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-nozzle-silicone-sock-5-pack/index.html "INDX Nozzle Silicone Sock – 5 Pack")
+* [![Bondtech INDX Development Kit cover set, injection-molded left and right front covers and back cover](../../wp-content/uploads/2026/10/bondtech_SPR01HSP41853_INDX-Dev-Kit-Cover-Set_DSC0979_3750x2500.jpg)](../indx-development-kit-cover-set/index.html "Cover Set for INDX Development Kit")
+* [![](../../wp-content/uploads/2026/09/SPR01PRT41847_INDX-Nozzle-Silicone-Sock-5-pack_DSC0863_3750x2500.jpg)](../indx-nozzle-silicone-sock-5-pack/index.html "INDX Nozzle Silicone Sock – 5 Pack")
 
 Injection-molded cover set for the Bondtech INDX Toolhead on the Prusa CORE One, CORE One+ and CORE One L. Use it as a spare or as a replacement for damaged covers.
 

@@ -23,7 +23,7 @@ Hotends
 # Bondtech Presents Slice Engineering's Mosquito Magnum Hotend
 
 * [![](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg)](../mosquito-24v-fan/index.html "Mosquito® 24V Fan")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-hotend/index.html "Mosquito hotend")
+* [![](../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg)](../mosquito-hotend/index.html "Mosquito hotend")
 
 ### Latest added Features
 
@@ -51,11 +51,11 @@ Mosquito Magnum Hotend quantity
 
 ### You may need
 
-* [![Slice 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html "Slice 300°C Thermistor")
+* [![Slice 300°C Thermistor](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg) Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html "Slice 300°C Thermistor")
   $24.99
 * [![Mosquito® 12V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 12V Fan](../mosquito-12v-fan/index.html "Mosquito® 12V Fan")
   $4.99
-* [![RTD cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
+* [![RTD cartridge](../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px-scaled.jpg) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
   $24.99
 * [![Mosquito® 24V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 24V Fan](../mosquito-24v-fan/index.html "Mosquito® 24V Fan")
   $6.99
@@ -425,11 +425,11 @@ And it gives you a great anecdote for the next 3D printing convention.
 
 ### You may need
 
-* [![RTD cartridge](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
+* [![RTD cartridge](../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px-scaled.jpg) PT1000 RTD 500°C Temperature Sensor](../pt1000-rtd-temperature-sensor/index.html "PT1000 RTD 500°C Temperature Sensor")
   $24.99
 * [![Mosquito® 12V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 12V Fan](../mosquito-12v-fan/index.html "Mosquito® 12V Fan")
   $4.99
-* [![Slice 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html "Slice 300°C Thermistor")
+* [![Slice 300°C Thermistor](../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg) Slice 300°C Thermistor](../slice-300c-thermistor-2m-bare-leads/index.html "Slice 300°C Thermistor")
   $24.99
 * [![Mosquito® 24V Fan](../../wp-content/uploads/2019/01/Mosquito_fan_1_web.jpg) Mosquito® 24V Fan](../mosquito-24v-fan/index.html "Mosquito® 24V Fan")
   $6.99

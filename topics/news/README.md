@@ -3,7 +3,7 @@
 
 # NEWS - Bondtech
 
-[![](../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-2048x1366.jpg)](../../2026/07/29/indx-hardened-nozzles-update/index.html)
+[![](../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-600x400.jpg)](../../2026/07/29/indx-hardened-nozzles-update/index.html)
 
 ##### [INDX – Hardened Nozzles Update](../../2026/07/29/indx-hardened-nozzles-update/index.html)
 
@@ -12,7 +12,7 @@ Dear customers, You backed the INDX before anyone had one in their hands, and we
 29
 Jul
 
-[![](../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-2048x1024.jpg)](../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
+[![](../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-600x300.jpg)](../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
 
 ##### [All Duties Included at Checkout for US Customers](../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
 
@@ -21,14 +21,14 @@ A smoother shopping experience for our customers in the US We’re happy to shar
 23
 Jan
 
-[![](../../wp-content/uploads/2025/10/NewExchangePolicy_banner-2048x1144.jpg)](../../2025/10/08/new-currency-exchange-policy/index.html)
+[![](../../wp-content/uploads/2025/10/NewExchangePolicy_banner-600x335.jpg)](../../2025/10/08/new-currency-exchange-policy/index.html)
 
 ##### [New Currency Exchange Policy](../../2025/10/08/new-currency-exchange-policy/index.html)
 
 08
 Oct
 
-[![](../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
+[![](../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-600x338.jpg)](../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
 ##### [What IN means, in Bondtech INDX](../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
@@ -39,7 +39,7 @@ We unveil more about the Bondtech INDX. What IN means? It relates to a couple [.
 25
 Apr
 
-[![](../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo.jpg)](../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
+[![](../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
 
 ##### [What DX means, in Bondtech INDX](../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
 
@@ -98,4 +98,4 @@ Bondtech and Slice Engineering signed agreement for strategic co-operation on pr
 Feb
 
 * 1
-* [2](https://www.bondtech.se/topics/news/page/2/?v=2b8741a3dcda)
+* [2](page/2/index.html)

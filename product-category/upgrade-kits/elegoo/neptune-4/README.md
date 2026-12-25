@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -551,7 +551,7 @@ Improve the extrusion capacity of your 3D printer with this upgrade kit from Bon
 
 The Bondtech CHT Nozzles for Elegoo are compatible only with **Neptune 4 Max and Neptune 4 Plus**.
 
-[![LGX Lite PRO eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-pro-extruder/index.html)
+[![LGX Lite PRO eXtruder](../../../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41012_LGX-Lite-PRO-eXtruder_3012-HDR-scaled.jpg)](../../../../product/lgx-lite-pro-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -559,7 +559,7 @@ The Bondtech CHT Nozzles for Elegoo are compatible only with **Neptune 4 Max and
 
 $119.90
 
-[![Bondtech Coated Brass CHT Nozzle Elegoo](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/bondtech-coated-brass-cht-nozzle-elegoo/index.html)
+[![Bondtech Coated Brass CHT Nozzle Elegoo](../../../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg)](../../../../product/bondtech-coated-brass-cht-nozzle-elegoo/index.html)
 
 [**+**](../../../../product/bondtech-coated-brass-cht-nozzle-elegoo/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -569,7 +569,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $24.90
 
-[![LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html)
+[![LGX Lite PRO Upgrade Kit for Elegoo Neptune 4](../../../../wp-content/uploads/2025/06/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4__DSC0401_3750x2500-scaled.jpg)](../../../../product/lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html)
 
 [Quick View](#quick-view)
 
@@ -577,7 +577,7 @@ $24.90
 
 $139.90
 
-[![LGX Lite PRO Accessories for Elegoo Neptune 4](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html)
+[![LGX Lite PRO Accessories for Elegoo Neptune 4](../../../../wp-content/uploads/2025/06/bondtech_ACC01LG41738_LGX-Lite-PRO-Accessories-for-Elegoo-Neptune-4_DSC0403_3750x2500-scaled.jpg)](../../../../product/lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html)
 
 [Quick View](#quick-view)
 
@@ -598,4 +598,4 @@ With the LGX eXtruder, preset tensions ensure that every print delivers the same
 **Hassle-free installation, guaranteed.**
 Our upgrade kits come with easy-to-follow instructions, ensuring a seamless installation process that takes less than half an hour. Spend less time tinkering and more time bringing your ideas to life!
 
-![](../../../../wp-content/uploads/2025/06/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4__DSC0392_3750x2500-scaled.jpg)
+![](../../../../wp-content/uploads/2025/06/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4__DSC0392_3750x2500.jpg)

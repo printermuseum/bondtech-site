@@ -14,7 +14,7 @@ Brand: [Bondtech](../../brand/bondtech/index.html)
 
 # INDX Eddy Current Scanner
 
-* [![Bondtech INDX Passive Tool – injection-moulded body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-indx-fine-nozzle/index.html "INDX Passive Tool – 0.25mm Precision")
+* [![Bondtech INDX Passive Tool – injection-moulded body](../../wp-content/uploads/2026/10/bondtech_INDX08_passive-tool_0651_3750x2500.jpg)](../bondtech-indx-fine-nozzle/index.html "INDX Passive Tool – 0.25mm Precision")
 * [![](../../wp-content/uploads/2025/12/ToolChanger-Dev-Kit_v02.jpg)](../indx-development-kit/index.html "INDX Development kit")
 
 **Fast, accurate bed scanning at the nozzle.**

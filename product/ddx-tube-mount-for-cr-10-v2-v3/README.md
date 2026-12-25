@@ -19,8 +19,8 @@ Upgrade Kits
 
 # PA12 Bowden Adaptor for Bondtech DDX and Creality CR-10 v2 and v3
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-mount-plate-cr-10-v2-v3/index.html "DDX Mount Plate CR-10 v2 & v3")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-tube-mount-for-cr-10s-pro-max/index.html "DDX Tube Mount for CR-10(S) Pro/Max")
+* [![](../../wp-content/uploads/2021/02/DDX-CR-10v2-mount-plate-5265-3750x2500-1-scaled.jpg)](../ddx-mount-plate-cr-10-v2-v3/index.html "DDX Mount Plate CR-10 v2 & v3")
+* [![](../../wp-content/uploads/2021/02/DDX-v3-CR-10-Pro-Max-bowden-mount-5104-3750x2500-1-scaled.jpg)](../ddx-v3-tube-mount-for-cr-10s-pro-max/index.html "DDX Tube Mount for CR-10(S) Pro/Max")
 
 * Spare part of the DDX Adapter sets for CR-10 v2 and v3
 * Made of PA12 (nylon);

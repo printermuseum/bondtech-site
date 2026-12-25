@@ -18,8 +18,8 @@ Upgrade Kits
 
 # LGX Shortcut Copperhead Mounting Accessories Set for Prusa MK3S
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-shortcut-mosquito-accessories-for-mk3s/index.html "LGX Shortcut Mosquito Accessories For MK3S")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-shortcut-x-carriage-for-mk3s/index.html "LGX Shortcut X-carriage for MK3S(+)")
+* [![](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Accessories-for-MK3S-6812-2500px-scaled.jpg)](../lgx-shortcut-mosquito-accessories-for-mk3s/index.html "LGX Shortcut Mosquito Accessories For MK3S")
+* [![](../../wp-content/uploads/2022/01/LGX_Shortcut_X_Carriage_For_Prusa_MK3S_15122_0983-scaled.jpg)](../lgx-shortcut-x-carriage-for-mk3s/index.html "LGX Shortcut X-carriage for MK3S(+)")
 
 > This **LGX** Shortcut Copperhead Accessories for Prusa MK3S is supplied with:
 >

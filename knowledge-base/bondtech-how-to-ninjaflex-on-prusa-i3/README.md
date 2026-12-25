@@ -3,7 +3,7 @@
 
 # Tweaking Prusa i3 With Bondtech Mosquito Upgrade To Use Ninjaflex - Bondtech
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjQwMyIgdmlld0JveD0iMCAwIDEwMjAgNDAzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../../wp-content/uploads/2019/11/Ninjaflex-On-Prusa-I3-article-1.jpg)
 
 # **Tweaking Prusa i3 With Bondtech Mosquito Upgrade To Use Ninjaflex**
 

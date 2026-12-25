@@ -23,20 +23,20 @@ Upgrade Kits
 
 # CraftBot Flow Hotend Upgrade Kit with Copperhead Heat-Break and Heat-Block
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html "LGX Lite PRO Upgrade Kit for Elegoo Neptune 4")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-sk-copperhead-accessories-set/index.html "LGX SK Copperhead Accessories Set")
+* [![](../../wp-content/uploads/2025/06/bondtech_UPG01LG41739_LGX-Lite-PRO-Upgrade-Kit-for-Elegoo-Neptune-4__DSC0401_3750x2500-scaled.jpg)](../lgx-lite-pro-upgrade-kit-for-elegoo-neptune-4/index.html "LGX Lite PRO Upgrade Kit for Elegoo Neptune 4")
+* [![](../../wp-content/uploads/2024/07/bondtech_ACCO1CRL41428_LGX-SK-Copperhead-Accessories_3928_3750x2500-scaled.jpg)](../lgx-sk-copperhead-accessories-set/index.html "LGX SK Copperhead Accessories Set")
 
 * **Boost Your Craftbot:** Upgrade effortlessly with the all-in-one Craftbot Flow Upgrade Kit.* **Faster Prints:** Reduce print time with the Copperhead® Hot Block and Bimetallic Heat Break™.* **No More Clogs:** Prevent heat creep and ensure smooth, uninterrupted printing.* **Tailored Fit:** The Custom Industrial Heater is designed specifically for Craftbot Flow machines.* **Easy to Install:** Plug-and-play for quick, hassle-free upgrades.
 
-![](../../wp-content/uploads/2024/09/craftbot-flow-bundle-2-scaled.jpg)
+![](../../wp-content/uploads/2024/09/craftbot-flow-bundle-2.jpg)
 
 * **Boost Your Craftbot:** Upgrade effortlessly with the all-in-one Craftbot Flow Upgrade Kit.* **Faster Prints:** Reduce print time with the Copperhead® Hot Block and Bimetallic Heat Break™.* **No More Clogs:** Prevent heat creep and ensure smooth, uninterrupted printing.* **Tailored Fit:** The Custom Industrial Heater is designed specifically for Craftbot Flow machines.* **Easy to Install:** Plug-and-play for quick, hassle-free upgrades.
 
-![](../../wp-content/uploads/2024/09/craftbot-flow-bundle-2-scaled.jpg)
+![](../../wp-content/uploads/2024/09/craftbot-flow-bundle-2.jpg)
 
 * **Boost Your Craftbot:** Upgrade effortlessly with the all-in-one Craftbot Flow Upgrade Kit.* **Faster Prints:** Reduce print time with the Copperhead® Hot Block and Bimetallic Heat Break™.* **No More Clogs:** Prevent heat creep and ensure smooth, uninterrupted printing.* **Tailored Fit:** The Custom Industrial Heater is designed specifically for Craftbot Flow machines.* **Easy to Install:** Plug-and-play for quick, hassle-free upgrades.
 
-![](../../wp-content/uploads/2024/09/craftbot-flow-bundle-2-scaled.jpg)
+![](../../wp-content/uploads/2024/09/craftbot-flow-bundle-2.jpg)
 
 **Price:**
 
@@ -50,12 +50,12 @@ Copperhead Hotend Upgrade for CraftBot Flow quantity
 
 * [![Copperhead Hot Block](../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg) Copperhead Hot Block](../copperhead-hot-block/index.html "Copperhead Hot Block")
   $24.99
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
@@ -371,12 +371,12 @@ This upgrade kit fits the following CraftBot models:
 
 ### You may need
 
-* [![Bondtech CHT BiMetal M6 Coated Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
+* [![Bondtech CHT BiMetal M6 Coated Nozzle](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-triad_3750x2500-scaled.jpg) Bondtech CHT BiMetal M6 Coated Nozzle](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html "Bondtech CHT BiMetal M6 Coated Nozzle")
   $39.90
 
   [Select options](../bondtech-cht-bimetal-reprap-coated-nozzle/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
+* [![Bondtech CHT ® M6 Coated Brass Nozzle](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled.jpg) Bondtech CHT ® M6 Coated Brass Nozzle](../bondtech-cht-coated-brass-nozzle/index.html "Bondtech CHT ® M6 Coated Brass Nozzle")
   $19.90
 
   [Select options](../bondtech-cht-coated-brass-nozzle/index.html)

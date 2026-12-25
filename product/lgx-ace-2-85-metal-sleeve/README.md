@@ -16,7 +16,7 @@ Spare Parts
 
 # LGX Ace 2.85 Metal Sleeve
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-magnum-2-85-cold-block-heatsink/index.html "LGX ACE Magnum+ 2.85 Cold Block & Heatsink")
+* [![](../../wp-content/uploads/2026/01/15089-LGX-Ace-Coldblock-Magnum-2.85.jpg)](../lgx-ace-magnum-2-85-cold-block-heatsink/index.html "LGX ACE Magnum+ 2.85 Cold Block & Heatsink")
 
 This metal sleeve is a spare part designed for the **LGX Ace 2.85** print head. It is installed on top of the conduction heat break after it has been inserted through the LGX Ace Cold Block.
 

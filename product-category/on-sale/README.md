@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -544,7 +544,7 @@ All products in this category and sub-categories are new and have discounted pri
 
 ON SALE
 
-[![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px.jpg)](../../product/vanadium-nozzle/index.html)
+[![3 views of the Vanadium Nozzles](../../wp-content/uploads/2019/05/Vanadium-Nozzle-6245-2500px-scaled.jpg)](../../product/vanadium-nozzle/index.html)
 
 [**+**](../../product/vanadium-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -566,7 +566,7 @@ ON SALE
 
 ON SALE
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle 5 pack](../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../product/bondtech-cht-coated-brass-nozzle-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -576,7 +576,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Front Plate Voron](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-front-plate-voron/index.html)
+[![LGX Lite Front Plate Voron](../../wp-content/uploads/2022/03/LGX_Lite_Front_Plate_for_Voron_10087-1E_0977-scaled.jpg)](../../product/lgx-lite-front-plate-voron/index.html)
 
 [Quick View](#quick-view)
 
@@ -606,7 +606,7 @@ ON SALE
 
 ON SALE
 
-[![assembled](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-Accessories-6297-2500px.jpg)](../../product/lgx-accessories-for-mk3s-mosquito/index.html)
+[![assembled](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-Accessories-6297-2500px-scaled.jpg)](../../product/lgx-accessories-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -616,7 +616,7 @@ ON SALE
 
 ON SALE
 
-[![Mosquito® 24V Fan with XHP-2 Plug](../../wp-content/uploads/2021/03/MosquitoFan-forArtillery-5397-3750x2500-1.jpg)](../../product/mosquito-24v-fan-with-xhp-2-plug/index.html)
+[![Mosquito® 24V Fan with XHP-2 Plug](../../wp-content/uploads/2021/03/MosquitoFan-forArtillery-5397-3750x2500-1-scaled.jpg)](../../product/mosquito-24v-fan-with-xhp-2-plug/index.html)
 
 [Quick View](#quick-view)
 
@@ -624,19 +624,17 @@ ON SALE
 
 ~~$12.00~~ Original price was: $12.00.$8.40Current price is: $8.40.
 
-ON SALE
-
-[![Prusa MK3S Mosquito Housing Kit](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971.jpg)](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
+[![Prusa MK3S Mosquito Housing Kit](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
 [Prusa MK3S Mosquito Housing Kit](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
-~~$54.90~~ Original price was: $54.90.$38.43Current price is: $38.43.
+$38.43
 
 ON SALE
 
-[![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html)
+[![Bondtech CHT BiMetal ™ M6 Coated Nozzle 4 pack](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MOS-175-T_cht-bimetal-reprap-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../product/bondtech-cht-bimetal-reprap-coated-4-nozzle-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -646,7 +644,7 @@ ON SALE
 
 ON SALE
 
-[![Bondtech HeatLink™ Molex MX-50-57-9002](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px.jpg)](../../product/bondtech-heatlink-molex-mx-50-57-9002/index.html)
+[![Bondtech HeatLink™ Molex MX-50-57-9002](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px-scaled.jpg)](../../product/bondtech-heatlink-molex-mx-50-57-9002/index.html)
 
 [Quick View](#quick-view)
 
@@ -656,7 +654,7 @@ ON SALE
 
 ON SALE
 
-[![Dragon 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-6-7040-2500px.jpg)](../../product/dragon-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragon 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-6-7040-2500px-scaled.jpg)](../../product/dragon-3007-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -666,7 +664,7 @@ ON SALE
 
 ON SALE
 
-[![DDX Adapter Set for 5015 Radial Fan](../../wp-content/uploads/2020/08/DDX-5015FanSet-3783-W-2250x1500-1.jpg)](../../product/5015-radial-fan-adapter-set-for-ddx/index.html)
+[![DDX Adapter Set for 5015 Radial Fan](../../wp-content/uploads/2020/08/DDX-5015FanSet-3783-W-2250x1500-1-scaled.jpg)](../../product/5015-radial-fan-adapter-set-for-ddx/index.html)
 
 [Quick View](#quick-view)
 
@@ -676,7 +674,7 @@ ON SALE
 
 ON SALE
 
-[![SLS Copperhead BL Touch Mount For DDX](../../wp-content/uploads/2020/10/DDX-CopperheadBLtouchMount-3965-W-2250x1500-1.jpg)](../../product/sls-copperhead-bl-touch-mount-for-ddx/index.html)
+[![SLS Copperhead BL Touch Mount For DDX](../../wp-content/uploads/2020/10/DDX-CopperheadBLtouchMount-3965-W-2250x1500-1-scaled.jpg)](../../product/sls-copperhead-bl-touch-mount-for-ddx/index.html)
 
 [Quick View](#quick-view)
 
@@ -684,19 +682,17 @@ ON SALE
 
 ~~$11.90~~ Original price was: $11.90.$8.33Current price is: $8.33.
 
-ON SALE
-
-[![PA12 Klicky Mount for Mini After LGX Lite](../../wp-content/uploads/2022/03/LGX-Lite-Mini-After-Clicky-7067-2500px.jpg)](../../product/pa12-klicky-mount-for-mini-after-lgx-lite/index.html)
+[![PA12 Klicky Mount for Mini After LGX Lite](../../wp-content/uploads/2022/03/LGX-Lite-Mini-After-Clicky-7067-2500px-scaled.jpg)](../../product/pa12-klicky-mount-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
 [PA12 Klicky Mount for Mini After LGX Lite](../../product/pa12-klicky-mount-for-mini-after-lgx-lite/index.html)
 
-~~$9.00~~ Original price was: $9.00.$6.30Current price is: $6.30.
+$6.30
 
 ON SALE
 
-[![LGX Shortcut Mosquito Accessories For MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Accessories-for-MK3S-6812-2500px.jpg)](../../product/lgx-shortcut-mosquito-accessories-for-mk3s/index.html)
+[![LGX Shortcut Mosquito Accessories For MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Accessories-for-MK3S-6812-2500px-scaled.jpg)](../../product/lgx-shortcut-mosquito-accessories-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -716,7 +712,7 @@ ON SALE
 
 ON SALE
 
-[![DDX v3 PA12 Fan Shroud for Ender/CR-10(S)](../../wp-content/uploads/2021/02/DDXaccesories-40x40x10FanShroud-5616-2250x1500-1.jpg)](../../product/ddx-v3-pa12-fan-shroud-for-ender-cr-10s/index.html)
+[![DDX v3 PA12 Fan Shroud for Ender/CR-10(S)](../../wp-content/uploads/2021/02/DDXaccesories-40x40x10FanShroud-5616-2250x1500-1-scaled.jpg)](../../product/ddx-v3-pa12-fan-shroud-for-ender-cr-10s/index.html)
 
 [Quick View](#quick-view)
 
@@ -726,7 +722,7 @@ ON SALE
 
 ON SALE
 
-[![Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/index.html)
+[![Bondtech CHT BiMetal ™ VOL Coated Nozzle 4 pack](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-VOL-175-T_cht-bimetal-volcano-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../product/bondtech-cht-bimetal-vol-coated-4-nozzle-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -736,7 +732,7 @@ ON SALE
 
 ON SALE
 
-[![Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-vol-coated-brass-nozzle-5-pack/index.html)
+[![Bondtech CHT ® VOL Coated Brass Nozzle 5 pack](../../wp-content/uploads/2022/07/bondtech_600-C-CHT-VOL-175-T_cht-coated-brass-vol-nozzles-5-pack_3750x3750_3750x2500-scaled.jpg)](../../product/bondtech-cht-vol-coated-brass-nozzle-5-pack/index.html)
 
 [Quick View](#quick-view)
 
@@ -758,7 +754,7 @@ From: ~~$13.80~~ $9.66
 
 ON SALE
 
-[![PA12 X-Carriage for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pa12-x-carriage-for-mini-after-lgx-lite/index.html)
+[![PA12 X-Carriage for Mini After LGX Lite](../../wp-content/uploads/2022/03/PA12_XCarriage_for_Mini_After_LGX_Lite_10090-10-T_0972-scaled.jpg)](../../product/pa12-x-carriage-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -768,7 +764,7 @@ ON SALE
 
 ON SALE
 
-[![PA12 Mini After LGX Lite Main Plastic Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pa12-mini-after-lgx-lite-main-plastic-set/index.html)
+[![PA12 Mini After LGX Lite Main Plastic Set](../../wp-content/uploads/2022/03/Mini_After_LGX_Lite_for_Voron_V0_Full_Set_15307_0979-scaled.jpg)](../../product/pa12-mini-after-lgx-lite-main-plastic-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -818,7 +814,7 @@ ON SALE
 
 ON SALE
 
-[![Dragonfly 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-8-7039-2500px.jpg)](../../product/dragonfly-3010-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragonfly 3010 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-8-7039-2500px-scaled.jpg)](../../product/dragonfly-3010-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -828,7 +824,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Front Plate Desert](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Desert-6747-2500px.jpg)](../../product/lgx-lite-front-plate-desert/index.html)
+[![LGX Lite Front Plate Desert](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Desert-6747-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-desert/index.html)
 
 [Quick View](#quick-view)
 
@@ -838,7 +834,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Front Plate Cubes](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px.jpg)](../../product/lgx-lite-front-plate-cubes/index.html)
+[![LGX Lite Front Plate Cubes](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-cubes/index.html)
 
 [Quick View](#quick-view)
 
@@ -848,7 +844,7 @@ ON SALE
 
 ON SALE
 
-[![Dragonfly 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-7-7041-2500px.jpg)](../../product/dragonfly-3007-adapter-for-mini-after-lgx-lite/index.html)
+[![Dragonfly 3007 Adapter for Mini After LGX Lite](../../wp-content/uploads/2022/03/Mini-After-LGX-Lite-10090-7-7041-2500px-scaled.jpg)](../../product/dragonfly-3007-adapter-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 
@@ -866,15 +862,13 @@ ON SALE
 
 ~~$344.30~~ Original price was: $344.30.$310.00Current price is: $310.00.
 
-ON SALE
-
-[![Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-cht-bimetal-mk8-coated-4-nozzle-pack/index.html)
+[![Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack](../../wp-content/uploads/2022/11/bondtech_600-A-CHT-MK8-175-T_cht-bimetal-MK8-coated-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../product/bondtech-cht-bimetal-mk8-coated-4-nozzle-pack/index.html)
 
 [Quick View](#quick-view)
 
 [Bondtech CHT BiMetal ™ MK8 Coated Nozzle 4 pack](../../product/bondtech-cht-bimetal-mk8-coated-4-nozzle-pack/index.html)
 
-~~$159.60~~ Original price was: $159.60.$143.64Current price is: $143.64.
+$143.64
 
 ON SALE
 
@@ -902,7 +896,7 @@ Out of stock
 
 ON SALE
 
-[![PA12 Strain Relief Set for Mini After LGX Lite](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/pa12-strain-relief-set-for-mini-after-lgx-lite/index.html)
+[![PA12 Strain Relief Set for Mini After LGX Lite](../../wp-content/uploads/2022/03/Voron_V0_Strain_Relief_Set_15308_0975-scaled.jpg)](../../product/pa12-strain-relief-set-for-mini-after-lgx-lite/index.html)
 
 [Quick View](#quick-view)
 

@@ -529,14 +529,14 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
 ON SALE
 
-[![DDX v3 PA12 Fan Shroud for Ender/CR-10(S)](../../wp-content/uploads/2021/02/DDXaccesories-40x40x10FanShroud-5616-2250x1500-1.jpg)](../../product/ddx-v3-pa12-fan-shroud-for-ender-cr-10s/index.html)
+[![DDX v3 PA12 Fan Shroud for Ender/CR-10(S)](../../wp-content/uploads/2021/02/DDXaccesories-40x40x10FanShroud-5616-2250x1500-1-scaled.jpg)](../../product/ddx-v3-pa12-fan-shroud-for-ender-cr-10s/index.html)
 
 [Quick View](#quick-view)
 

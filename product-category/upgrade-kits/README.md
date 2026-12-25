@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -544,7 +544,7 @@ Trash it or **Read** it ...
 
 Upgrade your 3D printer today for better reliability and precision.
 
-[![IFS Extruder for Prusa Mini(+) IDGA](../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1.jpg)](../../product/ifs-extruder-for-prusa-mini/index.html)
+[![IFS Extruder for Prusa Mini(+) IDGA](../../wp-content/uploads/2021/05/IFS-Extruder-for-Prusa-Mini-5862-2250x1500-1-scaled.jpg)](../../product/ifs-extruder-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -568,7 +568,7 @@ $113.00
 
 $110.00
 
-[![LGX Lite V2 Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-large-gears-extruder/index.html)
+[![LGX Lite V2 Large Gears eXtruder](../../wp-content/uploads/2023/10/Bondtech_EXT01LGX41003_LGX-Lite-V2-Large-Gears-eXtruder_2875_3750x2500-scaled.jpg)](../../product/lgx-lite-v2-large-gears-extruder/index.html)
 
 [Quick View](#quick-view)
 
@@ -576,7 +576,7 @@ $110.00
 
 $69.90
 
-[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1.jpg)](../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
+[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg)](../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
 
 [Quick View](#quick-view)
 
@@ -628,7 +628,7 @@ ON SALE
 
 $82.00
 
-[![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html)
+[![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-CR-20-Pro-Max-5095-3750x2500-1-scaled.jpg)](../../product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -644,7 +644,7 @@ $142.00
 
 $105.00
 
-[![Bondtech Hotend Fix for Raise3D Pro2](../../wp-content/uploads/2022/06/Raise3D-Pro2-hotend-fix-7379-2500px.jpg)](../../product/raise3d-pro2-hotend-fix-set/index.html)
+[![Bondtech Hotend Fix for Raise3D Pro2](../../wp-content/uploads/2022/06/Raise3D-Pro2-hotend-fix-7379-2500px-scaled.jpg)](../../product/raise3d-pro2-hotend-fix-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -652,7 +652,7 @@ $105.00
 
 $139.90
 
-[![LGX Lite V2 Large Gears eXtruder (no motor)](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-v2-large-gears-extruder-no-motor/index.html)
+[![LGX Lite V2 Large Gears eXtruder (no motor)](../../wp-content/uploads/2023/11/Bondtech_EXT01LGX41008_LGX-Lite-V2-Large-Gears-eXtruder_no-motor_2940_3750x2500-scaled.jpg)](../../product/lgx-lite-v2-large-gears-extruder-no-motor/index.html)
 
 [Quick View](#quick-view)
 
@@ -676,7 +676,7 @@ $115.00
 
 $90.00
 
-[![Prusa Mini Extruder Upgrade To IFS™](../../wp-content/uploads/2021/06/IFS-Extruder-Upgrade-for-Prusa-Mini-5863-2250x1500-1.jpg)](../../product/prusa-mini-extruder-upgrade-to-ifs/index.html)
+[![Prusa Mini Extruder Upgrade To IFS™](../../wp-content/uploads/2021/06/IFS-Extruder-Upgrade-for-Prusa-Mini-5863-2250x1500-1-scaled.jpg)](../../product/prusa-mini-extruder-upgrade-to-ifs/index.html)
 
 [Quick View](#quick-view)
 
@@ -710,7 +710,7 @@ ON SALE
 
 $200.00
 
-[![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px.jpg)](../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
+[![right view](../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-upgrade-kit-6321-2500px-scaled.jpg)](../../product/bondtech-lgx-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -718,7 +718,7 @@ $200.00
 
 From: $178.00
 
-[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px.jpg)](../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Mosquito For Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../product/bondtech-lgx-shortcut-mosquito-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -736,17 +736,15 @@ ON SALE
 
 ~~$29.00~~ Original price was: $29.00.$20.30Current price is: $20.30.
 
-ON SALE
-
-[![Prusa MK3S Mosquito Housing Kit](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971.jpg)](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
+[![Prusa MK3S Mosquito Housing Kit](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
 [Prusa MK3S Mosquito Housing Kit](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
-~~$54.90~~ Original price was: $54.90.$38.43Current price is: $38.43.
+$38.43
 
-[![Prusa Mini Copperhead Hotend Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
+[![Prusa Mini Copperhead Hotend Upgrade Kit](../../wp-content/uploads/2024/06/bondtech_14310_Prusa-Mini-Copperhead-Hotend-Upgrade-Kit_004_3750x2500-scaled.jpg)](../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -762,7 +760,7 @@ $89.99
 
 $239.99
 
-[![Mini After LGX Lite Upgrade Kit for Voron V0](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
+[![Mini After LGX Lite Upgrade Kit for Voron V0](../../wp-content/uploads/2022/03/Mini_After_LGX_Lite_for_Voron_V0_Full_Set_15307_0979B-scaled.jpg)](../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
 
 [**+**](../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
 
@@ -782,7 +780,7 @@ $119.00
 
 $209.99
 
-[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px.jpg)](../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
+[![Bondtech LGX Shortcut Copperhead for Prusa MK3S](../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Upgrade-Kit-for-MK3S-2500px-scaled.jpg)](../../product/bondtech-lgx-shortcut-copperhead-for-prusa-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -790,7 +788,7 @@ $209.99
 
 From: $229.00
 
-[![LGX Lite Arrow Upgrade Kit for Creality](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-arrow-upgrade-kit-for-creality/index.html)
+[![LGX Lite Arrow Upgrade Kit for Creality](../../wp-content/uploads/2023/03/LGX_Lite_Arrow_Upgrade_Kit_For_Creality_EXT-KIT-95_9815B-scaled.jpg)](../../product/lgx-lite-arrow-upgrade-kit-for-creality/index.html)
 
 [Quick View](#quick-view)
 
@@ -798,7 +796,7 @@ From: $229.00
 
 $129.80
 
-[![BMG-HT for Funmat HT IDGA](../../wp-content/uploads/2019/06/BMG-HT-4516-2250x1500-1.jpg)](../../product/bmg-ht-for-funmat-ht/index.html)
+[![BMG-HT for Funmat HT IDGA](../../wp-content/uploads/2019/06/BMG-HT-4516-2250x1500-1-scaled.jpg)](../../product/bmg-ht-for-funmat-ht/index.html)
 
 [Quick View](#quick-view)
 
@@ -816,7 +814,7 @@ ON SALE
 
 ~~$185.00~~ Original price was: $185.00.$129.00Current price is: $129.00.
 
-[![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px.jpg)](../../product/lgx-shortcut-mosquito-printhead/index.html)
+[![LGX Shortcut Mosquito Printhead](../../wp-content/uploads/2021/12/LGX-Shortcut-printhead-6794-2500px-scaled.jpg)](../../product/lgx-shortcut-mosquito-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -824,7 +822,7 @@ ON SALE
 
 $248.00
 
-[![LGX Lite for Vyper Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-for-vyper-upgrade-kit/index.html)
+[![LGX Lite for Vyper Upgrade Kit](../../wp-content/uploads/2023/11/Bondtech_UPG01NYC41017_LGX-Lite-for-Vyper-Upgrade-Kit-scaled.jpg)](../../product/lgx-lite-for-vyper-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -832,7 +830,7 @@ $248.00
 
 $89.90
 
-[![LGX Lite Pro Upgrade Kit for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html)
+[![LGX Lite Pro Upgrade Kit for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg)](../../product/lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html)
 
 [Quick View](#quick-view)
 

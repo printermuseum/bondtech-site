@@ -17,7 +17,7 @@ Nozzles
 
 # Bondtech CHT FIN Nozzles for the Mako Hotend on Bambu Lab 3D Printers
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-coated-brass-cht-nozzle-elegoo/index.html "Bondtech Coated Brass CHT Nozzle Elegoo")
+* [![](../../wp-content/uploads/2025/04/bondtech_coated-brass-CHT-nozzle-elegoo-triad3349x2166_-scaled.jpg)](../bondtech-coated-brass-cht-nozzle-elegoo/index.html "Bondtech Coated Brass CHT Nozzle Elegoo")
 * [![](../../wp-content/uploads/2024/07/Mako-Hotend-No-Fan-1-scaled.jpg)](../mako-hotend-for-bambu-lab/index.html "Mako Hotend for Bambu Lab")
 
 * Low Thermal expansion for improved seal pressure.* Better Silicone boot heat block and nozzle interlock for lower print interference.* Better thermal insulation for superior air cooling deflection.* Unbeatable melt capacity for market leading volumetric flow.* Low mass for improved heat conduction and thermal performance.
@@ -58,7 +58,7 @@ Bondtech Coated Copper CHT Nozzle FIN quantity
   $29.99
 * [![Filament Drying Desiccant 2-pack](../../wp-content/uploads/2024/09/20240410-desiccant_packaging-single-SAMPLE_1-scaled.jpg) Filament Drying Desiccant 2-pack](../filament-drying-desiccant-2-pack/index.html "Filament Drying Desiccant 2-pack")
   ~~$19.99~~ Original price was: $19.99.$12.80Current price is: $12.80.
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -387,7 +387,7 @@ These Bondtech CHT FIN nozzles fit the Mako hotend when used on the following Ba
 
   [Select options](../mosquito-boron-nitride-paste/index.html)
   This product has multiple variants. The options may be chosen on the product page
-* [![Plastic Repellent Paint™](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Plastic Repellent Paint™](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg) Plastic Repellent Paint™](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
   $14.99
 * [![Filament Drying Desiccant 2-pack](../../wp-content/uploads/2024/09/20240410-desiccant_packaging-single-SAMPLE_1-scaled.jpg) Filament Drying Desiccant 2-pack](../filament-drying-desiccant-2-pack/index.html "Filament Drying Desiccant 2-pack")
   ~~$19.99~~ Original price was: $19.99.$12.80Current price is: $12.80.

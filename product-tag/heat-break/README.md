@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-E-Heat-Break-4072-W-2250x1500-1.jpg)](../../product/copperhead-c-e-heat-break/index.html)
+[![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-E-Heat-Break-4072-W-2250x1500-1-scaled.jpg)](../../product/copperhead-c-e-heat-break/index.html)
 
 [**+**](../../product/copperhead-c-e-heat-break/index.html)
 
@@ -546,7 +546,7 @@ Out of stock
 
 $31.99
 
-[![Copperhead Standard Heat Break G2](../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px.jpg)](../../product/copperhead-standard-heat-break-g2/index.html)
+[![Copperhead Standard Heat Break G2](../../wp-content/uploads/2021/10/Copperhead-Standard-G2-6566-2500px-scaled.jpg)](../../product/copperhead-standard-heat-break-g2/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ Out of stock
 
 $29.99
 
-[![Copperhead LGX Heat Break](../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1.jpg)](../../product/copperhead-lgx-heat-break/index.html)
+[![Copperhead LGX Heat Break](../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1-scaled.jpg)](../../product/copperhead-lgx-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ $29.99
 
 $29.99
 
-[![Copperhead Heat-break for Prusa Mini](../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C.jpg)](../../product/copperhead-heat-break-for-prusa-mini/index.html)
+[![Copperhead Heat-break for Prusa Mini](../../wp-content/uploads/2022/08/P-Mini-heat-break-7902-2500px.C-scaled.jpg)](../../product/copperhead-heat-break-for-prusa-mini/index.html)
 
 [Quick View](#quick-view)
 
@@ -582,7 +582,7 @@ $29.99
 
 $34.90
 
-[![Spare Mosquito Heat-break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-heat-break-1-75mm-standard/index.html)
+[![Spare Mosquito Heat-break 1.75mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Standard.jpg)](../../product/spare-mosquito-heat-break-1-75mm-standard/index.html)
 
 [Quick View](#quick-view)
 
@@ -598,7 +598,7 @@ $29.99
 
 $99.97
 
-[![Spare Mosquito Magnum Heat Break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-magnum-heat-break-1-75mm/index.html)
+[![Spare Mosquito Magnum Heat Break 1.75mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Magnum.jpg)](../../product/spare-mosquito-magnum-heat-break-1-75mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -606,7 +606,7 @@ $99.97
 
 $29.99
 
-[![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-Heat-Break-4073-W-2250x1500-1.jpg)](../../product/copperhead-c-pro-max-heat-break/index.html)
+[![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-Heat-Break-4073-W-2250x1500-1-scaled.jpg)](../../product/copperhead-c-pro-max-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -614,7 +614,7 @@ $29.99
 
 $31.99
 
-[![Prusa Mini Copperhead Hotend Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
+[![Prusa Mini Copperhead Hotend Upgrade Kit](../../wp-content/uploads/2024/06/bondtech_14310_Prusa-Mini-Copperhead-Hotend-Upgrade-Kit_004_3750x2500-scaled.jpg)](../../product/prusa-mini-copperhead-hotend-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -644,7 +644,7 @@ ON SALE
 
 ~~$29.99~~ Original price was: $29.99.$20.99Current price is: $20.99.
 
-[![Spare Mosquito Conduction Heat-break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
+[![Spare Mosquito Conduction Heat-break 1.75mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Conduct.jpg)](../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -652,7 +652,7 @@ ON SALE
 
 $39.99
 
-[![Copperhead for CR-10(S) Pro/Max DDX PH2](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-3723-W-2250x1500-1.jpg)](../../product/copperhead-for-cr-10s-pro-max-on-ddx-ph2/index.html)
+[![Copperhead for CR-10(S) Pro/Max DDX PH2](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-3723-W-2250x1500-1-scaled.jpg)](../../product/copperhead-for-cr-10s-pro-max-on-ddx-ph2/index.html)
 
 [Quick View](#quick-view)
 
@@ -684,7 +684,7 @@ Out of stock
 
 $44.99
 
-[![Copperhead Hotend Upgrade for CraftBot Flow](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/copperhead-hotend-upgrade-for-craftbot-flow/index.html)
+[![Copperhead Hotend Upgrade for CraftBot Flow](../../wp-content/uploads/2024/09/craftbot-flow-bundle-v2-2-scaled.jpg)](../../product/copperhead-hotend-upgrade-for-craftbot-flow/index.html)
 
 [Quick View](#quick-view)
 
@@ -692,7 +692,7 @@ $44.99
 
 $109.99
 
-[![Spare Mosquito Magnum+ Conduction Heat-break 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-magnum-conduction-heat-break-2-85mm/index.html)
+[![Spare Mosquito Magnum+ Conduction Heat-break 2.85mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak285MagnumConduct.jpg)](../../product/spare-mosquito-magnum-conduction-heat-break-2-85mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -702,7 +702,7 @@ $39.99
 
 ON SALE
 
-[![DDX PH2 to PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH2-PH3-3744-W-2250x1500-1.jpg)](../../product/ddx-ph2-to-ph3-copperhead-upgrade/index.html)
+[![DDX PH2 to PH3 Copperhead Upgrade](../../wp-content/uploads/2020/09/DDX-PH2-PH3-3744-W-2250x1500-1-scaled.jpg)](../../product/ddx-ph2-to-ph3-copperhead-upgrade/index.html)
 
 [Quick View](#quick-view)
 
@@ -710,7 +710,7 @@ ON SALE
 
 ~~$74.98~~ Original price was: $74.98.$52.49Current price is: $52.49.
 
-[![Creality Ender Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/creality-ender-upgrade-kit/index.html)
+[![Creality Ender Upgrade Kit](../../wp-content/uploads/2023/02/CrealityE-nderUpgradeKit-01-scaled.jpg)](../../product/creality-ender-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -718,7 +718,7 @@ ON SALE
 
 From: $106.95
 
-[![Spare Mosquito Magnum+ Heat-break 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-magnum-heat-break-2-85mm/index.html)
+[![Spare Mosquito Magnum+ Heat-break 2.85mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak285Magnum.jpg)](../../product/spare-mosquito-magnum-heat-break-2-85mm/index.html)
 
 [Quick View](#quick-view)
 

@@ -23,8 +23,8 @@ Accessories
 
 # Nema17 30mm Stepper Motor 14T Gear for LGX PRO eXtruder
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../nema14-22mm-round-stepper-motor-7t-gear-ldo/index.html "Nema14 22mm Round Stepper Motor 7T Gear")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../nema14-20mm-round-stepper-motor-10t-gear/index.html "Nema14 20mm Round Stepper Motor 10T Gear")
+* [![](../../wp-content/uploads/2024/06/bondtech_ACC01STM41280_Nema14-22mm-Round-Stepper-Motor-7T-Gear_001_3750x2500-scaled.jpg)](../nema14-22mm-round-stepper-motor-7t-gear-ldo/index.html "Nema14 22mm Round Stepper Motor 7T Gear")
+* [![](../../wp-content/uploads/2021/10/RoundNema14StepperMotor-LDO-36STH20-1004AHGXH-6658-2500px-scaled.jpg)](../nema14-20mm-round-stepper-motor-10t-gear/index.html "Nema14 20mm Round Stepper Motor 10T Gear")
 
 Nema17 pancake 30mm stepper motor and 14T pressed motor gear to use with the Bondtech LGX PRO Large Gears eXtruder.
 
@@ -38,7 +38,7 @@ Nema17 30mm Stepper Motor 14T Gear quantity
 
 ### You may need
 
-* [![LGX Steel Drive Train Upgrade Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
+* [![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
   $34.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -328,7 +328,7 @@ This motor is only compatible with the LGX eXtruder when using the LGX Steel Dri
 
 ### You may need
 
-* [![LGX Steel Drive Train Upgrade Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
+* [![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg) LGX Steel Drive Train Upgrade Set](../lgx-steel-drive-train-upgrade-set/index.html "LGX Steel Drive Train Upgrade Set")
   $34.90
 
 ---

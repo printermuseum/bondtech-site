@@ -50,7 +50,7 @@ Thank you for your patience.
 
 #### Or to order **LGX Lite** directly from Bondtech here:
 
-[![LGX Lite PA12 Mount for MGN7 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN7 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN7-mount-6909-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn7-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -60,7 +60,7 @@ $9.90
 
 ON SALE
 
-[![LGX Lite PA12 Mount for MGN9 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN9 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN9-mount-6913-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn9-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -68,7 +68,7 @@ ON SALE
 
 ~~$9.90~~ Original price was: $9.90.$6.93Current price is: $6.93.
 
-[![LGX Lite PA12 Mount for MGN12 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
+[![LGX Lite PA12 Mount for MGN12 Carriages](../../../../wp-content/uploads/2021/12/LGX-Lite-MGN12-mount-6905-2500px-scaled.jpg)](../../../../product/lgx-lite-pa12-mount-for-mgn12-carriages/index.html)
 
 [Quick View](#quick-view)
 
@@ -76,7 +76,7 @@ ON SALE
 
 $9.90
 
-[![Bondtech CHT ® M6 Coated Brass Nozzle](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/bondtech-cht-coated-brass-nozzle/index.html)
+[![Bondtech CHT ® M6 Coated Brass Nozzle](../../../../wp-content/uploads/2021/09/bondtech_600-C-CHT-MOS-175-T_cht-coated-brass-reprap-nozzles-triad_3750x2500-1-scaled-380x285.jpg)](../../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 
 [**+**](../../../../product/bondtech-cht-coated-brass-nozzle/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -200,7 +200,7 @@ M500; Saves these new parameters to the EEPROM.
 
 [![](../../../../wp-content/uploads/2021/11/LGX-Lite-on-FLSUN-Super-Racer-PTFE-tube.jpg)](../../../../wp-content/uploads/2021/11/LGX-Lite-on-FLSUN-Super-Racer-PTFE-tube.jpg)
 
-[![](../../../../wp-content/uploads/2021/11/PXL_20211104_100841420.jpg.6639cce9f050fba263f1cdc8fb2413631-scaled.jpg)](../../../../wp-content/uploads/2021/11/PXL_20211104_100841420.jpg.6639cce9f050fba263f1cdc8fb2413631.jpg)
+[![](../../../../wp-content/uploads/2021/11/PXL_20211104_100841420.jpg.6639cce9f050fba263f1cdc8fb2413631.jpg)](../../../../wp-content/uploads/2021/11/PXL_20211104_100841420.jpg.6639cce9f050fba263f1cdc8fb2413631.jpg)
 
 Printing
 
@@ -247,25 +247,25 @@ The voting process had 2 steps: Selection and Confirmation. Not all voters confi
 | C . Cubes | /intranet/i-vote-on-option-c/ | 235 | 216 |
 | D . Desert | /intranet/i-vote-on-option-d/ | 191 | 167 |
 
-[![](../../../../wp-content/uploads/2021/11/AnalyticsReport-scaled.jpg)
+[![](../../../../wp-content/uploads/2021/11/AnalyticsReport.jpg)
 
 This partial report screen capture shows views and unique views of the voting pages. The URLs at the top report the Direct Access numbers. Below there is a long list of Newletter votes that are counted individually. Click to zoom-in.](../../../../wp-content/uploads/2021/11/AnalyticsReport-scaled.jpg "This partial report screen capture shows views and unique views of the voting pages. The URLs at the top report the Direct Access numbers. Below there is a long list of Newletter votes that are counted individually.  Click to zoom-in.")
 
 #### Thank you for voting !!
 
-[![](../../../../wp-content/uploads/2021/11/Front-Cover-Annular-v2.png)](../../../../intranet/i-vote-on-option-a/index.html)
+[![](../../../../wp-content/uploads/2021/11/Front-Cover-Annular-v2.png)](https://www.bondtech.se/intranet/i-vote-on-option-a/)
 
 A . Annular
 
-[![](../../../../wp-content/uploads/2021/11/Front-Cover-BeeHive-v2.png)](../../../../intranet/i-vote-on-option-b/index.html)
+[![](../../../../wp-content/uploads/2021/11/Front-Cover-BeeHive-v2.png)](https://www.bondtech.se/intranet/i-vote-on-option-b/)
 
 B . BeeHive
 
-[![](../../../../wp-content/uploads/2021/11/Front-Cover-Cubes-v2.png)](../../../../intranet/i-vote-on-option-c/index.html)
+[![](../../../../wp-content/uploads/2021/11/Front-Cover-Cubes-v2.png)](https://www.bondtech.se/intranet/i-vote-on-option-c/)
 
 C . Cubes
 
-[![](../../../../wp-content/uploads/2021/11/Front-Cover-Desert-v2.png)](../../../../intranet/i-vote-on-option-d/index.html)
+[![](../../../../wp-content/uploads/2021/11/Front-Cover-Desert-v2.png)](https://www.bondtech.se/intranet/i-vote-on-option-d/)
 
 D . Desert
 
@@ -282,7 +282,7 @@ Below we show detailed information on both that will show you why we decided to 
 
 Be aware the 36STH**17** may be used with this extruder, but we do not recommend it.
 
-![](../../../../wp-content/uploads/2021/10/RoundNema14StepperMotor-LDO-36STH20-1004AHGXH-6658-2500px-scaled.jpg)
+![](../../../../wp-content/uploads/2021/10/RoundNema14StepperMotor-LDO-36STH20-1004AHGXH-6658-2500px.jpg)
 
 Round Nema14 20mm Pancake stepper motor
 
@@ -422,7 +422,7 @@ If you didn't already, you can also **[subscribe to our newsletter](../../../../
 
 ## Latest Bondtech Blog Posts
 
-[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-2048x1366.jpg)](../../../../2026/07/29/indx-hardened-nozzles-update/index.html)
+[![](../../../../wp-content/uploads/2025/12/bondtech_UPG01PRS41804_Founders_Edition_INDX_For_CORE_One_8-tools_DSC0552_3750x2500-600x400.jpg)](../../../../2026/07/29/indx-hardened-nozzles-update/index.html)
 
 Bondtech INDX NEWS
 
@@ -432,7 +432,7 @@ July 29, 2026
 
 Dear customers, You backed the INDX before anyone had one in their hands, and we deeply appreciate you putting your faith in our new product. [...]
 
-[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-2048x1024.jpg)](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
+[![](../../../../wp-content/uploads/2026/01/Bondtech_Production_Floor_0104-600x300.jpg)](../../../../2026/01/23/all-duties-included-at-checkout-for-us-customers/index.html)
 
 NEWS
 
@@ -442,7 +442,7 @@ January 23, 2026
 
 A smoother shopping experience for our customers in the US We’re happy to share an update that makes shopping with us even easier. To improve [...]
 
-[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-2048x1144.jpg)](../../../../2025/10/08/new-currency-exchange-policy/index.html)
+[![](../../../../wp-content/uploads/2025/10/NewExchangePolicy_banner-600x335.jpg)](../../../../2025/10/08/new-currency-exchange-policy/index.html)
 
 NEWS
 
@@ -450,7 +450,7 @@ NEWS
 
 October 8, 2025
 
-[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-2048x1166.jpg)](../../../../2025/09/26/good-things-take-time/index.html)
+[![](../../../../wp-content/uploads/2025/09/Good-Things-Take-Time_Header-600x342.jpg)](../../../../2025/09/26/good-things-take-time/index.html)
 
 Bondtech INDX
 
@@ -458,7 +458,7 @@ Bondtech INDX
 
 September 26, 2025
 
-[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04.jpg)](../../../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
+[![](../../../../wp-content/uploads/2025/08/Import-Tariffs-and-VAT-Header_v04-600x300.jpg)](../../../../2025/09/02/why-extra-costs-may-apply-to-your-order/index.html)
 
 LEARN
 
@@ -466,7 +466,7 @@ LEARN
 
 September 2, 2025
 
-[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo.jpg)](../../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
+[![](../../../../wp-content/uploads/2025/04/INDX_IN_Explained_v04_Logo-600x338.jpg)](../../../../2025/04/25/what-in-means-in-bondtech-indx/index.html)
 
 Bondtech INDX LEARN NEWS
 
@@ -476,7 +476,7 @@ April 25, 2025
 
 We unveil more about the Bondtech INDX. What IN means? It relates to a couple of technologies at the core of the INDX's multi-tool capacity.
 
-[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo.jpg)](../../../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
+[![](../../../../wp-content/uploads/2025/04/INDX_DX_Explained_v09_Logo-600x338.jpg)](../../../../2025/04/04/what-dx-means-in-bondtech-indx/index.html)
 
 Bondtech INDX LEARN NEWS
 
@@ -486,7 +486,7 @@ April 4, 2025
 
 Today we unveil a bit more about the Bondtech INDX. We explain what the DX means, and what is it all about.
 
-[![](../../../../wp-content/uploads/2024/03/spinningtop2.jpg)](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
+[![](../../../../wp-content/uploads/2024/03/spinningtop2-600x338.jpg)](../../../../2024/10/01/beat-our-design-and-engineering-skills-the-bondtech-ultimate-3d-printed-spinning-top-challenge/index.html)
 
 LEARN
 
@@ -494,7 +494,7 @@ LEARN
 
 October 1, 2024
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 
@@ -502,7 +502,7 @@ Join this journey by subscribing to our newsletter and get the latest insights r
 
 Leave this field empty if you're human:
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 ##### **Bondtech Newsletter** : trash it or read it. Just never miss what is important to you.
 

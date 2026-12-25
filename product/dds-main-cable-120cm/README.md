@@ -19,8 +19,8 @@ Spare Parts
 
 # Direct Drive System Main Cable 120 cm - DDS for CR-10S
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../sls-back-housing-for-dds-gen-ii/index.html "SLS Back Housing for DDS Gen II")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../heater-cartridge-repair-set-for-dds-gen-ii/index.html "Heater Cartridge for DDS Gen II")
+* [![](../../wp-content/uploads/2020/03/DDS-Housing-Back-Gen-II-0394-1200x800-1.jpg)](../sls-back-housing-for-dds-gen-ii/index.html "SLS Back Housing for DDS Gen II")
+* [![](../../wp-content/uploads/2020/03/DDS-I-Heat-Cartridge-With-Connector-0876-1200x800-1.jpg)](../heater-cartridge-repair-set-for-dds-gen-ii/index.html "Heater Cartridge for DDS Gen II")
 
 ### Spare Part to use with:
 

@@ -17,8 +17,8 @@ Accessories
 
 # Bondtech Primary Mini Drive Gear 1,75 Ø8.0 mm
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html "LGX Lite PRO Accessories for Elegoo Neptune 4")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../oem-all-metal-ridga-v2-set/index.html "OEM All Metal RIDGA (V2) Set")
+* [![](../../wp-content/uploads/2025/06/bondtech_ACC01LG41738_LGX-Lite-PRO-Accessories-for-Elegoo-Neptune-4_DSC0403_3750x2500-scaled.jpg)](../lgx-lite-pro-accessories-for-elegoo-neptune-4/index.html "LGX Lite PRO Accessories for Elegoo Neptune 4")
+* [![](../../wp-content/uploads/2025/01/bondtech_-DGK01BMG41668_OEM-All-Metal-RIDGA-V2-Set_3750x2500-scaled.jpg)](../oem-all-metal-ridga-v2-set/index.html "OEM All Metal RIDGA (V2) Set")
 
 Primary Drive Gear Ø8.0mm inner hole for 1.75mm filament.
 

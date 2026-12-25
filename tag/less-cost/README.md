@@ -5,7 +5,7 @@
 
 [Skip to content](#main)
 
-[![](../../wp-content/uploads/2025/10/NewExchangePolicy_banner-2048x1144.jpg)](../../2025/10/08/new-currency-exchange-policy/index.html)
+[![](../../wp-content/uploads/2025/10/NewExchangePolicy_banner-600x335.jpg)](../../2025/10/08/new-currency-exchange-policy/index.html)
 
 ##### [New Currency Exchange Policy](../../2025/10/08/new-currency-exchange-policy/index.html)
 

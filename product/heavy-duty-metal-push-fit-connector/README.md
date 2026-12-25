@@ -16,7 +16,7 @@ Spare Parts
 
 # Heavy-Duty Metal Push-Fit Connector
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../shaft-assembly/index.html "Main Shaft Assembly")
+* [![](../../wp-content/uploads/2023/01/Shaft_Assemby_15021_9438-Rectangle-1-scaled.jpg)](../shaft-assembly/index.html "Main Shaft Assembly")
 * [![](../../wp-content/uploads/2018/08/Pushfit_12013_Web.jpg)](../metal-push-fit-connector/index.html "Metal Push-Fit Connector")
 
 Push-fit connector in heavy-duty metal, for 4 or 6 mm, thread G1/8″.

@@ -36,7 +36,7 @@ Rated **5** out of 5 based on 1 customer rating
 
 [(1 customer review)](#reviews)
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-ht-for-funmat-ht/index.html "BMG-HT for Funmat HT IDGA")
+* [![](../../wp-content/uploads/2019/06/BMG-HT-4516-2250x1500-1-scaled.jpg)](../bmg-ht-for-funmat-ht/index.html "BMG-HT for Funmat HT IDGA")
 * [![](../../wp-content/uploads/2018/12/Prusa-MKX-1_web.jpg)](../prusa-i3-mk2-5-mk3-extruder-upgrade/index.html "Prusa I3 MK2.5-MK3 Extruder upgrade")
 
 > ### New Version **WITH IDGA** Shipping Now!

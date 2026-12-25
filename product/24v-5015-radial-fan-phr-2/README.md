@@ -19,8 +19,8 @@ Accessories
 
 # 24V 5015 Radial Part Cooling Fan for LGX ACE Printheads w/ PHR-2 Plug
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-neptune-3-pro-pcb-mount/index.html "LGX ACE Neptune 3 Pro PCB Mount")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../24v-4010-axial-fan-phr-2/index.html "24V 4010 Axial Fan PHR-2")
+* [![](../../wp-content/uploads/2024/01/Bondtech_SPR01MT41190_LGX-ACE-Neptune-3-Pro-PCB-Mount_3467-HDR_3750x2500-scaled.jpg)](../lgx-ace-neptune-3-pro-pcb-mount/index.html "LGX ACE Neptune 3 Pro PCB Mount")
+* [![](../../wp-content/uploads/2024/01/bondtech_ACC01FAN41187_24V-4010-Axial-Fan-PHR-2_DSC0597_3750x2500.jpg)](../24v-4010-axial-fan-phr-2/index.html "24V 4010 Axial Fan PHR-2")
 
 * High part cooling capacity
 * **With PHR-2 Plug to use on Elegoo breakout boards**
@@ -38,11 +38,11 @@ In stock (can be backordered)
 
 ### You may need
 
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
-* [![LGX ACE Mirrored Fan Shroud Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mirrored Fan Shroud Mount](../lgx-ace-mirrored-fan-shroud-mount/index.html "LGX ACE Mirrored Fan Shroud Mount")
+* [![LGX ACE Mirrored Fan Shroud Mount](../../wp-content/uploads/2024/01/Bondtech_SPR01MT41185_LGX-ACE-Mirrored-Fan-Shroud-Mount_3461-HDR_3750x2500-scaled.jpg) LGX ACE Mirrored Fan Shroud Mount](../lgx-ace-mirrored-fan-shroud-mount/index.html "LGX ACE Mirrored Fan Shroud Mount")
   $29.00
-* [![LGX ACE Mirrored 5015 Fan Shroud](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mirrored 5015 Fan Shroud](../lgx-ace-mirrored-5015-fan-shroud/index.html "LGX ACE Mirrored 5015 Fan Shroud")
+* [![LGX ACE Mirrored 5015 Fan Shroud](../../wp-content/uploads/2024/01/Bondtech_SPR01FSD41177_LGX-ACE-Mirrored-5015-Fan-Shroud_3473-HDR_3750x2500-scaled.jpg) LGX ACE Mirrored 5015 Fan Shroud](../lgx-ace-mirrored-5015-fan-shroud/index.html "LGX ACE Mirrored 5015 Fan Shroud")
   ~~$29.00~~ Original price was: $29.00.$20.30Current price is: $20.30.
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -320,11 +320,11 @@ Use this 5015 blower for part cooling on the Elegoo Neptune 3 Pro with the Bondt
 
 ### You may need
 
-* [![LGX ACE Mirrored Fan Shroud Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mirrored Fan Shroud Mount](../lgx-ace-mirrored-fan-shroud-mount/index.html "LGX ACE Mirrored Fan Shroud Mount")
+* [![LGX ACE Mirrored Fan Shroud Mount](../../wp-content/uploads/2024/01/Bondtech_SPR01MT41185_LGX-ACE-Mirrored-Fan-Shroud-Mount_3461-HDR_3750x2500-scaled.jpg) LGX ACE Mirrored Fan Shroud Mount](../lgx-ace-mirrored-fan-shroud-mount/index.html "LGX ACE Mirrored Fan Shroud Mount")
   $29.00
-* [![LGX Large Gears eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
+* [![LGX Large Gears eXtruder](../../wp-content/uploads/2021/01/LGX-extruder-directdrive-4411-1600x1000-1.jpg) LGX Large Gears eXtruder](../lgx-large-gears-extruder/index.html "LGX Large Gears eXtruder")
   $99.00
-* [![LGX ACE Mirrored 5015 Fan Shroud](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Mirrored 5015 Fan Shroud](../lgx-ace-mirrored-5015-fan-shroud/index.html "LGX ACE Mirrored 5015 Fan Shroud")
+* [![LGX ACE Mirrored 5015 Fan Shroud](../../wp-content/uploads/2024/01/Bondtech_SPR01FSD41177_LGX-ACE-Mirrored-5015-Fan-Shroud_3473-HDR_3750x2500-scaled.jpg) LGX ACE Mirrored 5015 Fan Shroud](../lgx-ace-mirrored-5015-fan-shroud/index.html "LGX ACE Mirrored 5015 Fan Shroud")
   ~~$29.00~~ Original price was: $29.00.$20.30Current price is: $20.30.
 
 ---

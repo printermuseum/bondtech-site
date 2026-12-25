@@ -100,4 +100,4 @@ Nothing is perfect and the excellent can still be improved. That's what we\*ve d
 Sep
 
 * 1
-* [2](https://www.bondtech.se/topics/bondtech-articles/page/2/?v=2b8741a3dcda)
+* [2](page/2/index.html)

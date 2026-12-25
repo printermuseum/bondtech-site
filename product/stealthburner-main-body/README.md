@@ -25,8 +25,8 @@ Upgrade Kits
 
 # StealthBurner Main Body
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-front-cpap-mos-plus/index.html "StealthBurner Front CPAP MOS PLUS")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-ebb36-pg7-mount/index.html "StealthBurner EBB36 PG7 Mount")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_Front_5015_CPAP_MOS_PLUS_10100-04-T_2493-scaled.jpg)](../stealthburner-front-cpap-mos-plus/index.html "StealthBurner Front CPAP MOS PLUS")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_EBB36_PG7_Mount_10100-07-T_001-scaled.jpg)](../stealthburner-ebb36-pg7-mount/index.html "StealthBurner EBB36 PG7 Mount")
 
 Spare part for Bondtech LGX Lite for Voron AfterBurner upgrade kits.
 

@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -538,7 +538,7 @@ A light and versatile **Direct Drive eXtruder** that will perfectly fit most of 
 
 > [**Know more about the DDX PHases by clicking here.**](../../../../bondtech-ddx-direct-drive-extruder-for-creality/index.html "DDX Phases and more")
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMjUwIiBoZWlnaHQ9IjEyMDAiIHZpZXdCb3g9IjAgMCAyMjUwIDEyMDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![](../../../../../wp-content/uploads/2020/10/4-PHASES-OF-DDX-v4.jpg)
 
 Born from our BMG Bondtech Mini Geared, this is an extruder that even as a new model, has already proven so much. The **DDX** is the lightest and most compact direct drive extruder for Creality, and enjoys the popular reliability and performance of its parent.
 
@@ -559,7 +559,7 @@ Born from our BMG Bondtech Mini Geared, this is an extruder that even as a new m
 
 > [**Find the DDX Step By Step Guides by clicking here.**](https://support.bondtech.se/c/DDX_for_Creality "Step by step guides for DDX installation")
 
-[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../../../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1.jpg)](../../../../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
+[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../../../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg)](../../../../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
 
 [Quick View](#quick-view)
 
@@ -567,7 +567,7 @@ Born from our BMG Bondtech Mini Geared, this is an extruder that even as a new m
 
 $137.00
 
-[![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../../product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html)
+[![Bondtech DDX v3 For Creality CR-10(S)Pro/Max IDGA](../../../../../wp-content/uploads/2021/02/DDX-v3-for-CR-20-Pro-Max-5095-3750x2500-1-scaled.jpg)](../../../../../product/bondtech-ddx-v3-for-creality-cr-10-s-pro-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -575,7 +575,7 @@ $137.00
 
 $142.00
 
-[![Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../../product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/index.html)
+[![Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](../../../../../wp-content/uploads/2021/04/DDX_V3_Adapter_Set_For_Creality_EXT-KIT-77-C-V3_0728B-scaled.jpg)](../../../../../product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/index.html)
 
 [Quick View](#quick-view)
 

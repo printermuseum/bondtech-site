@@ -21,8 +21,8 @@ Accessories
 
 # Slice Engineering Copperhead™ C-E Heat Break for Creality Hotends
 
-* [![Copper with W2S (Tungsten Disulfide) coating](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-c-pro-max-heat-break/index.html "Copperhead C-Pro Max Heat Break")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
+* [![Copper with W2S (Tungsten Disulfide) coating](../../wp-content/uploads/2020/09/DDX-PH2-C-ProMax-Heat-Break-4073-W-2250x1500-1-scaled.jpg)](../copperhead-c-pro-max-heat-break/index.html "Copperhead C-Pro Max Heat Break")
+* [![](../../wp-content/uploads/2020/07/PlasticRepellentPaint-closed-1200x800-1.jpg)](../plastic-repellent-paint/index.html "Plastic Repellent Paint™")
 
 **This product reached EOL and was retired by Slice Engineering.**
 It will be available only until end of stock!

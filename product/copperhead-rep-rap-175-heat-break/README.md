@@ -23,7 +23,7 @@ Accessories
 
 # Slice Engineering RepRap 1.75 Heat Break for Copperhead™ Hotends
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../copperhead-mk10-heat-break/index.html "Copperhead MK10 Heat Break")
+* [![](../../wp-content/uploads/2020/05/Copperhead-MK10-1200x800-2.jpg)](../copperhead-mk10-heat-break/index.html "Copperhead MK10 Heat Break")
 * [![](../../wp-content/uploads/2020/05/Copperhead-Hot-Block-with-Boot-scaled.jpg)](../copperhead-hot-block/index.html "Copperhead Hot Block")
 
 **This product reached EOL and was retired by Slice Engineering.**

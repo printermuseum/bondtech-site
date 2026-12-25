@@ -23,7 +23,7 @@ Upgrade Kits
 # Body Rebuild Kit to Upgrade Kits from MK2/MK2S/MK2.5 to MK2.5S/MK3S
 
 * [![Product picture](../../../wp-content/uploads/2019/08/ProductPic-6579-1200x1200.jpg)](../../../product/prusa-i3-mk3s-mosquito-extruder-upgrade/index.html "Prusa i3 MK3S+/MK3S / MK2.5S Mosquito IDGA")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/creality-cr-10s-pro-extruder-kit/index.html "Creality3D CR-10S PRO Extruder Kit")
+* [![](../../../wp-content/uploads/2019/08/Bondtech-for-CR-10S-Pro-0025-1200x800.jpg)](../../../product/creality-cr-10s-pro-extruder-kit/index.html "Creality3D CR-10S PRO Extruder Kit")
 
 **This product reached EOL and will be discontinued after reaching end of stock.**
 

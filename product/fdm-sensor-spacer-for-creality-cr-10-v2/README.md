@@ -25,7 +25,7 @@ Upgrade Kits
 
 # Filament Sensor Spacer for BMG Based Upgrade Kit for Creality CR-10 V2
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/index.html "DDX v3 Adapter Set For Creality CR-10(S)Pro/Max")
+* [![](../../wp-content/uploads/2021/04/DDXaccesories-CR-10SPro-MaxAdapterSet-5623-2250x1500-1-scaled.jpg)](../ddx-v3-adapter-set-for-creality-cr-10-s-pro-max/index.html "DDX v3 Adapter Set For Creality CR-10(S)Pro/Max")
 
 #### Spare Part
 
@@ -42,7 +42,7 @@ FDM Sensor Spacer for Creality CR-10 V2 quantity
 
 ### You may need
 
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
   [Select options](../bmg-extruder/index.html)
@@ -338,7 +338,7 @@ This 3D printed part is printed using FDM/FFF technology with Black HT-PLA.
 
 * [![Thumbscrew Assembly](../../wp-content/uploads/2018/08/Thumbscrew_web.jpg) Thumbscrew Assembly](../thumbscrew-assembly/index.html "Thumbscrew Assembly")
   $1.50
-* [![BMG Extruder IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
+* [![BMG Extruder IDGA](../../wp-content/uploads/2018/08/BMG_Extruder_EXT-BMG_9404-Rectangle-scaled.jpg) BMG Extruder IDGA](../bmg-extruder/index.html "BMG Extruder IDGA")
   $80.00
 
   [Select options](../bmg-extruder/index.html)

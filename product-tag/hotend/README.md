@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1.jpg)](../../product/ddx-adapter-for-micro-swiss-all-metal/index.html)
+[![DDX Adapter For Micro Swiss All-Metal](../../wp-content/uploads/2020/10/DDX-MicroSwissAdapter-3781-W-2250x1500-1-scaled.jpg)](../../product/ddx-adapter-for-micro-swiss-all-metal/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $9.00
 
-[![Mako Hotend for Bambu Lab](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mako-hotend-for-bambu-lab/index.html)
+[![Mako Hotend for Bambu Lab](../../wp-content/uploads/2024/07/Mako-Hotend-No-Fan-1-scaled.jpg)](../../product/mako-hotend-for-bambu-lab/index.html)
 
 [**+**](../../product/mako-hotend-for-bambu-lab/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -552,7 +552,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 From: $129.99
 
-[![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px.jpg)](../../product/lgx-shortcut-mosquito-hotend/index.html)
+[![LGX Shortcut Mosquito Hotend](../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg)](../../product/lgx-shortcut-mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -560,7 +560,7 @@ From: $129.99
 
 $149.00
 
-[![DDX v3 Front Housing PA12](../../wp-content/uploads/2021/02/DDX-v3-front-housing-5170-3750x2500-1.jpg)](../../product/ddx-v3-front-housing-pa12/index.html)
+[![DDX v3 Front Housing PA12](../../wp-content/uploads/2021/02/DDX-v3-front-housing-5170-3750x2500-1-scaled.jpg)](../../product/ddx-v3-front-housing-pa12/index.html)
 
 [Quick View](#quick-view)
 
@@ -568,7 +568,7 @@ $149.00
 
 $24.00
 
-[![Mosquito Magnum+ Air-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
+[![Mosquito Magnum+ Air-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0502-scaled.jpg)](../../product/mosquito-magnum-plus-air-cooled-175mm-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -576,7 +576,7 @@ $24.00
 
 From: $289.99
 
-[![DDX v3 Rear Housing PA12](../../wp-content/uploads/2021/02/DDX-v3-rear-housing-5152-3750x2500-1.jpg)](../../product/ddx-v3-rear-housing-pa12/index.html)
+[![DDX v3 Rear Housing PA12](../../wp-content/uploads/2021/02/DDX-v3-rear-housing-5152-3750x2500-1-scaled.jpg)](../../product/ddx-v3-rear-housing-pa12/index.html)
 
 [Quick View](#quick-view)
 
@@ -584,7 +584,7 @@ From: $289.99
 
 $18.00
 
-[![Spare Mosquito Conduction Heat-break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
+[![Spare Mosquito Conduction Heat-break 1.75mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Conduct.jpg)](../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -592,7 +592,7 @@ $18.00
 
 $39.99
 
-[![Mosquito® Hotend - Bare Bones](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-hotend-bare-bones/index.html)
+[![Mosquito® Hotend - Bare Bones](../../wp-content/uploads/2024/03/HOT02MSQ41203_Mosquito-hotend-barebones_3879-HDR_3750x2500-1-scaled.jpg)](../../product/mosquito-hotend-bare-bones/index.html)
 
 [Quick View](#quick-view)
 
@@ -600,7 +600,7 @@ $39.99
 
 $104.99
 
-[![Mosquito® Magnum Hotend - Bare Bones](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-magnum-hotend-bare-bones/index.html)
+[![Mosquito® Magnum Hotend - Bare Bones](../../wp-content/uploads/2024/03/HOT02MSQ41206_MOsquito-Magnum-hotend-barebones_3873-HDR_3750x2500-scaled.jpg)](../../product/mosquito-magnum-hotend-bare-bones/index.html)
 
 [Quick View](#quick-view)
 
@@ -608,7 +608,7 @@ $104.99
 
 $129.99
 
-[![Mosquito Magnum+ Air-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-magnum-plus-air-cooled-285mm-hotend/index.html)
+[![Mosquito Magnum+ Air-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0501-scaled.jpg)](../../product/mosquito-magnum-plus-air-cooled-285mm-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -616,7 +616,7 @@ $129.99
 
 From: $289.99
 
-[![Mosquito Magnum+ Liquid-cooled 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-magnum-plus-liquid-cooled-175mm-hotend/index.html)
+[![Mosquito Magnum+ Liquid-cooled 1.75mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0508-scaled.jpg)](../../product/mosquito-magnum-plus-liquid-cooled-175mm-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -626,7 +626,7 @@ From: $374.99
 
 ON SALE
 
-[![DDX Adapter For CR-10/Ender Hotend](../../wp-content/uploads/2021/02/DDX-v3-5100-3750x2500-1.jpg)](../../product/ddx-adapter-for-cr-10-ender-hotend/index.html)
+[![DDX Adapter For CR-10/Ender Hotend](../../wp-content/uploads/2021/02/DDX-v3-5100-3750x2500-1-scaled.jpg)](../../product/ddx-adapter-for-cr-10-ender-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -636,7 +636,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Mosquito Magnum Upgrade kit for Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html)
+[![LGX Lite Mosquito Magnum Upgrade kit for Ender-7](../../wp-content/uploads/2023/09/bondtech_EXT-KIT-98-03_creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit_3750x2500-1-scaled.jpg)](../../product/creality-ender-7-lgx-lite-mosquito-magnum-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -644,7 +644,7 @@ ON SALE
 
 ~~$279.90~~ Original price was: $279.90.$249.00Current price is: $249.00.
 
-[![Spare Mosquito Magnum+ Conduction Heat-break 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-magnum-conduction-heat-break-2-85mm/index.html)
+[![Spare Mosquito Magnum+ Conduction Heat-break 2.85mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak285MagnumConduct.jpg)](../../product/spare-mosquito-magnum-conduction-heat-break-2-85mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -662,7 +662,7 @@ ON SALE
 
 ~~$289.70~~ Original price was: $289.70.$230.00Current price is: $230.00.
 
-[![Mosquito Magnum+ Liquid-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html)
+[![Mosquito Magnum+ Liquid-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14301_0509-scaled.jpg)](../../product/mosquito-magnum-plus-liquid-cooled-285mm-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -680,7 +680,7 @@ ON SALE
 
 ~~$546.00~~ Original price was: $546.00.$430.80Current price is: $430.80.
 
-[![LGX SK Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-sk-copperhead-hotend/index.html)
+[![LGX SK Copperhead Hotend](../../wp-content/uploads/2024/07/bondtech_HOT01CPP41429_LGX-SK-Copperhead-Hotend_3924_3750x2500-scaled.jpg)](../../product/lgx-sk-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -690,7 +690,7 @@ $74.90
 
 ON SALE
 
-[![StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-lite-pro-magnum-plus-cpap-with-nozzle-cam/index.html)
+[![StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam](../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_5015_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../../product/stealthburner-lite-pro-magnum-plus-cpap-with-nozzle-cam/index.html)
 
 [Quick View](#quick-view)
 
@@ -700,7 +700,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html)
+[![StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam](../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_CPAP_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../../product/stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html)
 
 [Quick View](#quick-view)
 

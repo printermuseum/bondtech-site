@@ -19,8 +19,8 @@ Accessories
 
 # Bondtech HeatLink with JST XHP-2 & Molex Micro-Fit 3.0 Male Connectors
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-heatlink-jst-vhr-2n/index.html "Bondtech HeatLink JST VHR-2N")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bondtech-heatlink-jst-xh-2-with-lock/index.html "Bondtech HeatLink JST XH-2 With Lock")
+* [![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px-scaled.jpg)](../bondtech-heatlink-jst-vhr-2n/index.html "Bondtech HeatLink JST VHR-2N")
+* [![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px-scaled.jpg)](../bondtech-heatlink-jst-xh-2-with-lock/index.html "Bondtech HeatLink JST XH-2 With Lock")
 
 #### Plug & Play Interface Cable – JST XHP-2
 
@@ -36,11 +36,11 @@ Bondtech HeatLink JST XHP-2 quantity
 
 ### You may need
 
-* [![Bondtech HeatLink 12v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
+* [![Bondtech HeatLink 12v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w12v-6182-2500px-scaled.jpg) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
   From: $12.90
-* [![Bondtech HeatLink 24v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
+* [![Bondtech HeatLink 24v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px-scaled.jpg) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
   From: $12.90
-* [![Bondtech HeatLink 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
+* [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
   [Read more](../bondtech-heatlink-300c-thermistor/index.html)
@@ -323,17 +323,17 @@ The **HeatLink** range is an alternative group of thermistors and heater cables 
 
 #### Bondtech **HeatLink**
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)
 
 [![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px.jpg)
 
-[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px-scaled.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)
+[![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)
 
 ![](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6166-2500px.jpg)
 
@@ -382,11 +382,11 @@ No drawings to show for now.
 
 ### You may need
 
-* [![Bondtech HeatLink 24v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
+* [![Bondtech HeatLink 24v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px-scaled.jpg) Bondtech HeatLink 24v 50W Heater](../bondtech-heatlink-24v-50w-heater/index.html "Bondtech HeatLink 24v 50W Heater")
   From: $12.90
-* [![Bondtech HeatLink 12v 50W Heater](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
+* [![Bondtech HeatLink 12v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w12v-6182-2500px-scaled.jpg) Bondtech HeatLink 12v 50W Heater](../bondtech-heatlink-12v-50w-heater/index.html "Bondtech HeatLink 12v 50W Heater")
   From: $12.90
-* [![Bondtech HeatLink 300°C Thermistor](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
+* [![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg) Bondtech HeatLink 300°C Thermistor](../bondtech-heatlink-300c-thermistor/index.html "Bondtech HeatLink 300°C Thermistor")
   From: $14.90
 
   [Read more](../bondtech-heatlink-300c-thermistor/index.html)

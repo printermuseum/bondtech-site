@@ -22,8 +22,8 @@ INDX
 
 # Cover Set for INDX Dev Kit
 
-* [![Bondtech INDX Passive Tool front, injection-molded](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-passive-tool-front/index.html "INDX Passive Tool Front")
-* [![Bondtech INDX for the Prusa CORE One+ cover set, injection-molded front covers, back cover and PCB cover](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../indx-core-one-cover-set/index.html "Cover Set for Bondtech INDX for the Prusa CORE One+")
+* [![Bondtech INDX Passive Tool front, injection-molded](../../wp-content/uploads/2026/10/bondtech_SPR01TOL41855_INDX-Passive-Tool-Front_DSC0973_3750x2500.jpg)](../indx-passive-tool-front/index.html "INDX Passive Tool Front")
+* [![Bondtech INDX for the Prusa CORE One+ cover set, injection-molded front covers, back cover and PCB cover](../../wp-content/uploads/2026/10/bondtech_SPR01HSP41854_INDX-CORE-One-Cover-Set_DSC0980_3750x2500.jpg)](../indx-core-one-cover-set/index.html "Cover Set for Bondtech INDX for the Prusa CORE One+")
 
 Injection-molded cover set for the Bondtech INDX Toolhead in the INDX Development Kit. These are the covers included with the Development Kit, and they are also available on their own as spares or replacements.
 

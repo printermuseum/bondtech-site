@@ -23,8 +23,8 @@ Upgrade Kits
 
 # Bondtech SLS DDX Adapter for Copperhead with Screw Mount Heat Sink
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../ddx-adapter-set-for-mosquito/index.html "DDX Adapter Set For Mosquito")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../thermistor-adapter-3-0-mm/index.html "DDX Thermistor Adapter 3.0 mm")
+* [![](../../wp-content/uploads/2020/05/DDX-MosquitoAdapter-2966.jpg)](../ddx-adapter-set-for-mosquito/index.html "DDX Adapter Set For Mosquito")
+* [![](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500-scaled.jpg)](../thermistor-adapter-3-0-mm/index.html "DDX Thermistor Adapter 3.0 mm")
 
 To use with:
 

@@ -20,8 +20,8 @@ Nozzles
 
 # Hardened and Tempered Vanadium HSS Nozzles by Slice Engineering
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../rsb-brass-nozzle/index.html "3DSolex RSB Brass 2.85mm nozzle")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../tevo-tornado-kit/index.html "TEVO Tornado Upgrade Kit")
+* [![](../../wp-content/uploads/2020/02/Brass-E3D-M6x1x7.5-UM2-0867.jpg)](../rsb-brass-nozzle/index.html "3DSolex RSB Brass 2.85mm nozzle")
+* [![](../../wp-content/uploads/2018/10/Bondtech-for-TCR-10-and-evo-Tornado-0043-1200x800.jpg)](../tevo-tornado-kit/index.html "TEVO Tornado Upgrade Kit")
 
 Slice Engineerings Vanadium Nozzles has reached end-of-life and have a limited stock. This product series have been replaced with the [GammaMaster RepRap](../gammamaster-nozzle/index.html).
 

@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -548,7 +548,7 @@ The Mosquito™ family is now an extended range of high performance hotends for 
 
 > **If you are looking for hotends to use with the DDX, [look here](../../../upgrade-kits/creality3d/ddx-direct-drive-extruder/ddx-phase-3/index.html "DDX PH3 hotend upgrades").**
 
-[![Mosquito hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/mosquito-hotend/index.html)
+[![Mosquito hotend](../../../../wp-content/uploads/2019/01/bondtech_14200_mosquito-hotend-4_3750x2500-scaled.jpg)](../../../../product/mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -556,7 +556,7 @@ The Mosquito™ family is now an extended range of high performance hotends for 
 
 $149.99
 
-[![Mosquito Silicone Boot](../../../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px.jpg)](../../../../product/mosquito-silicone-boot/index.html)
+[![Mosquito Silicone Boot](../../../../wp-content/uploads/2021/09/Mosquito-SiliconeBoot-6373-2500px-scaled.jpg)](../../../../product/mosquito-silicone-boot/index.html)
 
 [Quick View](#quick-view)
 
@@ -572,7 +572,7 @@ $9.99
 
 $6.99
 
-[![Mosquito Magnum Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/mosquito-magnum-hotend/index.html)
+[![Mosquito Magnum Hotend](../../../../wp-content/uploads/2019/01/bondtech_14201_mosquito-magnum-hotend-4_3750x2500-scaled.jpg)](../../../../product/mosquito-magnum-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -580,7 +580,7 @@ $6.99
 
 $174.99
 
-[![RTD cartridge](../../../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px.jpg)](../../../../product/pt1000-rtd-temperature-sensor/index.html)
+[![RTD cartridge](../../../../wp-content/uploads/2021/07/SliceEngineeering-RTD-PT1000-6261-2500px-scaled.jpg)](../../../../product/pt1000-rtd-temperature-sensor/index.html)
 
 [Quick View](#quick-view)
 
@@ -588,7 +588,7 @@ $174.99
 
 $24.99
 
-[![Slice 300°C Thermistor](../../../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px.jpg)](../../../../product/slice-300c-thermistor-2m-bare-leads/index.html)
+[![Slice 300°C Thermistor](../../../../wp-content/uploads/2021/03/SliceEngineeering-Thermistor300C-6276-2500px-scaled.jpg)](../../../../product/slice-300c-thermistor-2m-bare-leads/index.html)
 
 [Quick View](#quick-view)
 
@@ -604,7 +604,7 @@ $24.99
 
 $4.99
 
-[![Industrial heater 50W 24v](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/industrial-heater-50w-24v/index.html)
+[![Industrial heater 50W 24v](../../../../wp-content/uploads/2025/03/IndustrialHeater-50W24V_SliceEngineering_JPEG-scaled.webp)](../../../../product/industrial-heater-50w-24v/index.html)
 
 [Quick View](#quick-view)
 
@@ -612,7 +612,7 @@ $4.99
 
 $19.99
 
-[![Eisele Elbow fitting 2pc 6mm OD (pair)](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/eisele-elbow-fitting-2pc-6mm-od/index.html)
+[![Eisele Elbow fitting 2pc 6mm OD (pair)](../../../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Liquid_cooled_1.75_14216_0517-scaled.jpg)](../../../../product/eisele-elbow-fitting-2pc-6mm-od/index.html)
 
 [Quick View](#quick-view)
 
@@ -620,7 +620,7 @@ $19.99
 
 $30.00
 
-[![Mosquito® Hotend - Bare Bones](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/mosquito-hotend-bare-bones/index.html)
+[![Mosquito® Hotend - Bare Bones](../../../../wp-content/uploads/2024/03/HOT02MSQ41203_Mosquito-hotend-barebones_3879-HDR_3750x2500-1-scaled.jpg)](../../../../product/mosquito-hotend-bare-bones/index.html)
 
 [Quick View](#quick-view)
 
@@ -628,7 +628,7 @@ $30.00
 
 $104.99
 
-[![Mosquito Liquid Hotend](../../../../wp-content/uploads/2021/06/SliceEngineering-MosquitoLiquid-5985-2250x1500-1.jpg)](../../../../product/mosquito-liquid-hotend/index.html)
+[![Mosquito Liquid Hotend](../../../../wp-content/uploads/2021/06/SliceEngineering-MosquitoLiquid-5985-2250x1500-1-scaled.jpg)](../../../../product/mosquito-liquid-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -636,7 +636,7 @@ $104.99
 
 From: $189.99
 
-[![Mosquito® Magnum Hotend - Bare Bones](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/mosquito-magnum-hotend-bare-bones/index.html)
+[![Mosquito® Magnum Hotend - Bare Bones](../../../../wp-content/uploads/2024/03/HOT02MSQ41206_MOsquito-Magnum-hotend-barebones_3873-HDR_3750x2500-scaled.jpg)](../../../../product/mosquito-magnum-hotend-bare-bones/index.html)
 
 [Quick View](#quick-view)
 
@@ -644,7 +644,7 @@ From: $189.99
 
 $129.99
 
-[![Industrial heater 30W 24v](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/industrial-heater-30w-24v/index.html)
+[![Industrial heater 30W 24v](../../../../wp-content/uploads/2025/03/IndustrialHeater-30W24V_SliceEngineering_JPEG-scaled.webp)](../../../../product/industrial-heater-30w-24v/index.html)
 
 [Quick View](#quick-view)
 

@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![Bondtech HeatLink 24v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px.jpg)](../../product/bondtech-heatlink-24v-50w-heater/index.html)
+[![Bondtech HeatLink 24v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w24v-6178-2500px-scaled.jpg)](../../product/bondtech-heatlink-24v-50w-heater/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 From: $12.90
 
-[![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px.jpg)](../../product/bondtech-heatlink-300c-thermistor/index.html)
+[![Bondtech HeatLink 300°C Thermistor](../../wp-content/uploads/2021/07/BondtechThermistor-300C-6112-2500px-scaled.jpg)](../../product/bondtech-heatlink-300c-thermistor/index.html)
 
 [**+**](../../product/bondtech-heatlink-300c-thermistor/index.html)
 
@@ -554,7 +554,7 @@ Out of stock
 
 From: $14.90
 
-[![Bondtech HeatLink JST XHP-2](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px.jpg)](../../product/bondtech-heatlink-jst-xhp-2/index.html)
+[![Bondtech HeatLink JST XHP-2](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XHP-2-6128-2500px-scaled.jpg)](../../product/bondtech-heatlink-jst-xhp-2/index.html)
 
 [Quick View](#quick-view)
 
@@ -562,7 +562,7 @@ From: $14.90
 
 $4.90
 
-[![Bondtech HeatLink Ferrule](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px.jpg)](../../product/bondtech-heatlink-ferrule/index.html)
+[![Bondtech HeatLink Ferrule](../../wp-content/uploads/2021/07/Bondtech-HeatLink-Ferrule-6132-2500px-scaled.jpg)](../../product/bondtech-heatlink-ferrule/index.html)
 
 [Quick View](#quick-view)
 
@@ -570,7 +570,7 @@ $4.90
 
 $4.90
 
-[![Bondtech HeatLink JST SMP-02V-BC](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px.jpg)](../../product/bondtech-heatlink-jst-smp-02v-bc/index.html)
+[![Bondtech HeatLink JST SMP-02V-BC](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-SMP-02V-BC-6131-2500px-scaled.jpg)](../../product/bondtech-heatlink-jst-smp-02v-bc/index.html)
 
 [Quick View](#quick-view)
 
@@ -578,7 +578,7 @@ $4.90
 
 $4.90
 
-[![Bondtech HeatLink 12v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w12v-6182-2500px.jpg)](../../product/bondtech-heatlink-12v-50w-heater/index.html)
+[![Bondtech HeatLink 12v 50W Heater](../../wp-content/uploads/2021/07/BondtechHeater-50w12v-6182-2500px-scaled.jpg)](../../product/bondtech-heatlink-12v-50w-heater/index.html)
 
 [Quick View](#quick-view)
 
@@ -586,7 +586,7 @@ $4.90
 
 From: $12.90
 
-[![Bondtech HeatLink JST VHR-2N](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px.jpg)](../../product/bondtech-heatlink-jst-vhr-2n/index.html)
+[![Bondtech HeatLink JST VHR-2N](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-VHR-2N-6129-2500px-scaled.jpg)](../../product/bondtech-heatlink-jst-vhr-2n/index.html)
 
 [Quick View](#quick-view)
 
@@ -594,7 +594,7 @@ From: $12.90
 
 $4.90
 
-[![Bondtech HeatLink JST XH-2 With Lock](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px.jpg)](../../product/bondtech-heatlink-jst-xh-2-with-lock/index.html)
+[![Bondtech HeatLink JST XH-2 With Lock](../../wp-content/uploads/2021/07/Bondtech-HeatLink-JST-XH-2-With-Lock-6130-2500px-scaled.jpg)](../../product/bondtech-heatlink-jst-xh-2-with-lock/index.html)
 
 [Quick View](#quick-view)
 
@@ -604,7 +604,7 @@ $4.90
 
 ON SALE
 
-[![Bondtech HeatLink™ Molex MX-50-57-9002](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px.jpg)](../../product/bondtech-heatlink-molex-mx-50-57-9002/index.html)
+[![Bondtech HeatLink™ Molex MX-50-57-9002](../../wp-content/uploads/2021/07/Bondtech-HeatLink-MX-50-57-9002-6149-2500px-scaled.jpg)](../../product/bondtech-heatlink-molex-mx-50-57-9002/index.html)
 
 [Quick View](#quick-view)
 

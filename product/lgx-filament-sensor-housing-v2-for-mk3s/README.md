@@ -21,8 +21,8 @@ Upgrade Kits
 
 # LGX Filament Sensor Housing V2 for Shortcut Kits on Prusa MK3S
 
-* [![All items in the box](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-accessories-for-artillery-sidewinder-and-genius/index.html "LGX Accessories For Artillery Sidewinder and Genius")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-stepper-motor-back-plate/index.html "LGX Stepper Motor Back Plate")
+* [![All items in the box](../../wp-content/uploads/2023/01/LGX_Sidewinder_Accessories_15157_8992-Rectangle-scaled.jpg)](../lgx-accessories-for-artillery-sidewinder-and-genius/index.html "LGX Accessories For Artillery Sidewinder and Genius")
+* [![](../../wp-content/uploads/2022/10/LGX-Stepper-Motor-Back-Plate-8760-2500px-scaled.jpg)](../lgx-stepper-motor-back-plate/index.html "LGX Stepper Motor Back Plate")
 
 New version of the filament sensor box to use only with:
 

@@ -23,8 +23,8 @@ Upgrade Kits
 
 # Spare Part for CPAP Accessory Kit to Use with LGX Lite AfterBurner Upgrade Kit for Voron v2.4, SwitchWire and Trident
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-cam-holder/index.html "StealthBurner Nozzle Cam Holder")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-cpap-pcb-cover/index.html "StealthBurner CPAP PCB Cover")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_Cam_Holder_10100-20-T_001-1-scaled.jpg)](../stealthburner-cam-holder/index.html "StealthBurner Nozzle Cam Holder")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_CPAP_PCB_Cover_10100-22-T_003-scaled.jpg)](../stealthburner-cpap-pcb-cover/index.html "StealthBurner CPAP PCB Cover")
 
 Spare part for Bondtech LGX Lite for Voron AfterBurner upgrade kits.
 

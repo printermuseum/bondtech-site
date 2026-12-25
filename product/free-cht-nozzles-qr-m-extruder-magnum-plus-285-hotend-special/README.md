@@ -23,8 +23,8 @@ Brand: [Bondtech](../../brand/bondtech/index.html), [Slice Engineering](../../br
 
 # Free CHT Nozzles | QR-M & Magnum Plus 2.85 | Industrial High Flow Special
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../free-cht-nozzles-bmg-m-extruder-mosquito-magnum-hotend-special/index.html "BMG-M & Mosquito Magnum | High Flow Special")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../free-cht-nozzles-qr-m-extruder-magnum-plus-175-hotend-special/index.html "QR-M & Magnum Plus 1.75 |  Industrial High Flow Special")
+* [![](../../wp-content/uploads/2022/11/High-Flow-Special-4x3-1-scaled.jpg)](../free-cht-nozzles-bmg-m-extruder-mosquito-magnum-hotend-special/index.html "BMG-M & Mosquito Magnum | High Flow Special")
+* [![](../../wp-content/uploads/2022/11/Industrial-High-Flow-Special-175-4x3-1-scaled.jpg)](../free-cht-nozzles-qr-m-extruder-magnum-plus-175-hotend-special/index.html "QR-M & Magnum Plus 1.75 |  Industrial High Flow Special")
 
 > **FREE** 5x High Flow RepRap Bondtech CHT nozzles
 

@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![LGX Lite for Voron V0.2 (Stock) Hotend Adapter](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-for-voron-v0-2-stock-hotend-adapter/index.html)
+[![LGX Lite for Voron V0.2 (Stock) Hotend Adapter](../../../wp-content/uploads/2024/02/Bondtech_ACC01ADP41149_LGX-Lite-for-Voron-V02-Voron-Revo-Hotend-Adapter_3615-HDR_3750x2500-scaled.jpg)](../../../product/lgx-lite-for-voron-v0-2-stock-hotend-adapter/index.html)
 
 [Quick View](#quick-view)
 
@@ -544,7 +544,7 @@ $13.90
 
 ON SALE
 
-[![LGX ACE Neptune 3 Pro PCB Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-ace-neptune-3-pro-pcb-mount/index.html)
+[![LGX ACE Neptune 3 Pro PCB Mount](../../../wp-content/uploads/2024/01/Bondtech_SPR01MT41190_LGX-ACE-Neptune-3-Pro-PCB-Mount_3467-HDR_3750x2500-scaled.jpg)](../../../product/lgx-ace-neptune-3-pro-pcb-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -552,7 +552,7 @@ ON SALE
 
 ~~$22.90~~ Original price was: $22.90.$16.03Current price is: $16.03.
 
-[![Spread of items included in the set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-shortcut-mosquito-for-anycubic-mega/index.html)
+[![Spread of items included in the set](../../../wp-content/uploads/2023/08/bondtech_EXT-KIT-101-02_lgx-shortcut-mosquito-for-anycubic-mega_3750x2500-scaled.jpg)](../../../product/lgx-shortcut-mosquito-for-anycubic-mega/index.html)
 
 [Quick View](#quick-view)
 
@@ -560,7 +560,7 @@ ON SALE
 
 $299.90
 
-[![Mounting Set for LGX Lite on Ender-7](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/mounting-set-for-lgx-lite-on-ender-7/index.html)
+[![Mounting Set for LGX Lite on Ender-7](../../../wp-content/uploads/2023/09/bondtech_15181_creality-ender-7-stock-accessories_3750x2500-scaled.jpg)](../../../product/mounting-set-for-lgx-lite-on-ender-7/index.html)
 
 [Quick View](#quick-view)
 
@@ -570,7 +570,7 @@ $24.90
 
 ON SALE
 
-[![StealthBurner Front 5015 MOS PLUS](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/stealthburner-front-5015-mos-plus/index.html)
+[![StealthBurner Front 5015 MOS PLUS](../../../wp-content/uploads/2023/06/StealthBurner_Front_5015_MOS_PLUS_10100-02-T_2485-scaled.jpg)](../../../product/stealthburner-front-5015-mos-plus/index.html)
 
 [Quick View](#quick-view)
 
@@ -580,7 +580,7 @@ ON SALE
 
 ON SALE
 
-[![StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/stealthburner-lite-pro-magnum-plus-cpap-with-nozzle-cam/index.html)
+[![StealthBurner Lite Pro Magnum PLUS CPAP with Nozzle Cam](../../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_5015_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../../../product/stealthburner-lite-pro-magnum-plus-cpap-with-nozzle-cam/index.html)
 
 [Quick View](#quick-view)
 
@@ -588,7 +588,7 @@ ON SALE
 
 ~~$708.69~~ Original price was: $708.69.$579.79Current price is: $579.79.
 
-[![LGX SK Copperhead Accessories Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-sk-copperhead-accessories-set/index.html)
+[![LGX SK Copperhead Accessories Set](../../../wp-content/uploads/2024/07/bondtech_ACCO1CRL41428_LGX-SK-Copperhead-Accessories_3928_3750x2500-scaled.jpg)](../../../product/lgx-sk-copperhead-accessories-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -598,7 +598,7 @@ $39.90
 
 ON SALE
 
-[![LGX Lite for Voron V0.2 Cowling](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-for-voron-v0-2-cowling/index.html)
+[![LGX Lite for Voron V0.2 Cowling](../../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41092_LGX-Lite-for-Voron-V02-Cowling_3645-HDR_3750x2500-scaled.jpg)](../../../product/lgx-lite-for-voron-v0-2-cowling/index.html)
 
 [Quick View](#quick-view)
 
@@ -606,7 +606,7 @@ ON SALE
 
 ~~$29.90~~ Original price was: $29.90.$20.93Current price is: $20.93.
 
-[![Spread of the parts in the set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-shortcut-copperhead-for-anycubic-mega/index.html)
+[![Spread of the parts in the set](../../../wp-content/uploads/2023/08/bondtech_EXT-KIT-101-01_lgx-shortcut-copperhead-for-anycubic-mega_3750x2500-scaled.jpg)](../../../product/lgx-shortcut-copperhead-for-anycubic-mega/index.html)
 
 [Quick View](#quick-view)
 
@@ -614,7 +614,7 @@ ON SALE
 
 $229.90
 
-[![StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html)
+[![StealthBurner Lite Pro Magnum PLUS 5015 with Nozzle Cam](../../../wp-content/uploads/2024/08/bondtech_StealthBurner_Lite_Pro_Magnum_PLUS_CPAP_with_Nozzle_Cam_bundle_Horizontal_Square.webp)](../../../product/stealthburner-lite-pro-magnum-plus-5015-with-nozzle-cam/index.html)
 
 [Quick View](#quick-view)
 
@@ -622,7 +622,7 @@ $229.90
 
 $579.79
 
-[![LGX SK Copperhead 4010 Fan shroud](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-sk-copperhead-4010-fan-shroud/index.html)
+[![LGX SK Copperhead 4010 Fan shroud](../../../wp-content/uploads/2024/07/bondtech_02PRT61FSD00129_LGX-SK-Copperhead-4010-Fan-shroud_3928_3750x2500-scaled.jpg)](../../../product/lgx-sk-copperhead-4010-fan-shroud/index.html)
 
 [Quick View](#quick-view)
 
@@ -632,7 +632,7 @@ $14.90
 
 ON SALE
 
-[![LGX Lite for Voron V0.2 Back Stabilizer](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../product/lgx-lite-for-voron-v0-2-back-stabilizer/index.html)
+[![LGX Lite for Voron V0.2 Back Stabilizer](../../../wp-content/uploads/2024/02/Bondtech_SPR01HSP41115_LGX-Lite-for-Voron-V02-Back-Stabilizer_3633-HDR_3750x2500-scaled.jpg)](../../../product/lgx-lite-for-voron-v0-2-back-stabilizer/index.html)
 
 [Quick View](#quick-view)
 

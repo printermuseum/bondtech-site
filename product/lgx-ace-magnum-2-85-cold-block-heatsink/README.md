@@ -17,8 +17,8 @@ Hotends
 
 # LGX ACE Magnum+ Black Anodized Aluminum Cold Block & Heatsink
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-2-85-metal-sleeve/index.html "LGX Ace 2.85 Metal Sleeve")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-ace-coldblock-mosquito-2-85/index.html "LGX Ace Coldblock Mosquito 2.85")
+* [![](../../wp-content/uploads/2026/01/11069-LGX-Ace-2.85-Metal-Sleeve.jpg)](../lgx-ace-2-85-metal-sleeve/index.html "LGX Ace 2.85 Metal Sleeve")
+* [![](../../wp-content/uploads/2026/01/15090-LGX-Ace-Coldblock-Mosquito-2.85.jpg)](../lgx-ace-coldblock-mosquito-2-85/index.html "LGX Ace Coldblock Mosquito 2.85")
 
 Spare / replacement / service part.
 
@@ -39,17 +39,17 @@ LGX ACE Magnum+ 2.85 Cold Block & Heatsink quantity
 
 ### You may need
 
-* [![24V 4010 Axial Fan PHR-2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) 24V 4010 Axial Fan PHR-2](../24v-4010-axial-fan-phr-2/index.html "24V 4010 Axial Fan PHR-2")
+* [![24V 4010 Axial Fan PHR-2](../../wp-content/uploads/2024/01/bondtech_ACC01FAN41187_24V-4010-Axial-Fan-PHR-2_DSC0597_3750x2500.jpg) 24V 4010 Axial Fan PHR-2](../24v-4010-axial-fan-phr-2/index.html "24V 4010 Axial Fan PHR-2")
   $12.90
 * [![LGX PRO 2.85 Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX-PRO.jpg) LGX PRO 2.85 Large Gears eXtruder](../lgx-pro-285-large-gears-extruder/index.html "LGX PRO 2.85 Large Gears eXtruder")
   $149.90
-* [![LGX ACE Magnum+ 2.85 Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Magnum+ 2.85 Hotend](../lgx-ace-magnum-2-85-hotend/index.html "LGX ACE Magnum+ 2.85 Hotend")
+* [![LGX ACE Magnum+ 2.85 Hotend](../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-MMP-2.85_LGX-ACE-Magnum-Plus-285-Hotend_3846-HDR_3750x2500-scaled.jpg) LGX ACE Magnum+ 2.85 Hotend](../lgx-ace-magnum-2-85-hotend/index.html "LGX ACE Magnum+ 2.85 Hotend")
   $289.00
-* [![Mosquito Magnum+ Air-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
+* [![Mosquito Magnum+ Air-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0501-scaled.jpg) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
   From: $289.99
-* [![LGX Pro Metal HT 2.85 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Pro Metal HT 2.85 eXtruder](../lgx-pro-metal-ht-285-extruder/index.html "LGX Pro Metal HT 2.85 eXtruder")
+* [![LGX Pro Metal HT 2.85 eXtruder](../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0261_3750x2500-scaled.jpg) LGX Pro Metal HT 2.85 eXtruder](../lgx-pro-metal-ht-285-extruder/index.html "LGX Pro Metal HT 2.85 eXtruder")
   $249.90
-* [![LGX Pro Metal 2.85 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Pro Metal 2.85 eXtruder](../lgx-pro-metal-2-85-extruder/index.html "LGX Pro Metal 2.85 eXtruder")
+* [![LGX Pro Metal 2.85 eXtruder](../../wp-content/uploads/2024/04/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder-285-3_3750x2500-1-scaled.jpg) LGX Pro Metal 2.85 eXtruder](../lgx-pro-metal-2-85-extruder/index.html "LGX Pro Metal 2.85 eXtruder")
   $249.90
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -323,17 +323,17 @@ LGX ACE Magnum+ 2.85 Cold Block & Heatsink quantity
 
 ### You may need
 
-* [![LGX Pro Metal HT 2.85 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Pro Metal HT 2.85 eXtruder](../lgx-pro-metal-ht-285-extruder/index.html "LGX Pro Metal HT 2.85 eXtruder")
+* [![LGX Pro Metal HT 2.85 eXtruder](../../wp-content/uploads/2024/12/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder_DSC0261_3750x2500-scaled.jpg) LGX Pro Metal HT 2.85 eXtruder](../lgx-pro-metal-ht-285-extruder/index.html "LGX Pro Metal HT 2.85 eXtruder")
   $249.90
-* [![LGX Pro Metal 2.85 eXtruder](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Pro Metal 2.85 eXtruder](../lgx-pro-metal-2-85-extruder/index.html "LGX Pro Metal 2.85 eXtruder")
+* [![LGX Pro Metal 2.85 eXtruder](../../wp-content/uploads/2024/04/bondtech_EXT01LGX41176_LGX-PRO-Metal-eXtruder-285-3_3750x2500-1-scaled.jpg) LGX Pro Metal 2.85 eXtruder](../lgx-pro-metal-2-85-extruder/index.html "LGX Pro Metal 2.85 eXtruder")
   $249.90
-* [![LGX ACE Magnum+ 2.85 Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX ACE Magnum+ 2.85 Hotend](../lgx-ace-magnum-2-85-hotend/index.html "LGX ACE Magnum+ 2.85 Hotend")
+* [![LGX ACE Magnum+ 2.85 Hotend](../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-MMP-2.85_LGX-ACE-Magnum-Plus-285-Hotend_3846-HDR_3750x2500-scaled.jpg) LGX ACE Magnum+ 2.85 Hotend](../lgx-ace-magnum-2-85-hotend/index.html "LGX ACE Magnum+ 2.85 Hotend")
   $289.00
-* [![Mosquito Magnum+ Air-cooled 2.85mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
+* [![Mosquito Magnum+ Air-cooled 2.85mm](../../wp-content/uploads/2021/07/Mosquito_Magnum_Plus_Air_cooled_1.75_14303_0501-scaled.jpg) Mosquito Magnum+ Air-cooled 2.85mm](../mosquito-magnum-plus-air-cooled-285mm-hotend/index.html "Mosquito Magnum+ Air-cooled 2.85mm")
   From: $289.99
 * [![LGX PRO 2.85 Large Gears eXtruder](../../wp-content/uploads/2023/05/LGX-PRO.jpg) LGX PRO 2.85 Large Gears eXtruder](../lgx-pro-285-large-gears-extruder/index.html "LGX PRO 2.85 Large Gears eXtruder")
   $149.90
-* [![24V 4010 Axial Fan PHR-2](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) 24V 4010 Axial Fan PHR-2](../24v-4010-axial-fan-phr-2/index.html "24V 4010 Axial Fan PHR-2")
+* [![24V 4010 Axial Fan PHR-2](../../wp-content/uploads/2024/01/bondtech_ACC01FAN41187_24V-4010-Axial-Fan-PHR-2_DSC0597_3750x2500.jpg) 24V 4010 Axial Fan PHR-2](../24v-4010-axial-fan-phr-2/index.html "24V 4010 Axial Fan PHR-2")
   $12.90
 
 ---

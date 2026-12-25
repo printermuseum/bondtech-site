@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
+[![Bondtech Brass Nozzle M6×1×7.5×12.5 1.75](../../../../../../wp-content/uploads/2020/04/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-triad_3750x2500-scaled.jpg)](../../../../../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
 
 [**+**](../../../../../../product/bondtech-brass-nozzle-m6x1x75x125-175-mosquito-e3d-v6/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -544,7 +544,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $8.99
 
-[![Bondtech Brass MK8 Nozzle 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html)
+[![Bondtech Brass MK8 Nozzle 1.75](../../../../../../wp-content/uploads/2020/04/bondtech_600-B-MK8-175-T_brass-mk8-nozzles-triad_3750x2500-scaled.jpg)](../../../../../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html)
 
 [**+**](../../../../../../product/bondtech-brass-nozzle-m6x1x5x13-175/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -554,7 +554,7 @@ This product has multiple variants. The options may be chosen on the product pag
 
 $8.99
 
-[![Bondtech Brass Nozzle M6×0.75×5×13 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
+[![Bondtech Brass Nozzle M6×0.75×5×13 1.75](../../../../../../wp-content/uploads/2020/04/bondtech_600-B-PRO-175-T_brass-pro-nozzles-triad_3750x2500-scaled.jpg)](../../../../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
 
 [**+**](../../../../../../product/bondtech-brass-nozzle-m6x075x5x13-175/index.html)
 This product has multiple variants. The options may be chosen on the product page
@@ -566,7 +566,7 @@ $8.99
 
 ON SALE
 
-[![Bondtech Brass Nozzle M6 Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../../../product/bondtech-brass-nozzle-m6-nozzle-4-pack-1-75/index.html)
+[![Bondtech Brass Nozzle M6 Nozzle 4 Pack 1.75](../../../../../../wp-content/uploads/2023/10/bondtech_600-B-MOS-175-T_brass-reprap-nozzles-4-pack_3750x2500-scaled.jpg)](../../../../../../product/bondtech-brass-nozzle-m6-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 
@@ -576,7 +576,7 @@ ON SALE
 
 ON SALE
 
-[![Bondtech Brass MK8 Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../../../product/bondtech-brass-mk8-nozzle-4-pack-1-75/index.html)
+[![Bondtech Brass MK8 Nozzle 4 Pack 1.75](../../../../../../wp-content/uploads/2020/04/bondtech_600-B-MK8-175-T_brass-mk8-nozzles-4-pack_3750x3750_3750x2500-scaled.jpg)](../../../../../../product/bondtech-brass-mk8-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 
@@ -586,7 +586,7 @@ ON SALE
 
 ON SALE
 
-[![Bondtech Brass Nozzle PRO Nozzle 4 Pack 1.75](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../../../product/bondtech-brass-nozzle-pro-nozzle-4-pack-1-75/index.html)
+[![Bondtech Brass Nozzle PRO Nozzle 4 Pack 1.75](../../../../../../wp-content/uploads/2023/10/bondtech_600-B-PRO-175-T_brass-pro-nozzles-4-pack_3750x2500-scaled.jpg)](../../../../../../product/bondtech-brass-nozzle-pro-nozzle-4-pack-1-75/index.html)
 
 [Quick View](#quick-view)
 

@@ -19,8 +19,8 @@ Accessories
 
 # Motor Cable JST XHP-6 – Dupont-4p w/ Lock
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-groove-mount-adapter/index.html "Mosquito® Groove Mount Adapter")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../dds-extensioncable-40cm/index.html "DDS Extension Cable 40cm")
+* [![](../../wp-content/uploads/2020/04/MosquitoGrooveMountAdapter-1576-1200x800-1.jpg)](../mosquito-groove-mount-adapter/index.html "Mosquito® Groove Mount Adapter")
+* [![](../../wp-content/uploads/2019/05/DDS-Extension-Cable-0413-W1200px.jpg)](../dds-extensioncable-40cm/index.html "DDS Extension Cable 40cm")
 
 700 mm, Dupont cable 4-pin connector with locking function to JST-PH6 6-pin connector.
 

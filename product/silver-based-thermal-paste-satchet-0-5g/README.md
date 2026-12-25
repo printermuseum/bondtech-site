@@ -16,8 +16,8 @@ Accessories
 
 # 0.5g Satchet of Thermal Paste to Improve Heat Transmission/Reading
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../mosquito-brass-groove-mount-adapter/index.html "Mosquito® Brass Groove Mount Adapter")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../70cm-stepper-motor-cables/index.html "Motor Cable JST XHP-6 – B6B-XH-A")
+* [![](../../wp-content/uploads/2021/06/SliceEngineering-GrooveMountAdapter-5980-2250x1500-1-scaled.jpg)](../mosquito-brass-groove-mount-adapter/index.html "Mosquito® Brass Groove Mount Adapter")
+* [![](../../wp-content/uploads/2021/03/Cables-Stepper-Motor-5390-3750x2500-1-scaled.jpg)](../70cm-stepper-motor-cables/index.html "Motor Cable JST XHP-6 – B6B-XH-A")
 
 * Silver base thermal paste to improve heat conduction;* Coat your heater and thermistor cartridges before inserting them in the hot block.* Retails in 0.5g sachets.
 
@@ -31,7 +31,7 @@ Silver Based Thermal Paste Sachet 0.5g quantity
 
 ### You may need
 
-* [![DDX Thermistor Adapter 3.0 mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html "DDX Thermistor Adapter 3.0 mm")
+* [![DDX Thermistor Adapter 3.0 mm](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500-scaled.jpg) DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html "DDX Thermistor Adapter 3.0 mm")
   $3.99
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -313,7 +313,7 @@ Check the TDS ([Technical Data Sheet](../../downloads/TDS/TDS-AG-Silver-EN.pdf "
 
 ### You may need
 
-* [![DDX Thermistor Adapter 3.0 mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html "DDX Thermistor Adapter 3.0 mm")
+* [![DDX Thermistor Adapter 3.0 mm](../../wp-content/uploads/2020/09/DDX-ThermistorAdapter-3983-W2250x1500-scaled.jpg) DDX Thermistor Adapter 3.0 mm](../thermistor-adapter-3-0-mm/index.html "DDX Thermistor Adapter 3.0 mm")
   $3.99
 
 ---

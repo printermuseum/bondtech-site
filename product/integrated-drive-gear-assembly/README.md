@@ -21,8 +21,8 @@ Spare Parts
 
 # IDGA for DDX eXtruder for Creality and BMG-HT for FunMat HT
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-front-housing-standard/index.html "Protected: BMG Extruder Front Housing Standard")
-* [![SKU : EXT-KIT-86](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../bmg-internals-set-for-sherpa-mini/index.html "BMG Internals Set for Sherpa Mini")
+* [![](../../wp-content/uploads/2020/06/BMG-Standard-2019-7019-1200x800-1.jpg)](../bmg-front-housing-standard/index.html "Protected: BMG Extruder Front Housing Standard")
+* [![SKU : EXT-KIT-86](../../wp-content/uploads/2021/10/BMG_Internals_Set_Sherpa_Mini_EXT-KIT-86_9672-Rectangle-scaled.jpg)](../bmg-internals-set-for-sherpa-mini/index.html "BMG Internals Set for Sherpa Mini")
 
 > Integrated Drive Gear Assembly compatible with:
 >
@@ -47,7 +47,7 @@ DDX Integrated Drive Gear Assembly quantity
 
 ### You may need
 
-* [![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Secondary Drive Gear 1.75/5mm set](../secondary-drive-gear-1-75-5mm-set/index.html "Secondary Drive Gear 1.75/5mm set")
+* [![Secondary Drive Gear 1.75/5mm set](../../wp-content/uploads/2023/07/Secondary_Drive_Gear_1.75_5mm_Set_15178_0603-scaled.jpg) Secondary Drive Gear 1.75/5mm set](../secondary-drive-gear-1-75-5mm-set/index.html "Secondary Drive Gear 1.75/5mm set")
   $11.00
 * [![Ballbearing 4x8x3.0](../../wp-content/uploads/2018/09/MR85ZZ_Web.jpg) Ballbearing 4x8x3.0](../ballbearing-4x8x3/index.html "Ballbearing 4x8x3.0")
   $1.50
@@ -352,7 +352,7 @@ This Assembly replaces the following mini drive train items:
 
 ### You may need
 
-* [![Secondary Drive Gear 1.75/5mm set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) Secondary Drive Gear 1.75/5mm set](../secondary-drive-gear-1-75-5mm-set/index.html "Secondary Drive Gear 1.75/5mm set")
+* [![Secondary Drive Gear 1.75/5mm set](../../wp-content/uploads/2023/07/Secondary_Drive_Gear_1.75_5mm_Set_15178_0603-scaled.jpg) Secondary Drive Gear 1.75/5mm set](../secondary-drive-gear-1-75-5mm-set/index.html "Secondary Drive Gear 1.75/5mm set")
   $11.00
 * [![Ballbearing 4x8x3.0](../../wp-content/uploads/2018/09/MR85ZZ_Web.jpg) Ballbearing 4x8x3.0](../ballbearing-4x8x3/index.html "Ballbearing 4x8x3.0")
   $1.50

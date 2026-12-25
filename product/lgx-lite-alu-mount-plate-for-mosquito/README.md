@@ -23,8 +23,8 @@ Accessories
 
 # Mount a Mosquito or Mosquito Magnum Hotend onto the LGX Lite
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pa12-mount-set-for-copperhead/index.html "LGX Lite PA12 Mount Set for Copperhead (groove mount)")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-front-plate-desert/index.html "LGX Lite Front Plate Desert")
+* [![](../../wp-content/uploads/2021/12/LGX-Lite-Copperhead-mount-6919-2500px-scaled.jpg)](../lgx-lite-pa12-mount-set-for-copperhead/index.html "LGX Lite PA12 Mount Set for Copperhead (groove mount)")
+* [![](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Desert-6747-2500px-scaled.jpg)](../lgx-lite-front-plate-desert/index.html "LGX Lite Front Plate Desert")
 
 Use this mount to attach your Mosquito or Mosquito Magnum hotend directly to the LGX Lite.
 
@@ -344,19 +344,19 @@ To perform this installation you need the following items:
 
 ### Step 1. Install LGX Lite's Bottom Square Nuts
 
-[![Without front plate](../../wp-content/uploads/2021/10/LGX-Lite-with-motor-6927-2500px-scaled.jpg)
+[![Without front plate](../../wp-content/uploads/2021/10/LGX-Lite-with-motor-6927-2500px.jpg)
 
 Remove the LGX Lite front plate to insert the front bottom square nuts.](../../wp-content/uploads/2021/10/LGX-Lite-with-motor-6927-2500px-scaled.jpg "Remove the LGX Lite front plate to insert the front bottom square nuts.")
 
 Remove the LGX Lite front plate
 
-[![](../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px.jpg)
 
 Install 2 square nuts in the bottom front pockets. It is a hard fit. Press them down well.](../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7148-annotaded-2500px-scaled.jpg "Install 2 square nuts in the bottom front pockets. It is a hard fit. Press them down well.")
 
 Insert the 2 front botton square nuts
 
-[![](../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px.jpg)
 
 Install 2 square nuts in the bottom rear pockets. It is a hard fit. Press them down well.](../../wp-content/uploads/2022/03/LGX-Lite-Install-Bottom-Square-Nuts-7152-annotaded-2500px-scaled.jpg "Install 2 square nuts in the bottom rear pockets. It is a hard fit. Press them down well.")
 
@@ -364,19 +364,19 @@ Insert the 2 rear botton square nuts
 
 ### Step 2. Mount the ALU Plate
 
-[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8162-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8162-2500px.jpg)
 
 Take the LGX Lite, the ALU Mosquito Plate and the screws that are included in its package. Use the LGX 2.0mm hex key](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8162-2500px-scaled.jpg "Take the LGX Lite, the ALU Mosquito Plate and the screws that are included in its package. Use the LGX 2.0mm hex key")
 
 Take the LGX Lite and ALU plate's items
 
-[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8163-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8163-2500px.jpg)
 
 The plate attaches to the mounting holes at the bottom of the LGX Lite.](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8163-2500px-scaled.jpg "The plate attaches to the mounting holes at the bottom of the LGX Lite.")
 
 The plate mounts to the Lite's bottom
 
-[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8165-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8165-2500px.jpg)
 
 Face the flat surface of the plate against the bottom of the LGX Lite and use the 3 screws to tighten them together.](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8165-2500px-scaled.jpg "Face the flat surface of the plate against the bottom of the LGX Lite and use the 3 screws to tighten them together.")
 
@@ -390,7 +390,7 @@ Add the short PTFE tube included in the ALU mount bag.](../../wp-content/uploads
 
 Add the short PTFE tube
 
-[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8168-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8168-2500px.jpg)
 
 Insert it in the ALU Mosquito Plate filament path hole.](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8168-2500px-scaled.jpg "Insert it in the ALU Mosquito Plate  filament path hole.")
 
@@ -398,37 +398,37 @@ Insert it in the plate's filament hole
 
 ### Step 4. Mount the Mosquito Hotend
 
-[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8170-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8170-2500px.jpg)
 
 Add the Mosquito hotend and 2 M2.5x4 screws from the Mosquito hardware kit.](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8170-2500px-scaled.jpg "Add the Mosquito hotend and 2 M2.5x4 screws from the Mosquito hardware kit.")
 
 Add the Mosquito and 2 M2.5x4 screws
 
-[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8171-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8171-2500px.jpg)
 
 Fit the Mosquito against the ALU plate and PTFE tube.](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8171-2500px-scaled.jpg "Fit the Mosquito against the ALU plate and PTFE tube.")
 
 Face the Mosquito against the ALU plate
 
-[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8176-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8176-2500px.jpg)
 
 Place the 2 M2.5x4 screws from the bottom.](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8176-2500px-scaled.jpg "Place the 2 M2.5x4 screws from the bottom.")
 
 Insert the screws in the mounting holes
 
-[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8180-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8180-2500px.jpg)
 
 Add a 2.0mm hex key with ball point.](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8180-2500px-scaled.jpg "Add a 2.0mm hex key with ball point.")
 
 Take a 2.0mm hex key with ball point
 
-[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8181-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8181-2500px.jpg)
 
 Tighten the 2 screws.](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8181-2500px-scaled.jpg "Tighten the 2 screws.")
 
 Tighten the screws
 
-[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8183-2500px-scaled.jpg)
+[![](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8183-2500px.jpg)
 
 The Mosquito is mounted on the LGX Lite.](../../wp-content/uploads/2022/08/How-To-Install-ALU-Mosquito-plate-8183-2500px-scaled.jpg "The Mosquito is mounted on the LGX Lite.")
 

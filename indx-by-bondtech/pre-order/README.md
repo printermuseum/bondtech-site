@@ -20,7 +20,7 @@ Wireless & contactless
 
 Induction heating
 
-![Sovol SVO8 INDX build by 3DPrintDemon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE3NjYiIHZpZXdCb3g9IjAgMCAyNTYwIDE3NjYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Sovol SVO8 INDX build by 3DPrintDemon](../../wp-content/uploads/2026/06/3DPrintDemon_SV08-INDX-scaled.jpg)
 
 Photo by **3DPrintDemon**
 Sovol SVO8 (OG & MAX) · 8 tools+
@@ -47,7 +47,7 @@ Universal Flexibility
 
 Works with Klipper, Kalico, and RepRapFirmware. Your Voron? Enhanced, not replaced. Your custom firmware? Supported, not locked out. Your community mods? Celebrated, not controlled.
 
-![Creative Freedom](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE0NDAiIHZpZXdCb3g9IjAgMCAyNTYwIDE0NDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Creative Freedom](../../wp-content/uploads/2026/07/ToolChanger-Dev-Kit_v03-scaled.jpg)
 
 Creative Freedom
 
@@ -61,7 +61,7 @@ What You Can Make
 
 INDX gives you access to a wide range of material combinations, nozzle sizes, and colours in a single print. Here's what that looks like.
 
-![Rocket colour print](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE3MTAiIHZpZXdCb3g9IjAgMCAyNTYwIDE3MTAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Rocket colour print](../../wp-content/uploads/2026/07/DSC00183_Rocket-scaled.jpg)
 
 PLA · 5 colours
 
@@ -71,7 +71,7 @@ Five distinct colors printed cleanly in a single run with no pile of purged plas
 
 5 tools
 
-![INDX colour print](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE3MTAiIHZpZXdCb3g9IjAgMCAyNTYwIDE3MTAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![INDX colour print](../../wp-content/uploads/2026/07/DSC00185_INDX-scaled.jpg)
 
 PLA · 8 colours
 
@@ -81,7 +81,7 @@ Colour-coded functional prints that are as useful to read as they are to use wit
 
 8 tools
 
-![Chameleon colour print](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE3MTAiIHZpZXdCb3g9IjAgMCAyNTYwIDE3MTAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Chameleon colour print](../../wp-content/uploads/2026/07/DSC00190_chameleon-scaled.jpg)
 
 PLA · 4 colours
 
@@ -162,7 +162,7 @@ RepRap Firmware
 
 Full compatibility list and printer configs on [github.com/BondtechAB/INDX →](https://github.com/BondtechAB/INDX)
 
-![INDX Development Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTAwIiBoZWlnaHQ9IjI1MDAiIHZpZXdCb3g9IjAgMCAyNTAwIDI1MDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![INDX Development Kit](../../wp-content/uploads/2026/07/INDX_Development_0074_Square.jpg)
 
 Prime. Don't Purge.
 
@@ -178,7 +178,7 @@ Each tool holds its own material at temperature, ready to go.
 
 Dedicated thermal zones keep materials completely isolated.
 
-![Wipe tower waste comparison](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODkwIiBoZWlnaHQ9IjE4OTAiIHZpZXdCb3g9IjAgMCAxODkwIDE4OTAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Wipe tower waste comparison](../../wp-content/uploads/2026/07/Panda_Waste_Square.jpg)
 
 How It Works
 
@@ -243,7 +243,7 @@ Community Builds
 
 Real printers. Real makers. Real builds. These are the machines running INDX in the community.
 
-![Steve's Voron INDX build](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE0NDAiIHZpZXdCb3g9IjAgMCAyNTYwIDE0NDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Steve's Voron INDX build](../../wp-content/uploads/2026/07/STEVE_INDX_Voron_FullSizeRender-scaled.jpeg)
 
 Voron Trident · 6 Tools
 
@@ -253,7 +253,7 @@ Steve is the designer of the Voron Trident. Here, his own integration of INDX is
 
 [Integration guide on Printables →](https://www.printables.com/model/1761163-trident-r2-bondtech-indx-mods)
 
-![Sovol SVO8 INDX build by 3DPrintDemon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE3NjYiIHZpZXdCb3g9IjAgMCAyNTYwIDE3NjYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Sovol SVO8 INDX build by 3DPrintDemon](../../wp-content/uploads/2026/06/3DPrintDemon_SV08-INDX-scaled.jpg)
 
 Sovol SVO8 (OG & MAX) · 8 tools+
 
@@ -263,7 +263,7 @@ Sovol SVO8 (OG & MAX) · 8 tools+
 
 [3DPrintDemon's integration guide →](https://www.printables.com/model/1771164-official-indx-sovol-sv08-og-sv08-max-integrations)
 
-![Hartk's Voron v2.4 INDX build](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTAwIiBoZWlnaHQ9IjE0MDYiIHZpZXdCb3g9IjAgMCAyNTAwIDE0MDYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![Hartk's Voron v2.4 INDX build](../../wp-content/uploads/2026/07/Hartk_Voron2_20260702_164819.jpg)
 
 Voron v2.4 · 6 Tools
 
@@ -283,7 +283,7 @@ INDX is available in two configurations. Choose the one that fits your setup.
 
 ● Available at bondtech.se
 
-![INDX Development Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE0NDAiIHZpZXdCb3g9IjAgMCAyNTYwIDE0NDAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![INDX Development Kit](../../wp-content/uploads/2026/07/ToolChanger-Dev-Kit_v03-scaled.jpg)
 
 ## INDX Development Kit
 
@@ -484,7 +484,7 @@ Real-time updates, announcements, and direct engagement with makers and the Bond
 
 Can't decide? Join all channels. Each platform offers unique content and community interaction.
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE3NjYiIHZpZXdCb3g9IjAgMCAyNTYwIDE3NjYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![](../../wp-content/uploads/2026/06/3DPrintDemon_SV08-INDX-scaled.jpg)
 
 Ready to Build?
 

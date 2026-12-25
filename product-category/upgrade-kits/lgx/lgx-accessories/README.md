@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -545,7 +545,7 @@ Trash it or **Read** it ...
 
 $99.00
 
-[![LGX Steel Drive Train Upgrade Set](../../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px.jpg)](../../../../product/lgx-steel-drive-train-upgrade-set/index.html)
+[![LGX Steel Drive Train Upgrade Set](../../../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg)](../../../../product/lgx-steel-drive-train-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -553,7 +553,7 @@ $99.00
 
 $34.90
 
-[![LGX Shortcut Copperhead Hotend](../../../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1.jpg)](../../../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
+[![LGX Shortcut Copperhead Hotend](../../../../wp-content/uploads/2021/01/LGX-FF-Set-4898-3750x2500-1-scaled.jpg)](../../../../product/bondtech-lgx-shortcut-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -561,7 +561,7 @@ $34.90
 
 $79.00
 
-[![PrintSmooth High-Performance Gearing Grease](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/printsmooth-high-performance-gearing-grease/index.html)
+[![PrintSmooth High-Performance Gearing Grease](../../../../wp-content/uploads/2023/11/bondtech_15189_print-smooth-fb-22-high-performance-gearing-grease_pp2_3750x2500-scaled.jpg)](../../../../product/printsmooth-high-performance-gearing-grease/index.html)
 
 [Quick View](#quick-view)
 
@@ -569,7 +569,7 @@ $79.00
 
 $3.90
 
-[![LGX Shortcut Copperhead Printhead](../../../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1.jpg)](../../../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
+[![LGX Shortcut Copperhead Printhead](../../../../wp-content/uploads/2021/01/LGX-whiteBG-4401-2250x1500-1-scaled.jpg)](../../../../product/bondtech-lgx-shortcut-copperhead-printhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -577,7 +577,7 @@ $3.90
 
 $178.00
 
-[![LGX Shortcut X-carriage for MK3S(+)](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-shortcut-x-carriage-for-mk3s/index.html)
+[![LGX Shortcut X-carriage for MK3S(+)](../../../../wp-content/uploads/2022/01/LGX_Shortcut_X_Carriage_For_Prusa_MK3S_15122_0983-scaled.jpg)](../../../../product/lgx-shortcut-x-carriage-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -585,7 +585,7 @@ $178.00
 
 $38.00
 
-[![LGX X-carriage for MK3S & Mosquito](../../../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px.jpg)](../../../../product/lgx-x-carriage-for-mk3s-mosquito/index.html)
+[![LGX X-carriage for MK3S & Mosquito](../../../../wp-content/uploads/2021/09/Prusa-X-carriage-LGX-Mosquito-6890-2500px-scaled.jpg)](../../../../product/lgx-x-carriage-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -593,7 +593,7 @@ $38.00
 
 $38.00
 
-[![LGX Aluminum DD Interface Plug](../../../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px.jpg)](../../../../product/lgx-aluminum-dd-interface-plug/index.html)
+[![LGX Aluminum DD Interface Plug](../../../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px-scaled.jpg)](../../../../product/lgx-aluminum-dd-interface-plug/index.html)
 
 [Quick View](#quick-view)
 
@@ -601,7 +601,7 @@ $38.00
 
 $15.00
 
-[![LGX Shortcut Mosquito Hotend](../../../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px.jpg)](../../../../product/lgx-shortcut-mosquito-hotend/index.html)
+[![LGX Shortcut Mosquito Hotend](../../../../wp-content/uploads/2021/12/LGX-Shortcut-hotend-6793-2500px-scaled.jpg)](../../../../product/lgx-shortcut-mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -611,7 +611,7 @@ $149.00
 
 ON SALE
 
-[![assembled](../../../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-Accessories-6297-2500px.jpg)](../../../../product/lgx-accessories-for-mk3s-mosquito/index.html)
+[![assembled](../../../../wp-content/uploads/2021/09/LGX-Mosquito-Prusa-Accessories-6297-2500px-scaled.jpg)](../../../../product/lgx-accessories-for-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -619,7 +619,7 @@ ON SALE
 
 ~~$79.00~~ Original price was: $79.00.$55.30Current price is: $55.30.
 
-[![LGX Accessories For Sidewinder X1 and Mosquito](../../../../wp-content/uploads/2021/01/LGX-ACC-Artillery-Mosquito-4853-3750x2500-1.jpg)](../../../../product/lgx-accessories-for-sidewinder-x1-and-mosquito/index.html)
+[![LGX Accessories For Sidewinder X1 and Mosquito](../../../../wp-content/uploads/2021/01/LGX-ACC-Artillery-Mosquito-4853-3750x2500-1-scaled.jpg)](../../../../product/lgx-accessories-for-sidewinder-x1-and-mosquito/index.html)
 
 [Quick View](#quick-view)
 
@@ -627,7 +627,7 @@ ON SALE
 
 $25.00
 
-[![LGX Accessories For Sidewinder X1 and Copperhead](../../../../wp-content/uploads/2021/01/LGX-ACC-Artillery-Mosquito-4853-3750x2500-1.jpg)](../../../../product/lgx-accessories-for-sidewinder-x1-and-copperhead/index.html)
+[![LGX Accessories For Sidewinder X1 and Copperhead](../../../../wp-content/uploads/2021/01/LGX-ACC-Artillery-Mosquito-4853-3750x2500-1-scaled.jpg)](../../../../product/lgx-accessories-for-sidewinder-x1-and-copperhead/index.html)
 
 [Quick View](#quick-view)
 
@@ -637,7 +637,7 @@ $25.00
 
 ON SALE
 
-[![LGX Shortcut Mosquito Accessories For MK3S](../../../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Accessories-for-MK3S-6812-2500px.jpg)](../../../../product/lgx-shortcut-mosquito-accessories-for-mk3s/index.html)
+[![LGX Shortcut Mosquito Accessories For MK3S](../../../../wp-content/uploads/2022/01/LGX-Shortcut-Mosquito-Accessories-for-MK3S-6812-2500px-scaled.jpg)](../../../../product/lgx-shortcut-mosquito-accessories-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -645,7 +645,7 @@ ON SALE
 
 ~~$51.00~~ Original price was: $51.00.$35.70Current price is: $35.70.
 
-[![LGX ACE Magnum+ Hotend](../../../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px.jpg)](../../../../product/lgx-ace-magnum-plus-hotend/index.html)
+[![LGX ACE Magnum+ Hotend](../../../../wp-content/uploads/2022/02/LGX-ACE-MagnumPlus-Hotend-6951-2500px-scaled.jpg)](../../../../product/lgx-ace-magnum-plus-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -653,7 +653,7 @@ ON SALE
 
 $289.00
 
-[![LGX Filament Sensor Housing V2 For MK3S](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-filament-sensor-housing-v2-for-mk3s/index.html)
+[![LGX Filament Sensor Housing V2 For MK3S](../../../../wp-content/uploads/2022/12/Filament-Sensor-Box-for-Prusa-8889-2500px-scaled.jpg)](../../../../product/lgx-filament-sensor-housing-v2-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -661,7 +661,7 @@ $289.00
 
 $12.90
 
-[![LGX ACE Mosquito Hotend](../../../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px.jpg)](../../../../product/lgx-ace-mosquito-hotend/index.html)
+[![LGX ACE Mosquito Hotend](../../../../wp-content/uploads/2022/02/LGX-ACE-Mosquito-Hotend-6949-2500px-scaled.jpg)](../../../../product/lgx-ace-mosquito-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -669,7 +669,7 @@ $12.90
 
 $149.00
 
-[![LGX Shortcut Copperhead Accessories For MK3S](../../../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Accessories-for-MK3S-6811-2500px.jpg)](../../../../product/lgx-shortcut-copperhead-accessories-for-mk3s/index.html)
+[![LGX Shortcut Copperhead Accessories For MK3S](../../../../wp-content/uploads/2022/01/LGX-Shortcut-Copperhead-Accessories-for-MK3S-6811-2500px-scaled.jpg)](../../../../product/lgx-shortcut-copperhead-accessories-for-mk3s/index.html)
 
 [Quick View](#quick-view)
 
@@ -677,7 +677,7 @@ $149.00
 
 $35.70
 
-[![All items in the box](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
+[![All items in the box](../../../../wp-content/uploads/2023/01/LGX_Sidewinder_Accessories_15157_8992-Rectangle-scaled.jpg)](../../../../product/lgx-accessories-for-artillery-sidewinder-and-genius/index.html)
 
 [Quick View](#quick-view)
 
@@ -685,7 +685,7 @@ $35.70
 
 $54.90
 
-[![LGX ACE Copperhead Hotend](../../../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px.jpg)](../../../../product/lgx-ace-copperhead-hotend/index.html)
+[![LGX ACE Copperhead Hotend](../../../../wp-content/uploads/2022/02/LGX-ACE-Copperhead-Hotend-6950-2500px-scaled.jpg)](../../../../product/lgx-ace-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -693,7 +693,7 @@ $54.90
 
 $79.00
 
-[![LGX Stepper Motor Back Plate](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-stepper-motor-back-plate/index.html)
+[![LGX Stepper Motor Back Plate](../../../../wp-content/uploads/2022/10/LGX-Stepper-Motor-Back-Plate-8760-2500px-scaled.jpg)](../../../../product/lgx-stepper-motor-back-plate/index.html)
 
 [Quick View](#quick-view)
 
@@ -701,7 +701,7 @@ $79.00
 
 $5.90
 
-[![LGX ACE Mosquito 2.85 Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-mosquito-2-85-hotend/index.html)
+[![LGX ACE Mosquito 2.85 Hotend](../../../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-M-2.85_LGX-ACE-Mosquito-285-hotend_3821-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-ace-mosquito-2-85-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -709,7 +709,7 @@ $5.90
 
 $149.00
 
-[![LGX ACE Magnum+ 2.85 Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-ace-magnum-2-85-hotend/index.html)
+[![LGX ACE Magnum+ 2.85 Hotend](../../../../wp-content/uploads/2024/02/Bondtech_EXT-LGX-ACE-MMP-2.85_LGX-ACE-Magnum-Plus-285-Hotend_3846-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-ace-magnum-2-85-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -717,7 +717,7 @@ $149.00
 
 $289.00
 
-[![LGX SK Copperhead Hotend](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-sk-copperhead-hotend/index.html)
+[![LGX SK Copperhead Hotend](../../../../wp-content/uploads/2024/07/bondtech_HOT01CPP41429_LGX-SK-Copperhead-Hotend_3924_3750x2500-scaled.jpg)](../../../../product/lgx-sk-copperhead-hotend/index.html)
 
 [Quick View](#quick-view)
 
@@ -725,7 +725,7 @@ $289.00
 
 $74.90
 
-[![LGX SK Copperhead Accessories Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-sk-copperhead-accessories-set/index.html)
+[![LGX SK Copperhead Accessories Set](../../../../wp-content/uploads/2024/07/bondtech_ACCO1CRL41428_LGX-SK-Copperhead-Accessories_3928_3750x2500-scaled.jpg)](../../../../product/lgx-sk-copperhead-accessories-set/index.html)
 
 [Quick View](#quick-view)
 

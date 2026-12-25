@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -539,7 +539,7 @@ Trash it or **Read** it ...
 List of Bondtech Upgrade Kits for Voron 3D printers based on the **LGX Lite** Large Gears eXtruder.
 Accessories and spare parts can be found in the sub categories.
 
-[![Mini After LGX Lite Upgrade Kit for Voron V0](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
+[![Mini After LGX Lite Upgrade Kit for Voron V0](../../../../wp-content/uploads/2022/03/Mini_After_LGX_Lite_for_Voron_V0_Full_Set_15307_0979B-scaled.jpg)](../../../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
 
 [**+**](../../../../product/mini-after-lgx-lite-upgrade-kit-for-voron-v0/index.html)
 
@@ -553,7 +553,7 @@ $119.00
 
 ON SALE
 
-[![PA12 Mini After LGX Lite Main Plastic Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/pa12-mini-after-lgx-lite-main-plastic-set/index.html)
+[![PA12 Mini After LGX Lite Main Plastic Set](../../../../wp-content/uploads/2022/03/Mini_After_LGX_Lite_for_Voron_V0_Full_Set_15307_0979-scaled.jpg)](../../../../product/pa12-mini-after-lgx-lite-main-plastic-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -561,7 +561,7 @@ ON SALE
 
 ~~$49.00~~ Original price was: $49.00.$34.30Current price is: $34.30.
 
-[![LGX Lite for Voron V0.2 Accessories Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-for-voron-v0-2-accessories-set/index.html)
+[![LGX Lite for Voron V0.2 Accessories Set](../../../../wp-content/uploads/2024/02/Bondtech_ACC01VRN41091_LGX-Lite-for-Voron-V02-Accessory-Set_3699-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-lite-for-voron-v0-2-accessories-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -569,7 +569,7 @@ ON SALE
 
 $49.90
 
-[![LGX Lite PRO for Voron V0.2 Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-pro-for-voron-v02-upgrade-kit/index.html)
+[![LGX Lite PRO for Voron V0.2 Upgrade Kit](../../../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41194_LGX-Lite-PRO-for-Voron-V02-Upgrade-Kit_3750x2500-scaled.jpg)](../../../../product/lgx-lite-pro-for-voron-v02-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 
@@ -577,7 +577,7 @@ $49.90
 
 $169.90
 
-[![LGX Lite V2 for Voron V0.2 Upgrade Kit](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../../../product/lgx-lite-v2-for-voron-v02-upgrade-kit/index.html)
+[![LGX Lite V2 for Voron V0.2 Upgrade Kit](../../../../wp-content/uploads/2024/02/Bondtech_UPG01VRN41090_LGX-Lite-for-Voron-V02-Upgrade-Kit_3606-HDR_3750x2500-scaled.jpg)](../../../../product/lgx-lite-v2-for-voron-v02-upgrade-kit/index.html)
 
 [Quick View](#quick-view)
 

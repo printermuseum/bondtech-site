@@ -23,8 +23,8 @@ Upgrade Kits
 
 # Spare Part for CPAP Accessory Kit to Use with LGX Lite AfterBurner Upgrade Kit for Voron v2.4, SwitchWire and Trident
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-cpap-hose-mount/index.html "StealthBurner CPAP Hose Mount")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-shortcut-mosquito-fan-shroud-for-prusa/index.html "LGX Shortcut Mosquito Fan Shroud for Prusa")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_CPAP_Hose_Mount_10100-21-T_002-scaled.jpg)](../stealthburner-cpap-hose-mount/index.html "StealthBurner CPAP Hose Mount")
+* [![](../../wp-content/uploads/2023/03/LGX-Shortcut-Mosquito-Fan-Sroud-for-MK3S-10083-5-2500px-scaled.jpg)](../lgx-shortcut-mosquito-fan-shroud-for-prusa/index.html "LGX Shortcut Mosquito Fan Shroud for Prusa")
 
 Spare part for Bondtech LGX Lite for Voron AfterBurner upgrade kits.
 

@@ -23,8 +23,8 @@ Upgrade Kits
 
 # StealthBurner Front CPAP MOS PLUS
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-front-cpap/index.html "StealthBurner Front CPAP")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../stealthburner-pcb-cover/index.html "StealthBurner PCB Cover")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_Front_5015_CPAP_10100-03-T_2489-scaled.jpg)](../stealthburner-front-cpap/index.html "StealthBurner Front CPAP")
+* [![](../../wp-content/uploads/2023/06/StealthBurner_PCB_Cover_10100-06-T_002-scaled.jpg)](../stealthburner-pcb-cover/index.html "StealthBurner PCB Cover")
 
 Spare part for Bondtech LGX Lite for Voron AfterBurner upgrade kits.
 

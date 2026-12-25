@@ -3,7 +3,7 @@
 
 # Bondtech's Knowledge Base For Customer eXperience Improvement
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjcyOCIgdmlld0JveD0iMCAwIDE5MjAgNzI4Ij48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==)
+![](../wp-content/uploads/2019/11/books-1281581_1920.jpg)
 
 # **Bondtech Knowledgebase**
 

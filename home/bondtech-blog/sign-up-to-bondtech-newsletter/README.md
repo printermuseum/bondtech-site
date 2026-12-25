@@ -3,7 +3,7 @@
 
 # Sign-up To Bondtech's Newsletter And Stay Updated On The Latest
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTgwIiBoZWlnaHQ9IjEzMjAiIHZpZXdCb3g9IjAgMCAxOTgwIDEzMjAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+)
+![](../../../wp-content/uploads/2024/03/imgi_15_3D_Print_Texture_0007-scaled-1.jpg)
 
 #### **Newsletter**
 

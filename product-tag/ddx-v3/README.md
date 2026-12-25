@@ -529,12 +529,12 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
 
-[![SKU : EXT-KIT-77](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-ddx-v3-for-creality/index.html)
+[![SKU : EXT-KIT-77](../../wp-content/uploads/2021/02/DDX_v3_For_Creality_EXT-KIT-77-V43_9813-scaled.jpg)](../../product/bondtech-ddx-v3-for-creality/index.html)
 
 [Quick View](#quick-view)
 
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $99.00
 
-[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1.jpg)](../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
+[![Bondtech DDX v3 For Creality Ender/CR-10(S) IDGA](../../wp-content/uploads/2021/02/DDX-v3-for-Ender-CR-10-5093-3750x2500-1-scaled.jpg)](../../product/bondtech-ddx-v3-for-creality-ender-cr-10s/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $137.00
 
 $1.50
 
-[![DDX v3 PA12 Fan Shroud for 5015 Fans](../../wp-content/uploads/2021/04/DDXaccesories-5015FanShroud-5614-2250x1500-1.jpg)](../../product/ddx-v3-pa12-5015-fan-shroud-for-cr-10-v2-v3/index.html)
+[![DDX v3 PA12 Fan Shroud for 5015 Fans](../../wp-content/uploads/2021/04/DDXaccesories-5015FanShroud-5614-2250x1500-1-scaled.jpg)](../../product/ddx-v3-pa12-5015-fan-shroud-for-cr-10-v2-v3/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $1.50
 
 $29.00
 
-[![DDX v3 PA12 Fan Shroud for CR-10(S) Pro/Max](../../wp-content/uploads/2021/02/DDXaccesories-40x40x20FanShroud-5618-2250x1500-1.jpg)](../../product/ddx-v3-pa12-fan-shroud-for-cr-10s-pro-max/index.html)
+[![DDX v3 PA12 Fan Shroud for CR-10(S) Pro/Max](../../wp-content/uploads/2021/02/DDXaccesories-40x40x20FanShroud-5618-2250x1500-1-scaled.jpg)](../../product/ddx-v3-pa12-fan-shroud-for-cr-10s-pro-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -576,7 +576,7 @@ $29.00
 
 ON SALE
 
-[![DDX v3 PA12 Fan Shroud for Ender/CR-10(S)](../../wp-content/uploads/2021/02/DDXaccesories-40x40x10FanShroud-5616-2250x1500-1.jpg)](../../product/ddx-v3-pa12-fan-shroud-for-ender-cr-10s/index.html)
+[![DDX v3 PA12 Fan Shroud for Ender/CR-10(S)](../../wp-content/uploads/2021/02/DDXaccesories-40x40x10FanShroud-5616-2250x1500-1-scaled.jpg)](../../product/ddx-v3-pa12-fan-shroud-for-ender-cr-10s/index.html)
 
 [Quick View](#quick-view)
 
@@ -584,7 +584,7 @@ ON SALE
 
 ~~$29.00~~ Original price was: $29.00.$20.30Current price is: $20.30.
 
-[![DDX V3 Adapter Set for CR-10 V2 or V3](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/ddx-v3-adapter-set-for-cr-10-v2-v3/index.html)
+[![DDX V3 Adapter Set for CR-10 V2 or V3](../../wp-content/uploads/2021/04/DDX_V3_Adapter_Set_For_Creality_EXT-KIT-77-C-V3_0726-scaled.jpg)](../../product/ddx-v3-adapter-set-for-cr-10-v2-v3/index.html)
 
 [Quick View](#quick-view)
 
@@ -592,7 +592,7 @@ ON SALE
 
 $69.00
 
-[![DDX Tube Mount for CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-bowden-mount-5263-3750x2500-1.jpg)](../../product/ddx-tube-mount-for-cr-10-v2-v3/index.html)
+[![DDX Tube Mount for CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-bowden-mount-5263-3750x2500-1-scaled.jpg)](../../product/ddx-tube-mount-for-cr-10-v2-v3/index.html)
 
 [Quick View](#quick-view)
 
@@ -600,7 +600,7 @@ $69.00
 
 $16.00
 
-[![Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/index.html)
+[![Bondtech DDX v3 For Creality CR-10 V2/V3 IDGA](../../wp-content/uploads/2021/04/DDX_V3_Adapter_Set_For_Creality_EXT-KIT-77-C-V3_0728B-scaled.jpg)](../../product/bondtech-ddx-v3-upgrade-kit-for-creality-cr10-v2-v3/index.html)
 
 [Quick View](#quick-view)
 
@@ -608,7 +608,7 @@ $16.00
 
 $159.00
 
-[![LGX ACE Mirrored Fan Shroud Mount](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-mirrored-fan-shroud-mount/index.html)
+[![LGX ACE Mirrored Fan Shroud Mount](../../wp-content/uploads/2024/01/Bondtech_SPR01MT41185_LGX-ACE-Mirrored-Fan-Shroud-Mount_3461-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-mirrored-fan-shroud-mount/index.html)
 
 [Quick View](#quick-view)
 
@@ -618,7 +618,7 @@ $29.00
 
 ON SALE
 
-[![DDX Mount Plate CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-mount-plate-5265-3750x2500-1.jpg)](../../product/ddx-mount-plate-cr-10-v2-v3/index.html)
+[![DDX Mount Plate CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-mount-plate-5265-3750x2500-1-scaled.jpg)](../../product/ddx-mount-plate-cr-10-v2-v3/index.html)
 
 [**+**](../../product/ddx-mount-plate-cr-10-v2-v3/index.html)
 
@@ -632,7 +632,7 @@ Out of stock
 
 ON SALE
 
-[![DDX Tube Mount for CR-10(S) Pro/Max](../../wp-content/uploads/2021/02/DDX-v3-CR-10-Pro-Max-bowden-mount-5104-3750x2500-1.jpg)](../../product/ddx-v3-tube-mount-for-cr-10s-pro-max/index.html)
+[![DDX Tube Mount for CR-10(S) Pro/Max](../../wp-content/uploads/2021/02/DDX-v3-CR-10-Pro-Max-bowden-mount-5104-3750x2500-1-scaled.jpg)](../../product/ddx-v3-tube-mount-for-cr-10s-pro-max/index.html)
 
 [Quick View](#quick-view)
 
@@ -642,7 +642,7 @@ ON SALE
 
 ON SALE
 
-[![LGX ACE Mirrored 5015 Fan Shroud](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-mirrored-5015-fan-shroud/index.html)
+[![LGX ACE Mirrored 5015 Fan Shroud](../../wp-content/uploads/2024/01/Bondtech_SPR01FSD41177_LGX-ACE-Mirrored-5015-Fan-Shroud_3473-HDR_3750x2500-scaled.jpg)](../../product/lgx-ace-mirrored-5015-fan-shroud/index.html)
 
 [Quick View](#quick-view)
 
@@ -650,7 +650,7 @@ ON SALE
 
 ~~$29.00~~ Original price was: $29.00.$20.30Current price is: $20.30.
 
-[![DDX Z-sensor Plate CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-Z-sensor-plate-5261-3750x2500-1.jpg)](../../product/ddx-z-sensor-plate-cr-10-v2-v3/index.html)
+[![DDX Z-sensor Plate CR-10 v2 & v3](../../wp-content/uploads/2021/02/DDX-CR-10v2-Z-sensor-plate-5261-3750x2500-1-scaled.jpg)](../../product/ddx-z-sensor-plate-cr-10-v2-v3/index.html)
 
 [Quick View](#quick-view)
 

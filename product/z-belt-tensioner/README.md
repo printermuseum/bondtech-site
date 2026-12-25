@@ -23,8 +23,8 @@ Spare Parts
 
 # Bondtech Spare Z-Belt Tensioner for Creality K1 K1C and K1 Max
 
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-sk-copperhead-4010-fan-shroud/index.html "LGX SK Copperhead 4010 Fan shroud")
-* [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../lgx-lite-pro-accessories-for-creality-k1-max/index.html "LGX Lite Pro Accessories for Creality K1 Max")
+* [![](../../wp-content/uploads/2024/07/bondtech_02PRT61FSD00129_LGX-SK-Copperhead-4010-Fan-shroud_3928_3750x2500-scaled.jpg)](../lgx-sk-copperhead-4010-fan-shroud/index.html "LGX SK Copperhead 4010 Fan shroud")
+* [![](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg)](../lgx-lite-pro-accessories-for-creality-k1-max/index.html "LGX Lite Pro Accessories for Creality K1 Max")
 
 Spare Z-axis belt tensioner made of glass beads loaded nylon.
 
@@ -44,13 +44,13 @@ Z-Belt Tensioner quantity
 
 ### You may need
 
-* [![LGX Lite Pro Upgrade Kit for Creality K1 K1C](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite Pro Upgrade Kit for Creality K1 K1C](../lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html "LGX Lite Pro Upgrade Kit for Creality K1 K1C")
+* [![LGX Lite Pro Upgrade Kit for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg) LGX Lite Pro Upgrade Kit for Creality K1 K1C](../lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html "LGX Lite Pro Upgrade Kit for Creality K1 K1C")
   $249.00
-* [![LGX Lite Pro Accessories for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite Pro Accessories for Creality K1 Max](../lgx-lite-pro-accessories-for-creality-k1-max/index.html "LGX Lite Pro Accessories for Creality K1 Max")
+* [![LGX Lite Pro Accessories for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg) LGX Lite Pro Accessories for Creality K1 Max](../lgx-lite-pro-accessories-for-creality-k1-max/index.html "LGX Lite Pro Accessories for Creality K1 Max")
   $159.00
-* [![LGX Lite Pro Upgrade Kit for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite Pro Upgrade Kit for Creality K1 Max](../lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html "LGX Lite Pro Upgrade Kit for Creality K1 Max")
+* [![LGX Lite Pro Upgrade Kit for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg) LGX Lite Pro Upgrade Kit for Creality K1 Max](../lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html "LGX Lite Pro Upgrade Kit for Creality K1 Max")
   $269.00
-* [![LGX Lite Pro Accessories for Creality K1 K1C](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite Pro Accessories for Creality K1 K1C](../lgx-lite-pro-accessories-for-creality-k1-k1c/index.html "LGX Lite Pro Accessories for Creality K1 K1C")
+* [![LGX Lite Pro Accessories for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg) LGX Lite Pro Accessories for Creality K1 K1C](../lgx-lite-pro-accessories-for-creality-k1-k1c/index.html "LGX Lite Pro Accessories for Creality K1 K1C")
   $139.00
 
 [Choose Currency / Country](#accordion-item-choose-currency-/-country)
@@ -330,13 +330,13 @@ This Bondtech spare part extends the lifetime of the stock z-belt tensioner of t
 
 ### You may need
 
-* [![LGX Lite Pro Upgrade Kit for Creality K1 K1C](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite Pro Upgrade Kit for Creality K1 K1C](../lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html "LGX Lite Pro Upgrade Kit for Creality K1 K1C")
+* [![LGX Lite Pro Upgrade Kit for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg) LGX Lite Pro Upgrade Kit for Creality K1 K1C](../lgx-lite-pro-upgrade-kit-for-creality-k1-k1c/index.html "LGX Lite Pro Upgrade Kit for Creality K1 K1C")
   $249.00
-* [![LGX Lite Pro Accessories for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite Pro Accessories for Creality K1 Max](../lgx-lite-pro-accessories-for-creality-k1-max/index.html "LGX Lite Pro Accessories for Creality K1 Max")
+* [![LGX Lite Pro Accessories for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg) LGX Lite Pro Accessories for Creality K1 Max](../lgx-lite-pro-accessories-for-creality-k1-max/index.html "LGX Lite Pro Accessories for Creality K1 Max")
   $159.00
-* [![LGX Lite Pro Upgrade Kit for Creality K1 Max](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite Pro Upgrade Kit for Creality K1 Max](../lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html "LGX Lite Pro Upgrade Kit for Creality K1 Max")
+* [![LGX Lite Pro Upgrade Kit for Creality K1 Max](../../wp-content/uploads/2024/04/bondtech_UPG01CRL41260_LGX_Lite_PRO_Upgrade_Kit_for_Creality_K1_K1C-image3_3750x2500-scaled.jpg) LGX Lite Pro Upgrade Kit for Creality K1 Max](../lgx-lite-pro-upgrade-kit-for-creality-k1-max/index.html "LGX Lite Pro Upgrade Kit for Creality K1 Max")
   $269.00
-* [![LGX Lite Pro Accessories for Creality K1 K1C](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=) LGX Lite Pro Accessories for Creality K1 K1C](../lgx-lite-pro-accessories-for-creality-k1-k1c/index.html "LGX Lite Pro Accessories for Creality K1 K1C")
+* [![LGX Lite Pro Accessories for Creality K1 K1C](../../wp-content/uploads/2024/04/bondtech_ACC01CRL41265_LGX_Lite_PRO_Accessories_for_Creality_K1_K1C-image2_3750x2500-scaled.jpg) LGX Lite Pro Accessories for Creality K1 K1C](../lgx-lite-pro-accessories-for-creality-k1-k1c/index.html "LGX Lite Pro Accessories for Creality K1 K1C")
   $139.00
 
 ---

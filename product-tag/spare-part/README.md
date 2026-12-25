@@ -219,8 +219,8 @@ Product categories
     - [For UltiMaker 3 Extended](../../product-category/nozzles/3d-solex-nozzles/for-um3-extended/index.html)
     - [For V3 Matchless Block](../../product-category/nozzles/3d-solex-nozzles/for-v3-matchless-block/index.html)
 * [Printheads](../../product-category/printheads/index.html)
-  + [LGX ACE](../../product-category/printheads/lgx-ace-printheads/index.html)
   + [LGX Shortcut](../../product-category/printheads/lgx-shortcut-printheads/index.html)
+  + [LGX ACE](../../product-category/printheads/lgx-ace-printheads/index.html)
   + [Spare Parts](../../product-category/printheads/spare-parts-printheads/index.html)
 * [Accessories](../../product-category/accessories/index.html)
   + [Bondtech Accessories](../../product-category/accessories/bondtech-accessories/index.html)
@@ -529,7 +529,7 @@ Subscribe to our  **Newsletter** and be aware of our new product launches or upd
 
 If you are into 3D Printing we will make your time worth while. The **Bondtech Newsletter** is now a simple communication, with one single subject matter, that takes **up to 5 seconds** for you to decide if it is of your interest or not.
 
-![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1.jpg)
+![](../../wp-content/uploads/2021/10/5-SECS-newsletter-1200x1200-1-1200x1200.jpg)
 
 Trash it or **Read** it ...
 ... but never miss what is important to you.
@@ -542,7 +542,7 @@ Trash it or **Read** it ...
 
 $1.50
 
-[![LGX Primary Double Gear](../../wp-content/uploads/2021/01/LGX-primary-drive-gear-4831-3750x2500-1.jpg)](../../product/lgx-primary-gear/index.html)
+[![LGX Primary Double Gear](../../wp-content/uploads/2021/01/LGX-primary-drive-gear-4831-3750x2500-1-scaled.jpg)](../../product/lgx-primary-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -550,7 +550,7 @@ $1.50
 
 $5.00
 
-[![OEM RIDGA (V2) Set](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html)
+[![OEM RIDGA (V2) Set](../../wp-content/uploads/2023/06/OEM_RIDGA_V2_15167-scaled.jpg)](../../product/oem-ridga-reverse-integrated-drive-gear-assembly-v2/index.html)
 
 [Quick View](#quick-view)
 
@@ -558,7 +558,7 @@ $5.00
 
 $18.00
 
-[![LGX Secondary Gear](../../wp-content/uploads/2021/01/LGX-secondary-drive-gear-4832-3750x2500-1.jpg)](../../product/lgx-secondary-gear/index.html)
+[![LGX Secondary Gear](../../wp-content/uploads/2021/01/LGX-secondary-drive-gear-4832-3750x2500-1-scaled.jpg)](../../product/lgx-secondary-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -566,7 +566,7 @@ $18.00
 
 $4.00
 
-[![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px.jpg)](../../product/lgx-steel-drive-train-upgrade-set/index.html)
+[![LGX Steel Drive Train Upgrade Set](../../wp-content/uploads/2022/06/LGX-Steel-drive-train-7723-2500px-scaled.jpg)](../../product/lgx-steel-drive-train-upgrade-set/index.html)
 
 [Quick View](#quick-view)
 
@@ -574,7 +574,7 @@ $4.00
 
 $34.90
 
-[![Copperhead LGX Heat Break](../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1.jpg)](../../product/copperhead-lgx-heat-break/index.html)
+[![Copperhead LGX Heat Break](../../wp-content/uploads/2021/01/LGX-Copperhead-LGX-heatbreak-4838-3750x2500-1-scaled.jpg)](../../product/copperhead-lgx-heat-break/index.html)
 
 [Quick View](#quick-view)
 
@@ -582,7 +582,7 @@ $34.90
 
 $29.99
 
-[![DDX Integrated Drive Gear Assembly](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/ddx-integrated-drive-gear-assembly/index.html)
+[![DDX Integrated Drive Gear Assembly](../../wp-content/uploads/2021/11/Shaft_Assemby_15119_9443-scaled.jpg)](../../product/ddx-integrated-drive-gear-assembly/index.html)
 
 [Quick View](#quick-view)
 
@@ -590,7 +590,7 @@ $29.99
 
 $16.00
 
-[![LGX Hardened Steel Drive Wheel](../../wp-content/uploads/2021/01/LGX-hardened-steel-drive-wheel-4837-3750x2500-1.jpg)](../../product/lgx-hardened-steel-drive-wheel/index.html)
+[![LGX Hardened Steel Drive Wheel](../../wp-content/uploads/2021/01/LGX-hardened-steel-drive-wheel-4837-3750x2500-1-scaled.jpg)](../../product/lgx-hardened-steel-drive-wheel/index.html)
 
 [Quick View](#quick-view)
 
@@ -606,7 +606,7 @@ $12.50
 
 $19.90
 
-[![Nema17 25mm Stepper Motor 14T Gear](../../wp-content/uploads/2021/01/LGX-stepper-motor-4843-3750x2500-1.jpg)](../../product/nema17-25mm-stepper-motor-14t-gear/index.html)
+[![Nema17 25mm Stepper Motor 14T Gear](../../wp-content/uploads/2021/01/LGX-stepper-motor-4843-3750x2500-1-scaled.jpg)](../../product/nema17-25mm-stepper-motor-14t-gear/index.html)
 
 [**+**](../../product/nema17-25mm-stepper-motor-14t-gear/index.html)
 
@@ -620,7 +620,7 @@ $24.00
 
 ON SALE
 
-[![LGX Lite Front Plate Voron](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-lite-front-plate-voron/index.html)
+[![LGX Lite Front Plate Voron](../../wp-content/uploads/2022/03/LGX_Lite_Front_Plate_for_Voron_10087-1E_0977-scaled.jpg)](../../product/lgx-lite-front-plate-voron/index.html)
 
 [Quick View](#quick-view)
 
@@ -628,7 +628,7 @@ ON SALE
 
 ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.
 
-[![LGX ACE Magnum+ Cold Block & Heatsink](../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px.jpg)](../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ Cold Block & Heatsink](../../wp-content/uploads/2022/05/LGX-ACE-MosquitoMagnum-7289-2500px-scaled.jpg)](../../product/lgx-ace-magnum-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -636,7 +636,7 @@ ON SALE
 
 $39.00
 
-[![LGX Mounting Accessories](../../wp-content/uploads/2021/01/LGX-Accessories-5277-3750x2500-1.jpg)](../../product/lgx-mounting-accessories/index.html)
+[![LGX Mounting Accessories](../../wp-content/uploads/2021/01/LGX-Accessories-5277-3750x2500-1-scaled.jpg)](../../product/lgx-mounting-accessories/index.html)
 
 [Quick View](#quick-view)
 
@@ -644,7 +644,7 @@ $39.00
 
 $3.99
 
-[![LGX Aluminum DD Interface Plug](../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px.jpg)](../../product/lgx-aluminum-dd-interface-plug/index.html)
+[![LGX Aluminum DD Interface Plug](../../wp-content/uploads/2021/10/LGX-AuminumInterfacePlug-6560-2500px-scaled.jpg)](../../product/lgx-aluminum-dd-interface-plug/index.html)
 
 [Quick View](#quick-view)
 
@@ -652,17 +652,15 @@ $3.99
 
 $15.00
 
-ON SALE
-
-[![Prusa MK3S Mosquito Housing Kit](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971.jpg)](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
+[![Prusa MK3S Mosquito Housing Kit](../../wp-content/uploads/2020/03/SLSforPrusaMK3S-Mosquito-0971-scaled.jpg)](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
 [Quick View](#quick-view)
 
 [Prusa MK3S Mosquito Housing Kit](../../product/sls-front-and-back-housing-for-prusa-mk3s-mosquito/index.html)
 
-~~$54.90~~ Original price was: $54.90.$38.43Current price is: $38.43.
+$38.43
 
-[![Nema17 30mm Stepper Motor 14T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/nema17-30mm-stepper-motor-14t-gear/index.html)
+[![Nema17 30mm Stepper Motor 14T Gear](../../wp-content/uploads/2023/06/Nema17_Pancake-Stepper_30mm_14T_13014_2447-scaled.jpg)](../../product/nema17-30mm-stepper-motor-14t-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -670,7 +668,7 @@ ON SALE
 
 $32.00
 
-[![LGX Ace Coldblock Mosquito](../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px.jpg)](../../product/lgx-ace-mosquito-cold-block-heatsink/index.html)
+[![LGX Ace Coldblock Mosquito](../../wp-content/uploads/2022/05/LGX-ACE-Mosquito-heatsink-7294-2500px-scaled.jpg)](../../product/lgx-ace-mosquito-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -678,7 +676,7 @@ $32.00
 
 $42.50
 
-[![LGX Lite Front Plate BeeHive](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-BeeHive-6745-2500px.jpg)](../../product/lgx-lite-front-plate-beehive/index.html)
+[![LGX Lite Front Plate BeeHive](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-BeeHive-6745-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-beehive/index.html)
 
 [Quick View](#quick-view)
 
@@ -694,7 +692,7 @@ $5.90
 
 $7.99
 
-[![LGX TPE Lever Grip](../../wp-content/uploads/2021/01/LGX-TPE-lever-grip-4830-3750x2500-1.jpg)](../../product/lgx-tpe-lever-grip/index.html)
+[![LGX TPE Lever Grip](../../wp-content/uploads/2021/01/LGX-TPE-lever-grip-4830-3750x2500-1-scaled.jpg)](../../product/lgx-tpe-lever-grip/index.html)
 
 [Quick View](#quick-view)
 
@@ -704,7 +702,7 @@ $1.90
 
 ON SALE
 
-[![LGX Lite Front Plate Desert](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Desert-6747-2500px.jpg)](../../product/lgx-lite-front-plate-desert/index.html)
+[![LGX Lite Front Plate Desert](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Desert-6747-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-desert/index.html)
 
 [Quick View](#quick-view)
 
@@ -714,7 +712,7 @@ ON SALE
 
 ON SALE
 
-[![LGX Lite Front Plate Cubes](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px.jpg)](../../product/lgx-lite-front-plate-cubes/index.html)
+[![LGX Lite Front Plate Cubes](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Cubes-6746-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-cubes/index.html)
 
 [Quick View](#quick-view)
 
@@ -722,7 +720,7 @@ ON SALE
 
 ~~$5.90~~ Original price was: $5.90.$4.13Current price is: $4.13.
 
-[![Spare Mosquito Conduction Heat-break 1.75mm](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
+[![Spare Mosquito Conduction Heat-break 1.75mm](../../wp-content/uploads/2020/05/MosquitoHeatBreak175Conduct.jpg)](../../product/spare-mosquito-conduction-heat-break-1-75mm/index.html)
 
 [Quick View](#quick-view)
 
@@ -730,7 +728,7 @@ ON SALE
 
 $39.99
 
-[![LGX ACE Magnum+ 2.85 Cold Block & Heatsink](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjczIiB2aWV3Qm94PSIwIDAgMzgwIDI3MyI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/lgx-ace-magnum-2-85-cold-block-heatsink/index.html)
+[![LGX ACE Magnum+ 2.85 Cold Block & Heatsink](../../wp-content/uploads/2026/01/15089-LGX-Ace-Coldblock-Magnum-2.85.jpg)](../../product/lgx-ace-magnum-2-85-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -738,7 +736,7 @@ $39.99
 
 $39.00
 
-[![LGX Air-Cooled Heat Sink](../../wp-content/uploads/2021/09/LGX-Air-Cold-Block-4640-3750x2500-1.jpg)](../../product/lgx-black-anodized-aluminum-heat-sink/index.html)
+[![LGX Air-Cooled Heat Sink](../../wp-content/uploads/2021/09/LGX-Air-Cold-Block-4640-3750x2500-1-scaled.jpg)](../../product/lgx-black-anodized-aluminum-heat-sink/index.html)
 
 [Quick View](#quick-view)
 
@@ -746,7 +744,7 @@ $39.00
 
 $17.00
 
-[![LGX Lite Front Plate Annular](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Annular-6749-2500px.jpg)](../../product/lgx-lite-front-plate-annular/index.html)
+[![LGX Lite Front Plate Annular](../../wp-content/uploads/2021/11/LGX-Lite-front-plate-Annular-6749-2500px-scaled.jpg)](../../product/lgx-lite-front-plate-annular/index.html)
 
 [Quick View](#quick-view)
 
@@ -762,7 +760,7 @@ $5.90
 
 $9.90
 
-[![LGX Air-Cooled Cold Block Mounting Hardware](../../wp-content/uploads/2021/01/LGX-air-cooled-cold-block-mounting-hardware-2264-2264px.jpg)](../../product/lgx-air-cooled-cold-block-mounting-hardware/index.html)
+[![LGX Air-Cooled Cold Block Mounting Hardware](../../wp-content/uploads/2021/01/LGX-air-cooled-cold-block-mounting-hardware-2264-2264px-scaled.jpg)](../../product/lgx-air-cooled-cold-block-mounting-hardware/index.html)
 
 [Quick View](#quick-view)
 
@@ -770,7 +768,7 @@ $9.90
 
 $4.00
 
-[![LGX Direct Drive Interface Plug](../../wp-content/uploads/2021/01/LGX-direct-drive-plug-4743B-2250x1500-1.jpg)](../../product/lgx-direct-drive-interface-plug/index.html)
+[![LGX Direct Drive Interface Plug](../../wp-content/uploads/2021/01/LGX-direct-drive-plug-4743B-2250x1500-1-scaled.jpg)](../../product/lgx-direct-drive-interface-plug/index.html)
 
 [Quick View](#quick-view)
 
@@ -778,7 +776,7 @@ $4.00
 
 $6.00
 
-[![LGX Bowden Interface Plug](../../wp-content/uploads/2021/01/LGX-bowden-interface-plug-4845-3750x2500-1.jpg)](../../product/lgx-bowden-interface-plug/index.html)
+[![LGX Bowden Interface Plug](../../wp-content/uploads/2021/01/LGX-bowden-interface-plug-4845-3750x2500-1-scaled.jpg)](../../product/lgx-bowden-interface-plug/index.html)
 
 [Quick View](#quick-view)
 
@@ -786,7 +784,7 @@ $6.00
 
 $7.00
 
-[![Nema17 25mm Hybrid Stepper 14T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/nema17-25mm-hybrid-stepper-14t-gear/index.html)
+[![Nema17 25mm Hybrid Stepper 14T Gear](../../wp-content/uploads/2024/12/Bondtech_ACC01STM41048_Nema17_25mm_Hybrid_Stepper_14T_Gear_0002_3750x2500.jpg)](../../product/nema17-25mm-hybrid-stepper-14t-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -794,7 +792,7 @@ $7.00
 
 $24.00
 
-[![LGX ACE Copperhead Cold Block & Heatsink](../../wp-content/uploads/2022/05/LGX-ACE-Copperhead-7292-2500px.jpg)](../../product/lgx-ace-copperhead-cold-block-heatsink/index.html)
+[![LGX ACE Copperhead Cold Block & Heatsink](../../wp-content/uploads/2022/05/LGX-ACE-Copperhead-7292-2500px-scaled.jpg)](../../product/lgx-ace-copperhead-cold-block-heatsink/index.html)
 
 [Quick View](#quick-view)
 
@@ -802,7 +800,7 @@ $24.00
 
 $29.00
 
-[![Nema17 27mm Hybrid Stepper 14T Gear](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/nema17-27mm-hybrid-stepper-14t-gear/index.html)
+[![Nema17 27mm Hybrid Stepper 14T Gear](../../wp-content/uploads/2024/12/Bondtech_01LCT00STM00168_Nema17-30mm-Stepper-Motor-14T-Gear-Wire-Out-_0381_3750x3750-scaled.jpg)](../../product/nema17-27mm-hybrid-stepper-14t-gear/index.html)
 
 [Quick View](#quick-view)
 
@@ -812,7 +810,7 @@ $32.00
 
 ON SALE
 
-[![StealthBurner Main Body](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjg1IiB2aWV3Qm94PSIwIDAgMzgwIDI4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=)](../../product/stealthburner-main-body/index.html)
+[![StealthBurner Main Body](../../wp-content/uploads/2023/06/StealthBurner_Main_Body_10100-05-T_004-scaled.jpg)](../../product/stealthburner-main-body/index.html)
 
 [Quick View](#quick-view)
 
