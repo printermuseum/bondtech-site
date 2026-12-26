@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20241206015505/https://support.bondtech.se/.well-known/gpc.json from 2024-12-06. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20220524145532/https://support.bondtech.se/Help/Wiki_Formatting_and_Syntax from 2022-05-24. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

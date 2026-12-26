@@ -49,7 +49,7 @@ Prusa **Mini**
 * [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
 * [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
 * [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
-* [Prusa Mini 8-10 Wrench](https://support.bondtech.se/Item/Prusa_Mini_wrench)
+* [Prusa Mini 8-10 Wrench](../../../../gone-from-the-shop/support/Item/Prusa_Mini_wrench/README.md)
 * [Adjustable Spanner](https://support.bondtech.se/Item/Spanner)
 
 ### Parts

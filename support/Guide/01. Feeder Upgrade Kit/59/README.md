@@ -49,7 +49,7 @@ Prusa **Mini**
 * [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
 * [2.5mm Hex Key](../../../Item/M2.5_Hex_Key/README.md)
 * [Cutting Pliers](../../../Item/Cutting_Pliers/README.md)
-* [Prusa Mini 8-10 Wrench](https://support.bondtech.se/Item/Prusa_Mini_wrench)
+* [Prusa Mini 8-10 Wrench](../../../../gone-from-the-shop/support/Item/Prusa_Mini_wrench/README.md)
 * [Wrench](../../../Item/Wrench/README.md)
 * [Hobby Knife](../../../Item/Hobby_Knife/README.md)
 
