@@ -48,7 +48,7 @@ After completing the actions in this guide you should perform the ones from the 
 
 * [1.5mm Hex Key](../../../Item/M1.5_Hex_Key/README.md)
 * [2.0mm Hex Key](../../../Item/M2.0_Hex_Key/README.md)
-* [Wrench Size 10](https://support.bondtech.se/Item/Wrench_Size_10)
+* [Wrench Size 10](../../../../gone-from-the-shop/support/Item/Wrench_Size_10/README.md)
 * [Cutting Pliers](../../../Item/Cutting_Pliers/README.md)
 
 ### Parts

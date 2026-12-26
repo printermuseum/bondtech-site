@@ -357,7 +357,7 @@ This extruder can be used in a Bowden or direct setups and gives you the flexibi
 
 For documentation look under “Datasheet” tab.
 
-For Tips & Tricks please visit <https://support.bondtech.se/c/Frequently_Asked_Questions>
+For Tips & Tricks please visit [https://support.bondtech.se/c/Frequently\_Asked\_Questions](../../gone-from-the-shop/support/c/Frequently_Asked_Questions/README.md)
 
 [Additional information](#accordion-item-additional_information)
 

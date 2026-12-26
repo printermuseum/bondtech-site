@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20251021071917/https://www.bondtech.se/product-category/spare-parts/bondtech-spare-parts/shaft-assembly/feed/ from 2025-10-21. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+Please wait while your request is being verified...

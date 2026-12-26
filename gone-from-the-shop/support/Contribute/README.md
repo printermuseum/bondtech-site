@@ -14,10 +14,10 @@
 * Customer Service
 * [Firmware & More](../../../en/knowledge-base/README.md)
 
-* [Members](https://support.bondtech.se/Leaderboard)
-* [Teams](https://support.bondtech.se/Teams/all)
+* [Members](../Leaderboard/README.md)
+* [Teams](../Teams/all/README.md)
 * [Contribute](README.md)
-* [Translate](https://support.bondtech.se/Translate)
+* [Translate](../Translate/README.md)
 
 # Contribute
 
@@ -55,9 +55,9 @@ Pitch in to help us grow our collective knowledge!
 
 ###### Customer Service
 
-* [FAQ](https://support.bondtech.se/c/Frequently_Asked_Questions)
+* [FAQ](../c/Frequently_Asked_Questions/README.md)
 * [Github](https://github.com/BondtechAB)
-* [Support](https://www.bondtech.se/en/customer-service/support/)
+* [Support](../../en/customer-service/support/README.md)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)
 * [Privacy Policy](https://www.bondtech.se/en/customer-service/privacy-policy/)
 

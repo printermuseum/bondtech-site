@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240815004148/https://www.bondtech.se/wp-content/uploads/2024/02/bondtech_UPG01LG41153_LGX-Ace-for-Elegoo-Neptune-3-Pro_setup-guide_pdf-thumbnail-380x214.jpg from 2024-08-15. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

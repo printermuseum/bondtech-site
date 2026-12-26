@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20250712071151/https://support.bondtech.se/Item/Wrench_Size_10 from 2025-07-12. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

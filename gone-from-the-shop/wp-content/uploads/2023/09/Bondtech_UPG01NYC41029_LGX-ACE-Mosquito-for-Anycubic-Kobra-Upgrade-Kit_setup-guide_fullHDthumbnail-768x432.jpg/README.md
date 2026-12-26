@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240815062253/https://www.bondtech.se/wp-content/uploads/2023/09/Bondtech_UPG01NYC41029_LGX-ACE-Mosquito-for-Anycubic-Kobra-Upgrade-Kit_setup-guide_fullHDthumbnail-768x432.jpg from 2024-08-15. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

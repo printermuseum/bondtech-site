@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240812191245/https://www.bondtech.se/wp-content/uploads/2023/11/bondtech_EXT01DDG41016_DDG-V2-extruder-UM-2plus-3_setup-guide_thumbnail-600x338.jpg from 2024-08-12. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

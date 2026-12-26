@@ -16,8 +16,8 @@ All Questions
 
 * [All Questions](README.md)
 * [Categories](https://support.bondtech.se/Answers/Categories)
-* + [Members](https://support.bondtech.se/Leaderboard)
-  + [Moderation](https://support.bondtech.se/Moderation)
+* + [Members](../Leaderboard/README.md)
+  + [Moderation](../Moderation/README.md)
 
 All
 
@@ -30,8 +30,8 @@ All Questions
 
 * [All Questions](README.md)
 * [Categories](https://support.bondtech.se/Answers/Categories)
-* + [Members](https://support.bondtech.se/Leaderboard)
-  + [Moderation](https://support.bondtech.se/Moderation)
+* + [Members](../Leaderboard/README.md)
+  + [Moderation](../Moderation/README.md)
 
 ![Extruder](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/default_images/AnswersNoImage_96x72.jpg "Extruder")
 
@@ -44,15 +44,15 @@ discussion
 
 2 Replies
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Commented
 
 5 days agoDecember 4, 2019
 
-Commented 5 days agoDecember 4, 2019 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Commented 5 days agoDecember 4, 2019 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![BondTech Extruder Direct Drive Creality CR-10s](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/default_images/AnswersNoImage_96x72.jpg "BondTech Extruder Direct Drive Creality CR-10s")
 
@@ -64,15 +64,15 @@ Commented 5 days agoDecember 4, 2019 by [**Martin Bondéus**](https://support.bo
 
 1 Answer
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 November 25
 
-Answered November 25 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered November 25 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -84,15 +84,15 @@ Answered November 25 by [**Martin Bondéus**](https://support.bondtech.se/User/2
 
 9 Answers
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Commented
 
 November 25
 
-Commented November 25 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Commented November 25 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Creality3D CR-10S](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/6NWccOLfrUyLskxm.thumbnail "Creality3D CR-10S")
 
@@ -105,15 +105,15 @@ discussion
 
 0 Replies
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-13.thumbnail "Robotized ZombieDroid - 1")](https://support.bondtech.se/User/174/Robotized+ZombieDroid)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-13.thumbnail "Robotized ZombieDroid - 1")](../User/174/Robotized%2BZombieDroid/README.md)
 
-[Robotized ZombieDroid](https://support.bondtech.se/User/174/Robotized+ZombieDroid)
+[Robotized ZombieDroid](../User/174/Robotized%2BZombieDroid/README.md)
 
 Answer deleted
 
 November 14
 
-Answer deleted November 14 by [**Robotized ZombieDroid**](https://support.bondtech.se/User/174/Robotized+ZombieDroid)
+Answer deleted November 14 by [**Robotized ZombieDroid**](../User/174/Robotized%2BZombieDroid/README.md)
 
 ![Intamsys](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/1GhsBWTPoiVCZKBB.thumbnail "Intamsys")
 
@@ -126,15 +126,15 @@ discussion
 
 1 Reply
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Donald Kiesling - 1")](https://support.bondtech.se/User/132/Donald+Kiesling)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Donald Kiesling - 1")](../User/132/Donald%2BKiesling/README.md)
 
-[Donald Kiesling](https://support.bondtech.se/User/132/Donald+Kiesling)
+[Donald Kiesling](../User/132/Donald%2BKiesling/README.md)
 
 Commented
 
 November 7
 
-Commented November 7 by [**Donald Kiesling**](https://support.bondtech.se/User/132/Donald+Kiesling)
+Commented November 7 by [**Donald Kiesling**](../User/132/Donald%2BKiesling/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -147,15 +147,15 @@ discussion
 
 2 Replies
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 November 4
 
-Answered November 4 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered November 4 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -167,15 +167,15 @@ Answered November 4 by [**Martin Bondéus**](https://support.bondtech.se/User/2/
 
 3 Answers
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Commented
 
 November 4
 
-Commented November 4 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Commented November 4 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -188,15 +188,15 @@ discussion
 
 1 Reply
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 November 4
 
-Answered November 4 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered November 4 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Troubleshooting](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/PPy65ZnRCAbJZnCr.thumbnail "Troubleshooting")
 
@@ -208,15 +208,15 @@ Answered November 4 by [**Martin Bondéus**](https://support.bondtech.se/User/2/
 
 1 Answer
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 November 4
 
-Answered November 4 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered November 4 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -228,15 +228,15 @@ Answered November 4 by [**Martin Bondéus**](https://support.bondtech.se/User/2/
 
 1 Answer
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 November 4
 
-Answered November 4 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered November 4 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Creality3D CR-10S](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/6NWccOLfrUyLskxm.thumbnail "Creality3D CR-10S")
 
@@ -249,15 +249,15 @@ discussion
 
 1 Reply
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 November 4
 
-Answered November 4 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered November 4 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -269,15 +269,15 @@ Answered November 4 by [**Martin Bondéus**](https://support.bondtech.se/User/2/
 
 1 Answer
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 October 28
 
-Answered October 28 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered October 28 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -289,15 +289,15 @@ Answered October 28 by [**Martin Bondéus**](https://support.bondtech.se/User/2/
 
 1 Answer
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 October 24
 
-Answered October 24 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered October 24 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Clog](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/default_images/AnswersNoImage_96x72.jpg "Clog")
 
@@ -309,15 +309,15 @@ Answered October 24 by [**Martin Bondéus**](https://support.bondtech.se/User/2/
 
 1 Answer
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 October 17
 
-Answered October 17 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered October 17 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Troubleshooting](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/PPy65ZnRCAbJZnCr.thumbnail "Troubleshooting")
 
@@ -329,15 +329,15 @@ Answered October 17 by [**Martin Bondéus**](https://support.bondtech.se/User/2/
 
 1 Answer
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 October 17
 
-Answered October 17 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered October 17 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Ultimaker](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/56YXX1ZKOw2gLGR3.thumbnail "Ultimaker")
 
@@ -350,15 +350,15 @@ discussion
 
 1 Reply
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 October 17
 
-Answered October 17 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered October 17 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![1. Extruders](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/default_images/AnswersNoImage_96x72.jpg "1. Extruders")
 
@@ -371,15 +371,15 @@ discussion
 
 1 Reply
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Commented
 
 October 15
 
-Commented October 15 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Commented October 15 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Troubleshooting](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/PPy65ZnRCAbJZnCr.thumbnail "Troubleshooting")
 
@@ -392,15 +392,15 @@ discussion
 
 1 Reply
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Commented
 
 October 9
 
-Commented October 9 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Commented October 9 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Prusa MK3S extruder](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/default_images/AnswersNoImage_96x72.jpg "Prusa MK3S extruder")
 
@@ -412,15 +412,15 @@ Commented October 9 by [**Martin Bondéus**](https://support.bondtech.se/User/2/
 
 1 Answer
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 October 9
 
-Answered October 9 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered October 9 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Creality3D CR-10S](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/6NWccOLfrUyLskxm.thumbnail "Creality3D CR-10S")
 
@@ -433,15 +433,15 @@ discussion
 
 1 Reply
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 410")](../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 410
+[Martin Bondéus](../User/2/Martin%2BBond%C3%A9us/README.md) 410
 
 Answered
 
 October 9
 
-Answered October 9 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered October 9 by [**Martin Bondéus**](../User/2/Martin%2BBond%C3%A9us/README.md)
 
 Page 1
 

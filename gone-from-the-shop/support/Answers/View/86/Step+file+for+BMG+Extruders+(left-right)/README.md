@@ -5,9 +5,9 @@
 
 86
 
-[![](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.standard)](https://support.bondtech.se/c/Frequently_Asked_Questions)
+[![](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.standard)](../../../../c/Frequently_Asked_Questions/README.md)
 
-## [1. FAQ](https://support.bondtech.se/c/Frequently_Asked_Questions)
+## [1. FAQ](../../../../c/Frequently_Asked_Questions/README.md)
 
 Here you can find the most frequent question we receive from our community members, grouped by category.
 
@@ -65,11 +65,11 @@ Most Helpful
 Newest
 Oldest
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/modal/spinner.gif)](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/modal/spinner.gif)](../../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
 [Martin Bondéus
 
-@martinbondus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+@martinbondus](../../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
 Rep: 350
 

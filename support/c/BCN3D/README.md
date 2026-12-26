@@ -49,7 +49,7 @@ List of the Setup Guides available to help users of our upgrade kits for BCN3D 3
 
 * [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
-* [Support](https://www.bondtech.se/en/customer-service/support/)
+* [Support](../../../gone-from-the-shop/en/customer-service/support/README.md)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)
 * [Privacy Policy](https://www.bondtech.se/en/customer-service/privacy-policy/)
 

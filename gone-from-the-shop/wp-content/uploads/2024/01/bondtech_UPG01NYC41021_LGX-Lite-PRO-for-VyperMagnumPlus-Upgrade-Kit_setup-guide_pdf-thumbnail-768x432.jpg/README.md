@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240813001146/https://www.bondtech.se/wp-content/uploads/2024/01/bondtech_UPG01NYC41021_LGX-Lite-PRO-for-VyperMagnumPlus-Upgrade-Kit_setup-guide_pdf-thumbnail-768x432.jpg from 2024-08-13. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

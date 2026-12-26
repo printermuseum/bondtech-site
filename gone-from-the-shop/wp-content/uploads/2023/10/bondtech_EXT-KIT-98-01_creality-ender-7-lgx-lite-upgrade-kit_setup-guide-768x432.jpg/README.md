@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240717143005/https://www.bondtech.se/wp-content/uploads/2023/10/bondtech_EXT-KIT-98-01_creality-ender-7-lgx-lite-upgrade-kit_setup-guide-768x432.jpg from 2024-07-17. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

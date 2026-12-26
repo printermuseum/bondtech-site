@@ -30,7 +30,7 @@ Flags
 
 0
 
-* [Setup Guides](https://support.bondtech.se/c/Setup_Guides.html)
+* [Setup Guides](../../../../gone-from-the-shop/support/c/Setup_Guides/README.md)
 
 ## Introduction
 

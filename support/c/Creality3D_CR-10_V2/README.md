@@ -50,7 +50,7 @@ Sub Category of Bondtech's Upgrade Kits for Creality3D limited to kits that are 
 
 * [FAQ](../../../customer-service/faq/README.md)
 * [Github](https://github.com/BondtechAB)
-* [Support](https://www.bondtech.se/en/customer-service/support/)
+* [Support](../../../gone-from-the-shop/en/customer-service/support/README.md)
 * [Terms & Conditions](https://www.bondtech.se/en/customer-service/terms-conditions/)
 * [Privacy Policy](https://www.bondtech.se/en/customer-service/privacy-policy/)
 

@@ -91,7 +91,7 @@
 
 Guides are great, easy-to-use tools that allow you to illustrate technical procedures to any audience. Our guides are used for everything, from replacing the logic board on an iPad Mini to calibrating a CNC machine. This overview will help you get started with Dozuki and show you the benefits of using Dozuki for your documentation.
 
-The foundation for any good manual is clear and effective step-by-step documentation. This means that the documentation presented is both easy to understand and develop. Our guide creation tools make it easy to write, edit, and publish guides. To start a new guide, just select your desired category, or select "Guide" on the [New Page tool](https://support.bondtech.se/wiki).
+The foundation for any good manual is clear and effective step-by-step documentation. This means that the documentation presented is both easy to understand and develop. Our guide creation tools make it easy to write, edit, and publish guides. To start a new guide, just select your desired category, or select "Guide" on the [New Page tool](../../wiki/README.md).
 
 ![Block Image](https://d3t0tbmlie281e.cloudfront.net/igi/dozuki/KIayN4XeQCmM4qKa.medium)
 

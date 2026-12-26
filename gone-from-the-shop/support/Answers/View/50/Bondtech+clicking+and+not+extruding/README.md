@@ -5,9 +5,9 @@
 
 50
 
-[![](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.standard)](https://support.bondtech.se/c/Frequently_Asked_Questions)
+[![](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.standard)](../../../../c/Frequently_Asked_Questions/README.md)
 
-## [1. FAQ](https://support.bondtech.se/c/Frequently_Asked_Questions)
+## [1. FAQ](../../../../c/Frequently_Asked_Questions/README.md)
 
 Here you can find the most frequent question we receive from our community members, grouped by category.
 
@@ -17,11 +17,11 @@ View all](../../../Device/Frequently%20Asked%20Questions/README.md)
 
 Discussion Topic
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-03.standard)](https://support.bondtech.se/User/74/Renata+Cesar+Pereira)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-03.standard)](../../../../User/74/Renata%2BCesar%2BPereira/README.md)
 
 [Renata Cesar Pereira
 
-@recepereira](https://support.bondtech.se/User/74/Renata+Cesar+Pereira)
+@recepereira](../../../../User/74/Renata%2BCesar%2BPereira/README.md)
 
 Rep: 1
 
@@ -69,11 +69,11 @@ Most Helpful
 Newest
 Oldest
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/modal/spinner.gif)](https://support.bondtech.se/User/5/Nuno+Santiago)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/modal/spinner.gif)](../../../../User/5/Nuno%2BSantiago/README.md)
 
 [Nuno Santiago
 
-@nunosantiago](https://support.bondtech.se/User/5/Nuno+Santiago)
+@nunosantiago](../../../../User/5/Nuno%2BSantiago/README.md)
 
 Rep: 4.9k
 
@@ -120,4 +120,4 @@ Add a comment
 ## Join the discussion
 
 ![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-03.thumbnail)
-[Renata Cesar Pereira](https://support.bondtech.se/User/74/Renata+Cesar+Pereira)  will be eternally grateful.
+[Renata Cesar Pereira](../../../../User/74/Renata%2BCesar%2BPereira/README.md)  will be eternally grateful.

@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+
+
+
+<html dir="ltr" lang="en" xmlns:fb="http://ogp.me/ns/fb#">
+<head>
+<title>API v2.0 - Step Forms Documentation - Step By Step Guides</title>
+
+<meta content="Dozuki" name="description"/>
+
+
+
+<link href="https://support.bondtech.se/api/2.0/doc/Step Forms" id="canonical-link" rel="canonical"/>
+
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="responsive">
+<a class="skip-to-content hide-until-css-loaded" href="#content">Skip to main content</a>
+<div id="notifications">
+<div class="close"><i class="fa fa-times"></i></div>
+</div>
+<div id="background">
+<div class="react-component">
+</div>
+<div class="react-component">
+</div>
+<div id="customHeader">
+<div class="top-area top-area-style-default top-area-alignment-justified" id="top-area">
+<div class="container">
+<div class="top-area-items inline-inside">
+<div class="top-area-block top-area-menu">
+<ul class="nav-menu styled inline-inside" id="top-area-navigation">
+<li class="menu-item menu-item-type-post_type" id="menu-item-001">
+<a href="../../../../../../index.html">Back To Bondtech Shop</a>
+</li>
+<li><b>|</b></li>
+<li class="menu-item menu-item-type-post_type" id="menu-item-002">
+<a href="https://www.bondtech.se/en/about-us/">About</a>
+</li>
+<li class="menu-item menu-item-type-post_type" id="menu-item-003">
+<a href="https://www.bondtech.se/en/news/">News</a>
+</li>
+<li class="menu-item menu-item-type-post_type" id="menu-item-004">
+<a href="https://www.bondtech.se/en/resellers/">Resellers</a>
+</li>
+<li class="menu-item menu-item-type-post_type" id="menu-item-005">
+<a href="https://www.bondtech.se/en/become-a-reseller-or-oem/">Become a Partner</a>
+</li>
+<li class="menu-item menu-item-type-post_type" id="menu-item-006">
+                     Customer Service
+                  </li>
+<li class="menu-item menu-item-type-post_type">
+<a href="../../../../../../en/knowledge-base/index.html">Firmware &amp; More</a>
+</li>
+</ul>
+<div class="top-area-button">
+<div class="gem-button-container gem-button-position-inline">
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</div> </div>
+<div class="hide-until-css-loaded" id="page">
+<div id="main">
+<div id="mainBody">
+<header id="mainHeader">
+<div class="header-container">
+<a href="../../../../../../support/index.html">
+<div class="noPush" id="headerLogo">Step By Step Guides</div>
+</a>
+<div class="search-container hidden-mobile-tablet">
+
+
+
+
+</div>
+<section class="action-buttons">
+<div class="login" id="loggedInNav">
+<a class="username" href="#" id="profileMenuToggle">
+<i class="fa fa-angle-down"></i> <span id="menuUsername">
+</span>
+</a>
+<div class="dropdown-container" id="profileMenuContainer">
+<ul class="header-dropdown" id="profileMenu">
+<li><a href="https://support.bondtech.se/User" id="viewProfile">View Profile</a></li>
+<li><a href="../../../../Teams/index.html">Teams</a></li>
+<li><a href="../../../../User/approvals%40status%3Dpending/index.html" id="viewApprovalRequests">Approval Requests</a></li>
+<li id="navLogout"><a href="https://support.bondtech.se/Logout">Logout</a></li>
+</ul>
+</div>
+</div>
+<div class="login" id="loggedOutNav">
+<a href="https://support.bondtech.se/Login" id="navLogin">Log In</a>
+</div>
+<a href="#menu" id="menu-button"><i class="fa fa-bars"></i></a>
+<a class="search-button search-toggle" href="#search" id="searchDropdownToggle"><i class="fa fa-search"></i></a>
+</section>
+</div>
+<div class="mobile-nav">
+<div class="search-container">
+
+
+
+
+</div>
+<h4>Site Navigation</h4>
+<ul> <li><a class="guide" href="https://support.bondtech.se/Guide" id="headerGuide">Guides</a></li>
+</ul>
+<h4>Your Account</h4> <ul>
+<li><a href="https://support.bondtech.se/Login">Log In</a></li> </ul>
+<h4>Choose Language</h4>
+
+<ul class="headerLanguageSelector">
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code selected">
+               EN            </span>
+<span class="language-name">
+               English            </span>
+</a>
+</li>
+<li class="language-separator machine-translate language-option">
+<span class="language-item">
+<label for="machine-translate-input">
+
+               Machine translation            </label>
+</span>
+</li>
+</ul>
+
+
+</div>
+<div class="clearer"></div>
+</header>
+
+<div class="statuses">
+</div>
+<div class="hideOnWikiSplit" id="sidebarFloat">
+<div id="sidebar"><div id="endpointsNav">
+<ul>
+<li class="noDropdown">
+<h4><a href="../index.html"><i class="fa fa-home"></i> API Index</a></h4>
+</li>
+<li class="noDropdown">
+<h4><a href="../single_sign_on/index.html"><i class="fa fa-globe"></i> Single Sign-on</a></h4>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Authentication/index.html">Authentication</a>
+</h4>
+<ul class="endpointsList" id="Authentication">
+<li><a href="../Authentication/index.html#user-authentication-and-login"><pre><strong><span class="method">POST</span></strong><span>/user/token</span></pre></a></li>
+<li><a href="../Authentication/index.html#request-a-password-reset-for-a-given-email"><pre><strong><span class="method">POST</span></strong><span>/users/reset_password</span></pre></a></li>
+<li><a href="../Authentication/index.html#user-registration"><pre><strong><span class="method">POST</span></strong><span>/users</span></pre></a></li>
+<li><a href="../Authentication/index.html#user-logout"><pre><strong><span class="method">DELETE</span></strong><span>/user/token</span></pre></a></li>
+<li><a href="../Authentication/index.html#user-auth-token-generation"><pre><strong><span class="method">POST</span></strong><span>/user/token/impersonate</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Badges/index.html">Badges</a>
+</h4>
+<ul class="endpointsList" id="Badges">
+<li><a href="../Badges/index.html#get-list-of-all-badges"><pre><strong><span class="method">GET</span></strong><span>/badges</span></pre></a></li>
+<li><a href="../Badges/index.html#list-users-with-a-badge"><pre><strong><span class="method">GET</span></strong><span>/badges/{badgeid}</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Content_Hierarchy/index.html">Content Hierarchy</a>
+</h4>
+<ul class="endpointsList" id="Content Hierarchy">
+<li><a href="../Content_Hierarchy/index.html#list-categories"><pre><strong><span class="method">GET</span></strong><span>/categories</span></pre></a></li>
+<li><a href="../Content_Hierarchy/index.html#get-a-specific-category"><pre><strong><span class="method">GET</span></strong><span>/categories/{categoryname}</span></pre></a></li>
+<li><a href="../Content_Hierarchy/index.html#retuns-all-categories"><pre><strong><span class="method">GET</span></strong><span>/categories/all</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Media/index.html">Media</a>
+</h4>
+<ul class="endpointsList" id="Media">
+<li><a href="../Media/index.html#get-image-details"><pre><strong><span class="method">GET</span></strong><span>/media/images/{imageid/GUID}</span></pre></a></li>
+<li><a href="../Media/index.html#get-video-details"><pre><strong><span class="method">GET</span></strong><span>/media/videos/{videoid/GUID}</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Guides/index.html">Guides</a>
+</h4>
+<ul class="endpointsList" id="Guides">
+<li><a href="../Guides/index.html#get-a-list-of-all-guides"><pre><strong><span class="method">GET</span></strong><span>/guides</span></pre></a></li>
+<li><a href="../Guides/index.html#featured-guides-list"><pre><strong><span class="method">GET</span></strong><span>/guides/featured</span></pre></a></li>
+<li><a href="../Guides/index.html#get-a-guide"><pre><strong><span class="method">GET</span></strong><span>/guides/{guideid}</span></pre></a></li>
+<li><a href="../Guides/index.html#get-all-tags-on-a-guide"><pre><strong><span class="method">GET</span></strong><span>/guides/{guideid}/tags</span></pre></a></li>
+<li><a href="../Guides/index.html#create-a-new-guide"><pre><strong><span class="method">POST</span></strong><span>/guides</span></pre></a></li>
+<li><a href="../Guides/index.html#update-a-guide"><pre><strong><span class="method">PATCH</span></strong><span>/guides/{guideid}</span></pre></a></li>
+<li><a href="../Guides/index.html#permanently-delete-a-guide"><pre><strong><span class="method">DELETE</span></strong><span>/guides/{guideid}</span></pre></a></li>
+<li><a href="../Guides/index.html#mark-a-guide-as-completed."><pre><strong><span class="method">PUT</span></strong><span>/guides/{guideid}/completed</span></pre></a></li>
+<li><a href="../Guides/index.html#uncomplete-a-previously-completed-guide."><pre><strong><span class="method">DELETE</span></strong><span>/guides/{guideid}/completed</span></pre></a></li>
+<li><a href="../Guides/index.html#make-a-guide-public"><pre><strong><span class="method">PUT</span></strong><span>/guides/{guideid}/public</span></pre></a></li>
+<li><a href="../Guides/index.html#make-a-guide-private"><pre><strong><span class="method">DELETE</span></strong><span>/guides/{guideid}/public</span></pre></a></li>
+<li><a href="../Guides/index.html#create-a-new-step"><pre><strong><span class="method">POST</span></strong><span>/guides/{guideid}/steps</span></pre></a></li>
+<li><a href="../Guides/index.html#edit-a-guide-step"><pre><strong><span class="method">PATCH</span></strong><span>/guides/{guideid}/steps/{stepid}</span></pre></a></li>
+<li><a href="../Guides/index.html#remove-a-guide-step"><pre><strong><span class="method">DELETE</span></strong><span>/guides/{guideid}/steps/{stepid}</span></pre></a></li>
+<li><a href="../Guides/index.html#reorder-guide-steps"><pre><strong><span class="method">PUT</span></strong><span>/guides/{guideid}/steporder</span></pre></a></li>
+<li><a href="../Guides/index.html#get-allowed-guide-users"><pre><strong><span class="method">GET</span></strong><span>/guides/{guideid}/users</span></pre></a></li>
+<li><a href="../Guides/index.html#add-allowed-guide-user"><pre><strong><span class="method">PUT</span></strong><span>/guides/{guideid}/users/{userid}</span></pre></a></li>
+<li><a href="../Guides/index.html#remove-an-allowed-guide-user"><pre><strong><span class="method">DELETE</span></strong><span>/guides/{guideid}/users/{userid}</span></pre></a></li>
+<li><a href="../Guides/index.html#get-a-list-of-teams-allowed-to-view-this-guide"><pre><strong><span class="method">GET</span></strong><span>/guides/{guideid}/teams</span></pre></a></li>
+<li><a href="../Guides/index.html#add-allowed-guide-team"><pre><strong><span class="method">PUT</span></strong><span>/guides/{guideid}/teams/{teamid}</span></pre></a></li>
+<li><a href="../Guides/index.html#remove-an-allowed-guide-team"><pre><strong><span class="method">DELETE</span></strong><span>/guides/{guideid}/teams/{teamid}</span></pre></a></li>
+<li><a href="../Guides/index.html#list-release-versions"><pre><strong><span class="method">GET</span></strong><span>/guides/releases</span></pre></a></li>
+<li><a href="../Guides/index.html#cancel-a-pending-release-version."><pre><strong><span class="method">DELETE</span></strong><span>/guides/releases/{releaseid}</span></pre></a></li>
+<li><a href="../Guides/index.html#list-release-versions-for-a-guide"><pre><strong><span class="method">GET</span></strong><span>/guides/{guideid}/releases</span></pre></a></li>
+<li><a href="../Guides/index.html#add-release-version"><pre><strong><span class="method">POST</span></strong><span>/guides/releases</span></pre></a></li>
+<li><a href="../Guides/index.html#modify-release-version"><pre><strong><span class="method">PATCH</span></strong><span>/guides/releases/{releaseid}</span></pre></a></li>
+<li><a href="../Guides/index.html#add-tag-to-a-guide."><pre><strong><span class="method">PUT</span></strong><span>/guides/{guideid}/tag</span></pre></a></li>
+<li><a href="../Guides/index.html#remove-a-tag-from-a-guide."><pre><strong><span class="method">DELETE</span></strong><span>/guides/{guideid}/tag</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Internal/index.html">Internal</a>
+</h4>
+<ul class="endpointsList" id="Internal">
+<li><a href="../Internal/index.html#returns-html-for-a-banner-ad-suitable-for-the-given-guide."><pre><strong><span class="method">GET</span></strong><span>/internal/guide_banner_ad/{guideid}</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Comments/index.html">Comments</a>
+</h4>
+
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Work_Log/index.html">Work Log</a>
+</h4>
+<ul class="endpointsList" id="Work Log">
+<li><a href="../Work_Log/index.html#list-entries"><pre><strong><span class="method">GET</span></strong><span>/work_log</span></pre></a></li>
+<li><a href="../Work_Log/index.html#get-a-specific-entry"><pre><strong><span class="method">GET</span></strong><span>/work_log/{entryid}</span></pre></a></li>
+<li><a href="../Work_Log/index.html#start-an-entry"><pre><strong><span class="method">POST</span></strong><span>/work_log</span></pre></a></li>
+<li><a href="../Work_Log/index.html#finish-an-entry"><pre><strong><span class="method">POST</span></strong><span>/work_log/{entryid}/finish</span></pre></a></li>
+<li><a href="../Work_Log/index.html#cancel-an-entry-that's-in-progress"><pre><strong><span class="method">POST</span></strong><span>/work_log/{entryid}/cancel</span></pre></a></li>
+<li><a href="../Work_Log/index.html#pause-an-entry-that's-in-progress"><pre><strong><span class="method">POST</span></strong><span>/work_log/{entryid}/pause</span></pre></a></li>
+<li><a href="../Work_Log/index.html#resume-an-entry-that's-in-progress"><pre><strong><span class="method">POST</span></strong><span>/work_log/{entryid}/resume</span></pre></a></li>
+<li><a href="../Work_Log/index.html#save-step-data"><pre><strong><span class="method">PUT</span></strong><span>/work_log/{entryid}/stepData</span></pre></a></li>
+<li><a href="../Work_Log/index.html#delete-a-completed-entry"><pre><strong><span class="method">DELETE</span></strong><span>/work_log/{entryid}</span></pre></a></li>
+<li><a href="../Work_Log/index.html#get-the-suspended-work-log-sessions-for-the-specified-guide"><pre><strong><span class="method">GET</span></strong><span>/work_log/{guideid}/suspended</span></pre></a></li>
+<li><a href="../Work_Log/index.html#suspend-an-in-progress-work-order."><pre><strong><span class="method">POST</span></strong><span>/work_log/{entryid}/suspend</span></pre></a></li>
+<li><a href="../Work_Log/index.html#assume-a-suspended-work-order."><pre><strong><span class="method">POST</span></strong><span>/work_log/{entryid}/assume</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="index.html">Step Forms</a>
+</h4>
+<ul class="endpointsList open" id="Step Forms">
+<li><a href="index.html#get-a-step-form-for-a-given-stepid."><pre><strong><span class="method">GET</span></strong><span>/step_forms/stepid/{stepid}</span></pre></a></li>
+<li><a href="index.html#get-a-step-form-for-a-given-form_revisionid."><pre><strong><span class="method">GET</span></strong><span>/step_forms/form_revisionid/{form_revisionid}</span></pre></a></li>
+<li><a href="index.html#get-a-step-form-containing-a-field-with-a-given-field_revisionid."><pre><strong><span class="method">GET</span></strong><span>/step_forms/field_revisionid/{field_revisionid}</span></pre></a></li>
+<li><a href="index.html#get-all-step-forms-for-a-given-guideid."><pre><strong><span class="method">GET</span></strong><span>/step_forms/guideid/{guideid}</span></pre></a></li>
+<li><a href="index.html#save-a-step-form."><pre><strong><span class="method">POST</span></strong><span>/step_forms/{stepid}</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Suggest/index.html">Suggest</a>
+</h4>
+<ul class="endpointsList" id="Suggest">
+<li><a href="../Suggest/index.html#return-a-list-of-10-results-for-content-matching-the-provided-query"><pre><strong><span class="method">GET</span></strong><span>/suggest/{query}?doctypes={guide,device,category,all}</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="https://support.bondtech.se/api/2.0/doc/Search">Search</a>
+</h4>
+<ul class="endpointsList" id="Search">
+<li><a href="https://support.bondtech.se/api/2.0/doc/Search#search-for-content-matching-the-provided-query"><pre><strong><span class="method">GET</span></strong><span>/search/{query}</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Tags/index.html">Tags</a>
+</h4>
+<ul class="endpointsList" id="Tags">
+<li><a href="../Tags/index.html#list-tags"><pre><strong><span class="method">GET</span></strong><span>/tags</span></pre></a></li>
+<li><a href="../Tags/index.html#get-all-tags-on-a-guide"><pre><strong><span class="method">GET</span></strong><span>/guides/{guideid}/tags</span></pre></a></li>
+<li><a href="../Tags/index.html#get-all-tags-on-a-wiki"><pre><strong><span class="method">GET</span></strong><span>/wikis/{namespace}/{title}/tags</span></pre></a></li>
+<li><a href="../Tags/index.html#add-tag-to-a-guide."><pre><strong><span class="method">PUT</span></strong><span>/guides/{guideid}/tag</span></pre></a></li>
+<li><a href="../Tags/index.html#remove-a-tag-from-a-guide."><pre><strong><span class="method">DELETE</span></strong><span>/guides/{guideid}/tag</span></pre></a></li>
+<li><a href="../Tags/index.html#add-tag-to-a-wiki."><pre><strong><span class="method">PUT</span></strong><span>/wikis/{namespace}/{title}/tag</span></pre></a></li>
+<li><a href="../Tags/index.html#remove-a-tag-from-a-wiki."><pre><strong><span class="method">DELETE</span></strong><span>/wikis/{namespace}/{title}/tag</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Teams/index.html">Teams</a>
+</h4>
+<ul class="endpointsList" id="Teams">
+<li><a href="../Teams/index.html#list-teams"><pre><strong><span class="method">GET</span></strong><span>/teams</span></pre></a></li>
+<li><a href="../Teams/index.html#get-a-list-of-team-members."><pre><strong><span class="method">GET</span></strong><span>/teams/{teamid}</span></pre></a></li>
+<li><a href="../Teams/index.html#add-a-user-to-a-team."><pre><strong><span class="method">PUT</span></strong><span>/teams/{teamid}/users/{userid}</span></pre></a></li>
+<li><a href="../Teams/index.html#remove-a-user-from-a-team."><pre><strong><span class="method">DELETE</span></strong><span>/teams/{teamid}/users/{userid}</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="https://support.bondtech.se/api/2.0/doc/Translation_Glossary">Translation Glossary</a>
+</h4>
+<ul class="endpointsList" id="Translation Glossary">
+<li><a href="https://support.bondtech.se/api/2.0/doc/Translation_Glossary#get-the-translation-glossary"><pre><strong><span class="method">GET</span></strong><span>/translation_glossary/entries</span></pre></a></li>
+<li><a href="https://support.bondtech.se/api/2.0/doc/Translation_Glossary#add,-modify,-and/or-delete-entries-for-the-translation-glossary"><pre><strong><span class="method">PUT</span></strong><span>/translation_glossary/entries</span></pre></a></li>
+<li><a href="https://support.bondtech.se/api/2.0/doc/Translation_Glossary#delete-an-entry-from-the-translation-glossary"><pre><strong><span class="method">DELETE</span></strong><span>/translation_glossary/entries/{entryid}</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Users/index.html">Users</a>
+</h4>
+<ul class="endpointsList" id="Users">
+<li><a href="../Users/index.html#list-registered-users"><pre><strong><span class="method">GET</span></strong><span>/users</span></pre></a></li>
+<li><a href="../Users/index.html#search-registered-users"><pre><strong><span class="method">GET</span></strong><span>/users/search/{search}</span></pre></a></li>
+<li><a href="../Users/index.html#search-registered-users"><pre><strong><span class="method">GET</span></strong><span>/users/searchnames/{search} (Deprecated)</span></pre></a></li>
+<li><a href="../Users/index.html#get-a-user's-details"><pre><strong><span class="method">GET</span></strong><span>/users/{userid}</span></pre></a></li>
+<li><a href="../Users/index.html#get-a-user's-details-by-their-sso_userid"><pre><strong><span class="method">GET</span></strong><span>/users/sso/{sso_userid}</span></pre></a></li>
+<li><a href="../Users/index.html#get-a-user's-details-by-their-email"><pre><strong><span class="method">GET</span></strong><span>/users/email/{email}</span></pre></a></li>
+<li><a href="../Users/index.html#get-earned-badges"><pre><strong><span class="method">GET</span></strong><span>/users/{userid}/badges</span></pre></a></li>
+<li><a href="../Users/index.html#get-favorited-guides"><pre><strong><span class="method">GET</span></strong><span>/users/{userid}/favorites/guides</span></pre></a></li>
+<li><a href="../Users/index.html#get-authored-guides"><pre><strong><span class="method">GET</span></strong><span>/users/{userid}/guides</span></pre></a></li>
+<li><a href="../Users/index.html#get-completed-guides"><pre><strong><span class="method">GET</span></strong><span>/users/{userid}/completions</span></pre></a></li>
+<li><a href="../Users/index.html#user-information"><pre><strong><span class="method">GET</span></strong><span>/user</span></pre></a></li>
+<li><a href="../Users/index.html#get-badges-the-user-has-earned"><pre><strong><span class="method">GET</span></strong><span>/user/badges</span></pre></a></li>
+<li><a href="../Users/index.html#get-users-favorited-guides"><pre><strong><span class="method">GET</span></strong><span>/user/favorites/guides</span></pre></a></li>
+<li><a href="../Users/index.html#favorite-a-guide"><pre><strong><span class="method">PUT</span></strong><span>/user/favorites/guides/{guideid}</span></pre></a></li>
+<li><a href="../Users/index.html#unfavorite-a-guide"><pre><strong><span class="method">DELETE</span></strong><span>/user/favorites/guides/{guideid}</span></pre></a></li>
+<li><a href="../Users/index.html#get-user-guides"><pre><strong><span class="method">GET</span></strong><span>/user/guides</span></pre></a></li>
+<li><a href="../Users/index.html#get-flags-this-user-can-modify."><pre><strong><span class="method">GET</span></strong><span>/user/flags</span></pre></a></li>
+<li><a href="../Users/index.html#get-users-completed-guides"><pre><strong><span class="method">GET</span></strong><span>/user/completions</span></pre></a></li>
+<li><a href="../Users/index.html#get-user's-images"><pre><strong><span class="method">GET</span></strong><span>/user/media/images</span></pre></a></li>
+<li><a href="../Users/index.html#upload-an-image"><pre><strong><span class="method">POST</span></strong><span>/user/media/images</span></pre></a></li>
+<li><a href="../Users/index.html#delete-an-image"><pre><strong><span class="method">DELETE</span></strong><span>/user/media/images/{imageids}</span></pre></a></li>
+<li><a href="../Users/index.html#copy-image-to-media-manager"><pre><strong><span class="method">POST</span></strong><span>/user/media/images/{imageid/guid}</span></pre></a></li>
+<li><a href="../Users/index.html#get-user's-videos"><pre><strong><span class="method">GET</span></strong><span>/user/media/videos</span></pre></a></li>
+<li><a href="../Users/index.html#update-a-user"><pre><strong><span class="method">PATCH</span></strong><span>/users/{userid}</span></pre></a></li>
+</ul>
+</li>
+<li>
+<h4>
+<span class="expandRow"><i class="fa fa-caret"></i></span>
+<a href="../Wikis/index.html">Wikis</a>
+</h4>
+<ul class="endpointsList" id="Wikis">
+<li><a href="../Wikis/index.html#list-content-hierarchy"><pre><strong><span class="method">GET</span></strong><span>/wikis/CATEGORY?display=hierarchy</span></pre></a></li>
+<li><a href="../Wikis/index.html#list-wikis"><pre><strong><span class="method">GET</span></strong><span>/wikis/{namespace}</span></pre></a></li>
+<li><a href="../Wikis/index.html#list-wiki-titles"><pre><strong><span class="method">GET</span></strong><span>/wikis/{namespace}?display=titles</span></pre></a></li>
+<li><a href="../Wikis/index.html#get-a-specific-wiki"><pre><strong><span class="method">GET</span></strong><span>/wikis/{namespace}/{title}</span></pre></a></li>
+<li><a href="../Wikis/index.html#get-all-tags-on-a-wiki"><pre><strong><span class="method">GET</span></strong><span>/wikis/{namespace}/{title}/tags</span></pre></a></li>
+<li><a href="../Wikis/index.html#get-all-children-of-a-wiki."><pre><strong><span class="method">GET</span></strong><span>/wikis/CATEGORY/{title}/children</span></pre></a></li>
+<li><a href="../Wikis/index.html#create-a-new-wiki"><pre><strong><span class="method">POST</span></strong><span>/wikis</span></pre></a></li>
+<li><a href="../Wikis/index.html#modify-an-existing-wiki"><pre><strong><span class="method">PATCH</span></strong><span>/wikis/{namespace}/{title}</span></pre></a></li>
+<li><a href="../Wikis/index.html#delete-an-existing-wiki"><pre><strong><span class="method">DELETE</span></strong><span>/wikis/{namespace}/{title}</span></pre></a></li>
+<li><a href="../Wikis/index.html#revert-a-wiki"><pre><strong><span class="method">POST</span></strong><span>/wikis/{namespace}/{title}/revert</span></pre></a></li>
+<li><a href="../Wikis/index.html#set-wiki-parent"><pre><strong><span class="method">PUT</span></strong><span>/wikis/CATEGORY/{title}/parent</span></pre></a></li>
+<li><a href="../Wikis/index.html#add-tag-to-a-wiki."><pre><strong><span class="method">PUT</span></strong><span>/wikis/{namespace}/{title}/tag</span></pre></a></li>
+<li><a href="../Wikis/index.html#remove-a-tag-from-a-wiki."><pre><strong><span class="method">DELETE</span></strong><span>/wikis/{namespace}/{title}/tag</span></pre></a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="sidebarBox">
+<h3>Reference Implementations</h3>
+<div class="referenceImplementations">
+<img src="https://d1ulmmr4d4i8j4.cloudfront.net/static/images/api/ex-ipad-app.jpg"/>
+<p>To help you get started, here are some sample open source apps that use our API:</p>
+<h4>Official Apps</h4>
+<ul>
+<li>iPad <span class="get">(<a href="http://itunes.apple.com/us/app/ifixit-repair-manual/id407417097?mt=8">App store</a>, <a href="https://github.com/iFixit/iFixit-iOS">Source</a>, API v1.0)</span></li>
+<li>Android <span class="get">(<a href="https://play.google.com/store/apps/details?id=com.dozuki.ifixit">Play store</a>, <a href="https://github.com/iFixit/iFixitAndroid">Source</a>, API v2.0)</span></li>
+<li>Windows Phone <span class="get">(<a href="http://www.windowsphone.com/en-us/store/app/ifixit/d78549dd-7b79-495c-b3d4-ed61956206f2">Windows Phone Store</a>, <a href="https://github.com/iFixit/ifixit-microsoft">Source</a>, API v2.0)</span></li>
+<li>WebOS <span class="get">(<a href="https://developer.palm.com/appredirect/?packageid=com.jamtat.ifixit&amp;applicationid=9286">App store</a>, <a href="https://github.com/iFixit/iFixit-webOS">Source</a>, API v0.1)</span></li>
+<li>Embed widget <span class="get">(<a href="https://github.com/iFixit/Javascript_Embed">Source</a>, API v0.1)</span></li>
+<li><a href="https://github.com/ifixit">Our GitHub repositories</a></li>
+</ul>
+<h4>Third-party Apps</h4>
+<ul>
+<li>JavaScript app <span class="get">(<a href="http://danielbeardsley.github.io/dozuki-guide-view/">Example</a>, <a href="https://github.com/danielbeardsley/dozuki-guide-view">Source</a>, API v2.0)</span></li>
+<li>Repairability Score Table <span class="get">(<a href="http://changedmy.name/ifixit-repairability-scores/">Example</a>, <a href="https://github.com/xiongchiamiov/ifixit-repairability-scores">Source</a>, API v2.0)</span></li>
+</ul>
+<h4>Third-party Libraries</h4>
+<ul>
+<li>JavaScript <span class="get">(<a href="https://github.com/danielbeardsley/dozuki-js">Source</a>, API v2.0)</span></li>
+<li>Python <span class="get">(<a href="https://pyfixit.readthedocs.org/">Documentation</a>, <a href="https://github.com/xiongchiamiov/pyfixit">Source</a>, API v2.0)</span></li>
+<li>PHP <span class="get">(<a href="https://github.com/WhyteSpyder/DozukiPHPClient/">Source</a>, API v2.0)</span></li>
+</ul>
+</div>
+</div>
+<div class="sidebarBox">
+<h3>API Versions</h3>
+<p>New applications should be developed using the latest version of the API. Please note that old versions of the API will eventually be removed. Follow our <a href="http://itbrokeand.ifixit.com">developer blog</a> for updates.</p>
+<ul>
+<li><a href="../index.html">API v2.0</a> (Current version)</li>
+</ul>
+</div></div>
+</div>
+<div id="contentFloat">
+<div id="content">
+<div class="endpoints">
+<h1>Step Forms</h1>
+<p class="description">A Step Form is attached to a guide step as part of the data-entry feature. Data recorded from these forms may be accessed via the Work Log endpoints.</p>
+<section class="endpoint" id="get-a-step-form-for-a-given-stepid.">
+<hgroup class="title">
+<h3 class="endpointTitle">
+<span class="method get">
+        GET      </span>
+      /step_forms/stepid/{stepid}               <span class="icon" title="Requires Authentication">
+<i class="fa fa-lock right fa-lg icon"></i> </span>
+</h3>
+</hgroup>
+<div class="body">
+<p>Get metadata on a Step Form for a step with a known stepid. Data on Step Form Fields includes field_guid. This is a string that will remain the same between revisions of the same field. This allows old data to be correlated with new data after a modification is made to a form, since the field_revisionid changes, but the field_guid does not. Also listed is the field_type. This can be one of 'Text Input', 'Text Area', 'Numeric Input', 'Checkbox', 'Image', 'Radios', or 'Select'. Text Inputs use the 'placeholder' field and ignore the 'textarea' field. Text Areas use the 'textarea' field and ignore the 'placeholder' field. Checkboxes default to a checked state when 'placeholder' is '1'. Text Areas may include line breaks, while Text Inputs may not. 'options' holds JSON representing an array of options.</p>
+<div class="bodyContent">
+<div class="parameters">
+<h4>Query Parameters</h4>
+<dl>
+<dt>
+<span class="name">guide_revisionid</span> —
+         Optional —
+          <em>integer</em>
+</dt>
+<dd class="description">
+<p>Look up a form at a specific version of a guide. Work Log entries list the guide_revisionid at time of creation. See Work Log API documentation for more information. If guide_revisionid is not present then this endpoint will default to returning the latest published version of the form.</p>
+</dd>
+<dt>
+<span class="name">max_form_revisionid</span> —
+         Optional —
+          <em>integer</em>
+</dt>
+<dd class="description">
+<p>** DEPRECATED ** Please use guide_revisionid parameter instead. Using max_form_revisionid could result in draft changes being returned. If used then this endpoint will return a form with a form_revisionid less than or equal to max_form_revisionid. Work Log entries list the max_form_revisionid at time of creation, but this is no longer the standard way to query Step Forms.</p>
+</dd>
+</dl>
+</div>
+<div class="response">
+<h4>Response</h4>
+<pre class="headers">Status: 200 OK</pre>
+<pre class="body"><div class="highlight"><pre><span></span><span class="pyg_p">{</span>
+    <span class="pyg_s2">"stepid"</span><span class="pyg_o">:</span> <span class="pyg_mi">420</span><span class="pyg_p">,</span>
+    <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+    <span class="pyg_s2">"date"</span><span class="pyg_o">:</span> <span class="pyg_mi">1387309230</span><span class="pyg_p">,</span>
+    <span class="pyg_s2">"fields"</span><span class="pyg_o">:</span> <span class="pyg_p">[</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">111</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_did_part_fail_420_tue_sep_10_2013_10_45_14_gmt_0500_cdt_0_32179366098716855"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">".02\""</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"What was the tolerance for part "</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">0</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">112</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_what_was_the_temp_420_tue_nov_26_2013_13_22_29_gmt_0800_pst_0_03242474305443466"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Area"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_s2">"200 to 400 "</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"What was the temp"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">1</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">113</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_what_failed_420_wed_oct_30_2013_14_11_50_gmt_0500_cdt_0_792655361816287"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">"part a"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"what failed?"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">2</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">114</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_what_was_the_runout_420_fri_nov_01_2013_10_20_38_gmt_0700_pdt_0_04374332004226744"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">".01 to .04"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"What was the runout?"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">3</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">115</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_which_side_was_damaged_420_fri_nov_01_2013_10_20_38_gmt_0700_pdt_0_04374332004226745"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Select"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">false</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Which side was damaged?"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">4</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_p">[</span>
+                <span class="pyg_s2">"Left Side"</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"Right Side"</span>
+            <span class="pyg_p">]</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">116</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_height_420_fri_nov_01_2013_10_20_38_gmt_0700_pdt_0_04374332004226745"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Numeric Input"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">false</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_mi">200</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Height in mm"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">5</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_p">{</span>
+                <span class="pyg_s2">"limit_decimals"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"decimals"</span><span class="pyg_o">:</span> <span class="pyg_mi">0</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"limit_min"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"min"</span><span class="pyg_o">:</span> <span class="pyg_mi">0</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"limit_max"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"max"</span><span class="pyg_o">:</span> <span class="pyg_mi">100</span>
+            <span class="pyg_p">}</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">117</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_which_side_was_damaged_420_fri_nov_01_2013_10_20_38_gmt_0700_pdt_0_04374332004226745"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Radios"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Which side was damaged?"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">6</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_p">[</span>
+                <span class="pyg_s2">"Left Side"</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"Right Side"</span>
+            <span class="pyg_p">]</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">118</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_image_420_fri_nov_01_2013_10_20_38_gmt_0700_pdt_0_04374332004226745"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Image"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">false</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Image of part"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">7</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">}</span>
+    <span class="pyg_p">]</span>
+<span class="pyg_p">}</span>
+</pre></div>
+</pre>
+</div>
+</div>
+</div>
+<div class="toggleContent"><i class="fa fa-angle-double-down"></i></div>
+</section>
+<section class="endpoint" id="get-a-step-form-for-a-given-form_revisionid.">
+<hgroup class="title">
+<h3 class="endpointTitle">
+<span class="method get">
+        GET      </span>
+      /step_forms/form_revisionid/{form_revisionid}               <span class="icon" title="Requires Authentication">
+<i class="fa fa-lock right fa-lg icon"></i> </span>
+</h3>
+</hgroup>
+<div class="body">
+<p>Get metadata on a Step Form with a known form_revisionid. See detailed description at GET /step_forms/stepid/{stepid}.</p>
+<div class="bodyContent">
+<div class="response">
+<h4>Response</h4>
+<pre class="headers">Status: 200 OK</pre>
+<pre class="body"><div class="highlight"><pre><span></span><span class="pyg_p">{</span>
+    <span class="pyg_s2">"stepid"</span><span class="pyg_o">:</span> <span class="pyg_mi">420</span><span class="pyg_p">,</span>
+    <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+    <span class="pyg_s2">"date"</span><span class="pyg_o">:</span> <span class="pyg_mi">1387309230</span><span class="pyg_p">,</span>
+    <span class="pyg_s2">"fields"</span><span class="pyg_o">:</span> <span class="pyg_p">[</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">111</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_did_part_fail_420_tue_sep_10_2013_10_45_14_gmt_0500_cdt_0_32179366098716855"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">".02\""</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"What was the tolerance for part "</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">0</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">112</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_what_was_the_temp_420_tue_nov_26_2013_13_22_29_gmt_0800_pst_0_03242474305443466"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Area"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_s2">"200 to 400 "</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"What was the temp"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">1</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">113</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_what_failed_420_wed_oct_30_2013_14_11_50_gmt_0500_cdt_0_792655361816287"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">"part a"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"what failed?"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">2</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">114</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_what_was_the_runout_420_fri_nov_01_2013_10_20_38_gmt_0700_pdt_0_04374332004226744"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">".01 to .04"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"What was the runout?"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">3</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">}</span>
+    <span class="pyg_p">]</span>
+<span class="pyg_p">}</span>
+</pre></div>
+</pre>
+</div>
+</div>
+</div>
+<div class="toggleContent"><i class="fa fa-angle-double-down"></i></div>
+</section>
+<section class="endpoint" id="get-a-step-form-containing-a-field-with-a-given-field_revisionid.">
+<hgroup class="title">
+<h3 class="endpointTitle">
+<span class="method get">
+        GET      </span>
+      /step_forms/field_revisionid/{field_revisionid}               <span class="icon" title="Requires Authentication">
+<i class="fa fa-lock right fa-lg icon"></i> </span>
+</h3>
+</hgroup>
+<div class="body">
+<p>Get metadata on a Step Form containing a field with a known field_revisionid. See detailed description at GET /step_forms/stepid/{stepid}. This may be useful when examining old Work Log data, since that data may be keyed on field_revisionid. Multiple field_revisionids may give the same response, since a form may have multiple fields.</p>
+<div class="bodyContent">
+<div class="response">
+<h4>Response</h4>
+<pre class="headers">Status: 200 OK</pre>
+<pre class="body"><div class="highlight"><pre><span></span><span class="pyg_p">{</span>
+    <span class="pyg_s2">"stepid"</span><span class="pyg_o">:</span> <span class="pyg_mi">420</span><span class="pyg_p">,</span>
+    <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+    <span class="pyg_s2">"date"</span><span class="pyg_o">:</span> <span class="pyg_mi">1387309230</span><span class="pyg_p">,</span>
+    <span class="pyg_s2">"fields"</span><span class="pyg_o">:</span> <span class="pyg_p">[</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">111</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_did_part_fail_420_tue_sep_10_2013_10_45_14_gmt_0500_cdt_0_32179366098716855"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">".02\""</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"What was the tolerance for part "</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">0</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">112</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_what_was_the_temp_420_tue_nov_26_2013_13_22_29_gmt_0800_pst_0_03242474305443466"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Area"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_s2">"200 to 400 "</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"What was the temp"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">1</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">113</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_what_failed_420_wed_oct_30_2013_14_11_50_gmt_0500_cdt_0_792655361816287"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">"part a"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"what failed?"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">2</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">114</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_what_was_the_runout_420_fri_nov_01_2013_10_20_38_gmt_0700_pdt_0_04374332004226744"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">".01 to .04"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"What was the runout?"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">3</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">}</span>
+    <span class="pyg_p">]</span>
+<span class="pyg_p">}</span>
+</pre></div>
+</pre>
+</div>
+</div>
+</div>
+<div class="toggleContent"><i class="fa fa-angle-double-down"></i></div>
+</section>
+<section class="endpoint" id="get-all-step-forms-for-a-given-guideid.">
+<hgroup class="title">
+<h3 class="endpointTitle">
+<span class="method get">
+        GET      </span>
+      /step_forms/guideid/{guideid}               <span class="icon" title="Requires Authentication">
+<i class="fa fa-lock right fa-lg icon"></i> </span>
+</h3>
+</hgroup>
+<div class="body">
+<p>Get metadata on a Step Form for all steps attached to a known guideid, including prerequisite guides. See detailed description at GET /step_forms/stepid/{stepid}. Note that ordering of forms is not guaranteed, and there may not be a form for each step.</p>
+<div class="bodyContent">
+<div class="parameters">
+<h4>Query Parameters</h4>
+<dl>
+<dt>
+<span class="name">guide_revisionid</span> —
+         Optional —
+          <em>integer</em>
+</dt>
+<dd class="description">
+<p>Look up the forms at a specific version of the guide. Work Log entries list the guide_revisionid at time of creation. See Work Log API documentation for more information. If guide_revisionid is not present then this endpoint will default to returning the latest published version of the forms.</p>
+</dd>
+<dt>
+<span class="name">max_form_revisionid</span> —
+         Optional —
+          <em>integer</em>
+</dt>
+<dd class="description">
+<p>** DEPRECATED ** Please use guide_revisionid parameter instead. Using max_form_revisionid could result in draft changes being returned. If used then this endpoint will return forms with a form_revisionid less than or equal to max_form_revisionid. Work Log entries list the max_form_revisionid at time of creation, but this is no longer the standard way to query Step Forms.</p>
+</dd>
+</dl>
+</div>
+<div class="response">
+<h4>Response</h4>
+<pre class="headers">Status: 200 OK</pre>
+<pre class="body"><div class="highlight"><pre><span></span><span class="pyg_p">{</span>
+    <span class="pyg_s2">"forms"</span><span class="pyg_o">:</span> <span class="pyg_p">[</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"stepid"</span><span class="pyg_o">:</span> <span class="pyg_mi">422</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">30</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"date"</span><span class="pyg_o">:</span> <span class="pyg_mi">1383322989</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"fields"</span><span class="pyg_o">:</span> <span class="pyg_p">[</span>
+                <span class="pyg_p">{</span>
+                    <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">59</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">30</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_did_you_complete_this_operation_422_fri_nov_01_2013_11_23_08_gmt_0500_cdt_0_28500672499649227"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">"yes or no"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Did you complete this operation?"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">0</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+                <span class="pyg_p">}</span>
+            <span class="pyg_p">]</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"stepid"</span><span class="pyg_o">:</span> <span class="pyg_mi">420</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"date"</span><span class="pyg_o">:</span> <span class="pyg_mi">1387309230</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"fields"</span><span class="pyg_o">:</span> <span class="pyg_p">[</span>
+                <span class="pyg_p">{</span>
+                    <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">111</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_did_part_fail_420_tue_sep_10_2013_10_45_14_gmt_0500_cdt_0_32179366098716855"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">".02\""</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"What was the tolerance for part "</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">0</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+                <span class="pyg_p">},</span>
+                <span class="pyg_p">{</span>
+                    <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">112</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_what_was_the_temp_420_tue_nov_26_2013_13_22_29_gmt_0800_pst_0_03242474305443466"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Area"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_s2">"200 to 400 "</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"What was the temp"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">1</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+                <span class="pyg_p">},</span>
+                <span class="pyg_p">{</span>
+                    <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">113</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_what_failed_420_wed_oct_30_2013_14_11_50_gmt_0500_cdt_0_792655361816287"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">"part a"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"what failed?"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">2</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+                <span class="pyg_p">},</span>
+                <span class="pyg_p">{</span>
+                    <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">114</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">50</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_what_was_the_runout_420_fri_nov_01_2013_10_20_38_gmt_0700_pdt_0_04374332004226744"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">".01 to .04"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"What was the runout?"</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">3</span><span class="pyg_p">,</span>
+                    <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+                <span class="pyg_p">}</span>
+            <span class="pyg_p">]</span>
+        <span class="pyg_p">}</span>
+    <span class="pyg_p">]</span>
+<span class="pyg_p">}</span>
+</pre></div>
+</pre>
+</div>
+</div>
+</div>
+<div class="toggleContent"><i class="fa fa-angle-double-down"></i></div>
+</section>
+<section class="endpoint" id="save-a-step-form.">
+<hgroup class="title">
+<h3 class="endpointTitle">
+<span class="method post">
+        POST      </span>
+      /step_forms/{stepid}               <span class="icon" title="Requires Authentication">
+<i class="fa fa-lock right fa-lg icon"></i> </span>
+</h3>
+</hgroup>
+<div class="body">
+<p>Save a new or updated Step Form to a given stepid. Not all fields must be supplied, but some fields are required with certain input types.</p>
+<div class="bodyContent">
+<div class="parameters request">
+<h4>Request Body</h4>
+<dl>
+<dt>
+<span class="name">fields</span> —
+         Required —
+          <em>array of objects</em>
+</dt>
+<dd class="description">
+<p>Array of field objects that make up the form. Each object contains:</p>
+<ul>
+<li><strong>field_type</strong>— Required. One of 'Checkbox', 'Text Input', 'Text Area', 'Numeric Input', 'Image', 'Radios', or 'Select'. A checkbox may be true or false. A text input may contain a single line of text, a text area may contain multiple lines of text, a numeric input may contain a number, a select may contain an array of strings as options.</li>
+<li><strong>label</strong>— Required. Text that will display above a field when viewing a guide.</li>
+<li><strong>field_guid</strong>— Required. Any unique string to identify this field. A good example is a creation timestamp concatenated with the label and type. This allows multiple field revisions to be correlated between revisions. If a field is being updated rather than inserted, the field_guid must match between revisions or the system will behave as though the field was deleted and recreated.</li>
+<li><strong>placeholder</strong>— Optional. Must be specified when field_type is 'Checkbox' or 'Text Input'. When field_type is 'Checkbox', placeholder must be boolean true or false. When field_type is 'Text Input', placeholder must be a string with no line breaks. This string will apear in the empty text input before any text is entered.</li>
+<li><strong>textarea</strong>— Optional. Must be specified when field_type is 'Text Area'. This string will appear in the empty text area before any text is entered. Multiple lines are allowed.</li>
+<li><strong>required</strong>— Optional. Must be specified as true or false when field_type is 'Text Input' or 'Text Area'. Fields that are required will reject submission until they are filled. A checkbox cannot be required, since it always has a value.</li>
+<li><strong>options</strong>— Optional. Must be specified when field_type is 'Select' or 'Radios'. This array will contain the options (as strings) to be selected from the dropdown. When field_type is Numeric Input, options must be an object with validation rules as shown in the example.</li>
+</ul>
+</dd>
+</dl>
+</div>
+<div class="response">
+<h4>Response</h4>
+<pre class="headers">Status: 201 Created</pre>
+<pre class="body"><div class="highlight"><pre><span></span><span class="pyg_p">{</span>
+    <span class="pyg_s2">"stepid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"1171"</span><span class="pyg_p">,</span>
+    <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">98</span><span class="pyg_p">,</span>
+    <span class="pyg_s2">"date"</span><span class="pyg_o">:</span> <span class="pyg_mi">1429776581</span><span class="pyg_p">,</span>
+    <span class="pyg_s2">"fields"</span><span class="pyg_o">:</span> <span class="pyg_p">[</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">297</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">98</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_i_completed_this_step_1171_fri_aug_01_2014_11_36_41_gmt_0700_pdt_0_21151212765835226"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Checkbox"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Example Checkbox Label"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">0</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">298</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">98</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_example_text_input_label_1171_thu_apr_23_2015_04_09_52_gmt_0400_edt_0_9165945767890662"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Input"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_s2">"0.07"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Example Text Input Label"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">1</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">299</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">98</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_example_multi_line_text_area_label_1171_thu_apr_23_2015_04_09_52_gmt_0400_edt_0_03674075356684625"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Text Area"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">false</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Default Text"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Example Multi-line Text Area Label"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">2</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">300</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">98</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_which_side_was_damaged_420_fri_nov_01_2013_10_20_38_gmt_0700_pdt_0_04374332004226745"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Select"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">false</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Which side was damaged?"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">3</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_p">[</span>
+                <span class="pyg_s2">"Left Side"</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"Right Side"</span>
+            <span class="pyg_p">]</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">301</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">98</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_example_numeric_input_label_1171_thu_apr_23_2015_04_10_52_gmt_0400_edt_0_9165945767220662"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Numeric Input"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_mi">200</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Height in mm"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">4</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_p">{</span>
+                <span class="pyg_s2">"limit_decimals"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"decimals"</span><span class="pyg_o">:</span> <span class="pyg_mi">0</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"limit_min"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"min"</span><span class="pyg_o">:</span> <span class="pyg_mi">0</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"limit_max"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"max"</span><span class="pyg_o">:</span> <span class="pyg_mi">100</span>
+            <span class="pyg_p">}</span>
+        <span class="pyg_p">},</span>
+        <span class="pyg_p">{</span>
+            <span class="pyg_s2">"field_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">300</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"form_revisionid"</span><span class="pyg_o">:</span> <span class="pyg_mi">98</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_guid"</span><span class="pyg_o">:</span> <span class="pyg_s2">"field_which_side_was_damaged_420_fri_nov_01_2013_10_20_38_gmt_0700_pdt_0_04374332004226745"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"field_type"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Radios"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"required"</span><span class="pyg_o">:</span> <span class="pyg_kc">true</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"placeholder"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"textarea"</span><span class="pyg_o">:</span> <span class="pyg_kc">null</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"label"</span><span class="pyg_o">:</span> <span class="pyg_s2">"Which side was damaged?"</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"orderby"</span><span class="pyg_o">:</span> <span class="pyg_mi">5</span><span class="pyg_p">,</span>
+            <span class="pyg_s2">"options"</span><span class="pyg_o">:</span> <span class="pyg_p">[</span>
+                <span class="pyg_s2">"Left Side"</span><span class="pyg_p">,</span>
+                <span class="pyg_s2">"Right Side"</span>
+            <span class="pyg_p">]</span>
+        <span class="pyg_p">}</span>
+    <span class="pyg_p">]</span>
+<span class="pyg_p">}</span>
+</pre></div>
+</pre>
+</div>
+</div>
+</div>
+<div class="toggleContent"><i class="fa fa-angle-double-down"></i></div>
+</section>
+</div>
+</div>
+</div>
+<div class="clearer"></div>
+</div> 
+<div class="clearer"></div>
+</div> 
+</div> 
+<div class="clearer"></div>
+</div> 
+<div id="customFooter">
+<section id="custom-footer">
+<div class="vc_row-full-width-before"></div>
+<div class="vc_row-full-width" id="inner-custom-footer">
+<div class="responsive-footer wpb_column vc_column_container vc_col-sm-3"> </div>
+<div class="responsive-footer wpb_column vc_column_container vc_col-sm-3">
+<div class="vc_column-inner">
+<div class="wpb_wrapper">
+<h6 class="vc_custom_heading">Products</h6>
+<div class="vc_wp_custommenu wpb_content_element">
+<div class="widget widget_nav_menu">
+<div class="menu-main-menu-container">
+<ul class="menu" id="menu-main-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2620">
+<a href="https://www.bondtech.se/en/products/">Products</a>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat current-product_cat-ancestor menu-item-2615">
+<a href="https://www.bondtech.se/en/product-category/upgrade-kits/">Upgrade Kits</a>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-2616">
+<a href="../../../../../../en/product-category/extruders/index.html">Extruders</a>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-2617">
+<a href="https://www.bondtech.se/en/product-category/accessories/">Accessories</a>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-2618">
+<a href="https://www.bondtech.se/en/product-category/spare-parts/">Spare parts</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="responsive-footer wpb_column vc_column_container vc_col-sm-3">
+<div class="vc_column-inner">
+<div class="wpb_wrapper">
+<h6 class="vc_custom_heading">Bondtech</h6>
+<div class="vc_wp_custommenu wpb_content_element">
+<div class="widget widget_nav_menu">
+<div class="menu-bondtech-menu-container">
+<ul class="menu" id="menu-bondtech-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-487">
+<a href="https://www.bondtech.se/en/about-us/">About</a>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-461">
+<a href="https://www.bondtech.se/en/news/">News</a>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1667">
+<a href="https://www.bondtech.se/en/resellers/">Resellers</a>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39">
+<a href="https://www.bondtech.se/en/become-a-reseller-or-oem/">Become a Reseller or OEM Partner</a>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-38">
+<a href="../../../../../../en/customer-service/index.html">Customer Service</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="responsive-footer wpb_column vc_column_container vc_col-sm-3">
+<div class="vc_column-inner">
+<div class="wpb_wrapper">
+<h6 class="vc_custom_heading">Customer Service</h6>
+<div class="vc_wp_custommenu wpb_content_element">
+<div class="widget widget_nav_menu">
+<div class="menu-customer-service-container">
+<ul class="menu" id="menu-customer-service">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2621" id="menu-item-2621">
+<a href="../../../../c/Frequently_Asked_Questions/index.html">FAQ</a>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-44" id="menu-item-44">
+<a href="https://github.com/BondtechAB" rel="noreferrer" target="_blank">Github</a>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-544" id="menu-item-544">
+<a href="../../../../../en/customer-service/support/index.html">Support</a>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-45" id="menu-item-45">
+<a href="https://www.bondtech.se/en/customer-service/terms-conditions/">Terms &amp; Conditions</a>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-44">
+<a href="https://www.bondtech.se/en/customer-service/privacy-policy/">Privacy Policy</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="vc_row-full-width vc_clearfix" id="footer-spacer"><br/><br/></div>
+<div class="vc_row-full-width" id="payment-and-logostics">
+<div class="footer-left vc_col-sm-4">
+<div class="vc_clearfix">
+<div class="wpb_wrapper">
+<div class="payment-icon">
+<img alt="" class="vc_single_image-img attachment-full" height="163" src="https://www.bondtech.se/wp-content/uploads/2018/08/paypal-1-e1535307909152.png" width="250"/>
+</div>
+<div class="payment-icon">
+<img alt="" class="vc_single_image-img attachment-full" height="163" src="https://www.bondtech.se/wp-content/uploads/2018/08/visa-1-e1535307919420.png" width="250"/>
+</div>
+<div class="payment-icon">
+<img alt="" class="vc_single_image-img attachment-full" height="163" src="https://www.bondtech.se/wp-content/uploads/2018/08/ms-1-e1535307899116.png" width="250"/>
+</div>
+<div class="payment-icon">
+<img alt="" class="vc_single_image-img attachment-full" height="163" src="https://www.bondtech.se/wp-content/uploads/2018/08/klarna-1-e1535307913131.png" width="250"/>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-copyright vc_col-sm-4">
+<div class="vc_clearfix">
+<div class="wpb_wrapper">
+<p>
+						©2019 <strong>Bondtech</strong> <strong>AB</strong>. All rights reserved.
+                  <br/>
+<b>Bondtech™</b> is a Registered Trade Mark of <b>Bondtech AB</b>
+</p>
+</div>
+</div>
+</div>
+<div class="footer-right vc_col-sm-4">
+<div class="vc_clearfix">
+<div class="wpb_wrapper">
+<div class="shipping-icon">
+<figure class="wpb_wrapper vc_figure">
+<div class="vc_single_image-wrapper vc_box_border_grey">
+<img alt="" class="vc_single_image-img attachment-full" height="90" src="https://www.bondtech.se/wp-content/uploads/2018/08/fedex.png" width="289"/>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<footer id="footerBasic">
+<ul class="horizontal">
+<li><a href="https://support.bondtech.se/Info">About</a></li>
+<li><a href="https://support.bondtech.se/Help">Help</a></li>
+<li><a href="https://support.bondtech.se/api">API</a></li>
+<li><a href="../../../../Info/Licensing/index.html">Licensing</a></li>
+</ul>
+<ul class="horizontal muted">
+<li>
+         Powered by <a href="http://www.dozuki.com">Dozuki</a> -
+         2020 <a href="../../../../../../support/index.html" title="Step By Step Guides">Step By Step Guides</a>
+</li>
+</ul>
+</footer>
+
+</body>
+</html>

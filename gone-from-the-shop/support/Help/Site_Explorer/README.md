@@ -91,7 +91,7 @@
 
 Site Explorer is a tool that helps administrators efficiently sort through content on their site. If you want to see a list of every unpublished guide, all questions that have been deleted, or what comments have been made recently, check out Site Explorer.
 
-You can find a link to the Site Explorer on the left-hand side of your [Management Console](https://support.bondtech.se/manage).
+You can find a link to the Site Explorer on the left-hand side of your [Management Console](../../manage/README.md).
 
 Learn more about the different functions of the [Management Console here](../Management_Console/README.md).
 

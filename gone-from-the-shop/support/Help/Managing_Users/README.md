@@ -181,7 +181,7 @@ The drop-down privilege menu allows you to easily edit any user's privilege. You
 
 Sometimes it is necessary to moderate the actual user profiles, in which case Admins have the ability to edit a user's profile at any time.
 
-You can also use the [Custom CSS](https://support.bondtech.se/Wiki/Custom_CSS#Section_Hide_User_Profile_Image_Uploader) feature to remove the user's ability to add or edit the user image, if necessary.
+You can also use the [Custom CSS](../../Wiki/Custom_CSS/README.md#Section_Hide_User_Profile_Image_Uploader) feature to remove the user's ability to add or edit the user image, if necessary.
 
 Users can be disabled if they no longer need or should have access to the site by unchecking the "Enabled" box next to the user's privilege selector. Disabling allows you to remove that user from you User Plan (freeing up a user license), without affecting the site history.
 

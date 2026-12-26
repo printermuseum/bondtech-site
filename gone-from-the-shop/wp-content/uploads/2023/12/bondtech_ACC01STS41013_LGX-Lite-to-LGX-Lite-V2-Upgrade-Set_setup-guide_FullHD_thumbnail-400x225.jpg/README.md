@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240813191855/https://www.bondtech.se/wp-content/uploads/2023/12/bondtech_ACC01STS41013_LGX-Lite-to-LGX-Lite-V2-Upgrade-Set_setup-guide_FullHD_thumbnail-400x225.jpg from 2024-08-13. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240812151435/https://www.bondtech.se/downloads/SetupGuides/bondtech_UPG01NYC41021_LGX-Lite-PRO-for-Vyper from 2024-08-12. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

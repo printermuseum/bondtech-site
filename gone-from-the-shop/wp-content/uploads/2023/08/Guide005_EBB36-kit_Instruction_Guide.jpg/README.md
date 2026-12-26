@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20240715033207/https://www.bondtech.se/wp-content/uploads/2023/08/Guide005_EBB36-kit_Instruction_Guide.jpg from 2024-07-15. Text and pictures belong to Bondtech AB.
+
+# One moment, please...
+
+# Please wait while your request is being verified...

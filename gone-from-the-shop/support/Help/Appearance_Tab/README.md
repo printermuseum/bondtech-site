@@ -130,13 +130,13 @@ Here's a few tips for better logo integration:
 
 Customize the appearance of your PDFs with "Custom Guide PDF CSS" field. To add custom CSS, press "Edit", add the desired CSS, and press "Save".
 
-For common PDF CSS customizations, review our [Custom CSS for PDF Guides Page](https://support.bondtech.se/Wiki/Custom_CSS#Section_Custom_CSS_for_PDF_Guides).
+For common PDF CSS customizations, review our [Custom CSS for PDF Guides Page](../../Wiki/Custom_CSS/README.md#Section_Custom_CSS_for_PDF_Guides).
 
 Further customize your site by using the "Custom CSS" field. In this field you can add CSS to change any number of elements of your Dozuki site. For example, if you would rather have the bullet points in each step display on the left rather than the right, you would put CSS for this in the "Custom CSS" field.
 
 To add CSS to the "Custom CSS" field, click "Edit", add the desired CSS, and click "Save".
 
-For common CSS customizations, review our [Custom CSS Code Page](https://support.bondtech.se/Wiki/Custom_CSS).
+For common CSS customizations, review our [Custom CSS Code Page](../../Wiki/Custom_CSS/README.md).
 
 Your site's header is constantly being viewed by your users, so customize it to best fit your needs. Use the "Custom Header HTML" field to change the appearance of your site's header.
 

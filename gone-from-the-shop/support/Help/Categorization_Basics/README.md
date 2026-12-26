@@ -105,7 +105,7 @@ So, in the example above, “Artist” is the parent category, “Painter” is 
 
 The Category Manager is your map of the organizational structure of all categories—it has collapsable tabs to condense the categories if needed, as well as "**+**" buttons to create a new category on the spot. The Category Manager is a great way to find out what new categories have been created and need to be added into the categorization tree.
 
-The best method for establishing an organized tree is by using the "Category Manager" found in your [Management Console](https://support.bondtech.se/manage), under the "Content" tab. In the Category Manager, you can simply grab and drop any category into any other category, making it a sub-category. In the example below, "Chickens" is a sub-category of "Fowl."
+The best method for establishing an organized tree is by using the "Category Manager" found in your [Management Console](../../manage/README.md), under the "Content" tab. In the Category Manager, you can simply grab and drop any category into any other category, making it a sub-category. In the example below, "Chickens" is a sub-category of "Fowl."
 
 For more information, take a look at the [How to Reorder Categories Guide](../../Guide/How%2Bto%2BOrganize%2BCategories/6496/README.md).
 

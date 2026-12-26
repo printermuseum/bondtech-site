@@ -99,7 +99,7 @@ At this time, you cannot upload a [logo](../Appearance_Tab/README.md#Section_Log
 
 Customization is technically advanced stuff. To do it right, you'll have to be knowledgable about both CSS and HTML. We suggest that you let an expert, like your web designer, customize the header and footer. Remember: you can always use the standard headers and footers if there's no expert at hand.
 
-To customize your site, click on the "Appearance" tab of your [Management Console](https://support.bondtech.se/manage). From there, you can customize the Header CSS, Header HTML, and the Footer HTML one at a time.
+To customize your site, click on the "Appearance" tab of your [Management Console](../../manage/README.md). From there, you can customize the Header CSS, Header HTML, and the Footer HTML one at a time.
 
 Control the look and feel of the header and footer of your site with your CSS. To edit your CSS, click "Edit" at the right of the "Custom Header / Footer CSS" field under the "Appearance" tab of your [Management Console](../Management_Console/README.md).
 

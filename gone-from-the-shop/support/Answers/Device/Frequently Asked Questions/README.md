@@ -16,12 +16,12 @@ All Questions
 
 * [All Questions](../../README.md)
 * [Categories](https://support.bondtech.se/Answers/Categories)
-* + [Members](https://support.bondtech.se/Leaderboard)
-  + [Moderation](https://support.bondtech.se/Moderation)
+* + [Members](../../../Leaderboard/README.md)
+  + [Moderation](../../../Moderation/README.md)
 
-[![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail)](https://support.bondtech.se/c/Frequently_Asked_Questions)
+[![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail)](../../../c/Frequently_Asked_Questions/README.md)
 
-## 12 [**Frequently Asked Questions**](https://support.bondtech.se/c/Frequently_Asked_Questions) questions
+## 12 [**Frequently Asked Questions**](../../../c/Frequently_Asked_Questions/README.md) questions
 
 [clear](../../README.md)
 
@@ -36,8 +36,8 @@ All Questions
 
 * [All Questions](../../README.md)
 * [Categories](https://support.bondtech.se/Answers/Categories)
-* + [Members](https://support.bondtech.se/Leaderboard)
-  + [Moderation](https://support.bondtech.se/Moderation)
+* + [Members](../../../Leaderboard/README.md)
+  + [Moderation](../../../Moderation/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -50,15 +50,15 @@ discussion
 
 2 Replies
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 398
+[Martin Bondéus](../../../User/2/Martin%2BBond%C3%A9us/README.md) 398
 
 Commented
 
 September 18
 
-Commented September 18 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Commented September 18 by [**Martin Bondéus**](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -70,15 +70,15 @@ Commented September 18 by [**Martin Bondéus**](https://support.bondtech.se/User
 
 1 Answer
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 398
+[Martin Bondéus](../../../User/2/Martin%2BBond%C3%A9us/README.md) 398
 
 Answered
 
 August 29
 
-Answered August 29 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered August 29 by [**Martin Bondéus**](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -90,15 +90,15 @@ Answered August 29 by [**Martin Bondéus**](https://support.bondtech.se/User/2/M
 
 1 Answer
 
-[![](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/CS52PGBVLGGUTvhs.thumbnail "Nuno Santiago - 4.7k")](https://support.bondtech.se/User/5/Nuno+Santiago)
+[![](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/CS52PGBVLGGUTvhs.thumbnail "Nuno Santiago - 4.7k")](../../../User/5/Nuno%2BSantiago/README.md)
 
-[Nuno Santiago](https://support.bondtech.se/User/5/Nuno+Santiago) 4.7k
+[Nuno Santiago](../../../User/5/Nuno%2BSantiago/README.md) 4.7k
 
 Answered
 
 May 14
 
-Answered May 14 by [**Nuno Santiago**](https://support.bondtech.se/User/5/Nuno+Santiago)
+Answered May 14 by [**Nuno Santiago**](../../../User/5/Nuno%2BSantiago/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -111,15 +111,15 @@ discussion
 
 2 Replies
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 398
+[Martin Bondéus](../../../User/2/Martin%2BBond%C3%A9us/README.md) 398
 
 Answered
 
 September 30
 
-Answered September 30 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered September 30 by [**Martin Bondéus**](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -153,15 +153,15 @@ discussion
 
 1 Reply
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 398
+[Martin Bondéus](../../../User/2/Martin%2BBond%C3%A9us/README.md) 398
 
 Answered
 
 September 22
 
-Answered September 22 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered September 22 by [**Martin Bondéus**](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -174,15 +174,15 @@ discussion
 
 1 Reply
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 398
+[Martin Bondéus](../../../User/2/Martin%2BBond%C3%A9us/README.md) 398
 
 Answered
 
 September 5
 
-Answered September 5 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered September 5 by [**Martin Bondéus**](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -194,15 +194,15 @@ Answered September 5 by [**Martin Bondéus**](https://support.bondtech.se/User/2
 
 1 Answer
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 398
+[Martin Bondéus](../../../User/2/Martin%2BBond%C3%A9us/README.md) 398
 
 Answered
 
 August 26
 
-Answered August 26 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered August 26 by [**Martin Bondéus**](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -215,15 +215,15 @@ discussion
 
 1 Reply
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 398
+[Martin Bondéus](../../../User/2/Martin%2BBond%C3%A9us/README.md) 398
 
 Answered
 
 August 14
 
-Answered August 14 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered August 14 by [**Martin Bondéus**](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -236,15 +236,15 @@ discussion
 
 1 Reply
 
-[![](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/CS52PGBVLGGUTvhs.thumbnail "Nuno Santiago - 4.7k")](https://support.bondtech.se/User/5/Nuno+Santiago)
+[![](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/CS52PGBVLGGUTvhs.thumbnail "Nuno Santiago - 4.7k")](../../../User/5/Nuno%2BSantiago/README.md)
 
-[Nuno Santiago](https://support.bondtech.se/User/5/Nuno+Santiago) 4.7k
+[Nuno Santiago](../../../User/5/Nuno%2BSantiago/README.md) 4.7k
 
 Answered
 
 July 26
 
-Answered July 26 by [**Nuno Santiago**](https://support.bondtech.se/User/5/Nuno+Santiago)
+Answered July 26 by [**Nuno Santiago**](../../../User/5/Nuno%2BSantiago/README.md)
 
 ![Frequently Asked Questions](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.thumbnail "Frequently Asked Questions")
 
@@ -277,14 +277,14 @@ Asked September 27 by [**Kirby**](https://support.bondtech.se/User/131/Kirby)
 
 1 Answer
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/avatars/User/Dozuki/single-avatar-2-18.thumbnail "Martin Bondéus - 398")](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
-[Martin Bondéus](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us) 398
+[Martin Bondéus](../../../User/2/Martin%2BBond%C3%A9us/README.md) 398
 
 Answered
 
 July 26
 
-Answered July 26 by [**Martin Bondéus**](https://support.bondtech.se/User/2/Martin+Bond%C3%A9us)
+Answered July 26 by [**Martin Bondéus**](../../../User/2/Martin%2BBond%C3%A9us/README.md)
 
 Page 1

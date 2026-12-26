@@ -89,7 +89,7 @@
 
 # Permissions Manager
 
-To view all edits awaiting approval, go to [the Patrol Edits page](https://support.bondtech.se/patrol). This will bring up a page with all edits that require the attention of either people with adequate levels of reputation or administrator status.
+To view all edits awaiting approval, go to [the Patrol Edits page](../../patrol/README.md). This will bring up a page with all edits that require the attention of either people with adequate levels of reputation or administrator status.
 
 After clicking on an edit awaiting approval, the revision changes are visible and are typically highlighted as shown below. Unchanged text is not highlighted, text that was removed or changed is higlighted in red, and the edits awaiting approval are highlighted in green.
 

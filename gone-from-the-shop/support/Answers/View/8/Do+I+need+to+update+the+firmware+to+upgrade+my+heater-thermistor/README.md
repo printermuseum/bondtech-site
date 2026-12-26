@@ -5,9 +5,9 @@
 
 8
 
-[![](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.standard)](https://support.bondtech.se/c/Frequently_Asked_Questions)
+[![](https://d17kynu4zpq5hy.cloudfront.net/igi/bondtech/AISbqghenrLEIDlM.standard)](../../../../c/Frequently_Asked_Questions/README.md)
 
-## [1. FAQ](https://support.bondtech.se/c/Frequently_Asked_Questions)
+## [1. FAQ](../../../../c/Frequently_Asked_Questions/README.md)
 
 Here you can find the most frequent question we receive from our community members, grouped by category.
 
@@ -65,11 +65,11 @@ Most Helpful
 Newest
 Oldest
 
-[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/modal/spinner.gif)](https://support.bondtech.se/User/5/Nuno+Santiago)
+[![](https://d1ulmmr4d4i8j4.cloudfront.net/static/images/modal/spinner.gif)](../../../../User/5/Nuno%2BSantiago/README.md)
 
 [Nuno Santiago
 
-@nunosantiago](https://support.bondtech.se/User/5/Nuno+Santiago)
+@nunosantiago](../../../../User/5/Nuno%2BSantiago/README.md)
 
 Rep: 4.7k
 

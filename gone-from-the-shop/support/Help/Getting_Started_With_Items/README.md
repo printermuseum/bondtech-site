@@ -113,7 +113,7 @@ Parts, on the other hand, do get consumed over the course of a project. They can
 
 There are three ways to create an Item page.
 
-The first way is to simply click "Item" on the [New Page tool](https://support.bondtech.se/wiki). From there, follow the format outlined in [this sample Item](http://www.ifixit.com/Item/Edit/Mild_Solvent).
+The first way is to simply click "Item" on the [New Page tool](../../wiki/README.md). From there, follow the format outlined in [this sample Item](http://www.ifixit.com/Item/Edit/Mild_Solvent).
 
 If you prefer to create an item manually, type your URL, followed by /Item/Item\_Name. Then, change **Item\_Name** to the name of your tool.
 

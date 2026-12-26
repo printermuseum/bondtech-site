@@ -359,7 +359,7 @@ To adjust the e-steps presented above to your printer, that into consideration t
 
 > To update the firmware of your specific system, select below by clicking the link that best fits your setup:
 
-* [I have a Bondtech Upgrade Kit installed on a Creality 3D printer;](https://test.bondtech.se/en/knowledge-base/firmware-updates-for-creality3d/)
+* [I have a Bondtech Upgrade Kit installed on a Creality 3D printer;](../../../gone-from-the-shop/other-hosts/test.bondtech.se/en/knowledge-base/firmware-updates-for-creality3d/README.md)
 * [I have a Bondtech Upgrade Kit installed on a Prusa 3D printer;](https://test.bondtech.se/en/knowledge-base/firmware-updates-for-prusa-i3/)
 * [I have a Bondtech Upgrade Kit installed on a Ultimaker 3D printer;](https://test.bondtech.se/en/knowledge-base/firmware-updates-for-ultimaker/)
 * [I have a Bondtech Upgrade Kit installed on a Wanhao 3D printer;](https://test.bondtech.se/en/knowledge-base/firmware-updates-for-wanhao/)

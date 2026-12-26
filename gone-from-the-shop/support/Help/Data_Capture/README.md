@@ -145,7 +145,7 @@ The Checkbox field is just what you would expect—a checkbox. This field is typ
 
 ![Block Image](https://d3t0tbmlie281e.cloudfront.net/igi/dozuki/JSyZt12XryDCG4QB.full)
 
-The Radio Button option allows users to choose from a specified list of options shown clearly in list format; this feature is ideal for limited options. You can use the [Drop-Down Menu](https://support.bondtech.se/Topic/Operator_View#Section_Drop_Down_Selection_Menu) for longer lists.
+The Radio Button option allows users to choose from a specified list of options shown clearly in list format; this feature is ideal for limited options. You can use the [Drop-Down Menu](../../Topic/Operator_View/README.md#Section_Drop_Down_Selection_Menu) for longer lists.
 
 **Example**:
 
